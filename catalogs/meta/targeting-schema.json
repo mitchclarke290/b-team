@@ -1,0 +1,46 @@
+{
+  "status": "partial",
+  "notes": "Hard controls vs suggestions from Meta Business Help + Marketing API Targeting Search. Interest/behavior IDs are pending in targeting-catalog.json.",
+  "sources": [
+    "https://www.facebook.com/business/help/440167386536513",
+    "https://developers.facebook.com/docs/marketing-api/audiences/reference/targeting-search"
+  ],
+  "audience_controls": {
+    "notes": "Hard guardrails. Ads will not serve outside these.",
+    "geo_locations": { "per_client": true, "supports": ["countries", "regions", "cities", "zips", "custom_locations", "radius"] },
+    "age_min": { "min": 13, "max": 65, "notes": "65 means 65+" },
+    "age_max": { "min": 13, "max": 65 },
+    "languages": { "per_client": true },
+    "special_ad_categories": [
+      "NONE",
+      "HOUSING",
+      "CREDIT",
+      "EMPLOYMENT",
+      "ISSUES_ELECTIONS_POLITICS"
+    ]
+  },
+  "audience_suggestions": {
+    "notes": "Soft inputs by default (Advantage+ detailed targeting). Meta may expand beyond these when it predicts better performance. Original detailed targeting requires Advantage+ detailed targeting unchecked.",
+    "genders": [
+      { "id": 0, "label": "All" },
+      { "id": 1, "label": "Male" },
+      { "id": 2, "label": "Female" }
+    ],
+    "detailed_targeting_classes": [
+      "interests",
+      "behaviors",
+      "demographics",
+      "life_events",
+      "industries",
+      "income",
+      "family_statuses"
+    ],
+    "exclusions": {
+      "detailed_targeting_exclusions": "removed (2025). Do not propose interest/behavior exclusions."
+    }
+  },
+  "placements": {
+    "publisher_platforms": ["facebook", "instagram", "audience_network", "messenger", "threads"],
+    "notes": "Advantage+ placements is default. Manual placement lists are optional and per-brief."
+  }
+}

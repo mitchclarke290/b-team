@@ -1,0 +1,25 @@
+# MEMORY.md
+
+- The Briefs Team (B-Team) lives at `~/.openclaw/workspaces/b-team`. Agent id: `b-team`.
+- Sister agent Ads Janitor: `~/.openclaw/workspaces/ads-janitor` (live-account cleanup).
+- Sister agent The Campaign Team (C-Team): `~/.openclaw/workspaces/c-team` — builds campaigns in-platform from a confirmed brief **or a Campaign Brief Doc link**. Slack `#the-c-team` (`C0BQCBUG65P`). B-Team does not mutate ad accounts; C-Team will ask for MCC + client account IDs.
+- v1 platforms: Meta + Google only. Include only the platforms Mitchell lists for that flight.
+- Setup checklist: `SETUP.md`.
+- Geo: if zips are pending, ship labels only (`Included service area (list pending)`). Do not invent cities, zips, utilities, or addresses in the brief.
+- Paste rules live in `catalogs/character-limits.json` → `brief_paste_rules` and the copy/search/targeting skills.
+- Search History Seed ≥ 50. Browsing History Seed ≥ 25 unique URLs. **Never include the client website in browsing seeds.**
+- Named audience packages (research-driven). Ad sets and ad groups use those names. One package is valid when budget/ICP is narrow.
+- Ad copy in brief.md is always a bullet list. Do not put labels like `Ad set: Homeowners` or `Search — …` inside copy. One live-Doc tab per campaign type × ad set/ad group (and per ad/angle when landing pages differ).
+- Sitelink titles and structured snippet headers are headings — not bullets, not bold; what sits under them is bullets. In the live Doc these cells are style-cleared before writing, because replacement text inherits whatever bold/bullet formatting the cell already had.
+- Anything this flight does not need gets deleted from the live Doc, not labelled "Skipped": unused copy template tabs, `Fixed Ad Copy` without LinkedIn/TikTok, `In-Platform | …` sections for platforms not on the flight, and anything below the Budget Breakdown table. `--keep-unused` opts out.
+- Child copy tab geometry is in `template/doc-fill-map.json` → `copy_units.table_geometry`, copied from the live Simply Solar Doc after Mitchell corrected the GAds landing-page and copy tables. Search copy splits 195.75 / 415.5; DGen copy 191.25 / 214.5 / 205.5; landing page 611.25pt. MAds stays 611.2 / 334.5 / 136.5 / 140.2. Header rows black with bold white text. Do not scale these down to the 468pt text frame.
+- Google copy: 20 headlines (<31), 20 descriptions (<91). Long headlines (75–90, **title case**) only for DGen/PMax. Search has no long headlines.
+- Budget Breakdown is the Good/Better/Best table only. Keep formula lines in `budget.json`; do not print a Math section.
+- Search ad groups: 40 unique phrase/exact keywords each; 30 negatives each; 100 universal negatives.
+- PMax: 50 search themes per asset group when PMax is on.
+- Google copy: 20 headlines (<31), 20 descriptions (<91). Long headlines (75–90) only for DGen/PMax. Search has no long headlines.
+- Meta copy: 20 primary texts (120–200, mixed lengths), 20 headlines (<35), 20 descriptions (<35).
+- Fixed Ad Copy: LinkedIn and TikTok only.
+- Live Google Doc fill is confirmation-gated: `python3 scripts/fill_campaign_brief_doc.py <slug>` dry-run; `--confirm` writes. Creates child tabs under Ad Copy. Never fill Launch Checklist or Ad Previews.
+- Client Docs vary: the fill preflights the live Doc, matches targeting tables by heading + row labels, and skips ops with no matching tab/table instead of writing into the wrong one.
+- The fill re-reads the live Doc immediately before writing and refuses to write (exit 3) if its structure no longer matches the build. `--accept-doc-layout` overrides after review.

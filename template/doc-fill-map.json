@@ -1,0 +1,167 @@
+{
+  "status": "mapped",
+  "notes": "Live Campaign Brief Docs are multi-tab. Fill uses gog docs cell-update per tab. Never fill Launch Checklist or Ad Previews. Default is dry-run; --confirm required to write. Create one child tab under Ad Copy per campaign type × ad set/ad group (and per ad/angle when landing pages differ). Leave template MAds - Ad Group / GAds - Ad Group unused. Do not insert a Math section on Budget Breakdown. Sitelink titles are plain paragraphs, never bullets or markdown bold.",
+  "template_doc_id": "1IxPmVt1OoRmy2Q3s4Ma1qlwVMYoRrUWLJ10OD-glswQ",
+  "never_fill_tabs": ["Launch Checklist", "Ad Previews"],
+  "tabs": {
+    "Campaign Brief": {
+      "table_index": 1,
+      "value_col": 2,
+      "rows": {
+        "client_name": 1,
+        "campaign_goal": 2,
+        "ad_budget": 3,
+        "strategy_due_date": 4,
+        "estimated_flight": 5,
+        "platforms": 6,
+        "new_ad_accounts": 7,
+        "whatconverts": 8,
+        "audience_targeting_details": 9,
+        "offer_or_promo": 10,
+        "call_to_action": 11,
+        "creative_assets_url": 12,
+        "lead_follow_up": 13,
+        "notes_or_requests": 14
+      }
+    },
+    "Budget Breakdown": {
+      "table_index": 1,
+      "tier_rows": { "Good": 2, "Better": 3, "Best": 4 },
+      "cols": {
+        "suggested_ad_spend": 2,
+        "estimated_cpc": 3,
+        "estimated_clicks": 4,
+        "estimated_conversions": 5
+      }
+    },
+    "Targeting/Audience": {
+      "client_description_anchor": "Client Description",
+      "tables": {
+        "shared": 1,
+        "linkedin": 2,
+        "google": 3,
+        "lsa": 4,
+        "meta": 5,
+        "tiktok": 6
+      },
+      "shared_meta_tiktok_rows": {
+        "age_range": 1,
+        "gender": 2,
+        "income": 3,
+        "geo_targets": 4,
+        "interests_behaviors": 5,
+        "custom_audiences": 6,
+        "exclusions": 7
+      },
+      "linkedin_rows": {
+        "age_range": 1,
+        "gender": 2,
+        "income": 3,
+        "geo_targets": 4,
+        "interests_behaviors": 5,
+        "job_attributes": 6,
+        "custom_audiences": 7,
+        "exclusions": 8
+      },
+      "google_rows": {
+        "age_range": 1,
+        "gender": 2,
+        "income": 3,
+        "geo_targets": 4,
+        "custom_audiences": 5,
+        "search_history_seed": 6,
+        "browsing_history_seed": 7,
+        "interests_behaviors": 8,
+        "exclusions": 9
+      },
+      "lsa_rows": {
+        "geo_targets": 1,
+        "categories": 2,
+        "exclusions": 3
+      }
+    },
+    "Fixed Ad Copy": {
+      "landing_page_table": 1,
+      "landing_page_row": 2,
+      "landing_page_col": 1,
+      "variants_table": 2
+    },
+    "MAds - Ad Group": {
+      "landing_page_table": 1,
+      "landing_page_row": 2,
+      "landing_page_col": 1,
+      "copy_table": 2,
+      "copy_row": 2,
+      "cols": { "primary_text": 1, "headlines": 2, "descriptions": 3 }
+    },
+    "GAds - Ad Group": {
+      "landing_page_table": 1,
+      "landing_page_row": 2,
+      "landing_page_col": 1,
+      "copy_table": 2,
+      "copy_row": 2,
+      "cols": { "short_headlines": 1, "long_headlines": 2, "descriptions": 3 },
+      "keywords_table": 3,
+      "keywords_row": 2,
+      "negatives_table": 4,
+      "negatives_row": 2
+    },
+    "GAds - Universal Keywords": {
+      "keywords_table": 1,
+      "keywords_row": 2,
+      "negatives_table": 2,
+      "negatives_row": 2
+    },
+    "GAds - Assets & Extensions": {
+      "table_index": 1,
+      "value_col": 2,
+      "rows": { "callouts": 2, "structured_snippets": 3, "sitelinks": 4 }
+    },
+    "A/B Schedule": {
+      "table_index": 1,
+      "week_rows": { "Week 0": 2, "Week 2": 3, "Week 4": 4 },
+      "cols": { "title": 2, "description": 3 }
+    }
+  },
+  "expected_headers": {
+    "Campaign Brief": { "1": ["Client Name:"] },
+    "Budget Breakdown": { "1": ["Budget Tiers", "Suggested Ad Spend", "Estimated CPC", "Estimated Clicks", "Estimated Conversions"] },
+    "MAds - Ad Group": { "1": ["Landing Page"], "2": ["Primary Text", "Headlines", "Descriptions"] },
+    "GAds - Ad Group": {
+      "1": ["Landing Page"],
+      "2": ["Short Headlines", "Long Headlines", "Descriptions"],
+      "3": ["Keywords"],
+      "4": ["Negative Keywords"]
+    },
+    "GAds - Universal Keywords": { "1": ["Keywords"], "2": ["Negative Keywords"] },
+    "GAds - Assets & Extensions": { "1": ["Type"] },
+    "A/B Schedule": { "1": ["", "Title", "Description"] }
+  },
+    "copy_units": {
+    "parent_tab": "Ad Copy",
+    "unused_template_tabs": ["MAds - Ad Group", "GAds - Ad Group"],
+    "naming": {
+      "meta": "MAds — {audience}",
+      "search": "Search — {theme}",
+      "dgen": "DGen — {audience}",
+      "pmax": "PMax — {audience}"
+    },
+    "table_geometry": {
+      "notes": "Copied from the live Simply Solar Doc after Mitchell corrected GAds landing-page and copy tables (Search — Solar, DGen — Homeowners). Points, not printable-width fractions. Header rows are black with bold white text.",
+      "mads": {
+        "landing_page": [611.2],
+        "copy": [334.5, 136.5, 140.2]
+      },
+      "search": {
+        "landing_page": [611.25],
+        "copy": [195.75, 415.5],
+        "keywords": [237.75],
+        "negatives": [237.0]
+      },
+      "dgen": {
+        "landing_page": [611.25],
+        "copy": [191.25, 214.5, 205.5]
+      }
+    }
+  }
+}

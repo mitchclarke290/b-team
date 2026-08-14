@@ -1,0 +1,2502 @@
+{
+  "status": "filled",
+  "source_doc": "https://docs.google.com/document/d/1H87kZMJ3pBbgMx9X7S7peG1qivl6smZCZWW6Gl9kA40/edit",
+  "notes": "Allowed pick-list for the targeting specialist. IDs are stable path slugs; replace with numeric Meta interest/behavior IDs from Ads Manager or the Targeting Search API when you have them.",
+  "demographics": [
+    {
+      "id": "demographics/education/education_level_associate_degree",
+      "name": "Demographics / Education / Education Level (Associate Degree)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (Associate Degree)"
+    },
+    {
+      "id": "demographics/education/education_level_college_grad",
+      "name": "Demographics / Education / Education Level (College Grad)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (College Grad)"
+    },
+    {
+      "id": "demographics/education/education_level_doctorate_degree",
+      "name": "Demographics / Education / Education Level (Doctorate Degree)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (Doctorate Degree)"
+    },
+    {
+      "id": "demographics/education/education_level_high_school_grad",
+      "name": "Demographics / Education / Education Level (High School Grad)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (High School Grad)"
+    },
+    {
+      "id": "demographics/education/education_level_in_college",
+      "name": "Demographics / Education / Education Level (In College)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (In College)"
+    },
+    {
+      "id": "demographics/education/education_level_in_grad_school",
+      "name": "Demographics / Education / Education Level (In Grad School)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (In Grad School)"
+    },
+    {
+      "id": "demographics/education/education_level_in_high_school",
+      "name": "Demographics / Education / Education Level (In High School)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (In High School)"
+    },
+    {
+      "id": "demographics/education/education_level_masters_degree",
+      "name": "Demographics / Education / Education Level (Master's Degree)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (Master's Degree)"
+    },
+    {
+      "id": "demographics/education/education_level_professional_degree",
+      "name": "Demographics / Education / Education Level (Professional Degree)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (Professional Degree)"
+    },
+    {
+      "id": "demographics/education/education_level_some_college",
+      "name": "Demographics / Education / Education Level (Some College)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (Some College)"
+    },
+    {
+      "id": "demographics/education/education_level_some_grad_school",
+      "name": "Demographics / Education / Education Level (Some Grad School)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (Some Grad School)"
+    },
+    {
+      "id": "demographics/education/education_level_some_high_school",
+      "name": "Demographics / Education / Education Level (Some High School)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (Some High School)"
+    },
+    {
+      "id": "demographics/education/education_level_unspecified",
+      "name": "Demographics / Education / Education Level (Unspecified)",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Education Level (Unspecified)"
+    },
+    {
+      "id": "demographics/education/fields_of_study",
+      "name": "Demographics / Education / Fields of Study",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Fields of Study"
+    },
+    {
+      "id": "demographics/education/schools",
+      "name": "Demographics / Education / Schools",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Schools"
+    },
+    {
+      "id": "demographics/education/undergrad_years",
+      "name": "Demographics / Education / Undergrad Years",
+      "type": "demographics",
+      "category": "Education",
+      "label": "Undergrad Years"
+    },
+    {
+      "id": "demographics/financial/income_top_5_of_zip_codes_in_us",
+      "name": "Demographics / Financial / Income (Top 5% of ZIP codes in US)",
+      "type": "demographics",
+      "category": "Financial",
+      "label": "Income (Top 5% of ZIP codes in US)"
+    },
+    {
+      "id": "demographics/financial/income_top_10",
+      "name": "Demographics / Financial / Income (Top 10%)",
+      "type": "demographics",
+      "category": "Financial",
+      "label": "Income (Top 10%)"
+    },
+    {
+      "id": "demographics/financial/income_top_10-25",
+      "name": "Demographics / Financial / Income (Top 10-25%)",
+      "type": "demographics",
+      "category": "Financial",
+      "label": "Income (Top 10-25%)"
+    },
+    {
+      "id": "demographics/financial/income_top_25-50",
+      "name": "Demographics / Financial / Income (Top 25-50%)",
+      "type": "demographics",
+      "category": "Financial",
+      "label": "Income (Top 25-50%)"
+    },
+    {
+      "id": "demographics/life_events/anniversary_within_30_days",
+      "name": "Demographics / Life Events / Anniversary (within 30 Days)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Anniversary (within 30 Days)"
+    },
+    {
+      "id": "demographics/life_events/anniversary_within_31-60_days",
+      "name": "Demographics / Life Events / Anniversary (within 31-60 Days)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Anniversary (within 31-60 Days)"
+    },
+    {
+      "id": "demographics/life_events/away_from_family",
+      "name": "Demographics / Life Events / Away from family",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Away from family"
+    },
+    {
+      "id": "demographics/life_events/away_from_hometown",
+      "name": "Demographics / Life Events / Away from hometown",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Away from hometown"
+    },
+    {
+      "id": "demographics/life_events/date_of_birth_month_of_birth",
+      "name": "Demographics / Life Events / Date of birth (Month of birth)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Date of birth (Month of birth)"
+    },
+    {
+      "id": "demographics/life_events/date_of_birth_upcoming_birthday",
+      "name": "Demographics / Life Events / Date of birth (Upcoming birthday)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Date of birth (Upcoming birthday)"
+    },
+    {
+      "id": "demographics/life_events/friends_of_friends_of_menwomen_with_a_birthday_in_0-7_or_7-30_days",
+      "name": "Demographics / Life Events / Friends of (Friends of men/women with a birthday in 0-7 or 7-30 days)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Friends of (Friends of men/women with a birthday in 0-7 or 7-30 days)"
+    },
+    {
+      "id": "demographics/life_events/friends_of_friends_of_newlyweds",
+      "name": "Demographics / Life Events / Friends of (Friends of newlyweds)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Friends of (Friends of newlyweds)"
+    },
+    {
+      "id": "demographics/life_events/friends_of_friends_of_newly_engaged",
+      "name": "Demographics / Life Events / Friends of (Friends of newly engaged)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Friends of (Friends of newly engaged)"
+    },
+    {
+      "id": "demographics/life_events/newly_engaged_1_year",
+      "name": "Demographics / Life Events / Newly engaged (1 year)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Newly engaged (1 year)"
+    },
+    {
+      "id": "demographics/life_events/newly_engaged_3_months",
+      "name": "Demographics / Life Events / Newly engaged (3 months)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Newly engaged (3 months)"
+    },
+    {
+      "id": "demographics/life_events/newly_engaged_6_months",
+      "name": "Demographics / Life Events / Newly engaged (6 months)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Newly engaged (6 months)"
+    },
+    {
+      "id": "demographics/life_events/newlywed_1_year",
+      "name": "Demographics / Life Events / Newlywed (1 year)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Newlywed (1 year)"
+    },
+    {
+      "id": "demographics/life_events/newlywed_3_months",
+      "name": "Demographics / Life Events / Newlywed (3 months)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Newlywed (3 months)"
+    },
+    {
+      "id": "demographics/life_events/newlywed_6_months",
+      "name": "Demographics / Life Events / Newlywed (6 months)",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Newlywed (6 months)"
+    },
+    {
+      "id": "demographics/life_events/recently_moved",
+      "name": "Demographics / Life Events / Recently moved",
+      "type": "demographics",
+      "category": "Life Events",
+      "label": "Recently moved"
+    },
+    {
+      "id": "demographics/parents/all_parents",
+      "name": "Demographics / Parents / All Parents",
+      "type": "demographics",
+      "category": "Parents",
+      "label": "All Parents"
+    },
+    {
+      "id": "demographics/parents/parents_with_adult_children_18-26_years",
+      "name": "Demographics / Parents / Parents with adult children (18-26 years)",
+      "type": "demographics",
+      "category": "Parents",
+      "label": "Parents with adult children (18-26 years)"
+    },
+    {
+      "id": "demographics/parents/parents_with_preschoolers_3-5_years",
+      "name": "Demographics / Parents / Parents with preschoolers (3-5 years)",
+      "type": "demographics",
+      "category": "Parents",
+      "label": "Parents with preschoolers (3-5 years)"
+    },
+    {
+      "id": "demographics/parents/parents_with_preteens_9-12_years",
+      "name": "Demographics / Parents / Parents with preteens (9-12 years)",
+      "type": "demographics",
+      "category": "Parents",
+      "label": "Parents with preteens (9-12 years)"
+    },
+    {
+      "id": "demographics/parents/parents_with_teenagers_13-17_years",
+      "name": "Demographics / Parents / Parents with teenagers (13-17 years)",
+      "type": "demographics",
+      "category": "Parents",
+      "label": "Parents with teenagers (13-17 years)"
+    },
+    {
+      "id": "demographics/parents/parents_with_toddlers_1-2_years",
+      "name": "Demographics / Parents / Parents with toddlers (1-2 years)",
+      "type": "demographics",
+      "category": "Parents",
+      "label": "Parents with toddlers (1-2 years)"
+    },
+    {
+      "id": "demographics/parents/parents_with_infants_0-12_months",
+      "name": "Demographics / Parents / Parents with infants (0-12 months)",
+      "type": "demographics",
+      "category": "Parents",
+      "label": "Parents with infants (0-12 months)"
+    },
+    {
+      "id": "demographics/relationship/relationship_status_civil_union",
+      "name": "Demographics / Relationship / Relationship Status (Civil Union)",
+      "type": "demographics",
+      "category": "Relationship",
+      "label": "Relationship Status (Civil Union)"
+    },
+    {
+      "id": "demographics/relationship/relationship_status_divorced",
+      "name": "Demographics / Relationship / Relationship Status (Divorced)",
+      "type": "demographics",
+      "category": "Relationship",
+      "label": "Relationship Status (Divorced)"
+    },
+    {
+      "id": "demographics/relationship/relationship_status_domestic_partnership",
+      "name": "Demographics / Relationship / Relationship Status (Domestic Partnership)",
+      "type": "demographics",
+      "category": "Relationship",
+      "label": "Relationship Status (Domestic Partnership)"
+    },
+    {
+      "id": "demographics/relationship/relationship_status_engaged",
+      "name": "Demographics / Relationship / Relationship Status (Engaged)",
+      "type": "demographics",
+      "category": "Relationship",
+      "label": "Relationship Status (Engaged)"
+    },
+    {
+      "id": "demographics/relationship/relationship_status_in_a_relationship",
+      "name": "Demographics / Relationship / Relationship Status (In a relationship)",
+      "type": "demographics",
+      "category": "Relationship",
+      "label": "Relationship Status (In a relationship)"
+    },
+    {
+      "id": "demographics/relationship/relationship_status_married",
+      "name": "Demographics / Relationship / Relationship Status (Married)",
+      "type": "demographics",
+      "category": "Relationship",
+      "label": "Relationship Status (Married)"
+    },
+    {
+      "id": "demographics/relationship/relationship_status_open_relationship",
+      "name": "Demographics / Relationship / Relationship Status (Open relationship)",
+      "type": "demographics",
+      "category": "Relationship",
+      "label": "Relationship Status (Open relationship)"
+    },
+    {
+      "id": "demographics/relationship/relationship_status_separated",
+      "name": "Demographics / Relationship / Relationship Status (Separated)",
+      "type": "demographics",
+      "category": "Relationship",
+      "label": "Relationship Status (Separated)"
+    },
+    {
+      "id": "demographics/relationship/relationship_status_single",
+      "name": "Demographics / Relationship / Relationship Status (Single)",
+      "type": "demographics",
+      "category": "Relationship",
+      "label": "Relationship Status (Single)"
+    },
+    {
+      "id": "demographics/relationship/relationship_status_unspecified",
+      "name": "Demographics / Relationship / Relationship Status (Unspecified)",
+      "type": "demographics",
+      "category": "Relationship",
+      "label": "Relationship Status (Unspecified)"
+    },
+    {
+      "id": "demographics/relationship/relationship_status_widowed",
+      "name": "Demographics / Relationship / Relationship Status (Widowed)",
+      "type": "demographics",
+      "category": "Relationship",
+      "label": "Relationship Status (Widowed)"
+    },
+    {
+      "id": "demographics/work/employers",
+      "name": "Demographics / Work / Employers",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Employers"
+    },
+    {
+      "id": "demographics/work/industries_administrative",
+      "name": "Demographics / Work / Industries (Administrative)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Administrative)"
+    },
+    {
+      "id": "demographics/work/industries_architecture_engineering",
+      "name": "Demographics / Work / Industries (Architecture & Engineering)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Architecture & Engineering)"
+    },
+    {
+      "id": "demographics/work/industries_artsentertainment",
+      "name": "Demographics / Work / Industries (Arts/Entertainment)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Arts/Entertainment)"
+    },
+    {
+      "id": "demographics/work/industries_businessfinancial",
+      "name": "Demographics / Work / Industries (Business/Financial)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Business/Financial)"
+    },
+    {
+      "id": "demographics/work/industries_cleaningmaintenance",
+      "name": "Demographics / Work / Industries (Cleaning/Maintenance)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Cleaning/Maintenance)"
+    },
+    {
+      "id": "demographics/work/industries_communitysocial_services",
+      "name": "Demographics / Work / Industries (Community/Social Services)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Community/Social Services)"
+    },
+    {
+      "id": "demographics/work/industries_computingmathematics",
+      "name": "Demographics / Work / Industries (Computing/Mathematics)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Computing/Mathematics)"
+    },
+    {
+      "id": "demographics/work/industries_construction",
+      "name": "Demographics / Work / Industries (Construction)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Construction)"
+    },
+    {
+      "id": "demographics/work/industries_education",
+      "name": "Demographics / Work / Industries (Education)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Education)"
+    },
+    {
+      "id": "demographics/work/industries_farmingfishingforestry",
+      "name": "Demographics / Work / Industries (Farming/Fishing/Forestry)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Farming/Fishing/Forestry)"
+    },
+    {
+      "id": "demographics/work/industries_food_preparation",
+      "name": "Demographics / Work / Industries (Food Preparation)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Food Preparation)"
+    },
+    {
+      "id": "demographics/work/industries_healthcare",
+      "name": "Demographics / Work / Industries (Healthcare)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Healthcare)"
+    },
+    {
+      "id": "demographics/work/industries_it",
+      "name": "Demographics / Work / Industries (IT)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (IT)"
+    },
+    {
+      "id": "demographics/work/industries_legal",
+      "name": "Demographics / Work / Industries (Legal)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Legal)"
+    },
+    {
+      "id": "demographics/work/industries_management",
+      "name": "Demographics / Work / Industries (Management)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Management)"
+    },
+    {
+      "id": "demographics/work/industries_military",
+      "name": "Demographics / Work / Industries (Military)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Military)"
+    },
+    {
+      "id": "demographics/work/industries_production",
+      "name": "Demographics / Work / Industries (Production)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Production)"
+    },
+    {
+      "id": "demographics/work/industries_protective_services",
+      "name": "Demographics / Work / Industries (Protective Services)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Protective Services)"
+    },
+    {
+      "id": "demographics/work/industries_sales",
+      "name": "Demographics / Work / Industries (Sales)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Sales)"
+    },
+    {
+      "id": "demographics/work/industries_transportation",
+      "name": "Demographics / Work / Industries (Transportation)",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Industries (Transportation)"
+    },
+    {
+      "id": "demographics/work/job_titles",
+      "name": "Demographics / Work / Job Titles",
+      "type": "demographics",
+      "category": "Work",
+      "label": "Job Titles"
+    }
+  ],
+  "interests": [
+    {
+      "id": "interests/business_and_industry/advertising",
+      "name": "Interests / Business and Industry / Advertising",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Advertising"
+    },
+    {
+      "id": "interests/business_and_industry/agriculture",
+      "name": "Interests / Business and Industry / Agriculture",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Agriculture"
+    },
+    {
+      "id": "interests/business_and_industry/architecture",
+      "name": "Interests / Business and Industry / Architecture",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Architecture"
+    },
+    {
+      "id": "interests/business_and_industry/aviation",
+      "name": "Interests / Business and Industry / Aviation",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Aviation"
+    },
+    {
+      "id": "interests/business_and_industry/banking",
+      "name": "Interests / Business and Industry / Banking",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Banking"
+    },
+    {
+      "id": "interests/business_and_industry/business",
+      "name": "Interests / Business and Industry / Business",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Business"
+    },
+    {
+      "id": "interests/business_and_industry/construction",
+      "name": "Interests / Business and Industry / Construction",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Construction"
+    },
+    {
+      "id": "interests/business_and_industry/design",
+      "name": "Interests / Business and Industry / Design",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Design"
+    },
+    {
+      "id": "interests/business_and_industry/economics",
+      "name": "Interests / Business and Industry / Economics",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Economics"
+    },
+    {
+      "id": "interests/business_and_industry/engineering",
+      "name": "Interests / Business and Industry / Engineering",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Engineering"
+    },
+    {
+      "id": "interests/business_and_industry/entrepreneurship",
+      "name": "Interests / Business and Industry / Entrepreneurship",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Entrepreneurship"
+    },
+    {
+      "id": "interests/business_and_industry/healthcare",
+      "name": "Interests / Business and Industry / Healthcare",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Healthcare"
+    },
+    {
+      "id": "interests/business_and_industry/higher_education",
+      "name": "Interests / Business and Industry / Higher education",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Higher education"
+    },
+    {
+      "id": "interests/business_and_industry/management",
+      "name": "Interests / Business and Industry / Management",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Management"
+    },
+    {
+      "id": "interests/business_and_industry/marketing",
+      "name": "Interests / Business and Industry / Marketing",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Marketing"
+    },
+    {
+      "id": "interests/business_and_industry/nursing",
+      "name": "Interests / Business and Industry / Nursing",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Nursing"
+    },
+    {
+      "id": "interests/business_and_industry/online",
+      "name": "Interests / Business and Industry / Online",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Online"
+    },
+    {
+      "id": "interests/business_and_industry/personal_finance",
+      "name": "Interests / Business and Industry / Personal finance",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Personal finance"
+    },
+    {
+      "id": "interests/business_and_industry/real_estate",
+      "name": "Interests / Business and Industry / Real estate",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Real estate"
+    },
+    {
+      "id": "interests/business_and_industry/retail",
+      "name": "Interests / Business and Industry / Retail",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Retail"
+    },
+    {
+      "id": "interests/business_and_industry/sales",
+      "name": "Interests / Business and Industry / Sales",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Sales"
+    },
+    {
+      "id": "interests/business_and_industry/science",
+      "name": "Interests / Business and Industry / Science",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Science"
+    },
+    {
+      "id": "interests/business_and_industry/small_business",
+      "name": "Interests / Business and Industry / Small business",
+      "type": "interests",
+      "category": "Business and Industry",
+      "label": "Small business"
+    },
+    {
+      "id": "interests/entertainment/games_action",
+      "name": "Interests / Entertainment / Games (Action)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Action)"
+    },
+    {
+      "id": "interests/entertainment/games_board",
+      "name": "Interests / Entertainment / Games (Board)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Board)"
+    },
+    {
+      "id": "interests/entertainment/games_browser",
+      "name": "Interests / Entertainment / Games (Browser)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Browser)"
+    },
+    {
+      "id": "interests/entertainment/games_card",
+      "name": "Interests / Entertainment / Games (Card)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Card)"
+    },
+    {
+      "id": "interests/entertainment/games_casino",
+      "name": "Interests / Entertainment / Games (Casino)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Casino)"
+    },
+    {
+      "id": "interests/entertainment/games_fps",
+      "name": "Interests / Entertainment / Games (FPS)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (FPS)"
+    },
+    {
+      "id": "interests/entertainment/games_gambling",
+      "name": "Interests / Entertainment / Games (Gambling)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Gambling)"
+    },
+    {
+      "id": "interests/entertainment/games_mmo",
+      "name": "Interests / Entertainment / Games (MMO)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (MMO)"
+    },
+    {
+      "id": "interests/entertainment/games_puzzle",
+      "name": "Interests / Entertainment / Games (Puzzle)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Puzzle)"
+    },
+    {
+      "id": "interests/entertainment/games_racing",
+      "name": "Interests / Entertainment / Games (Racing)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Racing)"
+    },
+    {
+      "id": "interests/entertainment/games_rpg",
+      "name": "Interests / Entertainment / Games (RPG)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (RPG)"
+    },
+    {
+      "id": "interests/entertainment/games_shooter",
+      "name": "Interests / Entertainment / Games (Shooter)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Shooter)"
+    },
+    {
+      "id": "interests/entertainment/games_simulation",
+      "name": "Interests / Entertainment / Games (Simulation)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Simulation)"
+    },
+    {
+      "id": "interests/entertainment/games_sports",
+      "name": "Interests / Entertainment / Games (Sports)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Sports)"
+    },
+    {
+      "id": "interests/entertainment/games_strategy",
+      "name": "Interests / Entertainment / Games (Strategy)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Strategy)"
+    },
+    {
+      "id": "interests/entertainment/games_word",
+      "name": "Interests / Entertainment / Games (Word)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Games (Word)"
+    },
+    {
+      "id": "interests/entertainment/live_events_ballet",
+      "name": "Interests / Entertainment / Live events (Ballet)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Live events (Ballet)"
+    },
+    {
+      "id": "interests/entertainment/live_events_bars",
+      "name": "Interests / Entertainment / Live events (Bars)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Live events (Bars)"
+    },
+    {
+      "id": "interests/entertainment/live_events_concerts",
+      "name": "Interests / Entertainment / Live events (Concerts)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Live events (Concerts)"
+    },
+    {
+      "id": "interests/entertainment/live_events_dancehalls",
+      "name": "Interests / Entertainment / Live events (Dancehalls)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Live events (Dancehalls)"
+    },
+    {
+      "id": "interests/entertainment/live_events_music_festivals",
+      "name": "Interests / Entertainment / Live events (Music festivals)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Live events (Music festivals)"
+    },
+    {
+      "id": "interests/entertainment/live_events_nightclubs",
+      "name": "Interests / Entertainment / Live events (Nightclubs)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Live events (Nightclubs)"
+    },
+    {
+      "id": "interests/entertainment/live_events_parties",
+      "name": "Interests / Entertainment / Live events (Parties)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Live events (Parties)"
+    },
+    {
+      "id": "interests/entertainment/live_events_plays",
+      "name": "Interests / Entertainment / Live events (Plays)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Live events (Plays)"
+    },
+    {
+      "id": "interests/entertainment/live_events_theatre",
+      "name": "Interests / Entertainment / Live events (Theatre)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Live events (Theatre)"
+    },
+    {
+      "id": "interests/entertainment/movies_action",
+      "name": "Interests / Entertainment / Movies (Action)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Action)"
+    },
+    {
+      "id": "interests/entertainment/movies_animated",
+      "name": "Interests / Entertainment / Movies (Animated)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Animated)"
+    },
+    {
+      "id": "interests/entertainment/movies_anime",
+      "name": "Interests / Entertainment / Movies (Anime)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Anime)"
+    },
+    {
+      "id": "interests/entertainment/movies_bollywood",
+      "name": "Interests / Entertainment / Movies (Bollywood)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Bollywood)"
+    },
+    {
+      "id": "interests/entertainment/movies_comedy",
+      "name": "Interests / Entertainment / Movies (Comedy)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Comedy)"
+    },
+    {
+      "id": "interests/entertainment/movies_documentary",
+      "name": "Interests / Entertainment / Movies (Documentary)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Documentary)"
+    },
+    {
+      "id": "interests/entertainment/movies_drama",
+      "name": "Interests / Entertainment / Movies (Drama)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Drama)"
+    },
+    {
+      "id": "interests/entertainment/movies_fantasy",
+      "name": "Interests / Entertainment / Movies (Fantasy)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Fantasy)"
+    },
+    {
+      "id": "interests/entertainment/movies_horror",
+      "name": "Interests / Entertainment / Movies (Horror)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Horror)"
+    },
+    {
+      "id": "interests/entertainment/movies_musical_theatre",
+      "name": "Interests / Entertainment / Movies (Musical theatre)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Musical theatre)"
+    },
+    {
+      "id": "interests/entertainment/movies_sci-fi",
+      "name": "Interests / Entertainment / Movies (Sci-Fi)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Sci-Fi)"
+    },
+    {
+      "id": "interests/entertainment/movies_thriller",
+      "name": "Interests / Entertainment / Movies (Thriller)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Movies (Thriller)"
+    },
+    {
+      "id": "interests/entertainment/music_blues",
+      "name": "Interests / Entertainment / Music (Blues)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Blues)"
+    },
+    {
+      "id": "interests/entertainment/music_classical",
+      "name": "Interests / Entertainment / Music (Classical)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Classical)"
+    },
+    {
+      "id": "interests/entertainment/music_country",
+      "name": "Interests / Entertainment / Music (Country)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Country)"
+    },
+    {
+      "id": "interests/entertainment/music_dance",
+      "name": "Interests / Entertainment / Music (Dance)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Dance)"
+    },
+    {
+      "id": "interests/entertainment/music_electronic",
+      "name": "Interests / Entertainment / Music (Electronic)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Electronic)"
+    },
+    {
+      "id": "interests/entertainment/music_gospel",
+      "name": "Interests / Entertainment / Music (Gospel)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Gospel)"
+    },
+    {
+      "id": "interests/entertainment/music_heavy_metal",
+      "name": "Interests / Entertainment / Music (Heavy metal)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Heavy metal)"
+    },
+    {
+      "id": "interests/entertainment/music_hip_hop",
+      "name": "Interests / Entertainment / Music (Hip hop)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Hip hop)"
+    },
+    {
+      "id": "interests/entertainment/music_jazz",
+      "name": "Interests / Entertainment / Music (Jazz)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Jazz)"
+    },
+    {
+      "id": "interests/entertainment/music_music_videos",
+      "name": "Interests / Entertainment / Music (Music videos)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Music videos)"
+    },
+    {
+      "id": "interests/entertainment/music_pop",
+      "name": "Interests / Entertainment / Music (Pop)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Pop)"
+    },
+    {
+      "id": "interests/entertainment/music_rb",
+      "name": "Interests / Entertainment / Music (R&B)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (R&B)"
+    },
+    {
+      "id": "interests/entertainment/music_rock",
+      "name": "Interests / Entertainment / Music (Rock)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Rock)"
+    },
+    {
+      "id": "interests/entertainment/music_soul",
+      "name": "Interests / Entertainment / Music (Soul)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Music (Soul)"
+    },
+    {
+      "id": "interests/entertainment/reading_books",
+      "name": "Interests / Entertainment / Reading (Books)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Reading (Books)"
+    },
+    {
+      "id": "interests/entertainment/reading_comics",
+      "name": "Interests / Entertainment / Reading (Comics)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Reading (Comics)"
+    },
+    {
+      "id": "interests/entertainment/reading_e-books",
+      "name": "Interests / Entertainment / Reading (E-books)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Reading (E-books)"
+    },
+    {
+      "id": "interests/entertainment/reading_fiction",
+      "name": "Interests / Entertainment / Reading (Fiction)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Reading (Fiction)"
+    },
+    {
+      "id": "interests/entertainment/reading_literature",
+      "name": "Interests / Entertainment / Reading (Literature)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Reading (Literature)"
+    },
+    {
+      "id": "interests/entertainment/reading_magazines",
+      "name": "Interests / Entertainment / Reading (Magazines)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Reading (Magazines)"
+    },
+    {
+      "id": "interests/entertainment/reading_manga",
+      "name": "Interests / Entertainment / Reading (Manga)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Reading (Manga)"
+    },
+    {
+      "id": "interests/entertainment/reading_mystery",
+      "name": "Interests / Entertainment / Reading (Mystery)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Reading (Mystery)"
+    },
+    {
+      "id": "interests/entertainment/reading_newspapers",
+      "name": "Interests / Entertainment / Reading (Newspapers)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Reading (Newspapers)"
+    },
+    {
+      "id": "interests/entertainment/reading_non-fiction",
+      "name": "Interests / Entertainment / Reading (Non-fiction)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Reading (Non-fiction)"
+    },
+    {
+      "id": "interests/entertainment/reading_romance",
+      "name": "Interests / Entertainment / Reading (Romance)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Reading (Romance)"
+    },
+    {
+      "id": "interests/entertainment/television_tv_comedies",
+      "name": "Interests / Entertainment / Television (TV comedies)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Television (TV comedies)"
+    },
+    {
+      "id": "interests/entertainment/television_tv_game_shows",
+      "name": "Interests / Entertainment / Television (TV game shows)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Television (TV game shows)"
+    },
+    {
+      "id": "interests/entertainment/television_tv_reality_shows",
+      "name": "Interests / Entertainment / Television (TV reality shows)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Television (TV reality shows)"
+    },
+    {
+      "id": "interests/entertainment/television_tv_talkshows",
+      "name": "Interests / Entertainment / Television (TV talkshows)",
+      "type": "interests",
+      "category": "Entertainment",
+      "label": "Television (TV talkshows)"
+    },
+    {
+      "id": "interests/family_and_relationships/dating",
+      "name": "Interests / Family and Relationships / Dating",
+      "type": "interests",
+      "category": "Family and Relationships",
+      "label": "Dating"
+    },
+    {
+      "id": "interests/family_and_relationships/family",
+      "name": "Interests / Family and Relationships / Family",
+      "type": "interests",
+      "category": "Family and Relationships",
+      "label": "Family"
+    },
+    {
+      "id": "interests/family_and_relationships/fatherhood",
+      "name": "Interests / Family and Relationships / Fatherhood",
+      "type": "interests",
+      "category": "Family and Relationships",
+      "label": "Fatherhood"
+    },
+    {
+      "id": "interests/family_and_relationships/friendship",
+      "name": "Interests / Family and Relationships / Friendship",
+      "type": "interests",
+      "category": "Family and Relationships",
+      "label": "Friendship"
+    },
+    {
+      "id": "interests/family_and_relationships/marriage",
+      "name": "Interests / Family and Relationships / Marriage",
+      "type": "interests",
+      "category": "Family and Relationships",
+      "label": "Marriage"
+    },
+    {
+      "id": "interests/family_and_relationships/motherhood",
+      "name": "Interests / Family and Relationships / Motherhood",
+      "type": "interests",
+      "category": "Family and Relationships",
+      "label": "Motherhood"
+    },
+    {
+      "id": "interests/family_and_relationships/parenting",
+      "name": "Interests / Family and Relationships / Parenting",
+      "type": "interests",
+      "category": "Family and Relationships",
+      "label": "Parenting"
+    },
+    {
+      "id": "interests/family_and_relationships/weddings",
+      "name": "Interests / Family and Relationships / Weddings",
+      "type": "interests",
+      "category": "Family and Relationships",
+      "label": "Weddings"
+    },
+    {
+      "id": "interests/fitness_and_wellness/bodybuilding",
+      "name": "Interests / Fitness and Wellness / Bodybuilding",
+      "type": "interests",
+      "category": "Fitness and Wellness",
+      "label": "Bodybuilding"
+    },
+    {
+      "id": "interests/fitness_and_wellness/dieting",
+      "name": "Interests / Fitness and Wellness / Dieting",
+      "type": "interests",
+      "category": "Fitness and Wellness",
+      "label": "Dieting"
+    },
+    {
+      "id": "interests/fitness_and_wellness/gyms",
+      "name": "Interests / Fitness and Wellness / Gyms",
+      "type": "interests",
+      "category": "Fitness and Wellness",
+      "label": "Gyms"
+    },
+    {
+      "id": "interests/fitness_and_wellness/meditation",
+      "name": "Interests / Fitness and Wellness / Meditation",
+      "type": "interests",
+      "category": "Fitness and Wellness",
+      "label": "Meditation"
+    },
+    {
+      "id": "interests/fitness_and_wellness/nutrition",
+      "name": "Interests / Fitness and Wellness / Nutrition",
+      "type": "interests",
+      "category": "Fitness and Wellness",
+      "label": "Nutrition"
+    },
+    {
+      "id": "interests/fitness_and_wellness/physical_exercise",
+      "name": "Interests / Fitness and Wellness / Physical exercise",
+      "type": "interests",
+      "category": "Fitness and Wellness",
+      "label": "Physical exercise"
+    },
+    {
+      "id": "interests/fitness_and_wellness/physical_fitness",
+      "name": "Interests / Fitness and Wellness / Physical fitness",
+      "type": "interests",
+      "category": "Fitness and Wellness",
+      "label": "Physical fitness"
+    },
+    {
+      "id": "interests/fitness_and_wellness/running",
+      "name": "Interests / Fitness and Wellness / Running",
+      "type": "interests",
+      "category": "Fitness and Wellness",
+      "label": "Running"
+    },
+    {
+      "id": "interests/fitness_and_wellness/weight_training",
+      "name": "Interests / Fitness and Wellness / Weight training",
+      "type": "interests",
+      "category": "Fitness and Wellness",
+      "label": "Weight training"
+    },
+    {
+      "id": "interests/fitness_and_wellness/yoga",
+      "name": "Interests / Fitness and Wellness / Yoga",
+      "type": "interests",
+      "category": "Fitness and Wellness",
+      "label": "Yoga"
+    },
+    {
+      "id": "interests/food_and_drink/alcoholic_beverages_beer",
+      "name": "Interests / Food and Drink / Alcoholic beverages (Beer)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Alcoholic beverages (Beer)"
+    },
+    {
+      "id": "interests/food_and_drink/alcoholic_beverages_distilled_beverage",
+      "name": "Interests / Food and Drink / Alcoholic beverages (Distilled beverage)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Alcoholic beverages (Distilled beverage)"
+    },
+    {
+      "id": "interests/food_and_drink/alcoholic_beverages_wine",
+      "name": "Interests / Food and Drink / Alcoholic beverages (Wine)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Alcoholic beverages (Wine)"
+    },
+    {
+      "id": "interests/food_and_drink/beverages_coffee",
+      "name": "Interests / Food and Drink / Beverages (Coffee)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Beverages (Coffee)"
+    },
+    {
+      "id": "interests/food_and_drink/beverages_energy_drinks",
+      "name": "Interests / Food and Drink / Beverages (Energy drinks)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Beverages (Energy drinks)"
+    },
+    {
+      "id": "interests/food_and_drink/beverages_juice",
+      "name": "Interests / Food and Drink / Beverages (Juice)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Beverages (Juice)"
+    },
+    {
+      "id": "interests/food_and_drink/beverages_soft_drinks",
+      "name": "Interests / Food and Drink / Beverages (Soft drinks)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Beverages (Soft drinks)"
+    },
+    {
+      "id": "interests/food_and_drink/beverages_tea",
+      "name": "Interests / Food and Drink / Beverages (Tea)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Beverages (Tea)"
+    },
+    {
+      "id": "interests/food_and_drink/cooking_baking",
+      "name": "Interests / Food and Drink / Cooking (Baking)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cooking (Baking)"
+    },
+    {
+      "id": "interests/food_and_drink/cooking_recipes",
+      "name": "Interests / Food and Drink / Cooking (Recipes)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cooking (Recipes)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_chinese",
+      "name": "Interests / Food and Drink / Cuisine (Chinese)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Chinese)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_french",
+      "name": "Interests / Food and Drink / Cuisine (French)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (French)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_german",
+      "name": "Interests / Food and Drink / Cuisine (German)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (German)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_greek",
+      "name": "Interests / Food and Drink / Cuisine (Greek)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Greek)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_indian",
+      "name": "Interests / Food and Drink / Cuisine (Indian)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Indian)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_italian",
+      "name": "Interests / Food and Drink / Cuisine (Italian)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Italian)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_japanese",
+      "name": "Interests / Food and Drink / Cuisine (Japanese)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Japanese)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_korean",
+      "name": "Interests / Food and Drink / Cuisine (Korean)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Korean)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_latin_american",
+      "name": "Interests / Food and Drink / Cuisine (Latin American)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Latin American)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_mexican",
+      "name": "Interests / Food and Drink / Cuisine (Mexican)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Mexican)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_middle_eastern",
+      "name": "Interests / Food and Drink / Cuisine (Middle Eastern)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Middle Eastern)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_spanish",
+      "name": "Interests / Food and Drink / Cuisine (Spanish)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Spanish)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_thai",
+      "name": "Interests / Food and Drink / Cuisine (Thai)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Thai)"
+    },
+    {
+      "id": "interests/food_and_drink/cuisine_vietnamese",
+      "name": "Interests / Food and Drink / Cuisine (Vietnamese)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Cuisine (Vietnamese)"
+    },
+    {
+      "id": "interests/food_and_drink/restaurants_coffeehouses",
+      "name": "Interests / Food and Drink / Restaurants (Coffeehouses)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Restaurants (Coffeehouses)"
+    },
+    {
+      "id": "interests/food_and_drink/restaurants_diners",
+      "name": "Interests / Food and Drink / Restaurants (Diners)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Restaurants (Diners)"
+    },
+    {
+      "id": "interests/food_and_drink/restaurants_fast_casual",
+      "name": "Interests / Food and Drink / Restaurants (Fast casual)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Restaurants (Fast casual)"
+    },
+    {
+      "id": "interests/food_and_drink/restaurants_fast_food",
+      "name": "Interests / Food and Drink / Restaurants (Fast food)",
+      "type": "interests",
+      "category": "Food and Drink",
+      "label": "Restaurants (Fast food)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_acting",
+      "name": "Interests / Hobbies and Activities / Arts and music (Acting)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Acting)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_crafts",
+      "name": "Interests / Hobbies and Activities / Arts and music (Crafts)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Crafts)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_dance",
+      "name": "Interests / Hobbies and Activities / Arts and music (Dance)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Dance)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_drawing",
+      "name": "Interests / Hobbies and Activities / Arts and music (Drawing)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Drawing)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_drums",
+      "name": "Interests / Hobbies and Activities / Arts and music (Drums)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Drums)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_fine_art",
+      "name": "Interests / Hobbies and Activities / Arts and music (Fine art)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Fine art)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_guitar",
+      "name": "Interests / Hobbies and Activities / Arts and music (Guitar)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Guitar)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_painting",
+      "name": "Interests / Hobbies and Activities / Arts and music (Painting)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Painting)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_photography",
+      "name": "Interests / Hobbies and Activities / Arts and music (Photography)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Photography)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_sculpting",
+      "name": "Interests / Hobbies and Activities / Arts and music (Sculpting)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Sculpting)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_singing",
+      "name": "Interests / Hobbies and Activities / Arts and music (Singing)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Singing)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/arts_and_music_writing",
+      "name": "Interests / Hobbies and Activities / Arts and music (Writing)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Arts and music (Writing)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/current_events",
+      "name": "Interests / Hobbies and Activities / Current events",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Current events"
+    },
+    {
+      "id": "interests/hobbies_and_activities/home_and_garden_diy",
+      "name": "Interests / Hobbies and Activities / Home and garden (DIY)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Home and garden (DIY)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/home_and_garden_furniture",
+      "name": "Interests / Hobbies and Activities / Home and garden (Furniture)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Home and garden (Furniture)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/home_and_garden_gardening",
+      "name": "Interests / Hobbies and Activities / Home and garden (Gardening)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Home and garden (Gardening)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/home_and_garden_home_appliances",
+      "name": "Interests / Hobbies and Activities / Home and garden (Home appliances)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Home and garden (Home appliances)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/home_and_garden_home_improvement",
+      "name": "Interests / Hobbies and Activities / Home and garden (Home improvement)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Home and garden (Home improvement)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/pets_birds",
+      "name": "Interests / Hobbies and Activities / Pets (Birds)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Pets (Birds)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/pets_cats",
+      "name": "Interests / Hobbies and Activities / Pets (Cats)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Pets (Cats)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/pets_dogs",
+      "name": "Interests / Hobbies and Activities / Pets (Dogs)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Pets (Dogs)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/pets_fish",
+      "name": "Interests / Hobbies and Activities / Pets (Fish)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Pets (Fish)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/pets_horses",
+      "name": "Interests / Hobbies and Activities / Pets (Horses)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Pets (Horses)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/pets_pet_food",
+      "name": "Interests / Hobbies and Activities / Pets (Pet food)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Pets (Pet food)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/pets_rabbits",
+      "name": "Interests / Hobbies and Activities / Pets (Rabbits)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Pets (Rabbits)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/pets_reptiles",
+      "name": "Interests / Hobbies and Activities / Pets (Reptiles)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Pets (Reptiles)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_adventure_travel",
+      "name": "Interests / Hobbies and Activities / Travel (Adventure travel)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Adventure travel)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_air_travel",
+      "name": "Interests / Hobbies and Activities / Travel (Air travel)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Air travel)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_beaches",
+      "name": "Interests / Hobbies and Activities / Travel (Beaches)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Beaches)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_car_rentals",
+      "name": "Interests / Hobbies and Activities / Travel (Car rentals)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Car rentals)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_cruises",
+      "name": "Interests / Hobbies and Activities / Travel (Cruises)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Cruises)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_ecotourism",
+      "name": "Interests / Hobbies and Activities / Travel (Ecotourism)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Ecotourism)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_hotels",
+      "name": "Interests / Hobbies and Activities / Travel (Hotels)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Hotels)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_lakes",
+      "name": "Interests / Hobbies and Activities / Travel (Lakes)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Lakes)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_mountains",
+      "name": "Interests / Hobbies and Activities / Travel (Mountains)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Mountains)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_nature",
+      "name": "Interests / Hobbies and Activities / Travel (Nature)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Nature)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_theme_parks",
+      "name": "Interests / Hobbies and Activities / Travel (Theme parks)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Theme parks)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_tourism",
+      "name": "Interests / Hobbies and Activities / Travel (Tourism)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Tourism)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/travel_vacations",
+      "name": "Interests / Hobbies and Activities / Travel (Vacations)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Travel (Vacations)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/vehicles_automobiles",
+      "name": "Interests / Hobbies and Activities / Vehicles (Automobiles)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Vehicles (Automobiles)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/vehicles_boats",
+      "name": "Interests / Hobbies and Activities / Vehicles (Boats)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Vehicles (Boats)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/vehicles_electric_vehicle",
+      "name": "Interests / Hobbies and Activities / Vehicles (Electric vehicle)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Vehicles (Electric vehicle)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/vehicles_hybrids",
+      "name": "Interests / Hobbies and Activities / Vehicles (Hybrids)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Vehicles (Hybrids)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/vehicles_minivans",
+      "name": "Interests / Hobbies and Activities / Vehicles (Minivans)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Vehicles (Minivans)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/vehicles_motorcycles",
+      "name": "Interests / Hobbies and Activities / Vehicles (Motorcycles)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Vehicles (Motorcycles)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/vehicles_rvs",
+      "name": "Interests / Hobbies and Activities / Vehicles (RVs)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Vehicles (RVs)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/vehicles_suvs",
+      "name": "Interests / Hobbies and Activities / Vehicles (SUVs)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Vehicles (SUVs)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/vehicles_scooters",
+      "name": "Interests / Hobbies and Activities / Vehicles (Scooters)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Vehicles (Scooters)"
+    },
+    {
+      "id": "interests/hobbies_and_activities/vehicles_trucks",
+      "name": "Interests / Hobbies and Activities / Vehicles (Trucks)",
+      "type": "interests",
+      "category": "Hobbies and Activities",
+      "label": "Vehicles (Trucks)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/beauty_beauty_salons",
+      "name": "Interests / Shopping and Fashion / Beauty (Beauty salons)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Beauty (Beauty salons)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/beauty_cosmetics",
+      "name": "Interests / Shopping and Fashion / Beauty (Cosmetics)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Beauty (Cosmetics)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/beauty_fragrances",
+      "name": "Interests / Shopping and Fashion / Beauty (Fragrances)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Beauty (Fragrances)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/beauty_hair_products",
+      "name": "Interests / Shopping and Fashion / Beauty (Hair products)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Beauty (Hair products)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/beauty_spas",
+      "name": "Interests / Shopping and Fashion / Beauty (Spas)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Beauty (Spas)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/beauty_tattoos",
+      "name": "Interests / Shopping and Fashion / Beauty (Tattoos)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Beauty (Tattoos)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/clothing_childrens",
+      "name": "Interests / Shopping and Fashion / Clothing (Children's)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Clothing (Children's)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/clothing_mens",
+      "name": "Interests / Shopping and Fashion / Clothing (Men's)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Clothing (Men's)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/clothing_shoes",
+      "name": "Interests / Shopping and Fashion / Clothing (Shoes)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Clothing (Shoes)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/clothing_womens",
+      "name": "Interests / Shopping and Fashion / Clothing (Women's)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Clothing (Women's)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/fashion_accessories_dresses",
+      "name": "Interests / Shopping and Fashion / Fashion accessories (Dresses)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Fashion accessories (Dresses)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/fashion_accessories_handbags",
+      "name": "Interests / Shopping and Fashion / Fashion accessories (Handbags)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Fashion accessories (Handbags)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/fashion_accessories_jewelry",
+      "name": "Interests / Shopping and Fashion / Fashion accessories (Jewelry)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Fashion accessories (Jewelry)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/fashion_accessories_sunglasses",
+      "name": "Interests / Shopping and Fashion / Fashion accessories (Sunglasses)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Fashion accessories (Sunglasses)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/shopping_boutiques",
+      "name": "Interests / Shopping and Fashion / Shopping (Boutiques)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Shopping (Boutiques)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/shopping_coupons",
+      "name": "Interests / Shopping and Fashion / Shopping (Coupons)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Shopping (Coupons)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/shopping_discount_stores",
+      "name": "Interests / Shopping and Fashion / Shopping (Discount stores)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Shopping (Discount stores)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/shopping_luxury_goods",
+      "name": "Interests / Shopping and Fashion / Shopping (Luxury goods)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Shopping (Luxury goods)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/shopping_online_shopping",
+      "name": "Interests / Shopping and Fashion / Shopping (Online shopping)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Shopping (Online shopping)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/shopping_shopping_malls",
+      "name": "Interests / Shopping and Fashion / Shopping (Shopping malls)",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Shopping (Shopping malls)"
+    },
+    {
+      "id": "interests/shopping_and_fashion/toys",
+      "name": "Interests / Shopping and Fashion / Toys",
+      "type": "interests",
+      "category": "Shopping and Fashion",
+      "label": "Toys"
+    },
+    {
+      "id": "interests/sports_and_outdoors/outdoor_recreation_boating",
+      "name": "Interests / Sports and Outdoors / Outdoor recreation (Boating)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Outdoor recreation (Boating)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/outdoor_recreation_camping",
+      "name": "Interests / Sports and Outdoors / Outdoor recreation (Camping)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Outdoor recreation (Camping)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/outdoor_recreation_fishing",
+      "name": "Interests / Sports and Outdoors / Outdoor recreation (Fishing)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Outdoor recreation (Fishing)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/outdoor_recreation_horseback_riding",
+      "name": "Interests / Sports and Outdoors / Outdoor recreation (Horseback riding)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Outdoor recreation (Horseback riding)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/outdoor_recreation_hunting",
+      "name": "Interests / Sports and Outdoors / Outdoor recreation (Hunting)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Outdoor recreation (Hunting)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/outdoor_recreation_mountain_biking",
+      "name": "Interests / Sports and Outdoors / Outdoor recreation (Mountain biking)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Outdoor recreation (Mountain biking)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/outdoor_recreation_surfing",
+      "name": "Interests / Sports and Outdoors / Outdoor recreation (Surfing)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Outdoor recreation (Surfing)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_american_football",
+      "name": "Interests / Sports and Outdoors / Sports (American football)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (American football)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_soccer",
+      "name": "Interests / Sports and Outdoors / Sports (Soccer)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Soccer)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_auto_racing",
+      "name": "Interests / Sports and Outdoors / Sports (Auto racing)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Auto racing)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_baseball",
+      "name": "Interests / Sports and Outdoors / Sports (Baseball)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Baseball)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_basketball",
+      "name": "Interests / Sports and Outdoors / Sports (Basketball)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Basketball)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_college_football",
+      "name": "Interests / Sports and Outdoors / Sports (College football)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (College football)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_golf",
+      "name": "Interests / Sports and Outdoors / Sports (Golf)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Golf)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_marathons",
+      "name": "Interests / Sports and Outdoors / Sports (Marathons)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Marathons)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_skiing",
+      "name": "Interests / Sports and Outdoors / Sports (Skiing)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Skiing)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_snowboarding",
+      "name": "Interests / Sports and Outdoors / Sports (Snowboarding)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Snowboarding)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_swimming",
+      "name": "Interests / Sports and Outdoors / Sports (Swimming)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Swimming)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_tennis",
+      "name": "Interests / Sports and Outdoors / Sports (Tennis)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Tennis)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_triathlons",
+      "name": "Interests / Sports and Outdoors / Sports (Triathlons)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Triathlons)"
+    },
+    {
+      "id": "interests/sports_and_outdoors/sports_volleyball",
+      "name": "Interests / Sports and Outdoors / Sports (Volleyball)",
+      "type": "interests",
+      "category": "Sports and Outdoors",
+      "label": "Sports (Volleyball)"
+    },
+    {
+      "id": "interests/technology/computers_memory",
+      "name": "Interests / Technology / Computers (Memory)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Computers (Memory)"
+    },
+    {
+      "id": "interests/technology/computers_monitors",
+      "name": "Interests / Technology / Computers (Monitors)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Computers (Monitors)"
+    },
+    {
+      "id": "interests/technology/computers_processors",
+      "name": "Interests / Technology / Computers (Processors)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Computers (Processors)"
+    },
+    {
+      "id": "interests/technology/computers_servers",
+      "name": "Interests / Technology / Computers (Servers)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Computers (Servers)"
+    },
+    {
+      "id": "interests/technology/computers_desktops",
+      "name": "Interests / Technology / Computers (Desktops)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Computers (Desktops)"
+    },
+    {
+      "id": "interests/technology/computers_free_software",
+      "name": "Interests / Technology / Computers (Free software)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Computers (Free software)"
+    },
+    {
+      "id": "interests/technology/computers_hard_drives",
+      "name": "Interests / Technology / Computers (Hard drives)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Computers (Hard drives)"
+    },
+    {
+      "id": "interests/technology/computers_network_storage",
+      "name": "Interests / Technology / Computers (Network storage)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Computers (Network storage)"
+    },
+    {
+      "id": "interests/technology/computers_software",
+      "name": "Interests / Technology / Computers (Software)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Computers (Software)"
+    },
+    {
+      "id": "interests/technology/computers_tablets",
+      "name": "Interests / Technology / Computers (Tablets)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Computers (Tablets)"
+    },
+    {
+      "id": "interests/technology/consumer_electronics_audio_equipment",
+      "name": "Interests / Technology / Consumer electronics (Audio equipment)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Consumer electronics (Audio equipment)"
+    },
+    {
+      "id": "interests/technology/consumer_electronics_camcorders",
+      "name": "Interests / Technology / Consumer electronics (Camcorders)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Consumer electronics (Camcorders)"
+    },
+    {
+      "id": "interests/technology/consumer_electronics_cameras",
+      "name": "Interests / Technology / Consumer electronics (Cameras)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Consumer electronics (Cameras)"
+    },
+    {
+      "id": "interests/technology/consumer_electronics_e-book_readers",
+      "name": "Interests / Technology / Consumer electronics (E-book readers)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Consumer electronics (E-book readers)"
+    },
+    {
+      "id": "interests/technology/consumer_electronics_gps",
+      "name": "Interests / Technology / Consumer electronics (GPS)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Consumer electronics (GPS)"
+    },
+    {
+      "id": "interests/technology/consumer_electronics_game_consoles",
+      "name": "Interests / Technology / Consumer electronics (Game consoles)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Consumer electronics (Game consoles)"
+    },
+    {
+      "id": "interests/technology/consumer_electronics_mobile_phones",
+      "name": "Interests / Technology / Consumer electronics (Mobile phones)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Consumer electronics (Mobile phones)"
+    },
+    {
+      "id": "interests/technology/consumer_electronics_portable_media_players",
+      "name": "Interests / Technology / Consumer electronics (Portable media players)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Consumer electronics (Portable media players)"
+    },
+    {
+      "id": "interests/technology/consumer_electronics_projectors",
+      "name": "Interests / Technology / Consumer electronics (Projectors)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Consumer electronics (Projectors)"
+    },
+    {
+      "id": "interests/technology/consumer_electronics_smartphones",
+      "name": "Interests / Technology / Consumer electronics (Smartphones)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Consumer electronics (Smartphones)"
+    },
+    {
+      "id": "interests/technology/consumer_electronics_televisions",
+      "name": "Interests / Technology / Consumer electronics (Televisions)",
+      "type": "interests",
+      "category": "Technology",
+      "label": "Consumer electronics (Televisions)"
+    }
+  ],
+  "behaviors": [
+    {
+      "id": "behaviors/anniversary/anniversary_within_61-90_days",
+      "name": "Behaviors / Anniversary / Anniversary within 61-90 days",
+      "type": "behaviors",
+      "category": "Anniversary",
+      "label": "Anniversary within 61-90 days"
+    },
+    {
+      "id": "behaviors/consumer_classification/people_who_prefer_high-value_or_mid-high-value_goods_broken_down_by_specific_cou",
+      "name": "Behaviors / Consumer Classification / People who prefer high-value or mid-high-value goods (broken down by specific countries)",
+      "type": "behaviors",
+      "category": "Consumer Classification",
+      "label": "People who prefer high-value or mid-high-value goods (broken down by specific countries)"
+    },
+    {
+      "id": "behaviors/digital_activities/canvas_gaming_played_in_last_147_days",
+      "name": "Behaviors / Digital Activities / Canvas gaming (Played in last 14/7 days)",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Canvas gaming (Played in last 14/7 days)"
+    },
+    {
+      "id": "behaviors/digital_activities/canvas_gaming_played_yesterday",
+      "name": "Behaviors / Digital Activities / Canvas gaming (Played yesterday)",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Canvas gaming (Played yesterday)"
+    },
+    {
+      "id": "behaviors/digital_activities/console_gamers",
+      "name": "Behaviors / Digital Activities / Console gamers",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Console gamers"
+    },
+    {
+      "id": "behaviors/digital_activities/early_technology_adopters",
+      "name": "Behaviors / Digital Activities / Early technology adopters",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Early technology adopters"
+    },
+    {
+      "id": "behaviors/digital_activities/facebook_page_admins_business_page_admins",
+      "name": "Behaviors / Digital Activities / Facebook Page Admins (Business Page Admins)",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Facebook Page Admins (Business Page Admins)"
+    },
+    {
+      "id": "behaviors/digital_activities/facebook_page_admins_community_club_page_admins",
+      "name": "Behaviors / Digital Activities / Facebook Page Admins (Community & Club Page Admins)",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Facebook Page Admins (Community & Club Page Admins)"
+    },
+    {
+      "id": "behaviors/digital_activities/facebook_page_admins_food_restaurant_page_admins",
+      "name": "Behaviors / Digital Activities / Facebook Page Admins (Food & Restaurant Page Admins)",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Facebook Page Admins (Food & Restaurant Page Admins)"
+    },
+    {
+      "id": "behaviors/digital_activities/facebook_page_admins_health_beauty_page_admins",
+      "name": "Behaviors / Digital Activities / Facebook Page Admins (Health & Beauty Page Admins)",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Facebook Page Admins (Health & Beauty Page Admins)"
+    },
+    {
+      "id": "behaviors/digital_activities/facebook_page_admins_retail_page_admins",
+      "name": "Behaviors / Digital Activities / Facebook Page Admins (Retail Page Admins)",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Facebook Page Admins (Retail Page Admins)"
+    },
+    {
+      "id": "behaviors/digital_activities/facebook_page_admins_sports_page_admins",
+      "name": "Behaviors / Digital Activities / Facebook Page Admins (Sports Page Admins)",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Facebook Page Admins (Sports Page Admins)"
+    },
+    {
+      "id": "behaviors/digital_activities/facebook_page_admins_travel_tourism_page_admins",
+      "name": "Behaviors / Digital Activities / Facebook Page Admins (Travel & Tourism Page Admins)",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Facebook Page Admins (Travel & Tourism Page Admins)"
+    },
+    {
+      "id": "behaviors/digital_activities/internet_browser_used",
+      "name": "Behaviors / Digital Activities / Internet browser used",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Internet browser used"
+    },
+    {
+      "id": "behaviors/digital_activities/operating_system_used",
+      "name": "Behaviors / Digital Activities / Operating system used",
+      "type": "behaviors",
+      "category": "Digital Activities",
+      "label": "Operating system used"
+    },
+    {
+      "id": "behaviors/expats/family_of_expats",
+      "name": "Behaviors / Expats / Family of expats",
+      "type": "behaviors",
+      "category": "Expats",
+      "label": "Family of expats"
+    },
+    {
+      "id": "behaviors/expats/friends_of_expats",
+      "name": "Behaviors / Expats / Friends of expats",
+      "type": "behaviors",
+      "category": "Expats",
+      "label": "Friends of expats"
+    },
+    {
+      "id": "behaviors/expats/expats_targeting_users_living_outside_their_home_country_available_by_specific_c",
+      "name": "Behaviors / Expats / Expats (targeting users living outside their home country, available by specific countries of origin)",
+      "type": "behaviors",
+      "category": "Expats",
+      "label": "Expats (targeting users living outside their home country, available by specific countries of origin)"
+    },
+    {
+      "id": "behaviors/mobile_device_user/network_connection_2g",
+      "name": "Behaviors / Mobile Device User / Network connection (2G)",
+      "type": "behaviors",
+      "category": "Mobile Device User",
+      "label": "Network connection (2G)"
+    },
+    {
+      "id": "behaviors/mobile_device_user/network_connection_3g",
+      "name": "Behaviors / Mobile Device User / Network connection (3G)",
+      "type": "behaviors",
+      "category": "Mobile Device User",
+      "label": "Network connection (3G)"
+    },
+    {
+      "id": "behaviors/mobile_device_user/network_connection_4g",
+      "name": "Behaviors / Mobile Device User / Network connection (4G)",
+      "type": "behaviors",
+      "category": "Mobile Device User",
+      "label": "Network connection (4G)"
+    },
+    {
+      "id": "behaviors/mobile_device_user/network_connection_wifi",
+      "name": "Behaviors / Mobile Device User / Network connection (WiFi)",
+      "type": "behaviors",
+      "category": "Mobile Device User",
+      "label": "Network connection (WiFi)"
+    },
+    {
+      "id": "behaviors/mobile_device_user/new_smartphone_and_tablet_users",
+      "name": "Behaviors / Mobile Device User / New smartphone and tablet users",
+      "type": "behaviors",
+      "category": "Mobile Device User",
+      "label": "New smartphone and tablet users"
+    },
+    {
+      "id": "behaviors/mobile_device_user/target_by_os_and_version_ios",
+      "name": "Behaviors / Mobile Device User / Target by OS and Version (iOS)",
+      "type": "behaviors",
+      "category": "Mobile Device User",
+      "label": "Target by OS and Version (iOS)"
+    },
+    {
+      "id": "behaviors/mobile_device_user/target_by_os_and_version_android",
+      "name": "Behaviors / Mobile Device User / Target by OS and Version (Android)",
+      "type": "behaviors",
+      "category": "Mobile Device User",
+      "label": "Target by OS and Version (Android)"
+    },
+    {
+      "id": "behaviors/mobile_device_user/target_by_specific_mobile_device_brand",
+      "name": "Behaviors / Mobile Device User / Target by specific mobile device brand",
+      "type": "behaviors",
+      "category": "Mobile Device User",
+      "label": "Target by specific mobile device brand"
+    },
+    {
+      "id": "behaviors/purchase_behavior/engaged_shoppers_users_who_have_clicked_on_the_call-to-action_button_shop_now_in",
+      "name": "Behaviors / Purchase Behavior / Engaged Shoppers (Users who have clicked on the call-to-action button \"Shop Now\" in the past week)",
+      "type": "behaviors",
+      "category": "Purchase Behavior",
+      "label": "Engaged Shoppers (Users who have clicked on the call-to-action button \"Shop Now\" in the past week)"
+    },
+    {
+      "id": "behaviors/travel/commuters",
+      "name": "Behaviors / Travel / Commuters",
+      "type": "behaviors",
+      "category": "Travel",
+      "label": "Commuters"
+    },
+    {
+      "id": "behaviors/travel/frequent_international_travelers",
+      "name": "Behaviors / Travel / Frequent international travelers",
+      "type": "behaviors",
+      "category": "Travel",
+      "label": "Frequent international travelers"
+    },
+    {
+      "id": "behaviors/travel/frequent_travelers",
+      "name": "Behaviors / Travel / Frequent travelers",
+      "type": "behaviors",
+      "category": "Travel",
+      "label": "Frequent travelers"
+    },
+    {
+      "id": "behaviors/travel/returned_from_travels_1_week_ago",
+      "name": "Behaviors / Travel / Returned from travels (1 week ago)",
+      "type": "behaviors",
+      "category": "Travel",
+      "label": "Returned from travels (1 week ago)"
+    },
+    {
+      "id": "behaviors/travel/returned_from_travels_2_weeks_ago",
+      "name": "Behaviors / Travel / Returned from travels (2 weeks ago)",
+      "type": "behaviors",
+      "category": "Travel",
+      "label": "Returned from travels (2 weeks ago)"
+    }
+  ],
+  "life_events": [],
+  "counts": {
+    "demographics": 76,
+    "interests": 247,
+    "behaviors": 32
+  }
+}

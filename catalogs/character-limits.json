@@ -1,0 +1,79 @@
+{
+  "source_notes": [
+    "Google RSA: https://support.google.com/google-ads/answer/17092074 and https://support.google.com/google-ads/answer/7684791",
+    "Google sitelink/callout/snippet field lengths: Ads API asset fields + Help Center (sitelink text 25, desc 35; callout 25; snippet values 25)",
+    "Meta recommended visible lengths: https://www.facebook.com/business/help/223409425500940"
+  ],
+  "google": {
+    "responsive_search_ad": {
+      "headlines": { "max_chars": 30, "min": 1, "max": 20, "required": true, "cjk_double_width": true },
+      "descriptions": { "max_chars": 90, "min": 1, "max": 20, "required": true, "cjk_double_width": true },
+      "path1": { "max_chars": 15 },
+      "path2": { "max_chars": 15 },
+      "final_url": { "max_chars": 2048 }
+    },
+    "business_name": { "max_chars": 25, "quantity": 1 },
+    "sitelink": {
+      "link_text": { "max_chars": 25 },
+      "description1": { "max_chars": 35 },
+      "description2": { "max_chars": 35 },
+      "notes": "Both description lines required together or omit both. Recommend 4+ sitelinks."
+    },
+    "callout": { "text": { "max_chars": 25 }, "recommend_count": 4 },
+    "structured_snippet": {
+      "value": { "max_chars": 25 },
+      "min_values": 3,
+      "recommend_values": 4,
+      "max_values": 10,
+      "headers": "catalogs/google/assets.json#structured_snippet_headers"
+    },
+    "performance_max": {
+      "short_headlines": { "max_chars": 30, "min": 1, "max": 20, "cjk_double_width": true },
+      "long_headlines": { "max_chars": 90, "min_chars": 75, "min": 1, "max": 20, "cjk_double_width": true },
+      "descriptions": { "max_chars": 90, "min": 1, "max": 20, "cjk_double_width": true },
+      "notes": "Brief paste rules request 20 headlines and 20 descriptions. Search has no long headlines. DGen/PMax long headlines must be 75–90 characters and title case."
+    },
+    "keyword": { "max_chars": 80 },
+    "search_theme": { "max_chars": 80, "max_per_asset_group": 50 }
+  },
+  "brief_paste_rules": {
+    "search_history_seed_min": 50,
+    "browsing_history_seed_min": 25,
+    "search_ad_group_keywords": 40,
+    "pmax_search_themes": 50,
+    "universal_negative_keywords": 100,
+    "ad_group_negative_keywords": 30,
+    "google_headlines": { "count": 20, "max_chars": 30 },
+    "google_long_headlines": { "count": 20, "min_chars": 75, "max_chars": 90, "title_case": true, "platforms": ["google_pmax", "google_dgen"] },
+    "google_descriptions": { "count": 20, "max_chars": 90 },
+    "meta_primary_text": { "count": 20, "min_chars": 120, "max_chars": 200 },
+    "meta_headlines": { "count": 20, "max_chars": 34 },
+    "meta_descriptions": { "count": 20, "max_chars": 34 },
+    "fixed_ad_copy_platforms": ["linkedin", "tiktok"],
+    "brief_md": "Paste-ready text only. No character counts. No labels like Ad set: or Search — inside copy lists (those are tab/section titles only). All lists including ad copy are bullets. One heading/tab per campaign type × ad set/ad group (and per ad/angle when landing pages differ). Long headlines are always title case. Sitelink titles and structured snippet headers are headings — not bullets, not bold; the descriptions, URL, and snippet values under them are bullets. Targeting shows final labels only. Never include the client website in browsing history seed. Name every audience, ad set, and ad group. Do not print a Math section on Budget Breakdown; keep formulas in budget.json."
+  },
+  "meta": {
+    "primary_text": {
+      "recommended_visible_chars": 125,
+      "brief_min_chars": 120,
+      "brief_max_chars": 200,
+      "hard_max_chars": 2200,
+      "enforce": "brief_max_chars",
+      "notes": "B-Team briefs use 120–200 characters for primary text, mixed lengths. Official Feed may truncate past ~125."
+    },
+    "headline": {
+      "recommended_visible_chars": 40,
+      "brief_max_chars": 34,
+      "feed_safer_chars": 27,
+      "enforce": "brief_max_chars"
+    },
+    "description": {
+      "recommended_visible_chars": 25,
+      "brief_max_chars": 34,
+      "enforce": "brief_max_chars",
+      "notes": "B-Team briefs allow up to 34 characters. Often hidden on mobile Feed."
+    },
+    "cta": "catalogs/meta/cta-enum.json",
+    "variations_per_field": { "min": 1, "max": 5 }
+  }
+}

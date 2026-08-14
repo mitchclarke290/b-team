@@ -1,0 +1,2493 @@
+{
+  "slug": "simply-solar",
+  "cover": {
+    "client_name": "Simply Solar (AHT Ventures)",
+    "campaign_goal": "Leads — target $30–40 CPL; 3 leads ≈ 1 sale; 18–20 sales/month; beat ~4x ROAS.",
+    "ad_budget": "$600/day (Good $480 / Better $600 / Best $750)",
+    "strategy_due_date": "",
+    "estimated_flight": {
+      "start": "",
+      "end": "",
+      "note": "Ads should be launched Monday-Thursday for quality assurance."
+    },
+    "platforms": {
+      "meta": true,
+      "google_ads": {
+        "enabled": true,
+        "search": true,
+        "pmax": false,
+        "dgen": true,
+        "youtube": false
+      },
+      "linkedin": false,
+      "tiktok": false,
+      "reddit": false,
+      "pinterest": false,
+      "lsa": false,
+      "other": ""
+    },
+    "new_ad_accounts": "no",
+    "whatconverts": "other",
+    "whatconverts_other": "Not specified on the Campaign Brief. CX uses ActiveCampaign + SalesMessage.",
+    "audience_targeting_details": "Homeowners, age 25+, no renters. High-intent roof + solar. Credit 650+ is a sales qualifier, not an ad targeting lever. Geo zip list pending from Tinh — use labels only until then.",
+    "offer_or_promo": "Free roof replacement with solar install. Solar at $0 out of pocket when approved. Roof reimbursement if the roof is under 10 years. Home improvement credit up to $12,000 when approved. Do not use “no increase in monthly household spend” until Tinh confirms.",
+    "call_to_action": "Learn More",
+    "creative_assets_url": "Ad Graphics (Drive link not provided)",
+    "lead_follow_up": {
+      "retargeting_ad": false,
+      "email_automation": true,
+      "sms_automation": true
+    },
+    "notes_or_requests": "Launch Mon–Thu. Existing Meta stays on. No renters. No credit score in ads. Match mysimplysolar.com. Geo zips pending from Tinh — labels only until then."
+  },
+  "budget": {
+    "status": "ok",
+    "currency": "USD",
+    "period": "daily",
+    "tiers": [
+      {
+        "name": "Good",
+        "suggested_ad_spend": 480,
+        "estimated_cpc": 2.86,
+        "estimated_clicks": 168.0,
+        "estimated_conversions": 9.3,
+        "benchmark_ref": "google_search/home_home_improvement/2026; meta_leads/home_home_improvement/2025",
+        "lines": [
+          {
+            "platform": "meta_leads",
+            "spend": 336.0,
+            "cpc": 2.23,
+            "cvr": 0.0522,
+            "clicks": 150.7,
+            "conversions": 7.9,
+            "formula": "clicks=336.0/2.23; conversions=clicks*0.0522",
+            "benchmark_ref": "meta_leads/home_home_improvement/2025"
+          },
+          {
+            "platform": "google_search",
+            "spend": 96.0,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 11.5,
+            "conversions": 0.9,
+            "formula": "clicks=96.0/8.33; conversions=clicks*0.0805",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          },
+          {
+            "platform": "google_dgen",
+            "spend": 48.0,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 5.8,
+            "conversions": 0.5,
+            "formula": "clicks=48.0/8.33; conversions=clicks*0.0805",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          }
+        ]
+      },
+      {
+        "name": "Better",
+        "suggested_ad_spend": 600,
+        "estimated_cpc": 3.15,
+        "estimated_clicks": 190.2,
+        "estimated_conversions": 10.7,
+        "benchmark_ref": "google_search/home_home_improvement/2026; meta_leads/home_home_improvement/2025",
+        "lines": [
+          {
+            "platform": "meta_leads",
+            "spend": 360.0,
+            "cpc": 2.23,
+            "cvr": 0.0522,
+            "clicks": 161.4,
+            "conversions": 8.4,
+            "formula": "clicks=360.0/2.23; conversions=clicks*0.0522",
+            "benchmark_ref": "meta_leads/home_home_improvement/2025"
+          },
+          {
+            "platform": "google_search",
+            "spend": 150.0,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 18.0,
+            "conversions": 1.4,
+            "formula": "clicks=150.0/8.33; conversions=clicks*0.0805",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          },
+          {
+            "platform": "google_dgen",
+            "spend": 90.0,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 10.8,
+            "conversions": 0.9,
+            "formula": "clicks=90.0/8.33; conversions=clicks*0.0805",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          }
+        ]
+      },
+      {
+        "name": "Best",
+        "suggested_ad_spend": 750,
+        "estimated_cpc": 3.52,
+        "estimated_clicks": 213.2,
+        "estimated_conversions": 12.4,
+        "benchmark_ref": "google_search/home_home_improvement/2026; meta_leads/home_home_improvement/2025",
+        "lines": [
+          {
+            "platform": "meta_leads",
+            "spend": 375.0,
+            "cpc": 2.23,
+            "cvr": 0.0522,
+            "clicks": 168.2,
+            "conversions": 8.8,
+            "formula": "clicks=375.0/2.23; conversions=clicks*0.0522",
+            "benchmark_ref": "meta_leads/home_home_improvement/2025"
+          },
+          {
+            "platform": "google_search",
+            "spend": 225.0,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 27.0,
+            "conversions": 2.2,
+            "formula": "clicks=225.0/8.33; conversions=clicks*0.0805",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          },
+          {
+            "platform": "google_dgen",
+            "spend": 150.0,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 18.0,
+            "conversions": 1.4,
+            "formula": "clicks=150.0/8.33; conversions=clicks*0.0805",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Campaign Brief lists $600/day. Good/Better/Best = 80%/100%/125% of $600.",
+      "Platform mix is Meta + Google Search + Demand Gen only. Splits ramp Google as spend rises (Good 70/20/10, Better 60/25/15, Best 50/30/20 Meta/Search/DGen).",
+      "Meta CPC/CVR from WordStream 2025 leads-objective Home & Home Improvement. Search CPC/CVR from WordStream 2026 Home & Home Improvement search median.",
+      "DGen has no catalog row. Search median is used directionally for DGen clicks/leads; actual DGen CPC will differ.",
+      "Conversions are lead-form/call conversions, not sales. At 3 leads = 1 sale, Better volume is optimistic vs the $30–40 CPL target.",
+      "Implied Better blended CPL ≈ daily spend / conversions. Recheck once geo zips are locked."
+    ]
+  },
+  "targeting": {
+    "client_description": "Simply Solar (AHT Ventures) helps homeowners go solar at $0 out of pocket when approved, often with a free roof replacement or reimbursement. Leads are sold through to Sunny Mac. Primary offer for this flight: free roof + solar.",
+    "geo_needs_confirmation": true,
+    "audience_packages": [
+      {
+        "name": "Homeowners",
+        "rationale": "Offer is homeowner-only (no renters). $600/day is enough for one ICP; a second split would starve Search and DGen."
+      }
+    ],
+    "shared": {
+      "status": "ok",
+      "audiences": [
+        {
+          "name": "Homeowners",
+          "age_range": [
+            "25+"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Middle to lower-middle"
+          ],
+          "geo_targets": [
+            "Included service area (list pending)",
+            "Excluded service area (list pending)"
+          ],
+          "interests_behaviors": [
+            "Homeowners",
+            "Roof replacement / home improvement",
+            "Residential solar"
+          ],
+          "custom_audiences": [
+            "None at launch"
+          ],
+          "exclusions": [
+            "Renters / non-homeowners",
+            "Excluded service area (list pending)",
+            "Past customers if a list is supplied later"
+          ]
+        }
+      ]
+    },
+    "google": {
+      "status": "ok",
+      "audiences": [
+        {
+          "name": "Homeowners",
+          "age_range": [
+            {
+              "id": "AGE_RANGE_25_34",
+              "label": "25–34"
+            },
+            {
+              "id": "AGE_RANGE_35_44",
+              "label": "35–44"
+            },
+            {
+              "id": "AGE_RANGE_45_54",
+              "label": "45–54"
+            },
+            {
+              "id": "AGE_RANGE_55_64",
+              "label": "55–64"
+            },
+            {
+              "id": "AGE_RANGE_65_UP",
+              "label": "65+"
+            }
+          ],
+          "gender": [
+            {
+              "id": "MALE",
+              "label": "Male"
+            },
+            {
+              "id": "FEMALE",
+              "label": "Female"
+            }
+          ],
+          "income": [
+            {
+              "id": "INCOME_RANGE_0_50",
+              "label": "Lower 50%"
+            },
+            {
+              "id": "INCOME_RANGE_50_60",
+              "label": "41–50%"
+            }
+          ],
+          "geo_targets": [
+            "Included service area (list pending)",
+            "Excluded service area (list pending)"
+          ],
+          "custom_audiences": [],
+          "search_history_seed": [
+            "free roof replacement with solar",
+            "new roof with solar installation",
+            "solar panels for home",
+            "residential solar installation cost",
+            "home solar company near me",
+            "roof replacement and solar panels",
+            "solar at zero out of pocket",
+            "homeowner solar quote",
+            "rooftop solar installers",
+            "solar roof reimbursement program",
+            "home improvement credit solar",
+            "replace roof go solar",
+            "best solar company for homeowners",
+            "solar panel installation homeowners",
+            "high efficiency home solar",
+            "25 year solar warranty",
+            "solar energy production guarantee",
+            "lifetime solar rate lock",
+            "free solar consultation homeowners",
+            "solar vs new roof cost",
+            "asphalt shingle replacement solar",
+            "reroof with solar panels",
+            "solar lease vs buy home",
+            "ppa solar homeowner",
+            "cash purchase solar panels",
+            "net metering home solar",
+            "utility interconnection residential solar",
+            "home battery with solar",
+            "tesla solar roof vs panels",
+            "sunrun solar reviews",
+            "emt solar competitor",
+            "trinity solar homeowner",
+            "momentum solar reviews",
+            "palmetto solar quote",
+            "venture solar installation",
+            "energy sage solar quotes",
+            "this old house solar roof",
+            "clean energy solar incentives homeowners",
+            "srec home solar",
+            "federal solar tax credit homeowners",
+            "roof warranty with solar mount",
+            "solar panel roof leak concerns",
+            "old roof solar install",
+            "10 year roof reimbursement solar",
+            "free roof solar program",
+            "solar company that replaces roof",
+            "home solar for high electric bill",
+            "cut electric bill with solar",
+            "local solar installer homeowners",
+            "book solar consultation online",
+            "simply solar programs",
+            "mysimplysolar reviews"
+          ],
+          "browsing_history_seed": [
+            "https://emtsolar.com/",
+            "https://www.sunrun.com/",
+            "https://www.tesla.com/solarpanels",
+            "https://www.tesla.com/solarroof",
+            "https://www.trinitysolar.com/",
+            "https://www.trinitysolar.com/service-areas/new-jersey/",
+            "https://palmetto.com/",
+            "https://palmetto.com/local/new-jersey/",
+            "https://www.momentumsolar.com/",
+            "https://venturesolar.com/",
+            "https://sunbreaksolar.com/",
+            "https://www.sunpower.com/",
+            "https://www.sunnova.com/",
+            "https://www.solarreviews.com/",
+            "https://www.energysage.com/",
+            "https://qcells.com/",
+            "https://www.enphase.com/",
+            "https://www.solaredge.com/",
+            "https://www.gafenergy.com/",
+            "https://dep.nj.gov/cleanenergy/technologies/solar/",
+            "https://njcleanenergy.com/",
+            "https://www.nj.gov/bpu/",
+            "https://www.energy.gov/eere/solar/homeowners-guide-going-solar",
+            "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+            "https://www.nrel.gov/solar/",
+            "https://www.seia.org/",
+            "https://www.thisoldhouse.com/solar",
+            "https://www.energystar.gov/products/solar_photovoltaic"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "detailed_demographics/homeownership_status/homeowners",
+              "label": "Homeowners"
+            },
+            {
+              "id": "in_market/home_garden/home_improvement_roofing",
+              "label": "Home Improvement (Roofing)"
+            },
+            {
+              "id": "affinity/lifestyles_hobbies/green_living_enthusiasts",
+              "label": "Green Living Enthusiasts"
+            },
+            {
+              "id": "affinity/home_garden/do-it-yourselfers",
+              "label": "Do-It-Yourselfers"
+            },
+            {
+              "id": "affinity/lifestyles_hobbies/family-focused",
+              "label": "Family-Focused"
+            }
+          ],
+          "exclusions": [
+            "Renters",
+            "Excluded service area (list pending)"
+          ],
+          "suggestions_not_in_catalog": [
+            "Residential solar in-market is not in the pick-list — used Roofing in-market + Green Living affinity instead"
+          ]
+        }
+      ]
+    },
+    "meta": {
+      "status": "ok",
+      "audiences": [
+        {
+          "name": "Homeowners",
+          "age_range": [
+            {
+              "min": 25,
+              "max": 65,
+              "label": "25–65"
+            }
+          ],
+          "gender": [
+            {
+              "id": 0,
+              "label": "All"
+            }
+          ],
+          "income": [],
+          "geo_targets": [
+            "Included service area (list pending)",
+            "Excluded service area (list pending)"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_home_improvement",
+              "label": "Home and garden (Home improvement)"
+            },
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_diy",
+              "label": "Home and garden (DIY)"
+            },
+            {
+              "id": "demographics/parents/all_parents",
+              "label": "All Parents"
+            }
+          ],
+          "custom_audiences": [],
+          "exclusions": [
+            "Meta detailed-targeting exclusions removed (2025). Narrative: no renters; excluded service area when the list exists."
+          ],
+          "suggestions_not_in_catalog": [
+            "Solar as a Meta interest is not in the team pick-list — using Home improvement + DIY + All Parents",
+            "Meta homeownership is not in the catalog — do not free-type a homeowner ID"
+          ]
+        }
+      ]
+    },
+    "linkedin": {
+      "status": "skipped"
+    },
+    "lsa": {
+      "status": "skipped"
+    },
+    "tiktok": {
+      "status": "skipped"
+    }
+  },
+  "copy": {
+    "cta_label": "Learn More",
+    "landing_page_notes": "Primary conversion URL is https://mysimplysolar.com/booking-page/. Offer sitelink: https://mysimplysolar.com/simply-solar-programs/. If CPL stays above $40, build a dedicated free-roof CPC LP with Calendly + click-to-call.",
+    "fixed": {
+      "status": "skipped",
+      "variants": []
+    },
+    "mads": {
+      "cta": "LEARN_MORE",
+      "ad_sets": [
+        {
+          "name": "Homeowners",
+          "audience": "Homeowners",
+          "landing_page": "https://mysimplysolar.com/booking-page/",
+          "primary_text": [
+            {
+              "text": "Need a new roof? Simply Solar replaces it at $0 out of pocket when you go solar, if approved. Book a free consult today."
+            },
+            {
+              "text": "Homeowners: go solar at $0 out of pocket when approved, with a free roof replacement on the table. Schedule a free consult."
+            },
+            {
+              "text": "Roof under 10 years? Ask about reimbursement with solar. Need a roof? We can cover it when approved. Book a free consult."
+            },
+            {
+              "text": "Stop patching shingles and paying a climbing bill. Simply Solar can replace the roof when you go solar, if you are approved."
+            },
+            {
+              "text": "See the programs, then book. Free roof, reimbursement, or a home improvement credit. Simply Solar will map the right fit."
+            },
+            {
+              "text": "Simply Solar bundles high-efficiency panels with a free roof replacement when you qualify. See the programs, then book a free consultation to check the roof."
+            },
+            {
+              "text": "Go solar at $0 out of pocket when approved, and pair it with a new roof, a reimbursement check, or a home improvement credit. Learn more with Simply Solar."
+            },
+            {
+              "text": "This program is for homeowners, not renters. If the roof is tired, ask how Simply Solar can replace it when you go solar. Book a free consult to see if you qualify."
+            },
+            {
+              "text": "A 25-year warranty on the system and the roof, plus a production check if output falls short. Simply Solar keeps the offer simple. Schedule your free consult."
+            },
+            {
+              "text": "One project, two jobs: new panels and a new roof. Simply Solar handles both when you qualify. Book a free consultation and walk the roof with the team."
+            },
+            {
+              "text": "Friendly, local, and built for homeowners. Simply Solar explains the roof program in plain language, then books a free consult so you can see if you qualify."
+            },
+            {
+              "text": "Compare the bill to the roof estimate. If both hurt, the Simply Solar program is built for that. Free roof with solar when approved. Book a consult today."
+            },
+            {
+              "text": "Lifetime rate lock. Energy production guarantee. 25-year coverage on panels and roof. The fine print lives on the site. The next step is a free consult."
+            },
+            {
+              "text": "Start saving with solar and stop delaying the roof. When approved, Simply Solar can replace it at $0 out of pocket. Book a free homeowner consultation."
+            },
+            {
+              "text": "Approved homeowners can start solar at $0 out of pocket. Add a free roof replacement, reimbursement, or a home improvement credit up to $12,000. Learn more today and book the consult."
+            },
+            {
+              "text": "If you already replaced the roof, ask about reimbursement when you switch to solar. If you still need one, ask about replacement at $0 out of pocket when approved. Free consult for homeowners."
+            },
+            {
+              "text": "High-efficiency solar, a roof that is actually covered, and a rate lock for the life of the system when you qualify. Start with Simply Solar’s free consultation and see which program fits."
+            },
+            {
+              "text": "No credit-score talk in the ads. Just a homeowner offer: solar at $0 out of pocket when approved, with roof replacement or reimbursement on the table. Book a free consult to learn more."
+            },
+            {
+              "text": "Tired of three contractor quotes that never line up? Ask Simply Solar about a roof-and-solar package when approved. Free consultation for homeowners, no renter leads, and a 25-year warranty."
+            },
+            {
+              "text": "Simply Solar is for homeowners ready to go solar and deal with the roof in the same conversation. $0 out of pocket when approved, plus replacement, reimbursement, or a credit. Learn more and book."
+            }
+          ],
+          "headlines": [
+            {
+              "text": "Free Roof With Solar"
+            },
+            {
+              "text": "New Roof, $0 Out of Pocket"
+            },
+            {
+              "text": "Solar + Roof Program"
+            },
+            {
+              "text": "Book a Free Consult"
+            },
+            {
+              "text": "$0 Out of Pocket Solar"
+            },
+            {
+              "text": "Roof Reimbursement"
+            },
+            {
+              "text": "25-Year Roof Warranty"
+            },
+            {
+              "text": "Replace Roof, Go Solar"
+            },
+            {
+              "text": "Homeowner Solar Program"
+            },
+            {
+              "text": "When You Are Approved"
+            },
+            {
+              "text": "Cut the Power Bill"
+            },
+            {
+              "text": "Free Roof When Approved"
+            },
+            {
+              "text": "New Roof With Solar"
+            },
+            {
+              "text": "Ask About Our Credit"
+            },
+            {
+              "text": "Schedule a Consult"
+            },
+            {
+              "text": "Roof + Solar Bundle"
+            },
+            {
+              "text": "Go Solar at $0 Down"
+            },
+            {
+              "text": "Home Improvement Credit"
+            },
+            {
+              "text": "Lifetime Rate Lock"
+            },
+            {
+              "text": "See If You Qualify"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "When approved"
+            },
+            {
+              "text": "Homeowners only"
+            },
+            {
+              "text": "$0 out of pocket"
+            },
+            {
+              "text": "Free consultation"
+            },
+            {
+              "text": "Roof with solar"
+            },
+            {
+              "text": "25-year warranty"
+            },
+            {
+              "text": "Roof reimbursement"
+            },
+            {
+              "text": "Credit up to $12,000"
+            },
+            {
+              "text": "Book your consult"
+            },
+            {
+              "text": "Replace the roof"
+            },
+            {
+              "text": "Go solar at home"
+            },
+            {
+              "text": "No renter program"
+            },
+            {
+              "text": "New roof, new solar"
+            },
+            {
+              "text": "Ask if you qualify"
+            },
+            {
+              "text": "Local solar team"
+            },
+            {
+              "text": "Roof under 10 years"
+            },
+            {
+              "text": "High-efficiency solar"
+            },
+            {
+              "text": "Start saving today"
+            },
+            {
+              "text": "Learn more today"
+            },
+            {
+              "text": "Simple solar programs"
+            }
+          ],
+          "cta": "LEARN_MORE"
+        }
+      ]
+    },
+    "gads": {
+      "landing_page": "https://mysimplysolar.com/booking-page/",
+      "search": {
+        "audience": "Homeowners",
+        "ad_groups": [
+          "Homeowners | Solar",
+          "Homeowners | Roof + Solar"
+        ],
+        "landing_page": "https://mysimplysolar.com/booking-page/",
+        "headlines": [
+          {
+            "text": "Free Roof With Solar"
+          },
+          {
+            "text": "Solar, $0 Out of Pocket"
+          },
+          {
+            "text": "New Roof, $0 Down"
+          },
+          {
+            "text": "Replace Your Roof"
+          },
+          {
+            "text": "25-Year Warranty"
+          },
+          {
+            "text": "Book a Free Consult"
+          },
+          {
+            "text": "Roof + Solar Bundle"
+          },
+          {
+            "text": "Cut Your Power Bill"
+          },
+          {
+            "text": "When Approved"
+          },
+          {
+            "text": "Roof Reimbursement"
+          },
+          {
+            "text": "Learn More Today"
+          },
+          {
+            "text": "Home Solar Program"
+          },
+          {
+            "text": "Free Roof When Approved"
+          },
+          {
+            "text": "Go Solar at $0 Down"
+          },
+          {
+            "text": "Solar for Homeowners"
+          },
+          {
+            "text": "New Roof With Solar"
+          },
+          {
+            "text": "Ask About Our Programs"
+          },
+          {
+            "text": "Schedule Your Consult"
+          },
+          {
+            "text": "Lifetime Rate Lock"
+          },
+          {
+            "text": "Home Improvement Credit"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Homeowners: new roof at $0 out of pocket when approved for solar. Book a free consult."
+          },
+          {
+            "text": "High-efficiency solar plus roof replacement or reimbursement. Schedule with Simply Solar."
+          },
+          {
+            "text": "25-year warranty on the system and the roof. Local team. Call 732-475-1123."
+          },
+          {
+            "text": "See if you qualify for free roof replacement with solar. This offer is for homeowners."
+          },
+          {
+            "text": "Go solar at $0 out of pocket when approved. Ask about a new roof or a reimbursement."
+          },
+          {
+            "text": "Roof under 10 years? Ask about reimbursement. Need a roof? We can cover it when approved."
+          },
+          {
+            "text": "Free consultation for homeowners. Review the bill, walk the roof, and map solar options."
+          },
+          {
+            "text": "Home improvement credit up to $12,000 when approved. See Simply Solar programs today."
+          },
+          {
+            "text": "Replace the roof and add panels in one project. $0 out of pocket when you qualify."
+          },
+          {
+            "text": "Lifetime rate lock and an energy production guarantee on a qualifying home solar install."
+          },
+          {
+            "text": "No renter leads. Simply Solar is built for homeowners ready to go solar and fix the roof."
+          },
+          {
+            "text": "Book online at the booking page or call 732-475-1123 to start a free consultation."
+          },
+          {
+            "text": "Friendly, plain-spoken solar for homeowners. Free roof with solar when you are approved."
+          },
+          {
+            "text": "Compare programs: free roof, roof reimbursement, or a home improvement credit with solar."
+          },
+          {
+            "text": "Tired of the bill and the roof? Simply Solar can handle both when you are approved."
+          },
+          {
+            "text": "Local install partner, homeowner consult, and a 25-year warranty on panels and roof."
+          },
+          {
+            "text": "Start saving with solar. Ask if a new roof is included when you qualify for the program."
+          },
+          {
+            "text": "See why homeowners bundle the roof with solar. Learn more, then book a free consult."
+          },
+          {
+            "text": "When approved, solar can start at $0 out of pocket. Check programs, then schedule."
+          },
+          {
+            "text": "Simply Solar: solar for the home, a roof that is covered, and a consult that is free."
+          }
+        ]
+      },
+      "dgen": {
+        "name": "Homeowners",
+        "audience": "Homeowners",
+        "landing_page": "https://mysimplysolar.com/booking-page/",
+        "headlines": [
+          {
+            "text": "Free Roof With Solar"
+          },
+          {
+            "text": "Solar, $0 Out of Pocket"
+          },
+          {
+            "text": "New Roof, $0 Down"
+          },
+          {
+            "text": "Replace Your Roof"
+          },
+          {
+            "text": "25-Year Warranty"
+          },
+          {
+            "text": "Book a Free Consult"
+          },
+          {
+            "text": "Roof + Solar Bundle"
+          },
+          {
+            "text": "Cut Your Power Bill"
+          },
+          {
+            "text": "When Approved"
+          },
+          {
+            "text": "Roof Reimbursement"
+          },
+          {
+            "text": "Learn More Today"
+          },
+          {
+            "text": "Home Solar Program"
+          },
+          {
+            "text": "Free Roof When Approved"
+          },
+          {
+            "text": "Go Solar at $0 Down"
+          },
+          {
+            "text": "Solar for Homeowners"
+          },
+          {
+            "text": "New Roof With Solar"
+          },
+          {
+            "text": "Ask About Our Programs"
+          },
+          {
+            "text": "Schedule Your Consult"
+          },
+          {
+            "text": "Lifetime Rate Lock"
+          },
+          {
+            "text": "Home Improvement Credit"
+          }
+        ],
+        "long_headlines": [
+          {
+            "text": "Need a New Roof? Get It Replaced at $0 Out of Pocket When You Go Solar, If Approved."
+          },
+          {
+            "text": "Go Solar at $0 Out of Pocket and Replace a Tired Roof When You Qualify for the Program."
+          },
+          {
+            "text": "Simply Solar Pairs High-Efficiency Panels With a Roof Replacement When You Are Approved."
+          },
+          {
+            "text": "Roof Under 10 Years? Ask About Reimbursement When You Switch Your Home to Solar Power."
+          },
+          {
+            "text": "Book a Free Consultation to See If You Qualify for a New Roof With Your Solar Install."
+          },
+          {
+            "text": "Homeowners: Free Roof Replacement With Solar Plus a 25-Year Warranty on System and Roof."
+          },
+          {
+            "text": "Tired of Patching Shingles and Paying the Bill? See the Roof-and-Solar Program Today."
+          },
+          {
+            "text": "When Approved, Solar Can Start at $0 Out of Pocket, With Roof Replacement or a Credit."
+          },
+          {
+            "text": "Get a 25-Year Warranty Covering Your Solar System and Roof After a Qualifying Install."
+          },
+          {
+            "text": "See If You Qualify for a Home Improvement Credit Up to $12,000 When You Go Solar."
+          },
+          {
+            "text": "Replace the Roof, Add the Panels, and Lock in a Rate With Simply Solar When Approved."
+          },
+          {
+            "text": "High-Efficiency Solar for Homeowners, Bundled With a New Roof When You Meet Program Rules."
+          },
+          {
+            "text": "Schedule a Free Consult. We'll Walk the Roof, Review the Bill, and Map the Solar Options."
+          },
+          {
+            "text": "No Renter Leads: This Program Is for Homeowners Ready to Go Solar and Fix the Roof."
+          },
+          {
+            "text": "Ask About Roof Reimbursement If You Already Replaced the Roof in the Last Ten Years."
+          },
+          {
+            "text": "A New Roof and Solar in One Project, at $0 Out of Pocket When You Are Approved."
+          },
+          {
+            "text": "Learn How Simply Solar Handles the Roof So You Can Focus on Switching to Solar Power."
+          },
+          {
+            "text": "Production Guarantee and Rate Lock Come With a Qualifying Simply Solar Home Install."
+          },
+          {
+            "text": "Free Consultation for Homeowners Comparing Solar Quotes and a Roof That Needs Work."
+          },
+          {
+            "text": "Start With a Consult: Roof Replacement, Reimbursement, or a Home Improvement Credit."
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "See if you qualify for a free roof with solar. Homeowners only. Book a free consult."
+          },
+          {
+            "text": "Solar at $0 out of pocket when approved, with roof replacement or reimbursement options."
+          },
+          {
+            "text": "Scroll less, book faster. Simply Solar walks the roof and reviews the bill with you."
+          },
+          {
+            "text": "25-year warranty on system and roof. Production guarantee. Rate lock when you qualify."
+          },
+          {
+            "text": "Need a roof and solar? One program, one consult. $0 out of pocket when approved."
+          },
+          {
+            "text": "Already replaced the roof? Ask about reimbursement when you switch the home to solar."
+          },
+          {
+            "text": "Home improvement credit up to $12,000 when approved. Learn more on the programs page."
+          },
+          {
+            "text": "This is not a renter offer. Homeowners can book a free Simply Solar consultation today."
+          },
+          {
+            "text": "High-efficiency panels, a new roof when approved, and a team that talks like a neighbor."
+          },
+          {
+            "text": "Call 732-475-1123 or book online. Free consult for homeowners comparing solar and roofing."
+          },
+          {
+            "text": "Stop delaying the roof because solar is next year. Ask about doing both when approved."
+          },
+          {
+            "text": "Plain-spoken programs: free roof, reimbursement, or credit. Simply Solar keeps it simple."
+          },
+          {
+            "text": "Get the roof handled so the solar install has a clean, warrantied place to live."
+          },
+          {
+            "text": "Book a consult. We'll tell you if replacement, reimbursement, or a credit fits your home."
+          },
+          {
+            "text": "Local homeowners, tired roofs, climbing bills. Simply Solar is built for that mix."
+          },
+          {
+            "text": "Learn more, then schedule. No credit-score language in the ads. Just the homeowner offer."
+          },
+          {
+            "text": "A new roof and solar in one conversation. Start at $0 out of pocket when you qualify."
+          },
+          {
+            "text": "Energy production guarantee plus 25-year coverage. See the site, then book a consult."
+          },
+          {
+            "text": "If the shingles are done, ask about free replacement with solar when you are approved."
+          },
+          {
+            "text": "Simply Solar programs are on the site. The next step is a free homeowner consultation."
+          }
+        ]
+      }
+    },
+    "ab_schedule": [
+      {
+        "week": "Week 0",
+        "title": "Free roof hook",
+        "description": "Lead with free roof replacement + $0 OOP solar. Meta + Search + DGen to booking-page. Watch CPL vs $30–40."
+      },
+      {
+        "week": "Week 2",
+        "title": "Reimbursement split",
+        "description": "If roof-need volume is thin, test reimbursement (roof under 10 years) as a second Meta ad set. Same landing page."
+      },
+      {
+        "week": "Week 4",
+        "title": "Proof + LP",
+        "description": "Rotate in 25-year warranty / production guarantee. If booking-page CVR is weak, brief a dedicated CPC LP."
+      }
+    ]
+  },
+  "search": {
+    "ad_groups": [
+      {
+        "name": "Homeowners | Solar",
+        "audience": "Homeowners",
+        "landing_page": "https://mysimplysolar.com/booking-page/",
+        "keywords": [
+          {
+            "text": "solar panels for home",
+            "match": "PHRASE"
+          },
+          {
+            "text": "residential solar installation",
+            "match": "PHRASE"
+          },
+          {
+            "text": "home solar system",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar company near me",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar panel installation",
+            "match": "PHRASE"
+          },
+          {
+            "text": "home solar panels",
+            "match": "PHRASE"
+          },
+          {
+            "text": "best solar company",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar energy for home",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar quotes near me",
+            "match": "PHRASE"
+          },
+          {
+            "text": "install solar panels",
+            "match": "PHRASE"
+          },
+          {
+            "text": "homeowner solar",
+            "match": "PHRASE"
+          },
+          {
+            "text": "rooftop solar installation",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar panel cost",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar for house",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar installer near me",
+            "match": "PHRASE"
+          },
+          {
+            "text": "residential solar panels",
+            "match": "PHRASE"
+          },
+          {
+            "text": "home solar quote",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar power for home",
+            "match": "PHRASE"
+          },
+          {
+            "text": "local solar company",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar panel companies",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar panels",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar installation",
+            "match": "EXACT"
+          },
+          {
+            "text": "home solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar company",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar installer",
+            "match": "EXACT"
+          },
+          {
+            "text": "residential solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar energy system",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar panel install",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar for homeowners",
+            "match": "EXACT"
+          },
+          {
+            "text": "get solar panels",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar panel quote",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar companies",
+            "match": "EXACT"
+          },
+          {
+            "text": "buy solar panels",
+            "match": "EXACT"
+          },
+          {
+            "text": "home solar install",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar consultation",
+            "match": "EXACT"
+          },
+          {
+            "text": "rooftop solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar power system",
+            "match": "EXACT"
+          },
+          {
+            "text": "install solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "home solar company",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar energy home",
+            "match": "EXACT"
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "pool",
+            "match": "BROAD"
+          },
+          {
+            "text": "spa",
+            "match": "BROAD"
+          },
+          {
+            "text": "hot tub",
+            "match": "BROAD"
+          },
+          {
+            "text": "fountain",
+            "match": "BROAD"
+          },
+          {
+            "text": "pond",
+            "match": "BROAD"
+          },
+          {
+            "text": "irrigation",
+            "match": "BROAD"
+          },
+          {
+            "text": "flashlight",
+            "match": "BROAD"
+          },
+          {
+            "text": "lantern",
+            "match": "BROAD"
+          },
+          {
+            "text": "string lights",
+            "match": "BROAD"
+          },
+          {
+            "text": "landscape lighting",
+            "match": "BROAD"
+          },
+          {
+            "text": "pathway",
+            "match": "BROAD"
+          },
+          {
+            "text": "powerbank",
+            "match": "BROAD"
+          },
+          {
+            "text": "phone",
+            "match": "BROAD"
+          },
+          {
+            "text": "laptop",
+            "match": "BROAD"
+          },
+          {
+            "text": "watch",
+            "match": "BROAD"
+          },
+          {
+            "text": "backpack",
+            "match": "BROAD"
+          },
+          {
+            "text": "lego",
+            "match": "BROAD"
+          },
+          {
+            "text": "toy",
+            "match": "BROAD"
+          },
+          {
+            "text": "model",
+            "match": "BROAD"
+          },
+          {
+            "text": "science fair",
+            "match": "BROAD"
+          },
+          {
+            "text": "school project",
+            "match": "BROAD"
+          },
+          {
+            "text": "wind",
+            "match": "BROAD"
+          },
+          {
+            "text": "geothermal",
+            "match": "BROAD"
+          },
+          {
+            "text": "hydro",
+            "match": "BROAD"
+          },
+          {
+            "text": "nuclear",
+            "match": "BROAD"
+          },
+          {
+            "text": "community solar",
+            "match": "BROAD"
+          },
+          {
+            "text": "solar farm",
+            "match": "BROAD"
+          },
+          {
+            "text": "utility scale",
+            "match": "BROAD"
+          },
+          {
+            "text": "solar tiles",
+            "match": "BROAD"
+          },
+          {
+            "text": "tesla roof",
+            "match": "BROAD"
+          }
+        ]
+      },
+      {
+        "name": "Homeowners | Roof + Solar",
+        "audience": "Homeowners",
+        "landing_page": "https://mysimplysolar.com/booking-page/",
+        "keywords": [
+          {
+            "text": "free roof replacement solar",
+            "match": "PHRASE"
+          },
+          {
+            "text": "new roof with solar",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar roof replacement",
+            "match": "PHRASE"
+          },
+          {
+            "text": "roof replacement with solar",
+            "match": "PHRASE"
+          },
+          {
+            "text": "free roof with solar",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar and new roof",
+            "match": "PHRASE"
+          },
+          {
+            "text": "replace roof go solar",
+            "match": "PHRASE"
+          },
+          {
+            "text": "new roof solar panels",
+            "match": "PHRASE"
+          },
+          {
+            "text": "roof replacement solar install",
+            "match": "PHRASE"
+          },
+          {
+            "text": "roof reimbursement solar",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar roof reimbursement",
+            "match": "PHRASE"
+          },
+          {
+            "text": "home improvement credit solar",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar plus roof replacement",
+            "match": "PHRASE"
+          },
+          {
+            "text": "roof and solar package",
+            "match": "PHRASE"
+          },
+          {
+            "text": "free roof solar program",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar new roof program",
+            "match": "PHRASE"
+          },
+          {
+            "text": "replace roof with solar panels",
+            "match": "PHRASE"
+          },
+          {
+            "text": "solar roof deal",
+            "match": "PHRASE"
+          },
+          {
+            "text": "roof solar bundle",
+            "match": "PHRASE"
+          },
+          {
+            "text": "new roof when you go solar",
+            "match": "PHRASE"
+          },
+          {
+            "text": "free roof solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar roof program",
+            "match": "EXACT"
+          },
+          {
+            "text": "roof replacement solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "new roof solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar free roof",
+            "match": "EXACT"
+          },
+          {
+            "text": "roof with solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar roof package",
+            "match": "EXACT"
+          },
+          {
+            "text": "free roof with solar panels",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar roof warranty",
+            "match": "EXACT"
+          },
+          {
+            "text": "roof solar installation",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar roof credit",
+            "match": "EXACT"
+          },
+          {
+            "text": "get a new roof with solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar roof offer",
+            "match": "EXACT"
+          },
+          {
+            "text": "roof included with solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar and roof replacement",
+            "match": "EXACT"
+          },
+          {
+            "text": "free reroof solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar reroof program",
+            "match": "EXACT"
+          },
+          {
+            "text": "roof replacement and solar",
+            "match": "EXACT"
+          },
+          {
+            "text": "solar roof combo",
+            "match": "EXACT"
+          },
+          {
+            "text": "new roof included solar",
+            "match": "EXACT"
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "gutter",
+            "match": "BROAD"
+          },
+          {
+            "text": "downspout",
+            "match": "BROAD"
+          },
+          {
+            "text": "chimney",
+            "match": "BROAD"
+          },
+          {
+            "text": "tarp",
+            "match": "BROAD"
+          },
+          {
+            "text": "plywood",
+            "match": "BROAD"
+          },
+          {
+            "text": "ice dam",
+            "match": "BROAD"
+          },
+          {
+            "text": "moss",
+            "match": "BROAD"
+          },
+          {
+            "text": "apprentice",
+            "match": "BROAD"
+          },
+          {
+            "text": "union",
+            "match": "BROAD"
+          },
+          {
+            "text": "how to shingle",
+            "match": "BROAD"
+          },
+          {
+            "text": "diy shingle",
+            "match": "BROAD"
+          },
+          {
+            "text": "patch kit",
+            "match": "BROAD"
+          },
+          {
+            "text": "roof leak diy",
+            "match": "BROAD"
+          },
+          {
+            "text": "ridge vent",
+            "match": "BROAD"
+          },
+          {
+            "text": "soffit",
+            "match": "BROAD"
+          },
+          {
+            "text": "vent pipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "adjuster school",
+            "match": "BROAD"
+          },
+          {
+            "text": "insurance class",
+            "match": "BROAD"
+          },
+          {
+            "text": "asphalt calculator",
+            "match": "BROAD"
+          },
+          {
+            "text": "square calculator",
+            "match": "BROAD"
+          },
+          {
+            "text": "metal diy",
+            "match": "BROAD"
+          },
+          {
+            "text": "standing seam diy",
+            "match": "BROAD"
+          },
+          {
+            "text": "hail photos",
+            "match": "BROAD"
+          },
+          {
+            "text": "storm pictures",
+            "match": "BROAD"
+          },
+          {
+            "text": "tarp patch",
+            "match": "BROAD"
+          },
+          {
+            "text": "commercial roof",
+            "match": "BROAD"
+          },
+          {
+            "text": "flat warehouse",
+            "match": "BROAD"
+          },
+          {
+            "text": "gutter guard",
+            "match": "BROAD"
+          },
+          {
+            "text": "chimney cap",
+            "match": "BROAD"
+          },
+          {
+            "text": "roofing jobs",
+            "match": "BROAD"
+          }
+        ]
+      }
+    ],
+    "ad_group": {
+      "name": "Homeowners | Solar",
+      "audience": "Homeowners",
+      "landing_page": "https://mysimplysolar.com/booking-page/",
+      "keywords": [
+        {
+          "text": "solar panels for home",
+          "match": "PHRASE"
+        },
+        {
+          "text": "residential solar installation",
+          "match": "PHRASE"
+        },
+        {
+          "text": "home solar system",
+          "match": "PHRASE"
+        },
+        {
+          "text": "solar company near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "solar panel installation",
+          "match": "PHRASE"
+        },
+        {
+          "text": "home solar panels",
+          "match": "PHRASE"
+        },
+        {
+          "text": "best solar company",
+          "match": "PHRASE"
+        },
+        {
+          "text": "solar energy for home",
+          "match": "PHRASE"
+        },
+        {
+          "text": "solar quotes near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "install solar panels",
+          "match": "PHRASE"
+        },
+        {
+          "text": "homeowner solar",
+          "match": "PHRASE"
+        },
+        {
+          "text": "rooftop solar installation",
+          "match": "PHRASE"
+        },
+        {
+          "text": "solar panel cost",
+          "match": "PHRASE"
+        },
+        {
+          "text": "solar for house",
+          "match": "PHRASE"
+        },
+        {
+          "text": "solar installer near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "residential solar panels",
+          "match": "PHRASE"
+        },
+        {
+          "text": "home solar quote",
+          "match": "PHRASE"
+        },
+        {
+          "text": "solar power for home",
+          "match": "PHRASE"
+        },
+        {
+          "text": "local solar company",
+          "match": "PHRASE"
+        },
+        {
+          "text": "solar panel companies",
+          "match": "PHRASE"
+        },
+        {
+          "text": "solar panels",
+          "match": "EXACT"
+        },
+        {
+          "text": "solar installation",
+          "match": "EXACT"
+        },
+        {
+          "text": "home solar",
+          "match": "EXACT"
+        },
+        {
+          "text": "solar company",
+          "match": "EXACT"
+        },
+        {
+          "text": "solar installer",
+          "match": "EXACT"
+        },
+        {
+          "text": "residential solar",
+          "match": "EXACT"
+        },
+        {
+          "text": "solar energy system",
+          "match": "EXACT"
+        },
+        {
+          "text": "solar panel install",
+          "match": "EXACT"
+        },
+        {
+          "text": "solar for homeowners",
+          "match": "EXACT"
+        },
+        {
+          "text": "get solar panels",
+          "match": "EXACT"
+        },
+        {
+          "text": "solar panel quote",
+          "match": "EXACT"
+        },
+        {
+          "text": "solar companies",
+          "match": "EXACT"
+        },
+        {
+          "text": "buy solar panels",
+          "match": "EXACT"
+        },
+        {
+          "text": "home solar install",
+          "match": "EXACT"
+        },
+        {
+          "text": "solar consultation",
+          "match": "EXACT"
+        },
+        {
+          "text": "rooftop solar",
+          "match": "EXACT"
+        },
+        {
+          "text": "solar power system",
+          "match": "EXACT"
+        },
+        {
+          "text": "install solar",
+          "match": "EXACT"
+        },
+        {
+          "text": "home solar company",
+          "match": "EXACT"
+        },
+        {
+          "text": "solar energy home",
+          "match": "EXACT"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "pool",
+          "match": "BROAD"
+        },
+        {
+          "text": "spa",
+          "match": "BROAD"
+        },
+        {
+          "text": "hot tub",
+          "match": "BROAD"
+        },
+        {
+          "text": "fountain",
+          "match": "BROAD"
+        },
+        {
+          "text": "pond",
+          "match": "BROAD"
+        },
+        {
+          "text": "irrigation",
+          "match": "BROAD"
+        },
+        {
+          "text": "flashlight",
+          "match": "BROAD"
+        },
+        {
+          "text": "lantern",
+          "match": "BROAD"
+        },
+        {
+          "text": "string lights",
+          "match": "BROAD"
+        },
+        {
+          "text": "landscape lighting",
+          "match": "BROAD"
+        },
+        {
+          "text": "pathway",
+          "match": "BROAD"
+        },
+        {
+          "text": "powerbank",
+          "match": "BROAD"
+        },
+        {
+          "text": "phone",
+          "match": "BROAD"
+        },
+        {
+          "text": "laptop",
+          "match": "BROAD"
+        },
+        {
+          "text": "watch",
+          "match": "BROAD"
+        },
+        {
+          "text": "backpack",
+          "match": "BROAD"
+        },
+        {
+          "text": "lego",
+          "match": "BROAD"
+        },
+        {
+          "text": "toy",
+          "match": "BROAD"
+        },
+        {
+          "text": "model",
+          "match": "BROAD"
+        },
+        {
+          "text": "science fair",
+          "match": "BROAD"
+        },
+        {
+          "text": "school project",
+          "match": "BROAD"
+        },
+        {
+          "text": "wind",
+          "match": "BROAD"
+        },
+        {
+          "text": "geothermal",
+          "match": "BROAD"
+        },
+        {
+          "text": "hydro",
+          "match": "BROAD"
+        },
+        {
+          "text": "nuclear",
+          "match": "BROAD"
+        },
+        {
+          "text": "community solar",
+          "match": "BROAD"
+        },
+        {
+          "text": "solar farm",
+          "match": "BROAD"
+        },
+        {
+          "text": "utility scale",
+          "match": "BROAD"
+        },
+        {
+          "text": "solar tiles",
+          "match": "BROAD"
+        },
+        {
+          "text": "tesla roof",
+          "match": "BROAD"
+        }
+      ]
+    },
+    "universal": {
+      "keywords": [
+        {
+          "text": "simply solar",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mysimplysolar",
+          "match": "PHRASE"
+        },
+        {
+          "text": "simply solar programs",
+          "match": "PHRASE"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "jobs",
+          "match": "BROAD"
+        },
+        {
+          "text": "career",
+          "match": "BROAD"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD"
+        },
+        {
+          "text": "wage",
+          "match": "BROAD"
+        },
+        {
+          "text": "resume",
+          "match": "BROAD"
+        },
+        {
+          "text": "intern",
+          "match": "BROAD"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD"
+        },
+        {
+          "text": "vacancy",
+          "match": "BROAD"
+        },
+        {
+          "text": "recruiter",
+          "match": "BROAD"
+        },
+        {
+          "text": "indeed",
+          "match": "BROAD"
+        },
+        {
+          "text": "glassdoor",
+          "match": "BROAD"
+        },
+        {
+          "text": "monster",
+          "match": "BROAD"
+        },
+        {
+          "text": "ziprecruiter",
+          "match": "BROAD"
+        },
+        {
+          "text": "apprentice",
+          "match": "BROAD"
+        },
+        {
+          "text": "union",
+          "match": "BROAD"
+        },
+        {
+          "text": "jobsite",
+          "match": "BROAD"
+        },
+        {
+          "text": "diy",
+          "match": "BROAD"
+        },
+        {
+          "text": "kit",
+          "match": "BROAD"
+        },
+        {
+          "text": "kits",
+          "match": "BROAD"
+        },
+        {
+          "text": "wholesale",
+          "match": "BROAD"
+        },
+        {
+          "text": "ebay",
+          "match": "BROAD"
+        },
+        {
+          "text": "craigslist",
+          "match": "BROAD"
+        },
+        {
+          "text": "marketplace",
+          "match": "BROAD"
+        },
+        {
+          "text": "scrap",
+          "match": "BROAD"
+        },
+        {
+          "text": "salvage",
+          "match": "BROAD"
+        },
+        {
+          "text": "refurb",
+          "match": "BROAD"
+        },
+        {
+          "text": "apartment",
+          "match": "BROAD"
+        },
+        {
+          "text": "renter",
+          "match": "BROAD"
+        },
+        {
+          "text": "renters",
+          "match": "BROAD"
+        },
+        {
+          "text": "tenant",
+          "match": "BROAD"
+        },
+        {
+          "text": "landlord",
+          "match": "BROAD"
+        },
+        {
+          "text": "sublet",
+          "match": "BROAD"
+        },
+        {
+          "text": "studio",
+          "match": "BROAD"
+        },
+        {
+          "text": "rental",
+          "match": "BROAD"
+        },
+        {
+          "text": "commercial",
+          "match": "BROAD"
+        },
+        {
+          "text": "industrial",
+          "match": "BROAD"
+        },
+        {
+          "text": "warehouse",
+          "match": "BROAD"
+        },
+        {
+          "text": "factory",
+          "match": "BROAD"
+        },
+        {
+          "text": "megawatt",
+          "match": "BROAD"
+        },
+        {
+          "text": "utility scale",
+          "match": "BROAD"
+        },
+        {
+          "text": "solar farm",
+          "match": "BROAD"
+        },
+        {
+          "text": "community solar",
+          "match": "BROAD"
+        },
+        {
+          "text": "rv",
+          "match": "BROAD"
+        },
+        {
+          "text": "boat",
+          "match": "BROAD"
+        },
+        {
+          "text": "marine",
+          "match": "BROAD"
+        },
+        {
+          "text": "portable",
+          "match": "BROAD"
+        },
+        {
+          "text": "camping",
+          "match": "BROAD"
+        },
+        {
+          "text": "vanlife",
+          "match": "BROAD"
+        },
+        {
+          "text": "flashlight",
+          "match": "BROAD"
+        },
+        {
+          "text": "charger",
+          "match": "BROAD"
+        },
+        {
+          "text": "powerbank",
+          "match": "BROAD"
+        },
+        {
+          "text": "lantern",
+          "match": "BROAD"
+        },
+        {
+          "text": "school",
+          "match": "BROAD"
+        },
+        {
+          "text": "homework",
+          "match": "BROAD"
+        },
+        {
+          "text": "wikipedia",
+          "match": "BROAD"
+        },
+        {
+          "text": "textbook",
+          "match": "BROAD"
+        },
+        {
+          "text": "lego",
+          "match": "BROAD"
+        },
+        {
+          "text": "toy",
+          "match": "BROAD"
+        },
+        {
+          "text": "watch",
+          "match": "BROAD"
+        },
+        {
+          "text": "backpack",
+          "match": "BROAD"
+        },
+        {
+          "text": "assignment",
+          "match": "BROAD"
+        },
+        {
+          "text": "science fair",
+          "match": "BROAD"
+        },
+        {
+          "text": "school project",
+          "match": "BROAD"
+        },
+        {
+          "text": "howto",
+          "match": "BROAD"
+        },
+        {
+          "text": "forum",
+          "match": "BROAD"
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD"
+        },
+        {
+          "text": "wiki",
+          "match": "BROAD"
+        },
+        {
+          "text": "login",
+          "match": "BROAD"
+        },
+        {
+          "text": "portal",
+          "match": "BROAD"
+        },
+        {
+          "text": "password",
+          "match": "BROAD"
+        },
+        {
+          "text": "stock",
+          "match": "BROAD"
+        },
+        {
+          "text": "ticker",
+          "match": "BROAD"
+        },
+        {
+          "text": "dividend",
+          "match": "BROAD"
+        },
+        {
+          "text": "nasdaq",
+          "match": "BROAD"
+        },
+        {
+          "text": "ipo",
+          "match": "BROAD"
+        },
+        {
+          "text": "investor",
+          "match": "BROAD"
+        },
+        {
+          "text": "earnings",
+          "match": "BROAD"
+        },
+        {
+          "text": "share price",
+          "match": "BROAD"
+        },
+        {
+          "text": "lawsuit",
+          "match": "BROAD"
+        },
+        {
+          "text": "complaint",
+          "match": "BROAD"
+        },
+        {
+          "text": "scam",
+          "match": "BROAD"
+        },
+        {
+          "text": "class action",
+          "match": "BROAD"
+        },
+        {
+          "text": "bbb",
+          "match": "BROAD"
+        },
+        {
+          "text": "pdf",
+          "match": "BROAD"
+        },
+        {
+          "text": "ppt",
+          "match": "BROAD"
+        },
+        {
+          "text": "template",
+          "match": "BROAD"
+        },
+        {
+          "text": "pool",
+          "match": "BROAD"
+        },
+        {
+          "text": "spa",
+          "match": "BROAD"
+        },
+        {
+          "text": "fountain",
+          "match": "BROAD"
+        },
+        {
+          "text": "oven",
+          "match": "BROAD"
+        },
+        {
+          "text": "cooker",
+          "match": "BROAD"
+        },
+        {
+          "text": "hat",
+          "match": "BROAD"
+        },
+        {
+          "text": "pond",
+          "match": "BROAD"
+        },
+        {
+          "text": "hottub",
+          "match": "BROAD"
+        },
+        {
+          "text": "used panels",
+          "match": "BROAD"
+        },
+        {
+          "text": "coupon",
+          "match": "BROAD"
+        },
+        {
+          "text": "freelance",
+          "match": "BROAD"
+        },
+        {
+          "text": "hourly",
+          "match": "BROAD"
+        },
+        {
+          "text": "benefits package",
+          "match": "BROAD"
+        }
+      ]
+    },
+    "search_themes": [],
+    "assets": {
+      "callouts": [
+        {
+          "text": "Free Roof When Approved"
+        },
+        {
+          "text": "$0 Out of Pocket"
+        },
+        {
+          "text": "25-Year Warranty"
+        },
+        {
+          "text": "For Homeowners"
+        },
+        {
+          "text": "Free Consultation"
+        },
+        {
+          "text": "Roof Reimbursement"
+        }
+      ],
+      "structured_snippets": [
+        {
+          "header": "Service catalog",
+          "values": [
+            "Solar Install",
+            "Roof Replacement",
+            "Roof Reimbursement",
+            "Home Improvement Credit"
+          ]
+        }
+      ],
+      "sitelinks": [
+        {
+          "link_text": "Book Free Consult",
+          "description1": "Schedule with Simply Solar",
+          "description2": "Homeowner consultation",
+          "url": "https://mysimplysolar.com/booking-page/"
+        },
+        {
+          "link_text": "Solar Programs",
+          "description1": "Free roof with solar",
+          "description2": "Reimbursement if roof is new",
+          "url": "https://mysimplysolar.com/simply-solar-programs/"
+        },
+        {
+          "link_text": "Why Go Solar",
+          "description1": "Bill savings and incentives",
+          "description2": "Built for homeowners",
+          "url": "https://mysimplysolar.com/why-solar/"
+        },
+        {
+          "link_text": "Call Simply Solar",
+          "description1": "732-475-1123",
+          "description2": "Talk to the local team",
+          "url": "https://mysimplysolar.com/contact/"
+        },
+        {
+          "link_text": "Solar FAQ",
+          "description1": "Roof and warranty answers",
+          "description2": "Read before you book",
+          "url": "https://mysimplysolar.com/faq/"
+        }
+      ]
+    }
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Free roof hook",
+      "description": "Lead with free roof replacement + $0 OOP solar. Meta + Search + DGen to booking-page. Watch CPL vs $30–40."
+    },
+    {
+      "week": "Week 2",
+      "title": "Reimbursement split",
+      "description": "If roof-need volume is thin, test reimbursement (roof under 10 years) as a second Meta ad set. Same landing page."
+    },
+    {
+      "week": "Week 4",
+      "title": "Proof + LP",
+      "description": "Rotate in 25-year warranty / production guarantee. If booking-page CVR is weak, brief a dedicated CPC LP."
+    }
+  ],
+  "research": {
+    "vertical": "home improvement / residential solar + roofing",
+    "benchmark_vertical": "home_home_improvement",
+    "offer": "High-efficiency solar for New Jersey homeowners with $0 out-of-pocket when approved, paired with a free roof replacement (50-year warranty when approved), roof reimbursement for roofs under 10 years, or a home-improvement credit up to $12,000. Warranties: 25-year system + roof; energy production guarantee; lifetime rate lock.",
+    "icp": "New Jersey homeowners (not renters), age 25+, often male per CX, middle to lower-middle income, credit 650+ to qualify, motivated by roof replacement cost and electric-bill savings.",
+    "geo_from_site": "New Jersey statewide messaging ('NJ homeowners', 'local municipalities and utility companies'). Physical: 1818 Shore Blvd, Point Pleasant, NJ 08742. Phone 732-475-1123.",
+    "geo_needs_confirmation": true,
+    "geo_proposed": "New Jersey; include Atlantic City Electric + PSE&G (minus no-solar pockets); exclude JCP&L. Confirm towns/zips with Mitchell/Tinh before launch.",
+    "tone": {
+      "adjectives": [
+        "friendly",
+        "casual",
+        "local",
+        "plain-spoken",
+        "savings-led",
+        "warranty-forward",
+        "homeowner-direct"
+      ],
+      "example_phrases": [
+        "Start Saving With Solar",
+        "Replace your roof at no cost and get a 50-year warranty, with $0 out of pocket, when approved.",
+        "Our deep local market knowledge is unmatched."
+      ],
+      "sources": [
+        "https://mysimplysolar.com/",
+        "https://mysimplysolar.com/simply-solar-programs/",
+        "CX notes (friendly & casual); no brand guide"
+      ]
+    },
+    "proof_points": [
+      "25-year warranty covering system and roof (site + FAQ)",
+      "Roof replacement at $0 out of pocket when approved, 50-year roof warranty (programs page)",
+      "Roof reimbursement if roof replaced in past 10 years (programs page)",
+      "Home improvement credit up to $12,000 when approved (homepage)",
+      "Energy Production Guarantee — annual check if output short (homepage)",
+      "Rate Protection Guarantee — rate locked for system life (homepage)",
+      "Site cites 190,000+ NJ homeowners switched to solar (why-solar page; industry stat, not Simply Solar installs)",
+      "Expected NJ 20-year savings $43,300–$58,700 for a typical 5 kWh system (ElectricRate, cited on why-solar)"
+    ],
+    "competitors": [
+      {
+        "name": "EMT Solar",
+        "source": "CX notes"
+      },
+      {
+        "name": "Sunny Mac (install partner / lead buyer)",
+        "source": "CX notes"
+      }
+    ],
+    "claims_ok": [
+      "Free roof replacement with solar when approved",
+      "$0 out of pocket when approved",
+      "NJ homeowners / Point Pleasant, NJ",
+      "25-year warranty on system and roof",
+      "Schedule a free consultation"
+    ],
+    "claims_avoid": [
+      "No increase in monthly household spend (AM flagged as unconfirmed)",
+      "Credit-score 650 requirement in ad copy",
+      "Guaranteed 4x ROAS",
+      "Free electricity with no bill (FAQ: $3–$5 utility connection fee remains)",
+      "190,000 as Simply Solar's own customer count"
+    ],
+    "client_description": "Simply Solar (AHT Ventures) helps homeowners go solar at $0 out of pocket when approved, often with a free roof replacement or reimbursement. Leads are sold through to Sunny Mac. Primary offer for this flight: free roof + solar.",
+    "audience_targeting_details": "Homeowners, age 25+, no renters. High-intent roof + solar. Credit 650+ is a sales qualifier, not an ad targeting lever. Geo zip list pending from Tinh — use labels only until then.",
+    "audience_packages": [
+      {
+        "name": "Homeowners",
+        "rationale": "Offer is homeowner-only (no renters). $600/day supports one ICP; splitting would starve Search and DGen."
+      }
+    ],
+    "landing_pages": [
+      {
+        "url": "https://mysimplysolar.com/booking-page/",
+        "angle": "Free consultation / quote form (name, email, phone, Schedule Now)",
+        "form_quality": "strong",
+        "use_now": true,
+        "cpc_lp_suggested": false
+      },
+      {
+        "url": "https://mysimplysolar.com/simply-solar-programs/",
+        "angle": "Free roof / reimbursement / home-improvement credit — offer education",
+        "form_quality": "weak",
+        "use_now": true,
+        "cpc_lp_suggested": false
+      },
+      {
+        "url": "https://mysimplysolar.com/",
+        "angle": "Brand + three program modules",
+        "form_quality": "weak",
+        "use_now": false,
+        "cpc_lp_suggested": false
+      },
+      {
+        "url": "https://mysimplysolar.com/why-solar/",
+        "angle": "Savings / inflation / NJ incentives",
+        "form_quality": "none",
+        "use_now": false,
+        "cpc_lp_suggested": false
+      },
+      {
+        "url": "https://mysimplysolar.com/faq/",
+        "angle": "Roof + warranty objections",
+        "form_quality": "none",
+        "use_now": true,
+        "cpc_lp_suggested": false
+      },
+      {
+        "url": "https://mysimplysolar.com/contact/",
+        "angle": "Call 732-475-1123 / generic contact form",
+        "form_quality": "weak",
+        "use_now": true,
+        "cpc_lp_suggested": false
+      }
+    ],
+    "cpc_lp_recommendation": "At $600/day use booking-page as the conversion URL and programs as the offer sitelink. Suggest one dedicated CPC LP (free-roof headline, Calendly + click-to-call, 9am–9pm SMS expectation, NJ homeowner qualifier, no credit-score in copy) if booking-page CVR lags the $30–40 CPL goal."
+  },
+  "qa": {
+    "passed": true,
+    "failures": [],
+    "warnings": []
+  },
+  "blockers": [
+    "Geo zip list from Tinh — included/excluded service area labels only until received",
+    "Do not claim no increase in monthly household spend until Tinh confirms"
+  ]
+}

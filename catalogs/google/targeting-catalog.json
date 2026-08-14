@@ -1,0 +1,1971 @@
+{
+  "status": "filled",
+  "source_doc": "https://docs.google.com/document/d/1QNTtUDurc7gW79aMMs_7_5d66zchXARtc23_hVSNvMc/edit",
+  "notes": "Allowed pick-list for the targeting specialist. IDs are stable path slugs; replace with numeric Google resource names if you export IDs from Ads Manager later.",
+  "detailed_demographics": [
+    {
+      "id": "detailed_demographics/parental_status/parents_of_infants_0-1_years",
+      "name": "Detailed demographics / Parental Status / Parents of Infants (0-1 years)",
+      "type": "detailed_demographics",
+      "category": "Parental Status",
+      "label": "Parents of Infants (0-1 years)"
+    },
+    {
+      "id": "detailed_demographics/parental_status/parents_of_toddlers_1-3_years",
+      "name": "Detailed demographics / Parental Status / Parents of Toddlers (1-3 years)",
+      "type": "detailed_demographics",
+      "category": "Parental Status",
+      "label": "Parents of Toddlers (1-3 years)"
+    },
+    {
+      "id": "detailed_demographics/parental_status/parents_of_preschoolers_4-5_years",
+      "name": "Detailed demographics / Parental Status / Parents of Preschoolers (4-5 years)",
+      "type": "detailed_demographics",
+      "category": "Parental Status",
+      "label": "Parents of Preschoolers (4-5 years)"
+    },
+    {
+      "id": "detailed_demographics/parental_status/parents_of_grade_schoolers_6-12_years",
+      "name": "Detailed demographics / Parental Status / Parents of Grade Schoolers (6-12 years)",
+      "type": "detailed_demographics",
+      "category": "Parental Status",
+      "label": "Parents of Grade Schoolers (6-12 years)"
+    },
+    {
+      "id": "detailed_demographics/parental_status/parents_of_teens_13-17_years",
+      "name": "Detailed demographics / Parental Status / Parents of Teens (13-17 years)",
+      "type": "detailed_demographics",
+      "category": "Parental Status",
+      "label": "Parents of Teens (13-17 years)"
+    },
+    {
+      "id": "detailed_demographics/marital_status/single",
+      "name": "Detailed demographics / Marital Status / Single",
+      "type": "detailed_demographics",
+      "category": "Marital Status",
+      "label": "Single"
+    },
+    {
+      "id": "detailed_demographics/marital_status/in_a_relationship",
+      "name": "Detailed demographics / Marital Status / In a Relationship",
+      "type": "detailed_demographics",
+      "category": "Marital Status",
+      "label": "In a Relationship"
+    },
+    {
+      "id": "detailed_demographics/marital_status/married",
+      "name": "Detailed demographics / Marital Status / Married",
+      "type": "detailed_demographics",
+      "category": "Marital Status",
+      "label": "Married"
+    },
+    {
+      "id": "detailed_demographics/education/current_college_students",
+      "name": "Detailed demographics / Education / Current College Students",
+      "type": "detailed_demographics",
+      "category": "Education",
+      "label": "Current College Students"
+    },
+    {
+      "id": "detailed_demographics/education/highest_level_of_educational_attainment_high_school_graduate",
+      "name": "Detailed demographics / Education / Highest Level of Educational Attainment: High School Graduate",
+      "type": "detailed_demographics",
+      "category": "Education",
+      "label": "Highest Level of Educational Attainment: High School Graduate"
+    },
+    {
+      "id": "detailed_demographics/education/highest_level_of_educational_attainment_bachelors_degree",
+      "name": "Detailed demographics / Education / Highest Level of Educational Attainment: Bachelor's Degree",
+      "type": "detailed_demographics",
+      "category": "Education",
+      "label": "Highest Level of Educational Attainment: Bachelor's Degree"
+    },
+    {
+      "id": "detailed_demographics/education/highest_level_of_educational_attainment_advanced_degree",
+      "name": "Detailed demographics / Education / Highest Level of Educational Attainment: Advanced Degree",
+      "type": "detailed_demographics",
+      "category": "Education",
+      "label": "Highest Level of Educational Attainment: Advanced Degree"
+    },
+    {
+      "id": "detailed_demographics/homeownership_status/homeowners",
+      "name": "Detailed demographics / Homeownership Status / Homeowners",
+      "type": "detailed_demographics",
+      "category": "Homeownership Status",
+      "label": "Homeowners"
+    },
+    {
+      "id": "detailed_demographics/homeownership_status/renters",
+      "name": "Detailed demographics / Homeownership Status / Renters",
+      "type": "detailed_demographics",
+      "category": "Homeownership Status",
+      "label": "Renters"
+    },
+    {
+      "id": "detailed_demographics/employment_primarily_search_network/company_size_small_employer_1-249_employees",
+      "name": "Detailed demographics / Employment (Primarily Search Network) / Company Size: Small Employer (1-249 employees)",
+      "type": "detailed_demographics",
+      "category": "Employment (Primarily Search Network)",
+      "label": "Company Size: Small Employer (1-249 employees)"
+    },
+    {
+      "id": "detailed_demographics/employment_primarily_search_network/company_size_large_employer_250_employees",
+      "name": "Detailed demographics / Employment (Primarily Search Network) / Company Size: Large Employer (250+ employees)",
+      "type": "detailed_demographics",
+      "category": "Employment (Primarily Search Network)",
+      "label": "Company Size: Large Employer (250+ employees)"
+    },
+    {
+      "id": "detailed_demographics/employment_primarily_search_network/industry_construction",
+      "name": "Detailed demographics / Employment (Primarily Search Network) / Industry: Construction",
+      "type": "detailed_demographics",
+      "category": "Employment (Primarily Search Network)",
+      "label": "Industry: Construction"
+    },
+    {
+      "id": "detailed_demographics/employment_primarily_search_network/industry_education",
+      "name": "Detailed demographics / Employment (Primarily Search Network) / Industry: Education",
+      "type": "detailed_demographics",
+      "category": "Employment (Primarily Search Network)",
+      "label": "Industry: Education"
+    },
+    {
+      "id": "detailed_demographics/employment_primarily_search_network/industry_finance",
+      "name": "Detailed demographics / Employment (Primarily Search Network) / Industry: Finance",
+      "type": "detailed_demographics",
+      "category": "Employment (Primarily Search Network)",
+      "label": "Industry: Finance"
+    },
+    {
+      "id": "detailed_demographics/employment_primarily_search_network/industry_healthcare",
+      "name": "Detailed demographics / Employment (Primarily Search Network) / Industry: Healthcare",
+      "type": "detailed_demographics",
+      "category": "Employment (Primarily Search Network)",
+      "label": "Industry: Healthcare"
+    },
+    {
+      "id": "detailed_demographics/employment_primarily_search_network/industry_hospitality",
+      "name": "Detailed demographics / Employment (Primarily Search Network) / Industry: Hospitality",
+      "type": "detailed_demographics",
+      "category": "Employment (Primarily Search Network)",
+      "label": "Industry: Hospitality"
+    },
+    {
+      "id": "detailed_demographics/employment_primarily_search_network/industry_manufacturing",
+      "name": "Detailed demographics / Employment (Primarily Search Network) / Industry: Manufacturing",
+      "type": "detailed_demographics",
+      "category": "Employment (Primarily Search Network)",
+      "label": "Industry: Manufacturing"
+    },
+    {
+      "id": "detailed_demographics/employment_primarily_search_network/industry_real_estate",
+      "name": "Detailed demographics / Employment (Primarily Search Network) / Industry: Real Estate",
+      "type": "detailed_demographics",
+      "category": "Employment (Primarily Search Network)",
+      "label": "Industry: Real Estate"
+    },
+    {
+      "id": "detailed_demographics/employment_primarily_search_network/industry_technology",
+      "name": "Detailed demographics / Employment (Primarily Search Network) / Industry: Technology",
+      "type": "detailed_demographics",
+      "category": "Employment (Primarily Search Network)",
+      "label": "Industry: Technology"
+    }
+  ],
+  "affinity": [
+    {
+      "id": "affinity/banking_finance/avid_investors",
+      "name": "Affinity / Banking & Finance / Avid Investors",
+      "type": "affinity",
+      "category": "Banking & Finance",
+      "label": "Avid Investors"
+    },
+    {
+      "id": "affinity/beauty_wellness/beauty_mavens",
+      "name": "Affinity / Beauty & Wellness / Beauty Mavens",
+      "type": "affinity",
+      "category": "Beauty & Wellness",
+      "label": "Beauty Mavens"
+    },
+    {
+      "id": "affinity/beauty_wellness/frequently_visits_salons",
+      "name": "Affinity / Beauty & Wellness / Frequently Visits Salons",
+      "type": "affinity",
+      "category": "Beauty & Wellness",
+      "label": "Frequently Visits Salons"
+    },
+    {
+      "id": "affinity/food_dining/coffee_shop_regulars",
+      "name": "Affinity / Food & Dining / Coffee Shop Regulars",
+      "type": "affinity",
+      "category": "Food & Dining",
+      "label": "Coffee Shop Regulars"
+    },
+    {
+      "id": "affinity/food_dining/fast_food_cravers",
+      "name": "Affinity / Food & Dining / Fast Food Cravers",
+      "type": "affinity",
+      "category": "Food & Dining",
+      "label": "Fast Food Cravers"
+    },
+    {
+      "id": "affinity/food_dining/foodies",
+      "name": "Affinity / Food & Dining / Foodies",
+      "type": "affinity",
+      "category": "Food & Dining",
+      "label": "Foodies"
+    },
+    {
+      "id": "affinity/food_dining/frequently_dines_out_breakfast",
+      "name": "Affinity / Food & Dining / Frequently Dines Out (Breakfast)",
+      "type": "affinity",
+      "category": "Food & Dining",
+      "label": "Frequently Dines Out (Breakfast)"
+    },
+    {
+      "id": "affinity/food_dining/frequently_dines_out_lunch",
+      "name": "Affinity / Food & Dining / Frequently Dines Out (Lunch)",
+      "type": "affinity",
+      "category": "Food & Dining",
+      "label": "Frequently Dines Out (Lunch)"
+    },
+    {
+      "id": "affinity/food_dining/frequently_dines_out_dinner",
+      "name": "Affinity / Food & Dining / Frequently Dines Out (Dinner)",
+      "type": "affinity",
+      "category": "Food & Dining",
+      "label": "Frequently Dines Out (Dinner)"
+    },
+    {
+      "id": "affinity/food_dining/cooking_enthusiasts_30_minute_chefs",
+      "name": "Affinity / Food & Dining / Cooking Enthusiasts (30 Minute Chefs)",
+      "type": "affinity",
+      "category": "Food & Dining",
+      "label": "Cooking Enthusiasts (30 Minute Chefs)"
+    },
+    {
+      "id": "affinity/food_dining/cooking_enthusiasts_aspiring_chefs",
+      "name": "Affinity / Food & Dining / Cooking Enthusiasts (Aspiring Chefs)",
+      "type": "affinity",
+      "category": "Food & Dining",
+      "label": "Cooking Enthusiasts (Aspiring Chefs)"
+    },
+    {
+      "id": "affinity/home_garden/do-it-yourselfers",
+      "name": "Affinity / Home & Garden / Do-It-Yourselfers",
+      "type": "affinity",
+      "category": "Home & Garden",
+      "label": "Do-It-Yourselfers"
+    },
+    {
+      "id": "affinity/home_garden/home_decor_enthusiasts",
+      "name": "Affinity / Home & Garden / Home Decor Enthusiasts",
+      "type": "affinity",
+      "category": "Home & Garden",
+      "label": "Home Decor Enthusiasts"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/art_theater_aficionados",
+      "name": "Affinity / Lifestyles & Hobbies / Art & Theater Aficionados",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Art & Theater Aficionados"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/business_professionals",
+      "name": "Affinity / Lifestyles & Hobbies / Business Professionals",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Business Professionals"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/family-focused",
+      "name": "Affinity / Lifestyles & Hobbies / Family-Focused",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Family-Focused"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/fashionistas",
+      "name": "Affinity / Lifestyles & Hobbies / Fashionistas",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Fashionistas"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/frequently_attends_live_events",
+      "name": "Affinity / Lifestyles & Hobbies / Frequently Attends Live Events",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Frequently Attends Live Events"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/green_living_enthusiasts",
+      "name": "Affinity / Lifestyles & Hobbies / Green Living Enthusiasts",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Green Living Enthusiasts"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/nightlife_enthusiasts",
+      "name": "Affinity / Lifestyles & Hobbies / Nightlife Enthusiasts",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Nightlife Enthusiasts"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/outdoor_enthusiasts",
+      "name": "Affinity / Lifestyles & Hobbies / Outdoor Enthusiasts",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Outdoor Enthusiasts"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/shutterbugs",
+      "name": "Affinity / Lifestyles & Hobbies / Shutterbugs",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Shutterbugs"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/thrill_seekers",
+      "name": "Affinity / Lifestyles & Hobbies / Thrill Seekers",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Thrill Seekers"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/pet_lovers_cat_lovers",
+      "name": "Affinity / Lifestyles & Hobbies / Pet Lovers (Cat Lovers)",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Pet Lovers (Cat Lovers)"
+    },
+    {
+      "id": "affinity/lifestyles_hobbies/pet_lovers_dog_lovers",
+      "name": "Affinity / Lifestyles & Hobbies / Pet Lovers (Dog Lovers)",
+      "type": "affinity",
+      "category": "Lifestyles & Hobbies",
+      "label": "Pet Lovers (Dog Lovers)"
+    },
+    {
+      "id": "affinity/media_entertainment/book_lovers",
+      "name": "Affinity / Media & Entertainment / Book Lovers",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Book Lovers"
+    },
+    {
+      "id": "affinity/media_entertainment/comics_animation_fans",
+      "name": "Affinity / Media & Entertainment / Comics & Animation Fans",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Comics & Animation Fans"
+    },
+    {
+      "id": "affinity/media_entertainment/light_tv_viewers",
+      "name": "Affinity / Media & Entertainment / Light TV Viewers",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Light TV Viewers"
+    },
+    {
+      "id": "affinity/media_entertainment/gamers_action",
+      "name": "Affinity / Media & Entertainment / Gamers (Action)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Gamers (Action)"
+    },
+    {
+      "id": "affinity/media_entertainment/gamers_adventure_strategy",
+      "name": "Affinity / Media & Entertainment / Gamers (Adventure & Strategy)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Gamers (Adventure & Strategy)"
+    },
+    {
+      "id": "affinity/media_entertainment/gamers_casual_social",
+      "name": "Affinity / Media & Entertainment / Gamers (Casual & Social)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Gamers (Casual & Social)"
+    },
+    {
+      "id": "affinity/media_entertainment/gamers_driving_racing",
+      "name": "Affinity / Media & Entertainment / Gamers (Driving & Racing)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Gamers (Driving & Racing)"
+    },
+    {
+      "id": "affinity/media_entertainment/gamers_hardcore",
+      "name": "Affinity / Media & Entertainment / Gamers (Hardcore)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Gamers (Hardcore)"
+    },
+    {
+      "id": "affinity/media_entertainment/gamers_roleplaying",
+      "name": "Affinity / Media & Entertainment / Gamers (Roleplaying)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Gamers (Roleplaying)"
+    },
+    {
+      "id": "affinity/media_entertainment/gamers_shooter",
+      "name": "Affinity / Media & Entertainment / Gamers (Shooter)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Gamers (Shooter)"
+    },
+    {
+      "id": "affinity/media_entertainment/gamers_sports_game_fans",
+      "name": "Affinity / Media & Entertainment / Gamers (Sports Game Fans)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Gamers (Sports Game Fans)"
+    },
+    {
+      "id": "affinity/media_entertainment/movie_lovers_action_adventure",
+      "name": "Affinity / Media & Entertainment / Movie Lovers (Action & Adventure)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Movie Lovers (Action & Adventure)"
+    },
+    {
+      "id": "affinity/media_entertainment/movie_lovers_comedy",
+      "name": "Affinity / Media & Entertainment / Movie Lovers (Comedy)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Movie Lovers (Comedy)"
+    },
+    {
+      "id": "affinity/media_entertainment/movie_lovers_family",
+      "name": "Affinity / Media & Entertainment / Movie Lovers (Family)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Movie Lovers (Family)"
+    },
+    {
+      "id": "affinity/media_entertainment/movie_lovers_horror",
+      "name": "Affinity / Media & Entertainment / Movie Lovers (Horror)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Movie Lovers (Horror)"
+    },
+    {
+      "id": "affinity/media_entertainment/movie_lovers_romance_drama",
+      "name": "Affinity / Media & Entertainment / Movie Lovers (Romance & Drama)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Movie Lovers (Romance & Drama)"
+    },
+    {
+      "id": "affinity/media_entertainment/movie_lovers_sci-fi_fantasy",
+      "name": "Affinity / Media & Entertainment / Movie Lovers (Sci-Fi & Fantasy)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Movie Lovers (Sci-Fi & Fantasy)"
+    },
+    {
+      "id": "affinity/media_entertainment/movie_lovers_south_asian_film_fans",
+      "name": "Affinity / Media & Entertainment / Movie Lovers (South Asian Film Fans)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Movie Lovers (South Asian Film Fans)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_blues",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Blues)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Blues)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_classical",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Classical)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Classical)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_country",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Country)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Country)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_electronic_dance",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Electronic Dance)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Electronic Dance)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_folk_traditional",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Folk & Traditional)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Folk & Traditional)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_indie_alternative",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Indie & Alternative)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Indie & Alternative)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_jazz",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Jazz)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Jazz)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_metalheads",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Metalheads)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Metalheads)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_pop",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Pop)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Pop)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_rap_hip_hop",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Rap & Hip Hop)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Rap & Hip Hop)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_rock",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Rock)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Rock)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_spanish-language",
+      "name": "Affinity / Media & Entertainment / Music Lovers (Spanish-Language)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (Spanish-Language)"
+    },
+    {
+      "id": "affinity/media_entertainment/music_lovers_world_music",
+      "name": "Affinity / Media & Entertainment / Music Lovers (World Music)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "Music Lovers (World Music)"
+    },
+    {
+      "id": "affinity/media_entertainment/tv_lovers_documentary",
+      "name": "Affinity / Media & Entertainment / TV Lovers (Documentary)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "TV Lovers (Documentary)"
+    },
+    {
+      "id": "affinity/media_entertainment/tv_lovers_family",
+      "name": "Affinity / Media & Entertainment / TV Lovers (Family)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "TV Lovers (Family)"
+    },
+    {
+      "id": "affinity/media_entertainment/tv_lovers_gamerealitytalk_shows",
+      "name": "Affinity / Media & Entertainment / TV Lovers (Game/Reality/Talk Shows)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "TV Lovers (Game/Reality/Talk Shows)"
+    },
+    {
+      "id": "affinity/media_entertainment/tv_lovers_sci-fi_fantasy",
+      "name": "Affinity / Media & Entertainment / TV Lovers (Sci-Fi & Fantasy)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "TV Lovers (Sci-Fi & Fantasy)"
+    },
+    {
+      "id": "affinity/media_entertainment/tv_lovers_tv_comedy",
+      "name": "Affinity / Media & Entertainment / TV Lovers (TV Comedy)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "TV Lovers (TV Comedy)"
+    },
+    {
+      "id": "affinity/media_entertainment/tv_lovers_tv_drama",
+      "name": "Affinity / Media & Entertainment / TV Lovers (TV Drama)",
+      "type": "affinity",
+      "category": "Media & Entertainment",
+      "label": "TV Lovers (TV Drama)"
+    },
+    {
+      "id": "affinity/news_politics/avid_business_news_readers",
+      "name": "Affinity / News & Politics / Avid Business News Readers",
+      "type": "affinity",
+      "category": "News & Politics",
+      "label": "Avid Business News Readers"
+    },
+    {
+      "id": "affinity/news_politics/avid_local_news_readers",
+      "name": "Affinity / News & Politics / Avid Local News Readers",
+      "type": "affinity",
+      "category": "News & Politics",
+      "label": "Avid Local News Readers"
+    },
+    {
+      "id": "affinity/news_politics/avid_political_news_readers",
+      "name": "Affinity / News & Politics / Avid Political News Readers",
+      "type": "affinity",
+      "category": "News & Politics",
+      "label": "Avid Political News Readers"
+    },
+    {
+      "id": "affinity/news_politics/avid_world_news_readers",
+      "name": "Affinity / News & Politics / Avid World News Readers",
+      "type": "affinity",
+      "category": "News & Politics",
+      "label": "Avid World News Readers"
+    },
+    {
+      "id": "affinity/news_politics/entertainment_news_enthusiasts",
+      "name": "Affinity / News & Politics / Entertainment News Enthusiasts",
+      "type": "affinity",
+      "category": "News & Politics",
+      "label": "Entertainment News Enthusiasts"
+    },
+    {
+      "id": "affinity/news_politics/mens_media_fans",
+      "name": "Affinity / News & Politics / Men's Media Fans",
+      "type": "affinity",
+      "category": "News & Politics",
+      "label": "Men's Media Fans"
+    },
+    {
+      "id": "affinity/news_politics/womens_media_fans",
+      "name": "Affinity / News & Politics / Women's Media Fans",
+      "type": "affinity",
+      "category": "News & Politics",
+      "label": "Women's Media Fans"
+    },
+    {
+      "id": "affinity/shoppers/bargain_hunters",
+      "name": "Affinity / Shoppers / Bargain Hunters",
+      "type": "affinity",
+      "category": "Shoppers",
+      "label": "Bargain Hunters"
+    },
+    {
+      "id": "affinity/shoppers/luxury_shoppers",
+      "name": "Affinity / Shoppers / Luxury Shoppers",
+      "type": "affinity",
+      "category": "Shoppers",
+      "label": "Luxury Shoppers"
+    },
+    {
+      "id": "affinity/shoppers/shopaholics",
+      "name": "Affinity / Shoppers / Shopaholics",
+      "type": "affinity",
+      "category": "Shoppers",
+      "label": "Shopaholics"
+    },
+    {
+      "id": "affinity/shoppers/value_seekers",
+      "name": "Affinity / Shoppers / Value Seekers",
+      "type": "affinity",
+      "category": "Shoppers",
+      "label": "Value Seekers"
+    },
+    {
+      "id": "affinity/sports_fitness/health_fitness_buffs",
+      "name": "Affinity / Sports & Fitness / Health & Fitness Buffs",
+      "type": "affinity",
+      "category": "Sports & Fitness",
+      "label": "Health & Fitness Buffs"
+    },
+    {
+      "id": "affinity/sports_fitness/sports_fans_american_football",
+      "name": "Affinity / Sports & Fitness / Sports Fans (American Football)",
+      "type": "affinity",
+      "category": "Sports & Fitness",
+      "label": "Sports Fans (American Football)"
+    },
+    {
+      "id": "affinity/sports_fitness/sports_fans_baseball",
+      "name": "Affinity / Sports & Fitness / Sports Fans (Baseball)",
+      "type": "affinity",
+      "category": "Sports & Fitness",
+      "label": "Sports Fans (Baseball)"
+    },
+    {
+      "id": "affinity/sports_fitness/sports_fans_basketball",
+      "name": "Affinity / Sports & Fitness / Sports Fans (Basketball)",
+      "type": "affinity",
+      "category": "Sports & Fitness",
+      "label": "Sports Fans (Basketball)"
+    },
+    {
+      "id": "affinity/sports_fitness/sports_fans_etc",
+      "name": "Affinity / Sports & Fitness / Sports Fans (etc.)",
+      "type": "affinity",
+      "category": "Sports & Fitness",
+      "label": "Sports Fans (etc.)"
+    },
+    {
+      "id": "affinity/technology/mobile_enthusiasts",
+      "name": "Affinity / Technology / Mobile Enthusiasts",
+      "type": "affinity",
+      "category": "Technology",
+      "label": "Mobile Enthusiasts"
+    },
+    {
+      "id": "affinity/technology/social_media_enthusiasts",
+      "name": "Affinity / Technology / Social Media Enthusiasts",
+      "type": "affinity",
+      "category": "Technology",
+      "label": "Social Media Enthusiasts"
+    },
+    {
+      "id": "affinity/technology/technophiles",
+      "name": "Affinity / Technology / Technophiles",
+      "type": "affinity",
+      "category": "Technology",
+      "label": "Technophiles"
+    },
+    {
+      "id": "affinity/travel/business_travelers",
+      "name": "Affinity / Travel / Business Travelers",
+      "type": "affinity",
+      "category": "Travel",
+      "label": "Business Travelers"
+    },
+    {
+      "id": "affinity/travel/travel_buffs_beachbound_travelers",
+      "name": "Affinity / Travel / Travel Buffs (Beachbound Travelers)",
+      "type": "affinity",
+      "category": "Travel",
+      "label": "Travel Buffs (Beachbound Travelers)"
+    },
+    {
+      "id": "affinity/travel/travel_buffs_family_vacationers",
+      "name": "Affinity / Travel / Travel Buffs (Family Vacationers)",
+      "type": "affinity",
+      "category": "Travel",
+      "label": "Travel Buffs (Family Vacationers)"
+    },
+    {
+      "id": "affinity/travel/travel_buffs_luxury_travelers",
+      "name": "Affinity / Travel / Travel Buffs (Luxury Travelers)",
+      "type": "affinity",
+      "category": "Travel",
+      "label": "Travel Buffs (Luxury Travelers)"
+    },
+    {
+      "id": "affinity/travel/travel_buffs_snowbound_travelers",
+      "name": "Affinity / Travel / Travel Buffs (Snowbound Travelers)",
+      "type": "affinity",
+      "category": "Travel",
+      "label": "Travel Buffs (Snowbound Travelers)"
+    },
+    {
+      "id": "affinity/vehicles_transportation/auto_enthusiasts",
+      "name": "Affinity / Vehicles & Transportation / Auto Enthusiasts",
+      "type": "affinity",
+      "category": "Vehicles & Transportation",
+      "label": "Auto Enthusiasts"
+    },
+    {
+      "id": "affinity/vehicles_transportation/motorcycle_enthusiasts",
+      "name": "Affinity / Vehicles & Transportation / Motorcycle Enthusiasts",
+      "type": "affinity",
+      "category": "Vehicles & Transportation",
+      "label": "Motorcycle Enthusiasts"
+    },
+    {
+      "id": "affinity/vehicles_transportation/performance_luxury_vehicle_enthusiasts",
+      "name": "Affinity / Vehicles & Transportation / Performance & Luxury Vehicle Enthusiasts",
+      "type": "affinity",
+      "category": "Vehicles & Transportation",
+      "label": "Performance & Luxury Vehicle Enthusiasts"
+    },
+    {
+      "id": "affinity/vehicles_transportation/truck_suv_enthusiasts",
+      "name": "Affinity / Vehicles & Transportation / Truck & SUV Enthusiasts",
+      "type": "affinity",
+      "category": "Vehicles & Transportation",
+      "label": "Truck & SUV Enthusiasts"
+    }
+  ],
+  "in_market": [
+    {
+      "id": "in_market/apparel_accessories/activewear",
+      "name": "In-market / Apparel & Accessories / Activewear",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Activewear"
+    },
+    {
+      "id": "in_market/apparel_accessories/costumes",
+      "name": "In-market / Apparel & Accessories / Costumes",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Costumes"
+    },
+    {
+      "id": "in_market/apparel_accessories/eyewear_sunglasses",
+      "name": "In-market / Apparel & Accessories / Eyewear (Sunglasses)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Eyewear (Sunglasses)"
+    },
+    {
+      "id": "in_market/apparel_accessories/formal_wear_bridal_wear",
+      "name": "In-market / Apparel & Accessories / Formal Wear (Bridal Wear)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Formal Wear (Bridal Wear)"
+    },
+    {
+      "id": "in_market/apparel_accessories/formal_wear_suits_business_attire",
+      "name": "In-market / Apparel & Accessories / Formal Wear (Suits & Business Attire)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Formal Wear (Suits & Business Attire)"
+    },
+    {
+      "id": "in_market/apparel_accessories/handbags",
+      "name": "In-market / Apparel & Accessories / Handbags",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Handbags"
+    },
+    {
+      "id": "in_market/apparel_accessories/jewelry_watches_fine_jewelry",
+      "name": "In-market / Apparel & Accessories / Jewelry & Watches (Fine Jewelry)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Jewelry & Watches (Fine Jewelry)"
+    },
+    {
+      "id": "in_market/apparel_accessories/jewelry_watches_watches",
+      "name": "In-market / Apparel & Accessories / Jewelry & Watches (Watches)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Jewelry & Watches (Watches)"
+    },
+    {
+      "id": "in_market/apparel_accessories/jewelry_watches_wedding_engagement_rings",
+      "name": "In-market / Apparel & Accessories / Jewelry & Watches (Wedding & Engagement Rings)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Jewelry & Watches (Wedding & Engagement Rings)"
+    },
+    {
+      "id": "in_market/apparel_accessories/lingerie",
+      "name": "In-market / Apparel & Accessories / Lingerie",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Lingerie"
+    },
+    {
+      "id": "in_market/apparel_accessories/luggage",
+      "name": "In-market / Apparel & Accessories / Luggage",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Luggage"
+    },
+    {
+      "id": "in_market/apparel_accessories/mens_apparel_outerwear",
+      "name": "In-market / Apparel & Accessories / Men's Apparel (Outerwear)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Men's Apparel (Outerwear)"
+    },
+    {
+      "id": "in_market/apparel_accessories/mens_apparel_shoes",
+      "name": "In-market / Apparel & Accessories / Men's Apparel (Shoes)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Men's Apparel (Shoes)"
+    },
+    {
+      "id": "in_market/apparel_accessories/mens_apparel_swimwear",
+      "name": "In-market / Apparel & Accessories / Men's Apparel (Swimwear)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Men's Apparel (Swimwear)"
+    },
+    {
+      "id": "in_market/apparel_accessories/mens_apparel_wallets_briefcases",
+      "name": "In-market / Apparel & Accessories / Men's Apparel (Wallets & Briefcases)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Men's Apparel (Wallets & Briefcases)"
+    },
+    {
+      "id": "in_market/apparel_accessories/womens_apparel_outerwear",
+      "name": "In-market / Apparel & Accessories / Women's Apparel (Outerwear)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Women's Apparel (Outerwear)"
+    },
+    {
+      "id": "in_market/apparel_accessories/womens_apparel_shoes",
+      "name": "In-market / Apparel & Accessories / Women's Apparel (Shoes)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Women's Apparel (Shoes)"
+    },
+    {
+      "id": "in_market/apparel_accessories/womens_apparel_swimwear",
+      "name": "In-market / Apparel & Accessories / Women's Apparel (Swimwear)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Women's Apparel (Swimwear)"
+    },
+    {
+      "id": "in_market/apparel_accessories/womens_apparel_wallets_purses",
+      "name": "In-market / Apparel & Accessories / Women's Apparel (Wallets & Purses)",
+      "type": "in_market",
+      "category": "Apparel & Accessories",
+      "label": "Women's Apparel (Wallets & Purses)"
+    },
+    {
+      "id": "in_market/autos_vehicles/auto_parts_accessories",
+      "name": "In-market / Autos & Vehicles / Auto Parts & Accessories",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Auto Parts & Accessories"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_condition_new",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Condition (New)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Condition (New)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_condition_used",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Condition (Used)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Condition (Used)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_brand_acura",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Brand (Acura)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Brand (Acura)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_brand_alfa_romeo",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Brand (Alfa Romeo)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Brand (Alfa Romeo)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_brand_audi",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Brand (Audi)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Brand (Audi)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_brand_bmw",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Brand (BMW)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Brand (BMW)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_brand_chevrolet",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Brand (Chevrolet)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Brand (Chevrolet)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_brand_dodge",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Brand (Dodge)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Brand (Dodge)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_brand_ford",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Brand (Ford)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Brand (Ford)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_brand_honda",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Brand (Honda)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Brand (Honda)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_brand_toyota",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Brand (Toyota)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Brand (Toyota)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_brand_etc",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Brand (etc.)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Brand (etc.)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_classic_vehicles",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Classic Vehicles)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Classic Vehicles)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_compact_cars",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Compact Cars)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Compact Cars)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_convertibles",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Convertibles)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Convertibles)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_coupes",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Coupes)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Coupes)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_crossovers",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Crossovers)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Crossovers)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_hatchbacks",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Hatchbacks)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Hatchbacks)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_luxury_vehicles",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Luxury Vehicles)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Luxury Vehicles)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_minivans",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Minivans)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Minivans)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_off-road_vehicles",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Off-Road Vehicles)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Off-Road Vehicles)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_pickup_trucks",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Pickup Trucks)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Pickup Trucks)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_sedans",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Sedans)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Sedans)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_sports_cars",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Sports Cars)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Sports Cars)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_suvs",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (SUVs)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (SUVs)"
+    },
+    {
+      "id": "in_market/autos_vehicles/motor_vehicles_by_type_station_wagons",
+      "name": "In-market / Autos & Vehicles / Motor Vehicles by Type (Station Wagons)",
+      "type": "in_market",
+      "category": "Autos & Vehicles",
+      "label": "Motor Vehicles by Type (Station Wagons)"
+    },
+    {
+      "id": "in_market/baby_childrens_products/child_car_seats",
+      "name": "In-market / Baby & Children's Products / Child Car Seats",
+      "type": "in_market",
+      "category": "Baby & Children's Products",
+      "label": "Child Car Seats"
+    },
+    {
+      "id": "in_market/baby_childrens_products/baby_childrens_apparel",
+      "name": "In-market / Baby & Children's Products / Baby & Children's Apparel",
+      "type": "in_market",
+      "category": "Baby & Children's Products",
+      "label": "Baby & Children's Apparel"
+    },
+    {
+      "id": "in_market/baby_childrens_products/baby_monitors",
+      "name": "In-market / Baby & Children's Products / Baby Monitors",
+      "type": "in_market",
+      "category": "Baby & Children's Products",
+      "label": "Baby Monitors"
+    },
+    {
+      "id": "in_market/baby_childrens_products/diapers_baby_hygiene",
+      "name": "In-market / Baby & Children's Products / Diapers & Baby Hygiene",
+      "type": "in_market",
+      "category": "Baby & Children's Products",
+      "label": "Diapers & Baby Hygiene"
+    },
+    {
+      "id": "in_market/baby_childrens_products/strollers",
+      "name": "In-market / Baby & Children's Products / Strollers",
+      "type": "in_market",
+      "category": "Baby & Children's Products",
+      "label": "Strollers"
+    },
+    {
+      "id": "in_market/baby_childrens_products/toys",
+      "name": "In-market / Baby & Children's Products / Toys",
+      "type": "in_market",
+      "category": "Baby & Children's Products",
+      "label": "Toys"
+    },
+    {
+      "id": "in_market/beauty_personal_care/bath_body_products",
+      "name": "In-market / Beauty & Personal Care / Bath & Body Products",
+      "type": "in_market",
+      "category": "Beauty & Personal Care",
+      "label": "Bath & Body Products"
+    },
+    {
+      "id": "in_market/beauty_personal_care/hair_care",
+      "name": "In-market / Beauty & Personal Care / Hair Care",
+      "type": "in_market",
+      "category": "Beauty & Personal Care",
+      "label": "Hair Care"
+    },
+    {
+      "id": "in_market/beauty_personal_care/makeup_cosmetics",
+      "name": "In-market / Beauty & Personal Care / Makeup & Cosmetics",
+      "type": "in_market",
+      "category": "Beauty & Personal Care",
+      "label": "Makeup & Cosmetics"
+    },
+    {
+      "id": "in_market/beauty_personal_care/perfumes_fragrances",
+      "name": "In-market / Beauty & Personal Care / Perfumes & Fragrances",
+      "type": "in_market",
+      "category": "Beauty & Personal Care",
+      "label": "Perfumes & Fragrances"
+    },
+    {
+      "id": "in_market/beauty_personal_care/skin_care",
+      "name": "In-market / Beauty & Personal Care / Skin Care",
+      "type": "in_market",
+      "category": "Beauty & Personal Care",
+      "label": "Skin Care"
+    },
+    {
+      "id": "in_market/business_services/advertising_marketing_services",
+      "name": "In-market / Business Services / Advertising & Marketing Services",
+      "type": "in_market",
+      "category": "Business Services",
+      "label": "Advertising & Marketing Services"
+    },
+    {
+      "id": "in_market/business_services/business_financial_services_commercial_lending",
+      "name": "In-market / Business Services / Business Financial Services (Commercial Lending)",
+      "type": "in_market",
+      "category": "Business Services",
+      "label": "Business Financial Services (Commercial Lending)"
+    },
+    {
+      "id": "in_market/business_services/business_financial_services_payroll",
+      "name": "In-market / Business Services / Business Financial Services (Payroll)",
+      "type": "in_market",
+      "category": "Business Services",
+      "label": "Business Financial Services (Payroll)"
+    },
+    {
+      "id": "in_market/business_services/business_technology_enterprise_software",
+      "name": "In-market / Business Services / Business Technology (Enterprise Software)",
+      "type": "in_market",
+      "category": "Business Services",
+      "label": "Business Technology (Enterprise Software)"
+    },
+    {
+      "id": "in_market/business_services/business_technology_web_hosting",
+      "name": "In-market / Business Services / Business Technology (Web Hosting)",
+      "type": "in_market",
+      "category": "Business Services",
+      "label": "Business Technology (Web Hosting)"
+    },
+    {
+      "id": "in_market/business_services/hr_services",
+      "name": "In-market / Business Services / HR Services",
+      "type": "in_market",
+      "category": "Business Services",
+      "label": "HR Services"
+    },
+    {
+      "id": "in_market/business_services/office_supplies",
+      "name": "In-market / Business Services / Office Supplies",
+      "type": "in_market",
+      "category": "Business Services",
+      "label": "Office Supplies"
+    },
+    {
+      "id": "in_market/business_services/office_furniture",
+      "name": "In-market / Business Services / Office Furniture",
+      "type": "in_market",
+      "category": "Business Services",
+      "label": "Office Furniture"
+    },
+    {
+      "id": "in_market/business_services/signage_printing",
+      "name": "In-market / Business Services / Signage & Printing",
+      "type": "in_market",
+      "category": "Business Services",
+      "label": "Signage & Printing"
+    },
+    {
+      "id": "in_market/computers_peripherals/computers_desktops",
+      "name": "In-market / Computers & Peripherals / Computers (Desktops)",
+      "type": "in_market",
+      "category": "Computers & Peripherals",
+      "label": "Computers (Desktops)"
+    },
+    {
+      "id": "in_market/computers_peripherals/computers_laptops",
+      "name": "In-market / Computers & Peripherals / Computers (Laptops)",
+      "type": "in_market",
+      "category": "Computers & Peripherals",
+      "label": "Computers (Laptops)"
+    },
+    {
+      "id": "in_market/computers_peripherals/computers_tablets",
+      "name": "In-market / Computers & Peripherals / Computers (Tablets)",
+      "type": "in_market",
+      "category": "Computers & Peripherals",
+      "label": "Computers (Tablets)"
+    },
+    {
+      "id": "in_market/computers_peripherals/computer_accessories_keyboards",
+      "name": "In-market / Computers & Peripherals / Computer Accessories (Keyboards)",
+      "type": "in_market",
+      "category": "Computers & Peripherals",
+      "label": "Computer Accessories (Keyboards)"
+    },
+    {
+      "id": "in_market/computers_peripherals/computer_accessories_mice",
+      "name": "In-market / Computers & Peripherals / Computer Accessories (Mice)",
+      "type": "in_market",
+      "category": "Computers & Peripherals",
+      "label": "Computer Accessories (Mice)"
+    },
+    {
+      "id": "in_market/computers_peripherals/monitors",
+      "name": "In-market / Computers & Peripherals / Monitors",
+      "type": "in_market",
+      "category": "Computers & Peripherals",
+      "label": "Monitors"
+    },
+    {
+      "id": "in_market/computers_peripherals/printers_scanners",
+      "name": "In-market / Computers & Peripherals / Printers & Scanners",
+      "type": "in_market",
+      "category": "Computers & Peripherals",
+      "label": "Printers & Scanners"
+    },
+    {
+      "id": "in_market/consumer_electronics/audio_headphones_headsets",
+      "name": "In-market / Consumer Electronics / Audio (Headphones & Headsets)",
+      "type": "in_market",
+      "category": "Consumer Electronics",
+      "label": "Audio (Headphones & Headsets)"
+    },
+    {
+      "id": "in_market/consumer_electronics/audio_speakers",
+      "name": "In-market / Consumer Electronics / Audio (Speakers)",
+      "type": "in_market",
+      "category": "Consumer Electronics",
+      "label": "Audio (Speakers)"
+    },
+    {
+      "id": "in_market/consumer_electronics/cameras_camcorders",
+      "name": "In-market / Consumer Electronics / Cameras & Camcorders",
+      "type": "in_market",
+      "category": "Consumer Electronics",
+      "label": "Cameras & Camcorders"
+    },
+    {
+      "id": "in_market/consumer_electronics/game_consoles_nintendo",
+      "name": "In-market / Consumer Electronics / Game Consoles (Nintendo)",
+      "type": "in_market",
+      "category": "Consumer Electronics",
+      "label": "Game Consoles (Nintendo)"
+    },
+    {
+      "id": "in_market/consumer_electronics/game_consoles_playstation",
+      "name": "In-market / Consumer Electronics / Game Consoles (PlayStation)",
+      "type": "in_market",
+      "category": "Consumer Electronics",
+      "label": "Game Consoles (PlayStation)"
+    },
+    {
+      "id": "in_market/consumer_electronics/game_consoles_xbox",
+      "name": "In-market / Consumer Electronics / Game Consoles (Xbox)",
+      "type": "in_market",
+      "category": "Consumer Electronics",
+      "label": "Game Consoles (Xbox)"
+    },
+    {
+      "id": "in_market/consumer_electronics/home_audio",
+      "name": "In-market / Consumer Electronics / Home Audio",
+      "type": "in_market",
+      "category": "Consumer Electronics",
+      "label": "Home Audio"
+    },
+    {
+      "id": "in_market/consumer_electronics/mobile_phones",
+      "name": "In-market / Consumer Electronics / Mobile Phones",
+      "type": "in_market",
+      "category": "Consumer Electronics",
+      "label": "Mobile Phones"
+    },
+    {
+      "id": "in_market/consumer_electronics/televisions",
+      "name": "In-market / Consumer Electronics / Televisions",
+      "type": "in_market",
+      "category": "Consumer Electronics",
+      "label": "Televisions"
+    },
+    {
+      "id": "in_market/dating_services/matchmaking_services",
+      "name": "In-market / Dating Services / Matchmaking Services",
+      "type": "in_market",
+      "category": "Dating Services",
+      "label": "Matchmaking Services"
+    },
+    {
+      "id": "in_market/dating_services/online_dating_apps",
+      "name": "In-market / Dating Services / Online Dating Apps",
+      "type": "in_market",
+      "category": "Dating Services",
+      "label": "Online Dating Apps"
+    },
+    {
+      "id": "in_market/education/primary_secondary_schools",
+      "name": "In-market / Education / Primary & Secondary Schools",
+      "type": "in_market",
+      "category": "Education",
+      "label": "Primary & Secondary Schools"
+    },
+    {
+      "id": "in_market/education/post-secondary_education_colleges_universities",
+      "name": "In-market / Education / Post-Secondary Education (Colleges & Universities)",
+      "type": "in_market",
+      "category": "Education",
+      "label": "Post-Secondary Education (Colleges & Universities)"
+    },
+    {
+      "id": "in_market/education/test_preparation_tutoring",
+      "name": "In-market / Education / Test Preparation & Tutoring",
+      "type": "in_market",
+      "category": "Education",
+      "label": "Test Preparation & Tutoring"
+    },
+    {
+      "id": "in_market/employment/career_consulting",
+      "name": "In-market / Employment / Career Consulting",
+      "type": "in_market",
+      "category": "Employment",
+      "label": "Career Consulting"
+    },
+    {
+      "id": "in_market/employment/it_technical_jobs",
+      "name": "In-market / Employment / IT & Technical Jobs",
+      "type": "in_market",
+      "category": "Employment",
+      "label": "IT & Technical Jobs"
+    },
+    {
+      "id": "in_market/employment/resume_writing_services",
+      "name": "In-market / Employment / Resume Writing Services",
+      "type": "in_market",
+      "category": "Employment",
+      "label": "Resume Writing Services"
+    },
+    {
+      "id": "in_market/employment/sales_marketing_jobs",
+      "name": "In-market / Employment / Sales & Marketing Jobs",
+      "type": "in_market",
+      "category": "Employment",
+      "label": "Sales & Marketing Jobs"
+    },
+    {
+      "id": "in_market/employment/temporary_seasonal_jobs",
+      "name": "In-market / Employment / Temporary & Seasonal Jobs",
+      "type": "in_market",
+      "category": "Employment",
+      "label": "Temporary & Seasonal Jobs"
+    },
+    {
+      "id": "in_market/event_tickets/concert_music_festival_tickets",
+      "name": "In-market / Event Tickets / Concert & Music Festival Tickets",
+      "type": "in_market",
+      "category": "Event Tickets",
+      "label": "Concert & Music Festival Tickets"
+    },
+    {
+      "id": "in_market/event_tickets/performing_arts_broadway_theater_tickets",
+      "name": "In-market / Event Tickets / Performing Arts (Broadway & Theater Tickets)",
+      "type": "in_market",
+      "category": "Event Tickets",
+      "label": "Performing Arts (Broadway & Theater Tickets)"
+    },
+    {
+      "id": "in_market/event_tickets/sports_tickets_american_football",
+      "name": "In-market / Event Tickets / Sports Tickets (American Football)",
+      "type": "in_market",
+      "category": "Event Tickets",
+      "label": "Sports Tickets (American Football)"
+    },
+    {
+      "id": "in_market/event_tickets/sports_tickets_baseball",
+      "name": "In-market / Event Tickets / Sports Tickets (Baseball)",
+      "type": "in_market",
+      "category": "Event Tickets",
+      "label": "Sports Tickets (Baseball)"
+    },
+    {
+      "id": "in_market/event_tickets/sports_tickets_basketball",
+      "name": "In-market / Event Tickets / Sports Tickets (Basketball)",
+      "type": "in_market",
+      "category": "Event Tickets",
+      "label": "Sports Tickets (Basketball)"
+    },
+    {
+      "id": "in_market/event_tickets/sports_tickets_hockey",
+      "name": "In-market / Event Tickets / Sports Tickets (Hockey)",
+      "type": "in_market",
+      "category": "Event Tickets",
+      "label": "Sports Tickets (Hockey)"
+    },
+    {
+      "id": "in_market/event_tickets/sports_tickets_soccer",
+      "name": "In-market / Event Tickets / Sports Tickets (Soccer)",
+      "type": "in_market",
+      "category": "Event Tickets",
+      "label": "Sports Tickets (Soccer)"
+    },
+    {
+      "id": "in_market/financial_services/banking_services_checking_accounts",
+      "name": "In-market / Financial Services / Banking Services (Checking Accounts)",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Banking Services (Checking Accounts)"
+    },
+    {
+      "id": "in_market/financial_services/banking_services_savings_accounts",
+      "name": "In-market / Financial Services / Banking Services (Savings Accounts)",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Banking Services (Savings Accounts)"
+    },
+    {
+      "id": "in_market/financial_services/banking_services_credit_cards",
+      "name": "In-market / Financial Services / Banking Services (Credit Cards)",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Banking Services (Credit Cards)"
+    },
+    {
+      "id": "in_market/financial_services/insurance_auto",
+      "name": "In-market / Financial Services / Insurance (Auto)",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Insurance (Auto)"
+    },
+    {
+      "id": "in_market/financial_services/insurance_health",
+      "name": "In-market / Financial Services / Insurance (Health)",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Insurance (Health)"
+    },
+    {
+      "id": "in_market/financial_services/insurance_home",
+      "name": "In-market / Financial Services / Insurance (Home)",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Insurance (Home)"
+    },
+    {
+      "id": "in_market/financial_services/insurance_life",
+      "name": "In-market / Financial Services / Insurance (Life)",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Insurance (Life)"
+    },
+    {
+      "id": "in_market/financial_services/insurance_travel",
+      "name": "In-market / Financial Services / Insurance (Travel)",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Insurance (Travel)"
+    },
+    {
+      "id": "in_market/financial_services/investment_services",
+      "name": "In-market / Financial Services / Investment Services",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Investment Services"
+    },
+    {
+      "id": "in_market/financial_services/loans_home_loansmortgages",
+      "name": "In-market / Financial Services / Loans (Home Loans/Mortgages)",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Loans (Home Loans/Mortgages)"
+    },
+    {
+      "id": "in_market/financial_services/loans_personal_loans",
+      "name": "In-market / Financial Services / Loans (Personal Loans)",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Loans (Personal Loans)"
+    },
+    {
+      "id": "in_market/financial_services/loans_student_loans",
+      "name": "In-market / Financial Services / Loans (Student Loans)",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Loans (Student Loans)"
+    },
+    {
+      "id": "in_market/financial_services/tax_preparation_services",
+      "name": "In-market / Financial Services / Tax Preparation Services",
+      "type": "in_market",
+      "category": "Financial Services",
+      "label": "Tax Preparation Services"
+    },
+    {
+      "id": "in_market/gifts_occasions/flowers",
+      "name": "In-market / Gifts & Occasions / Flowers",
+      "type": "in_market",
+      "category": "Gifts & Occasions",
+      "label": "Flowers"
+    },
+    {
+      "id": "in_market/gifts_occasions/gift_baskets",
+      "name": "In-market / Gifts & Occasions / Gift Baskets",
+      "type": "in_market",
+      "category": "Gifts & Occasions",
+      "label": "Gift Baskets"
+    },
+    {
+      "id": "in_market/gifts_occasions/greeting_cards",
+      "name": "In-market / Gifts & Occasions / Greeting Cards",
+      "type": "in_market",
+      "category": "Gifts & Occasions",
+      "label": "Greeting Cards"
+    },
+    {
+      "id": "in_market/gifts_occasions/holiday_items",
+      "name": "In-market / Gifts & Occasions / Holiday Items",
+      "type": "in_market",
+      "category": "Gifts & Occasions",
+      "label": "Holiday Items"
+    },
+    {
+      "id": "in_market/gifts_occasions/party_supplies",
+      "name": "In-market / Gifts & Occasions / Party Supplies",
+      "type": "in_market",
+      "category": "Gifts & Occasions",
+      "label": "Party Supplies"
+    },
+    {
+      "id": "in_market/gifts_occasions/wedding_planning",
+      "name": "In-market / Gifts & Occasions / Wedding Planning",
+      "type": "in_market",
+      "category": "Gifts & Occasions",
+      "label": "Wedding Planning"
+    },
+    {
+      "id": "in_market/home_garden/home_appliances_coffee_espresso_makers",
+      "name": "In-market / Home & Garden / Home Appliances (Coffee & Espresso Makers)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Appliances (Coffee & Espresso Makers)"
+    },
+    {
+      "id": "in_market/home_garden/home_appliances_juicers_blenders",
+      "name": "In-market / Home & Garden / Home Appliances (Juicers & Blenders)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Appliances (Juicers & Blenders)"
+    },
+    {
+      "id": "in_market/home_garden/home_appliances_mixers",
+      "name": "In-market / Home & Garden / Home Appliances (Mixers)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Appliances (Mixers)"
+    },
+    {
+      "id": "in_market/home_garden/home_appliances_vacuums",
+      "name": "In-market / Home & Garden / Home Appliances (Vacuums)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Appliances (Vacuums)"
+    },
+    {
+      "id": "in_market/home_garden/home_appliances_washers_dryers",
+      "name": "In-market / Home & Garden / Home Appliances (Washers & Dryers)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Appliances (Washers & Dryers)"
+    },
+    {
+      "id": "in_market/home_garden/home_appliances_refrigerators",
+      "name": "In-market / Home & Garden / Home Appliances (Refrigerators)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Appliances (Refrigerators)"
+    },
+    {
+      "id": "in_market/home_garden/home_appliances_ovens",
+      "name": "In-market / Home & Garden / Home Appliances (Ovens)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Appliances (Ovens)"
+    },
+    {
+      "id": "in_market/home_garden/home_improvement_doors_windows",
+      "name": "In-market / Home & Garden / Home Improvement (Doors & Windows)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Improvement (Doors & Windows)"
+    },
+    {
+      "id": "in_market/home_garden/home_improvement_flooring",
+      "name": "In-market / Home & Garden / Home Improvement (Flooring)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Improvement (Flooring)"
+    },
+    {
+      "id": "in_market/home_garden/home_improvement_plumbing",
+      "name": "In-market / Home & Garden / Home Improvement (Plumbing)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Improvement (Plumbing)"
+    },
+    {
+      "id": "in_market/home_garden/home_improvement_roofing",
+      "name": "In-market / Home & Garden / Home Improvement (Roofing)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Improvement (Roofing)"
+    },
+    {
+      "id": "in_market/home_garden/home_furnishings_bedroom",
+      "name": "In-market / Home & Garden / Home Furnishings (Bedroom)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Furnishings (Bedroom)"
+    },
+    {
+      "id": "in_market/home_garden/home_furnishings_living_room",
+      "name": "In-market / Home & Garden / Home Furnishings (Living Room)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Furnishings (Living Room)"
+    },
+    {
+      "id": "in_market/home_garden/home_furnishings_mattresses",
+      "name": "In-market / Home & Garden / Home Furnishings (Mattresses)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Home Furnishings (Mattresses)"
+    },
+    {
+      "id": "in_market/home_garden/outdoor_garden_bbqs_grills",
+      "name": "In-market / Home & Garden / Outdoor & Garden (BBQs & Grills)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Outdoor & Garden (BBQs & Grills)"
+    },
+    {
+      "id": "in_market/home_garden/outdoor_garden_garden_outdoor_furniture",
+      "name": "In-market / Home & Garden / Outdoor & Garden (Garden & Outdoor Furniture)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Outdoor & Garden (Garden & Outdoor Furniture)"
+    },
+    {
+      "id": "in_market/home_garden/outdoor_garden_lawn_mowers",
+      "name": "In-market / Home & Garden / Outdoor & Garden (Lawn Mowers)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Outdoor & Garden (Lawn Mowers)"
+    },
+    {
+      "id": "in_market/home_garden/outdoor_garden_pools_spas",
+      "name": "In-market / Home & Garden / Outdoor & Garden (Pools & Spas)",
+      "type": "in_market",
+      "category": "Home & Garden",
+      "label": "Outdoor & Garden (Pools & Spas)"
+    },
+    {
+      "id": "in_market/real_estate/commercial_properties",
+      "name": "In-market / Real Estate / Commercial Properties",
+      "type": "in_market",
+      "category": "Real Estate",
+      "label": "Commercial Properties"
+    },
+    {
+      "id": "in_market/real_estate/residential_properties_for_rent",
+      "name": "In-market / Real Estate / Residential Properties (For Rent)",
+      "type": "in_market",
+      "category": "Real Estate",
+      "label": "Residential Properties (For Rent)"
+    },
+    {
+      "id": "in_market/real_estate/residential_properties_for_sale",
+      "name": "In-market / Real Estate / Residential Properties (For Sale)",
+      "type": "in_market",
+      "category": "Real Estate",
+      "label": "Residential Properties (For Sale)"
+    },
+    {
+      "id": "in_market/real_estate/residential_properties_new_construction",
+      "name": "In-market / Real Estate / Residential Properties (New Construction)",
+      "type": "in_market",
+      "category": "Real Estate",
+      "label": "Residential Properties (New Construction)"
+    },
+    {
+      "id": "in_market/real_estate/residential_properties_pre-owned_homes",
+      "name": "In-market / Real Estate / Residential Properties (Pre-owned Homes)",
+      "type": "in_market",
+      "category": "Real Estate",
+      "label": "Residential Properties (Pre-owned Homes)"
+    },
+    {
+      "id": "in_market/software/accounting_software",
+      "name": "In-market / Software / Accounting Software",
+      "type": "in_market",
+      "category": "Software",
+      "label": "Accounting Software"
+    },
+    {
+      "id": "in_market/software/antivirus_security",
+      "name": "In-market / Software / Antivirus & Security",
+      "type": "in_market",
+      "category": "Software",
+      "label": "Antivirus & Security"
+    },
+    {
+      "id": "in_market/software/crm_software",
+      "name": "In-market / Software / CRM Software",
+      "type": "in_market",
+      "category": "Software",
+      "label": "CRM Software"
+    },
+    {
+      "id": "in_market/software/design_multimedia_software",
+      "name": "In-market / Software / Design & Multimedia Software",
+      "type": "in_market",
+      "category": "Software",
+      "label": "Design & Multimedia Software"
+    },
+    {
+      "id": "in_market/software/operating_systems",
+      "name": "In-market / Software / Operating Systems",
+      "type": "in_market",
+      "category": "Software",
+      "label": "Operating Systems"
+    },
+    {
+      "id": "in_market/software/video_editing_software",
+      "name": "In-market / Software / Video Editing Software",
+      "type": "in_market",
+      "category": "Software",
+      "label": "Video Editing Software"
+    },
+    {
+      "id": "in_market/sports_fitness/bicycles_accessories",
+      "name": "In-market / Sports & Fitness / Bicycles & Accessories",
+      "type": "in_market",
+      "category": "Sports & Fitness",
+      "label": "Bicycles & Accessories"
+    },
+    {
+      "id": "in_market/sports_fitness/fitness_equipment_treadmills",
+      "name": "In-market / Sports & Fitness / Fitness Equipment (Treadmills)",
+      "type": "in_market",
+      "category": "Sports & Fitness",
+      "label": "Fitness Equipment (Treadmills)"
+    },
+    {
+      "id": "in_market/sports_fitness/fitness_equipment_weights",
+      "name": "In-market / Sports & Fitness / Fitness Equipment (Weights)",
+      "type": "in_market",
+      "category": "Sports & Fitness",
+      "label": "Fitness Equipment (Weights)"
+    },
+    {
+      "id": "in_market/sports_fitness/golf_equipment",
+      "name": "In-market / Sports & Fitness / Golf Equipment",
+      "type": "in_market",
+      "category": "Sports & Fitness",
+      "label": "Golf Equipment"
+    },
+    {
+      "id": "in_market/sports_fitness/outdoor_recreation_camping",
+      "name": "In-market / Sports & Fitness / Outdoor Recreation (Camping)",
+      "type": "in_market",
+      "category": "Sports & Fitness",
+      "label": "Outdoor Recreation (Camping)"
+    },
+    {
+      "id": "in_market/sports_fitness/outdoor_recreation_fishing",
+      "name": "In-market / Sports & Fitness / Outdoor Recreation (Fishing)",
+      "type": "in_market",
+      "category": "Sports & Fitness",
+      "label": "Outdoor Recreation (Fishing)"
+    },
+    {
+      "id": "in_market/sports_fitness/outdoor_recreation_hiking",
+      "name": "In-market / Sports & Fitness / Outdoor Recreation (Hiking)",
+      "type": "in_market",
+      "category": "Sports & Fitness",
+      "label": "Outdoor Recreation (Hiking)"
+    },
+    {
+      "id": "in_market/sports_fitness/team_sports_equipment",
+      "name": "In-market / Sports & Fitness / Team Sports Equipment",
+      "type": "in_market",
+      "category": "Sports & Fitness",
+      "label": "Team Sports Equipment"
+    },
+    {
+      "id": "in_market/telecom/cable_satellite_tv_providers",
+      "name": "In-market / Telecom / Cable & Satellite TV Providers",
+      "type": "in_market",
+      "category": "Telecom",
+      "label": "Cable & Satellite TV Providers"
+    },
+    {
+      "id": "in_market/telecom/internet_service_providers",
+      "name": "In-market / Telecom / Internet Service Providers",
+      "type": "in_market",
+      "category": "Telecom",
+      "label": "Internet Service Providers"
+    },
+    {
+      "id": "in_market/telecom/mobile_network_providers",
+      "name": "In-market / Telecom / Mobile Network Providers",
+      "type": "in_market",
+      "category": "Telecom",
+      "label": "Mobile Network Providers"
+    },
+    {
+      "id": "in_market/travel/air_travel_by_class",
+      "name": "In-market / Travel / Air Travel (by Class)",
+      "type": "in_market",
+      "category": "Travel",
+      "label": "Air Travel (by Class)"
+    },
+    {
+      "id": "in_market/travel/air_travel_by_destination",
+      "name": "In-market / Travel / Air Travel (by Destination)",
+      "type": "in_market",
+      "category": "Travel",
+      "label": "Air Travel (by Destination)"
+    },
+    {
+      "id": "in_market/travel/bus_rail_travel",
+      "name": "In-market / Travel / Bus & Rail Travel",
+      "type": "in_market",
+      "category": "Travel",
+      "label": "Bus & Rail Travel"
+    },
+    {
+      "id": "in_market/travel/car_rental",
+      "name": "In-market / Travel / Car Rental",
+      "type": "in_market",
+      "category": "Travel",
+      "label": "Car Rental"
+    },
+    {
+      "id": "in_market/travel/cruises",
+      "name": "In-market / Travel / Cruises",
+      "type": "in_market",
+      "category": "Travel",
+      "label": "Cruises"
+    },
+    {
+      "id": "in_market/travel/hotels_accommodations",
+      "name": "In-market / Travel / Hotels & Accommodations",
+      "type": "in_market",
+      "category": "Travel",
+      "label": "Hotels & Accommodations"
+    },
+    {
+      "id": "in_market/travel/vacation_packages",
+      "name": "In-market / Travel / Vacation Packages",
+      "type": "in_market",
+      "category": "Travel",
+      "label": "Vacation Packages"
+    }
+  ],
+  "life_events": [],
+  "custom_segment_recipes": [],
+  "counts": {
+    "detailed_demographics": 24,
+    "affinity": 90,
+    "in_market": 165
+  }
+}

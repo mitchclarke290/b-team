@@ -1,0 +1,49 @@
+{
+  "status": "filled",
+  "sources": [
+    "https://support.google.com/google-ads/answer/6280012",
+    "https://support.google.com/google-ads/answer/7331111",
+    "https://support.google.com/google-ads/answer/2375416",
+    "https://support.google.com/google-ads/answer/17092074"
+  ],
+  "structured_snippet_headers": [
+    "Amenities",
+    "Brands",
+    "Courses",
+    "Degree programs",
+    "Destinations",
+    "Featured hotels",
+    "Insurance coverage",
+    "Models",
+    "Neighborhoods",
+    "Service catalog",
+    "Shows",
+    "Styles",
+    "Types"
+  ],
+  "structured_snippet_rules": {
+    "min_values": 3,
+    "recommend_values": 4,
+    "max_values": 10,
+    "value_max_chars": 25,
+    "header_must_match_values": true,
+    "not_clickable": true
+  },
+  "asset_types_in_scope": [
+    "responsive_search_ad",
+    "sitelink",
+    "callout",
+    "structured_snippet",
+    "call",
+    "location",
+    "price",
+    "promotion",
+    "image",
+    "business_name_logo"
+  ],
+  "search_themes": {
+    "max_per_asset_group": 50,
+    "role": "PMax / AI Max signal, not a keyword match type",
+    "max_chars": 80
+  }
+}

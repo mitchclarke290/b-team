@@ -1,0 +1,269 @@
+{
+  "client_description": "Simply Solar (AHT Ventures) helps homeowners go solar at $0 out of pocket when approved, often with a free roof replacement or reimbursement. Leads are sold through to Sunny Mac. Primary offer for this flight: free roof + solar.",
+  "geo_needs_confirmation": true,
+  "audience_packages": [
+    {
+      "name": "Homeowners",
+      "rationale": "Offer is homeowner-only (no renters). $600/day is enough for one ICP; a second split would starve Search and DGen."
+    }
+  ],
+  "shared": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "Homeowners",
+        "age_range": [
+          "25+"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Middle to lower-middle"
+        ],
+        "geo_targets": [
+          "Included service area (list pending)",
+          "Excluded service area (list pending)"
+        ],
+        "interests_behaviors": [
+          "Homeowners",
+          "Roof replacement / home improvement",
+          "Residential solar"
+        ],
+        "custom_audiences": [
+          "None at launch"
+        ],
+        "exclusions": [
+          "Renters / non-homeowners",
+          "Excluded service area (list pending)",
+          "Past customers if a list is supplied later"
+        ]
+      }
+    ]
+  },
+  "google": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "Homeowners",
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25–34"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35–44"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45–54"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55–64"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_0_50",
+            "label": "Lower 50%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41–50%"
+          }
+        ],
+        "geo_targets": [
+          "Included service area (list pending)",
+          "Excluded service area (list pending)"
+        ],
+        "custom_audiences": [],
+        "search_history_seed": [
+          "free roof replacement with solar",
+          "new roof with solar installation",
+          "solar panels for home",
+          "residential solar installation cost",
+          "home solar company near me",
+          "roof replacement and solar panels",
+          "solar at zero out of pocket",
+          "homeowner solar quote",
+          "rooftop solar installers",
+          "solar roof reimbursement program",
+          "home improvement credit solar",
+          "replace roof go solar",
+          "best solar company for homeowners",
+          "solar panel installation homeowners",
+          "high efficiency home solar",
+          "25 year solar warranty",
+          "solar energy production guarantee",
+          "lifetime solar rate lock",
+          "free solar consultation homeowners",
+          "solar vs new roof cost",
+          "asphalt shingle replacement solar",
+          "reroof with solar panels",
+          "solar lease vs buy home",
+          "ppa solar homeowner",
+          "cash purchase solar panels",
+          "net metering home solar",
+          "utility interconnection residential solar",
+          "home battery with solar",
+          "tesla solar roof vs panels",
+          "sunrun solar reviews",
+          "emt solar competitor",
+          "trinity solar homeowner",
+          "momentum solar reviews",
+          "palmetto solar quote",
+          "venture solar installation",
+          "energy sage solar quotes",
+          "this old house solar roof",
+          "clean energy solar incentives homeowners",
+          "srec home solar",
+          "federal solar tax credit homeowners",
+          "roof warranty with solar mount",
+          "solar panel roof leak concerns",
+          "old roof solar install",
+          "10 year roof reimbursement solar",
+          "free roof solar program",
+          "solar company that replaces roof",
+          "home solar for high electric bill",
+          "cut electric bill with solar",
+          "local solar installer homeowners",
+          "book solar consultation online",
+          "simply solar programs",
+          "mysimplysolar reviews"
+        ],
+        "browsing_history_seed": [
+          "https://emtsolar.com/",
+          "https://www.sunrun.com/",
+          "https://www.tesla.com/solarpanels",
+          "https://www.tesla.com/solarroof",
+          "https://www.trinitysolar.com/",
+          "https://www.trinitysolar.com/service-areas/new-jersey/",
+          "https://palmetto.com/",
+          "https://palmetto.com/local/new-jersey/",
+          "https://www.momentumsolar.com/",
+          "https://venturesolar.com/",
+          "https://sunbreaksolar.com/",
+          "https://www.sunpower.com/",
+          "https://www.sunnova.com/",
+          "https://www.solarreviews.com/",
+          "https://www.energysage.com/",
+          "https://qcells.com/",
+          "https://www.enphase.com/",
+          "https://www.solaredge.com/",
+          "https://www.gafenergy.com/",
+          "https://dep.nj.gov/cleanenergy/technologies/solar/",
+          "https://njcleanenergy.com/",
+          "https://www.nj.gov/bpu/",
+          "https://www.energy.gov/eere/solar/homeowners-guide-going-solar",
+          "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+          "https://www.nrel.gov/solar/",
+          "https://www.seia.org/",
+          "https://www.thisoldhouse.com/solar",
+          "https://www.energystar.gov/products/solar_photovoltaic"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "detailed_demographics/homeownership_status/homeowners",
+            "label": "Homeowners"
+          },
+          {
+            "id": "in_market/home_garden/home_improvement_roofing",
+            "label": "Home Improvement (Roofing)"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/green_living_enthusiasts",
+            "label": "Green Living Enthusiasts"
+          },
+          {
+            "id": "affinity/home_garden/do-it-yourselfers",
+            "label": "Do-It-Yourselfers"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/family-focused",
+            "label": "Family-Focused"
+          }
+        ],
+        "exclusions": [
+          "Renters",
+          "Excluded service area (list pending)"
+        ],
+        "suggestions_not_in_catalog": [
+          "Residential solar in-market is not in the pick-list — used Roofing in-market + Green Living affinity instead"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "Homeowners",
+        "age_range": [
+          {
+            "min": 25,
+            "max": 65,
+            "label": "25–65"
+          }
+        ],
+        "gender": [
+          {
+            "id": 0,
+            "label": "All"
+          }
+        ],
+        "income": [],
+        "geo_targets": [
+          "Included service area (list pending)",
+          "Excluded service area (list pending)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "interests/hobbies_and_activities/home_and_garden_home_improvement",
+            "label": "Home and garden (Home improvement)"
+          },
+          {
+            "id": "interests/hobbies_and_activities/home_and_garden_diy",
+            "label": "Home and garden (DIY)"
+          },
+          {
+            "id": "demographics/parents/all_parents",
+            "label": "All Parents"
+          }
+        ],
+        "custom_audiences": [],
+        "exclusions": [
+          "Meta detailed-targeting exclusions removed (2025). Narrative: no renters; excluded service area when the list exists."
+        ],
+        "suggestions_not_in_catalog": [
+          "Solar as a Meta interest is not in the team pick-list — using Home improvement + DIY + All Parents",
+          "Meta homeownership is not in the catalog — do not free-type a homeowner ID"
+        ]
+      }
+    ]
+  },
+  "linkedin": {
+    "status": "skipped"
+  },
+  "lsa": {
+    "status": "skipped"
+  },
+  "tiktok": {
+    "status": "skipped"
+  }
+}

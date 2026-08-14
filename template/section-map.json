@@ -1,0 +1,50 @@
+{
+  "status": "mapped",
+  "doc_url": "https://docs.google.com/document/d/1IxPmVt1OoRmy2Q3s4Ma1qlwVMYoRrUWLJ10OD-glswQ/edit",
+  "doc_id": "1IxPmVt1OoRmy2Q3s4Ma1qlwVMYoRrUWLJ10OD-glswQ",
+  "notes": "Headings match the live Campaign Brief Doc. brief.md must use these heading strings. Live Doc copy+fill is still stretch.",
+  "v1_fill": ["cover", "budget", "targeting.shared", "targeting.google", "targeting.meta", "copy.fixed", "copy.mads", "copy.gads", "search", "ab_schedule"],
+  "v1_skip_unless_requested": ["targeting.linkedin", "targeting.lsa", "targeting.tiktok", "cover.platforms extras beyond meta/google"],
+  "never_fill": ["launch_checklist", "ad_previews"],
+  "headings": [
+    { "doc": "Client Name:", "json": "/cover/client_name", "owner": "intake" },
+    { "doc": "Campaign Goal (List a specific KPI)l:", "json": "/cover/campaign_goal", "owner": "intake", "notes": "Typo is in the source Doc; keep the heading string identical when filling." },
+    { "doc": "Ad Budget:", "json": "/cover/ad_budget", "owner": "intake" },
+    { "doc": "Strategy Due Date:", "json": "/cover/strategy_due_date", "owner": "intake" },
+    { "doc": "Estimated Ad Start / End Dates:", "json": "/cover/estimated_flight", "owner": "intake" },
+    { "doc": "Platforms:", "json": "/cover/platforms", "owner": "intake" },
+    { "doc": "New Ad Accounts Needed?", "json": "/cover/new_ad_accounts", "owner": "intake" },
+    { "doc": "WhatConverts Needed?", "json": "/cover/whatconverts", "owner": "intake" },
+    { "doc": "Audience Targeting Details", "json": "/cover/audience_targeting_details", "owner": "research" },
+    { "doc": "Offer or Promo:", "json": "/cover/offer_or_promo", "owner": "intake" },
+    { "doc": "Call to Action:", "json": "/cover/call_to_action", "owner": "copy" },
+    { "doc": "Creative Assets (Link to Drive):", "json": "/cover/creative_assets_url", "owner": "intake" },
+    { "doc": "Lead Follow Up:", "json": "/cover/lead_follow_up", "owner": "intake" },
+    { "doc": "Any Notes or Client Requests:", "json": "/cover/notes_or_requests", "owner": "intake" },
+
+    { "doc": "Budget Breakdown", "json": "/budget/tiers", "owner": "budget" },
+    { "doc": "Good", "json": "/budget/tiers/0", "owner": "budget" },
+    { "doc": "Better", "json": "/budget/tiers/1", "owner": "budget" },
+    { "doc": "Best", "json": "/budget/tiers/2", "owner": "budget" },
+
+    { "doc": "Targeting/Audience", "json": "/targeting/shared", "owner": "targeting" },
+    { "doc": "Client Description", "json": "/targeting/client_description", "owner": "research" },
+    { "doc": "In-Platform | LinkedIn", "json": "/targeting/linkedin", "owner": "targeting" },
+    { "doc": "In-Platform | Google", "json": "/targeting/google", "owner": "targeting" },
+    { "doc": "In-Platform | LSA", "json": "/targeting/lsa", "owner": "targeting" },
+    { "doc": "In-Platform | Meta", "json": "/targeting/meta", "owner": "targeting" },
+    { "doc": "In-Platform | TikTok", "json": "/targeting/tiktok", "owner": "targeting" },
+
+    { "doc": "Fixed Ad Copy", "json": "/copy/fixed", "owner": "copy" },
+    { "doc": "MAds — {audience}", "json": "/copy/mads/ad_sets", "owner": "copy", "notes": "One live-Doc tab per Meta ad set. Template tab MAds - Ad Group stays unused." },
+    { "doc": "Search — {theme}", "json": "/copy/gads/search", "owner": "copy", "notes": "One tab per Search ad group. Keywords and negatives live on the same tab. Template tab GAds - Ad Group stays unused." },
+    { "doc": "DGen — {audience}", "json": "/copy/gads/dgen", "owner": "copy" },
+    { "doc": "PMax — {audience}", "json": "/copy/gads/pmax", "owner": "copy", "notes": "Only when PMax is on the Campaign Brief." },
+    { "doc": "GAds - Universal Keywords", "json": "/search/universal", "owner": "search" },
+    { "doc": "GAds - Assets & Extensions", "json": "/search/assets", "owner": "search" },
+
+    { "doc": "A/B Schedule", "json": "/ab_schedule", "owner": "copy" },
+    { "doc": "Launch Checklist", "json": "/launch_checklist", "owner": "launch_ops" },
+    { "doc": "Ad Previews", "json": "/ad_previews", "owner": "launch_ops" }
+  ]
+}

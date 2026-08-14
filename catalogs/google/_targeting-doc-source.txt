@@ -1,0 +1,66 @@
+1. Detailed Demographics 
+These are exact targeting parameters based on factual life circumstances. 
+* Parental Status 
+ * Parents of Infants (0-1 years) 
+ * Parents of Toddlers (1-3 years) 
+ * Parents of Preschoolers (4-5 years) 
+ * Parents of Grade Schoolers (6-12 years) 
+ * Parents of Teens (13-17 years) 
+* Marital Status 
+ * Single 
+ * In a Relationship 
+ * Married 
+* Education 
+ * Current College Students 
+ * Highest Level of Educational Attainment: High School Graduate 
+ * Highest Level of Educational Attainment: Bachelor's Degree 
+ * Highest Level of Educational Attainment: Advanced Degree 
+* Homeownership Status 
+ * Homeowners 
+ * Renters 
+* Employment (Primarily Search Network) 
+ * Company Size: Small Employer (1-249 employees) 
+ * Company Size: Large Employer (250+ employees) 
+ * Industry: Construction 
+ * Industry: Education 
+ * Industry: Finance 
+ * Industry: Healthcare 
+ * Industry: Hospitality 
+ * Industry: Manufacturing 
+ * Industry: Real Estate 
+ * Industry: Technology 
+2. Affinity Audiences 
+These target users based on their long-term lifestyle habits, passions, and identities. 
+* Banking & Finance: Avid Investors. 
+* Beauty & Wellness: Beauty Mavens, Frequently Visits Salons. 
+* Food & Dining: Coffee Shop Regulars, Fast Food Cravers, Foodies, Frequently Dines Out (Breakfast, Lunch, Dinner), Cooking Enthusiasts (30 Minute Chefs, Aspiring Chefs). 
+* Home & Garden: Do-It-Yourselfers, Home Decor Enthusiasts. 
+* Lifestyles & Hobbies: Art & Theater Aficionados, Business Professionals, Family-Focused, Fashionistas, Frequently Attends Live Events, Green Living Enthusiasts, Nightlife Enthusiasts, Outdoor Enthusiasts, Shutterbugs, Thrill Seekers, Pet Lovers (Cat Lovers, Dog Lovers). 
+* Media & Entertainment: Book Lovers, Comics & Animation Fans, Light TV Viewers, Gamers (Action, Adventure & Strategy, Casual & Social, Driving & Racing, Hardcore, Roleplaying, Shooter, Sports Game Fans). Movie Lovers (Action & Adventure, Comedy, Family, Horror, Romance & Drama, Sci-Fi & Fantasy, South Asian Film Fans). Music Lovers (Blues, Classical, Country, Electronic Dance, Folk & Traditional, Indie & Alternative, Jazz, Metalheads, Pop, Rap & Hip Hop, Rock, Spanish-Language, World Music). TV Lovers (Documentary, Family, Game/Reality/Talk Shows, Sci-Fi & Fantasy, TV Comedy, TV Drama). 
+* News & Politics: Avid Business News Readers, Avid Local News Readers, Avid Political News Readers, Avid World News Readers, Entertainment News Enthusiasts, Men's Media Fans, Women's Media Fans. 
+* Shoppers: Bargain Hunters, Luxury Shoppers, Shopaholics, Value Seekers. 
+* Sports & Fitness: Health & Fitness Buffs, Sports Fans (American Football, Baseball, Basketball, etc.). 
+* Technology: Mobile Enthusiasts, Social Media Enthusiasts, Technophiles. 
+* Travel: Business Travelers, Travel Buffs (Beachbound Travelers, Family Vacationers, Luxury Travelers, Snowbound Travelers). 
+* Vehicles & Transportation: Auto Enthusiasts, Motorcycle Enthusiasts, Performance & Luxury Vehicle Enthusiasts, Truck & SUV Enthusiasts. 
+3. In-Market Audiences 
+These target users showing active, recent purchase intent and shopping behavior. Because this covers almost every retail and B2B category, it is deeply nested. 
+* Apparel & Accessories: Activewear, Costumes, Eyewear (Sunglasses), Formal Wear (Bridal Wear, Suits & Business Attire), Handbags, Jewelry & Watches (Fine Jewelry, Watches, Wedding & Engagement Rings), Lingerie, Luggage, Men's Apparel (Outerwear, Shoes, Swimwear, Wallets & Briefcases), Women's Apparel (Outerwear, Shoes, Swimwear, Wallets & Purses). 
+* Autos & Vehicles: Auto Parts & Accessories, Motor Vehicles by Condition (New, Used), Motor Vehicles by Brand (Acura, Alfa Romeo, Audi, BMW, Chevrolet, Dodge, Ford, Honda, Toyota, etc.), Motor Vehicles by Type (Classic Vehicles, Compact Cars, Convertibles, Coupes, Crossovers, Hatchbacks, Luxury Vehicles, Minivans, Off-Road Vehicles, Pickup Trucks, Sedans, Sports Cars, SUVs, Station Wagons). 
+* Baby & Children's Products: Child Car Seats, Baby & Children's Apparel, Baby Monitors, Diapers & Baby Hygiene, Strollers, Toys. 
+* Beauty & Personal Care: Bath & Body Products, Hair Care, Makeup & Cosmetics, Perfumes & Fragrances, Skin Care. 
+* Business Services: Advertising & Marketing Services, Business Financial Services (Commercial Lending, Payroll), Business Technology (Enterprise Software, Web Hosting), HR Services, Office Supplies, Office Furniture, Signage & Printing. 
+* Computers & Peripherals: Computers (Desktops, Laptops, Tablets), Computer Accessories (Keyboards, Mice), Monitors, Printers & Scanners. 
+* Consumer Electronics: Audio (Headphones & Headsets, Speakers), Cameras & Camcorders, Game Consoles (Nintendo, PlayStation, Xbox), Home Audio, Mobile Phones, Televisions. 
+* Dating Services: Matchmaking Services, Online Dating Apps. 
+* Education: Primary & Secondary Schools, Post-Secondary Education (Colleges & Universities), Test Preparation & Tutoring. 
+* Employment: Career Consulting, IT & Technical Jobs, Resume Writing Services, Sales & Marketing Jobs, Temporary & Seasonal Jobs. 
+* Event Tickets: Concert & Music Festival Tickets, Performing Arts (Broadway & Theater Tickets), Sports Tickets (American Football, Baseball, Basketball, Hockey, Soccer). 
+* Financial Services: Banking Services (Checking Accounts, Savings Accounts, Credit Cards), Insurance (Auto, Health, Home, Life, Travel), Investment Services, Loans (Home Loans/Mortgages, Personal Loans, Student Loans), Tax Preparation Services. 
+* Gifts & Occasions: Flowers, Gift Baskets, Greeting Cards, Holiday Items, Party Supplies, Wedding Planning. 
+* Home & Garden: Home Appliances (Coffee & Espresso Makers, Juicers & Blenders, Mixers, Vacuums, Washers & Dryers, Refrigerators, Ovens), Home Improvement (Doors & Windows, Flooring, Plumbing, Roofing), Home Furnishings (Bedroom, Living Room, Mattresses), Outdoor & Garden (BBQs & Grills, Garden & Outdoor Furniture, Lawn Mowers, Pools & Spas). 
+* Real Estate: Commercial Properties, Residential Properties (For Rent, For Sale, New Construction, Pre-owned Homes). 
+* Software: Accounting Software, Antivirus & Security, CRM Software, Design & Multimedia Software, Operating Systems, Video Editing Software. 
+* Sports & Fitness: Bicycles & Accessories, Fitness Equipment (Treadmills, Weights), Golf Equipment, Outdoor Recreation (Camping, Fishing, Hiking), Team Sports Equipment. 
+* Telecom: Cable & Satellite TV Providers, Internet Service Providers, Mobile Network Providers. 
+* Travel: Air Travel (by Class, by Destination), Bus & Rail Travel, Car Rental, Cruises, Hotels & Accommodations, Vacation Packages.

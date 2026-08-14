@@ -1,0 +1,71 @@
+{
+  "status": "partial",
+  "notes": "Platform-finite enums are filled from Google Ads API v23 campaign_criterion + Help Center. User pick-lists (affinity, in-market, detailed demographics, life events, custom segments) are pending in targeting-catalog.json.",
+  "sources": [
+    "https://developers.google.com/google-ads/api/fields/v23/campaign_criterion",
+    "https://support.google.com/google-ads/answer/2497941",
+    "https://support.google.com/google-ads/answer/1722043",
+    "https://support.google.com/google-ads/answer/7478529"
+  ],
+  "demographics": {
+    "age_ranges": [
+      { "id": "AGE_RANGE_18_24", "label": "18–24" },
+      { "id": "AGE_RANGE_25_34", "label": "25–34" },
+      { "id": "AGE_RANGE_35_44", "label": "35–44" },
+      { "id": "AGE_RANGE_45_54", "label": "45–54" },
+      { "id": "AGE_RANGE_55_64", "label": "55–64" },
+      { "id": "AGE_RANGE_65_UP", "label": "65+" },
+      { "id": "AGE_RANGE_UNDETERMINED", "label": "Undetermined" }
+    ],
+    "genders": [
+      { "id": "MALE", "label": "Male" },
+      { "id": "FEMALE", "label": "Female" },
+      { "id": "UNDETERMINED", "label": "Undetermined" }
+    ],
+    "parental_status": [
+      { "id": "PARENT", "label": "Parent" },
+      { "id": "NOT_A_PARENT", "label": "Not a parent" },
+      { "id": "UNDETERMINED", "label": "Undetermined" }
+    ],
+    "household_income": [
+      { "id": "INCOME_RANGE_90_UP", "label": "Top 10%" },
+      { "id": "INCOME_RANGE_80_90", "label": "11–20%" },
+      { "id": "INCOME_RANGE_70_80", "label": "21–30%" },
+      { "id": "INCOME_RANGE_60_70", "label": "31–40%" },
+      { "id": "INCOME_RANGE_50_60", "label": "41–50%" },
+      { "id": "INCOME_RANGE_0_50", "label": "Lower 50%" },
+      { "id": "INCOME_RANGE_UNDETERMINED", "label": "Undetermined" }
+    ]
+  },
+  "devices": ["DESKTOP", "MOBILE", "TABLET", "CONNECTED_TV"],
+  "location": {
+    "modes": ["country", "region", "city", "postal_code", "radius"],
+    "radius_min_km": 1,
+    "presence": ["PRESENCE", "PRESENCE_OR_INTEREST", "SEARCH_INTEREST"],
+    "notes": "Locations are per-client (from the packet), not a global catalog."
+  },
+  "audience_segments": {
+    "search_campaign_availability": {
+      "affinity": true,
+      "custom": false,
+      "detailed_demographics": true,
+      "life_events": false,
+      "in_market": true,
+      "your_data": true
+    },
+    "display_demandgen_video_availability": {
+      "affinity": true,
+      "custom": true,
+      "detailed_demographics": true,
+      "life_events": true,
+      "in_market": true,
+      "your_data": true
+    },
+    "pmax_note": "Audience signals are guidance, not a hard cap. Ads may serve outside the signal."
+  },
+  "keyword_match_types": ["BROAD", "PHRASE", "EXACT"],
+  "negative_keyword_match_types": {
+    "values": ["BROAD", "PHRASE", "EXACT"],
+    "notes": "Negative match types do not cover close variants, plurals, or synonyms. Those must be listed explicitly. Misspellings and casing are covered automatically."
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Campaign Brief (matches the Google Doc template)",
+  "type": "object",
+  "required": ["slug", "cover", "qa"],
+  "properties": {
+    "slug": { "type": "string" },
+    "cover": {
+      "type": "object",
+      "required": ["client_name", "platforms"],
+      "properties": {
+        "client_name": { "type": "string" },
+        "campaign_goal": { "type": "string" },
+        "ad_budget": { "type": "string" },
+        "strategy_due_date": { "type": "string" },
+        "estimated_flight": {
+          "type": "object",
+          "properties": {
+            "start": { "type": "string" },
+            "end": { "type": "string" },
+            "note": { "type": "string", "default": "Ads should be launched Monday-Thursday for quality assurance." }
+          }
+        },
+        "platforms": {
+          "type": "object",
+          "properties": {
+            "meta": { "type": "boolean" },
+            "google_ads": {
+              "type": "object",
+              "properties": {
+                "enabled": { "type": "boolean" },
+                "search": { "type": "boolean" },
+                "pmax": { "type": "boolean" },
+                "dgen": { "type": "boolean" },
+                "youtube": { "type": "boolean" }
+              }
+            },
+            "linkedin": { "type": "boolean" },
+            "tiktok": { "type": "boolean" },
+            "reddit": { "type": "boolean" },
+            "pinterest": { "type": "boolean" },
+            "lsa": { "type": "boolean" },
+            "other": { "type": "string" }
+          }
+        },
+        "new_ad_accounts": { "enum": ["yes", "no", "other"] },
+        "new_ad_accounts_other": { "type": "string" },
+        "whatconverts": { "enum": ["yes", "no", "other"] },
+        "whatconverts_other": { "type": "string" },
+        "audience_targeting_details": { "type": "string" },
+        "offer_or_promo": { "type": "string" },
+        "call_to_action": { "type": "string" },
+        "creative_assets_url": { "type": "string" },
+        "lead_follow_up": {
+          "type": "object",
+          "properties": {
+            "retargeting_ad": { "type": "boolean" },
+            "email_automation": { "type": "boolean" },
+            "sms_automation": { "type": "boolean" }
+          }
+        },
+        "notes_or_requests": { "type": "string" }
+      }
+    },
+    "budget": {
+      "type": "object",
+      "properties": {
+        "status": { "enum": ["ok", "pending"] },
+        "currency": { "type": "string" },
+        "period": { "enum": ["daily", "monthly"] },
+        "tiers": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "enum": ["Good", "Better", "Best"] },
+              "suggested_ad_spend": { "type": "number" },
+              "estimated_cpc": { "type": "number" },
+              "estimated_clicks": { "type": "number" },
+              "estimated_conversions": { "type": "number" },
+              "benchmark_ref": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "targeting": {
+      "type": "object",
+      "properties": {
+        "client_description": { "type": "string" },
+        "shared": { "$ref": "#/$defs/audience_block" },
+        "linkedin": { "$ref": "#/$defs/audience_block" },
+        "google": { "$ref": "#/$defs/google_audience_block" },
+        "lsa": { "$ref": "#/$defs/lsa_block" },
+        "meta": { "$ref": "#/$defs/audience_block" },
+        "tiktok": { "$ref": "#/$defs/audience_block" }
+      }
+    },
+    "copy": {
+      "type": "object",
+      "properties": {
+        "fixed": {
+          "type": "object",
+          "properties": {
+            "landing_page": { "type": "string" },
+            "variants": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "creative_image": { "type": "string" },
+                  "ad_copy": { "type": "string" },
+                  "creative_text": { "type": "string" },
+                  "headline": { "type": "string" },
+                  "description": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "mads": {
+          "type": "object",
+          "properties": {
+            "landing_page": { "type": "string" },
+            "primary_text": { "type": "array" },
+            "headlines": { "type": "array" },
+            "descriptions": { "type": "array" },
+            "cta": { "type": "string" }
+          }
+        },
+        "gads": {
+          "type": "object",
+          "properties": {
+            "landing_page": { "type": "string" },
+            "search": { "type": "object" },
+            "dgen": { "type": "object" },
+            "pmax": { "type": "object" },
+            "short_headlines": { "type": "array" },
+            "long_headlines": { "type": "array" },
+            "descriptions": { "type": "array" }
+          }
+        }
+      }
+    },
+    "search": {
+      "type": "object",
+      "properties": {
+        "ad_group": {
+          "type": "object",
+          "properties": {
+            "keywords": { "type": "array" },
+            "negative_keywords": { "type": "array" }
+          }
+        },
+        "ad_groups": { "type": "array" },
+        "universal": {
+          "type": "object",
+          "properties": {
+            "keywords": { "type": "array" },
+            "negative_keywords": { "type": "array" }
+          }
+        },
+        "assets": {
+          "type": "object",
+          "properties": {
+            "callouts": { "type": "array" },
+            "structured_snippets": { "type": "array" },
+            "sitelinks": { "type": "array" }
+          }
+        },
+        "search_themes": { "type": "array" }
+      }
+    },
+    "ab_schedule": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "week": { "enum": ["Week 0", "Week 2", "Week 4"] },
+          "title": { "type": "string" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "research": { "type": "object" },
+    "qa": {
+      "type": "object",
+      "required": ["passed"],
+      "properties": {
+        "passed": { "type": "boolean" },
+        "failures": { "type": "array" },
+        "warnings": { "type": "array" }
+      }
+    },
+    "blockers": { "type": "array", "items": { "type": "string" } }
+  },
+  "$defs": {
+    "audience_block": {
+      "type": "object",
+      "properties": {
+        "status": { "enum": ["ok", "pending", "skipped"] },
+        "age_range": { "type": "array" },
+        "gender": { "type": "array" },
+        "income": { "type": "array" },
+        "geo_targets": { "type": "array" },
+        "interests_behaviors": { "type": "array" },
+        "job_attributes": { "type": "array" },
+        "custom_audiences": { "type": "array" },
+        "exclusions": { "type": "array" },
+        "audiences": { "type": "array" }
+      }
+    },
+    "google_audience_block": {
+      "type": "object",
+      "properties": {
+        "status": { "enum": ["ok", "pending", "skipped"] },
+        "age_range": { "type": "array" },
+        "gender": { "type": "array" },
+        "income": { "type": "array" },
+        "geo_targets": { "type": "array" },
+        "custom_audiences": { "type": "array" },
+        "search_history_seed": { "type": "array" },
+        "browsing_history_seed": { "type": "array" },
+        "interests_behaviors": { "type": "array" },
+        "exclusions": { "type": "array" },
+        "audiences": { "type": "array" }
+      }
+    },
+    "lsa_block": {
+      "type": "object",
+      "properties": {
+        "status": { "enum": ["ok", "pending", "skipped"] },
+        "geo_targets": { "type": "array" },
+        "categories": { "type": "array" },
+        "exclusions": { "type": "array" }
+      }
+    }
+  }
+}

@@ -1,0 +1,548 @@
+{
+  "cta_label": "Learn More",
+  "landing_page_notes": "Primary conversion URL is https://mysimplysolar.com/booking-page/. Offer sitelink: https://mysimplysolar.com/simply-solar-programs/. If CPL stays above $40, build a dedicated free-roof CPC LP with Calendly + click-to-call.",
+  "fixed": {
+    "status": "skipped",
+    "variants": []
+  },
+  "mads": {
+    "cta": "LEARN_MORE",
+    "ad_sets": [
+      {
+        "name": "Homeowners",
+        "audience": "Homeowners",
+        "landing_page": "https://mysimplysolar.com/booking-page/",
+        "primary_text": [
+          {
+            "text": "Need a new roof? Simply Solar replaces it at $0 out of pocket when you go solar, if approved. Book a free consult today."
+          },
+          {
+            "text": "Homeowners: go solar at $0 out of pocket when approved, with a free roof replacement on the table. Schedule a free consult."
+          },
+          {
+            "text": "Roof under 10 years? Ask about reimbursement with solar. Need a roof? We can cover it when approved. Book a free consult."
+          },
+          {
+            "text": "Stop patching shingles and paying a climbing bill. Simply Solar can replace the roof when you go solar, if you are approved."
+          },
+          {
+            "text": "See the programs, then book. Free roof, reimbursement, or a home improvement credit. Simply Solar will map the right fit."
+          },
+          {
+            "text": "Simply Solar bundles high-efficiency panels with a free roof replacement when you qualify. See the programs, then book a free consultation to check the roof."
+          },
+          {
+            "text": "Go solar at $0 out of pocket when approved, and pair it with a new roof, a reimbursement check, or a home improvement credit. Learn more with Simply Solar."
+          },
+          {
+            "text": "This program is for homeowners, not renters. If the roof is tired, ask how Simply Solar can replace it when you go solar. Book a free consult to see if you qualify."
+          },
+          {
+            "text": "A 25-year warranty on the system and the roof, plus a production check if output falls short. Simply Solar keeps the offer simple. Schedule your free consult."
+          },
+          {
+            "text": "One project, two jobs: new panels and a new roof. Simply Solar handles both when you qualify. Book a free consultation and walk the roof with the team."
+          },
+          {
+            "text": "Friendly, local, and built for homeowners. Simply Solar explains the roof program in plain language, then books a free consult so you can see if you qualify."
+          },
+          {
+            "text": "Compare the bill to the roof estimate. If both hurt, the Simply Solar program is built for that. Free roof with solar when approved. Book a consult today."
+          },
+          {
+            "text": "Lifetime rate lock. Energy production guarantee. 25-year coverage on panels and roof. The fine print lives on the site. The next step is a free consult."
+          },
+          {
+            "text": "Start saving with solar and stop delaying the roof. When approved, Simply Solar can replace it at $0 out of pocket. Book a free homeowner consultation."
+          },
+          {
+            "text": "Approved homeowners can start solar at $0 out of pocket. Add a free roof replacement, reimbursement, or a home improvement credit up to $12,000. Learn more today and book the consult."
+          },
+          {
+            "text": "If you already replaced the roof, ask about reimbursement when you switch to solar. If you still need one, ask about replacement at $0 out of pocket when approved. Free consult for homeowners."
+          },
+          {
+            "text": "High-efficiency solar, a roof that is actually covered, and a rate lock for the life of the system when you qualify. Start with Simply Solar’s free consultation and see which program fits."
+          },
+          {
+            "text": "No credit-score talk in the ads. Just a homeowner offer: solar at $0 out of pocket when approved, with roof replacement or reimbursement on the table. Book a free consult to learn more."
+          },
+          {
+            "text": "Tired of three contractor quotes that never line up? Ask Simply Solar about a roof-and-solar package when approved. Free consultation for homeowners, no renter leads, and a 25-year warranty."
+          },
+          {
+            "text": "Simply Solar is for homeowners ready to go solar and deal with the roof in the same conversation. $0 out of pocket when approved, plus replacement, reimbursement, or a credit. Learn more and book."
+          }
+        ],
+        "headlines": [
+          {
+            "text": "Free Roof With Solar"
+          },
+          {
+            "text": "New Roof, $0 Out of Pocket"
+          },
+          {
+            "text": "Solar + Roof Program"
+          },
+          {
+            "text": "Book a Free Consult"
+          },
+          {
+            "text": "$0 Out of Pocket Solar"
+          },
+          {
+            "text": "Roof Reimbursement"
+          },
+          {
+            "text": "25-Year Roof Warranty"
+          },
+          {
+            "text": "Replace Roof, Go Solar"
+          },
+          {
+            "text": "Homeowner Solar Program"
+          },
+          {
+            "text": "When You Are Approved"
+          },
+          {
+            "text": "Cut the Power Bill"
+          },
+          {
+            "text": "Free Roof When Approved"
+          },
+          {
+            "text": "New Roof With Solar"
+          },
+          {
+            "text": "Ask About Our Credit"
+          },
+          {
+            "text": "Schedule a Consult"
+          },
+          {
+            "text": "Roof + Solar Bundle"
+          },
+          {
+            "text": "Go Solar at $0 Down"
+          },
+          {
+            "text": "Home Improvement Credit"
+          },
+          {
+            "text": "Lifetime Rate Lock"
+          },
+          {
+            "text": "See If You Qualify"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "When approved"
+          },
+          {
+            "text": "Homeowners only"
+          },
+          {
+            "text": "$0 out of pocket"
+          },
+          {
+            "text": "Free consultation"
+          },
+          {
+            "text": "Roof with solar"
+          },
+          {
+            "text": "25-year warranty"
+          },
+          {
+            "text": "Roof reimbursement"
+          },
+          {
+            "text": "Credit up to $12,000"
+          },
+          {
+            "text": "Book your consult"
+          },
+          {
+            "text": "Replace the roof"
+          },
+          {
+            "text": "Go solar at home"
+          },
+          {
+            "text": "No renter program"
+          },
+          {
+            "text": "New roof, new solar"
+          },
+          {
+            "text": "Ask if you qualify"
+          },
+          {
+            "text": "Local solar team"
+          },
+          {
+            "text": "Roof under 10 years"
+          },
+          {
+            "text": "High-efficiency solar"
+          },
+          {
+            "text": "Start saving today"
+          },
+          {
+            "text": "Learn more today"
+          },
+          {
+            "text": "Simple solar programs"
+          }
+        ],
+        "cta": "LEARN_MORE"
+      }
+    ]
+  },
+  "gads": {
+    "landing_page": "https://mysimplysolar.com/booking-page/",
+    "search": {
+      "audience": "Homeowners",
+      "ad_groups": [
+        "Homeowners | Solar",
+        "Homeowners | Roof + Solar"
+      ],
+      "landing_page": "https://mysimplysolar.com/booking-page/",
+      "headlines": [
+        {
+          "text": "Free Roof With Solar"
+        },
+        {
+          "text": "Solar, $0 Out of Pocket"
+        },
+        {
+          "text": "New Roof, $0 Down"
+        },
+        {
+          "text": "Replace Your Roof"
+        },
+        {
+          "text": "25-Year Warranty"
+        },
+        {
+          "text": "Book a Free Consult"
+        },
+        {
+          "text": "Roof + Solar Bundle"
+        },
+        {
+          "text": "Cut Your Power Bill"
+        },
+        {
+          "text": "When Approved"
+        },
+        {
+          "text": "Roof Reimbursement"
+        },
+        {
+          "text": "Learn More Today"
+        },
+        {
+          "text": "Home Solar Program"
+        },
+        {
+          "text": "Free Roof When Approved"
+        },
+        {
+          "text": "Go Solar at $0 Down"
+        },
+        {
+          "text": "Solar for Homeowners"
+        },
+        {
+          "text": "New Roof With Solar"
+        },
+        {
+          "text": "Ask About Our Programs"
+        },
+        {
+          "text": "Schedule Your Consult"
+        },
+        {
+          "text": "Lifetime Rate Lock"
+        },
+        {
+          "text": "Home Improvement Credit"
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "Homeowners: new roof at $0 out of pocket when approved for solar. Book a free consult."
+        },
+        {
+          "text": "High-efficiency solar plus roof replacement or reimbursement. Schedule with Simply Solar."
+        },
+        {
+          "text": "25-year warranty on the system and the roof. Local team. Call 732-475-1123."
+        },
+        {
+          "text": "See if you qualify for free roof replacement with solar. This offer is for homeowners."
+        },
+        {
+          "text": "Go solar at $0 out of pocket when approved. Ask about a new roof or a reimbursement."
+        },
+        {
+          "text": "Roof under 10 years? Ask about reimbursement. Need a roof? We can cover it when approved."
+        },
+        {
+          "text": "Free consultation for homeowners. Review the bill, walk the roof, and map solar options."
+        },
+        {
+          "text": "Home improvement credit up to $12,000 when approved. See Simply Solar programs today."
+        },
+        {
+          "text": "Replace the roof and add panels in one project. $0 out of pocket when you qualify."
+        },
+        {
+          "text": "Lifetime rate lock and an energy production guarantee on a qualifying home solar install."
+        },
+        {
+          "text": "No renter leads. Simply Solar is built for homeowners ready to go solar and fix the roof."
+        },
+        {
+          "text": "Book online at the booking page or call 732-475-1123 to start a free consultation."
+        },
+        {
+          "text": "Friendly, plain-spoken solar for homeowners. Free roof with solar when you are approved."
+        },
+        {
+          "text": "Compare programs: free roof, roof reimbursement, or a home improvement credit with solar."
+        },
+        {
+          "text": "Tired of the bill and the roof? Simply Solar can handle both when you are approved."
+        },
+        {
+          "text": "Local install partner, homeowner consult, and a 25-year warranty on panels and roof."
+        },
+        {
+          "text": "Start saving with solar. Ask if a new roof is included when you qualify for the program."
+        },
+        {
+          "text": "See why homeowners bundle the roof with solar. Learn more, then book a free consult."
+        },
+        {
+          "text": "When approved, solar can start at $0 out of pocket. Check programs, then schedule."
+        },
+        {
+          "text": "Simply Solar: solar for the home, a roof that is covered, and a consult that is free."
+        }
+      ]
+    },
+    "dgen": {
+      "name": "Homeowners",
+      "audience": "Homeowners",
+      "landing_page": "https://mysimplysolar.com/booking-page/",
+      "headlines": [
+        {
+          "text": "Free Roof With Solar"
+        },
+        {
+          "text": "Solar, $0 Out of Pocket"
+        },
+        {
+          "text": "New Roof, $0 Down"
+        },
+        {
+          "text": "Replace Your Roof"
+        },
+        {
+          "text": "25-Year Warranty"
+        },
+        {
+          "text": "Book a Free Consult"
+        },
+        {
+          "text": "Roof + Solar Bundle"
+        },
+        {
+          "text": "Cut Your Power Bill"
+        },
+        {
+          "text": "When Approved"
+        },
+        {
+          "text": "Roof Reimbursement"
+        },
+        {
+          "text": "Learn More Today"
+        },
+        {
+          "text": "Home Solar Program"
+        },
+        {
+          "text": "Free Roof When Approved"
+        },
+        {
+          "text": "Go Solar at $0 Down"
+        },
+        {
+          "text": "Solar for Homeowners"
+        },
+        {
+          "text": "New Roof With Solar"
+        },
+        {
+          "text": "Ask About Our Programs"
+        },
+        {
+          "text": "Schedule Your Consult"
+        },
+        {
+          "text": "Lifetime Rate Lock"
+        },
+        {
+          "text": "Home Improvement Credit"
+        }
+      ],
+      "long_headlines": [
+        {
+          "text": "Need a New Roof? Get It Replaced at $0 Out of Pocket When You Go Solar, If Approved."
+        },
+        {
+          "text": "Go Solar at $0 Out of Pocket and Replace a Tired Roof When You Qualify for the Program."
+        },
+        {
+          "text": "Simply Solar Pairs High-Efficiency Panels With a Roof Replacement When You Are Approved."
+        },
+        {
+          "text": "Roof Under 10 Years? Ask About Reimbursement When You Switch Your Home to Solar Power."
+        },
+        {
+          "text": "Book a Free Consultation to See If You Qualify for a New Roof With Your Solar Install."
+        },
+        {
+          "text": "Homeowners: Free Roof Replacement With Solar Plus a 25-Year Warranty on System and Roof."
+        },
+        {
+          "text": "Tired of Patching Shingles and Paying the Bill? See the Roof-and-Solar Program Today."
+        },
+        {
+          "text": "When Approved, Solar Can Start at $0 Out of Pocket, With Roof Replacement or a Credit."
+        },
+        {
+          "text": "Get a 25-Year Warranty Covering Your Solar System and Roof After a Qualifying Install."
+        },
+        {
+          "text": "See If You Qualify for a Home Improvement Credit Up to $12,000 When You Go Solar."
+        },
+        {
+          "text": "Replace the Roof, Add the Panels, and Lock in a Rate With Simply Solar When Approved."
+        },
+        {
+          "text": "High-Efficiency Solar for Homeowners, Bundled With a New Roof When You Meet Program Rules."
+        },
+        {
+          "text": "Schedule a Free Consult. We'll Walk the Roof, Review the Bill, and Map the Solar Options."
+        },
+        {
+          "text": "No Renter Leads: This Program Is for Homeowners Ready to Go Solar and Fix the Roof."
+        },
+        {
+          "text": "Ask About Roof Reimbursement If You Already Replaced the Roof in the Last Ten Years."
+        },
+        {
+          "text": "A New Roof and Solar in One Project, at $0 Out of Pocket When You Are Approved."
+        },
+        {
+          "text": "Learn How Simply Solar Handles the Roof So You Can Focus on Switching to Solar Power."
+        },
+        {
+          "text": "Production Guarantee and Rate Lock Come With a Qualifying Simply Solar Home Install."
+        },
+        {
+          "text": "Free Consultation for Homeowners Comparing Solar Quotes and a Roof That Needs Work."
+        },
+        {
+          "text": "Start With a Consult: Roof Replacement, Reimbursement, or a Home Improvement Credit."
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "See if you qualify for a free roof with solar. Homeowners only. Book a free consult."
+        },
+        {
+          "text": "Solar at $0 out of pocket when approved, with roof replacement or reimbursement options."
+        },
+        {
+          "text": "Scroll less, book faster. Simply Solar walks the roof and reviews the bill with you."
+        },
+        {
+          "text": "25-year warranty on system and roof. Production guarantee. Rate lock when you qualify."
+        },
+        {
+          "text": "Need a roof and solar? One program, one consult. $0 out of pocket when approved."
+        },
+        {
+          "text": "Already replaced the roof? Ask about reimbursement when you switch the home to solar."
+        },
+        {
+          "text": "Home improvement credit up to $12,000 when approved. Learn more on the programs page."
+        },
+        {
+          "text": "This is not a renter offer. Homeowners can book a free Simply Solar consultation today."
+        },
+        {
+          "text": "High-efficiency panels, a new roof when approved, and a team that talks like a neighbor."
+        },
+        {
+          "text": "Call 732-475-1123 or book online. Free consult for homeowners comparing solar and roofing."
+        },
+        {
+          "text": "Stop delaying the roof because solar is next year. Ask about doing both when approved."
+        },
+        {
+          "text": "Plain-spoken programs: free roof, reimbursement, or credit. Simply Solar keeps it simple."
+        },
+        {
+          "text": "Get the roof handled so the solar install has a clean, warrantied place to live."
+        },
+        {
+          "text": "Book a consult. We'll tell you if replacement, reimbursement, or a credit fits your home."
+        },
+        {
+          "text": "Local homeowners, tired roofs, climbing bills. Simply Solar is built for that mix."
+        },
+        {
+          "text": "Learn more, then schedule. No credit-score language in the ads. Just the homeowner offer."
+        },
+        {
+          "text": "A new roof and solar in one conversation. Start at $0 out of pocket when you qualify."
+        },
+        {
+          "text": "Energy production guarantee plus 25-year coverage. See the site, then book a consult."
+        },
+        {
+          "text": "If the shingles are done, ask about free replacement with solar when you are approved."
+        },
+        {
+          "text": "Simply Solar programs are on the site. The next step is a free homeowner consultation."
+        }
+      ]
+    }
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Free roof hook",
+      "description": "Lead with free roof replacement + $0 OOP solar. Meta + Search + DGen to booking-page. Watch CPL vs $30–40."
+    },
+    {
+      "week": "Week 2",
+      "title": "Reimbursement split",
+      "description": "If roof-need volume is thin, test reimbursement (roof under 10 years) as a second Meta ad set. Same landing page."
+    },
+    {
+      "week": "Week 4",
+      "title": "Proof + LP",
+      "description": "Rotate in 25-year warranty / production guarantee. If booking-page CVR is weak, brief a dedicated CPC LP."
+    }
+  ]
+}
