@@ -1,0 +1,223 @@
+{
+  "status": "ok",
+  "currency": "USD",
+  "period": "daily",
+  "flight_days": 55,
+  "flight": {
+    "start": "2026-09-08",
+    "end": "2026-11-01",
+    "days": 55
+  },
+  "tiers": [
+    {
+      "name": "Good",
+      "suggested_ad_spend": 116,
+      "flight_total": 6380,
+      "estimated_cpc": 1.35,
+      "estimated_clicks": 85.7,
+      "estimated_conversions": 6.5,
+      "benchmark_ref": "google_search/arts_entertainment/2026; meta_leads/arts_entertainment/2025",
+      "lines": [
+        {
+          "platform": "meta_leads",
+          "audience_package": "Moms with Kids",
+          "spend": 34.8,
+          "cpc": 1.08,
+          "cvr": 0.0934,
+          "clicks": 32.2,
+          "conversions": 3.0,
+          "formula": "clicks=34.8/1.08; conversions=clicks*0.0934",
+          "benchmark_ref": "meta_leads/arts_entertainment/2025"
+        },
+        {
+          "platform": "meta_leads",
+          "audience_package": "Past visitors / first-party",
+          "spend": 11.6,
+          "cpc": 1.08,
+          "cvr": 0.0934,
+          "clicks": 10.7,
+          "conversions": 1.0,
+          "formula": "clicks=11.6/1.08; conversions=clicks*0.0934",
+          "benchmark_ref": "meta_leads/arts_entertainment/2025"
+        },
+        {
+          "platform": "google_search",
+          "audience_package": "Moms with Kids",
+          "spend": 29.0,
+          "cpc": 1.63,
+          "cvr": 0.0591,
+          "clicks": 17.8,
+          "conversions": 1.1,
+          "formula": "clicks=29.0/1.63; conversions=clicks*0.0591",
+          "benchmark_ref": "google_search/arts_entertainment/2026"
+        },
+        {
+          "platform": "google_pmax",
+          "audience_package": "Moms with Kids",
+          "spend": 23.2,
+          "cpc": 1.63,
+          "cvr": 0.0591,
+          "clicks": 14.2,
+          "conversions": 0.8,
+          "formula": "clicks=23.2/1.63; conversions=clicks*0.0591",
+          "benchmark_ref": "google_search/arts_entertainment/2026"
+        },
+        {
+          "platform": "google_youtube",
+          "audience_package": "Moms with Kids",
+          "spend": 17.4,
+          "cpc": 1.63,
+          "cvr": 0.0591,
+          "clicks": 10.7,
+          "conversions": 0.6,
+          "formula": "clicks=17.4/1.63; conversions=clicks*0.0591",
+          "benchmark_ref": "google_search/arts_entertainment/2026"
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "suggested_ad_spend": 145,
+      "flight_total": 7975,
+      "estimated_cpc": 1.35,
+      "estimated_clicks": 107.1,
+      "estimated_conversions": 8.2,
+      "benchmark_ref": "google_search/arts_entertainment/2026; meta_leads/arts_entertainment/2025",
+      "lines": [
+        {
+          "platform": "meta_leads",
+          "audience_package": "Moms with Kids",
+          "spend": 43.5,
+          "cpc": 1.08,
+          "cvr": 0.0934,
+          "clicks": 40.3,
+          "conversions": 3.8,
+          "formula": "clicks=43.5/1.08; conversions=clicks*0.0934",
+          "benchmark_ref": "meta_leads/arts_entertainment/2025"
+        },
+        {
+          "platform": "meta_leads",
+          "audience_package": "Past visitors / first-party",
+          "spend": 14.5,
+          "cpc": 1.08,
+          "cvr": 0.0934,
+          "clicks": 13.4,
+          "conversions": 1.3,
+          "formula": "clicks=14.5/1.08; conversions=clicks*0.0934",
+          "benchmark_ref": "meta_leads/arts_entertainment/2025"
+        },
+        {
+          "platform": "google_search",
+          "audience_package": "Moms with Kids",
+          "spend": 36.25,
+          "cpc": 1.63,
+          "cvr": 0.0591,
+          "clicks": 22.2,
+          "conversions": 1.3,
+          "formula": "clicks=36.25/1.63; conversions=clicks*0.0591",
+          "benchmark_ref": "google_search/arts_entertainment/2026"
+        },
+        {
+          "platform": "google_pmax",
+          "audience_package": "Moms with Kids",
+          "spend": 29.0,
+          "cpc": 1.63,
+          "cvr": 0.0591,
+          "clicks": 17.8,
+          "conversions": 1.1,
+          "formula": "clicks=29.0/1.63; conversions=clicks*0.0591",
+          "benchmark_ref": "google_search/arts_entertainment/2026"
+        },
+        {
+          "platform": "google_youtube",
+          "audience_package": "Moms with Kids",
+          "spend": 21.75,
+          "cpc": 1.63,
+          "cvr": 0.0591,
+          "clicks": 13.3,
+          "conversions": 0.8,
+          "formula": "clicks=21.75/1.63; conversions=clicks*0.0591",
+          "benchmark_ref": "google_search/arts_entertainment/2026"
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "suggested_ad_spend": 181.25,
+      "flight_total": 9968.75,
+      "estimated_cpc": 1.35,
+      "estimated_clicks": 133.8,
+      "estimated_conversions": 10.2,
+      "benchmark_ref": "google_search/arts_entertainment/2026; meta_leads/arts_entertainment/2025",
+      "lines": [
+        {
+          "platform": "meta_leads",
+          "audience_package": "Moms with Kids",
+          "spend": 54.38,
+          "cpc": 1.08,
+          "cvr": 0.0934,
+          "clicks": 50.4,
+          "conversions": 4.7,
+          "formula": "clicks=54.38/1.08; conversions=clicks*0.0934",
+          "benchmark_ref": "meta_leads/arts_entertainment/2025"
+        },
+        {
+          "platform": "meta_leads",
+          "audience_package": "Past visitors / first-party",
+          "spend": 18.12,
+          "cpc": 1.08,
+          "cvr": 0.0934,
+          "clicks": 16.8,
+          "conversions": 1.6,
+          "formula": "clicks=18.12/1.08; conversions=clicks*0.0934",
+          "benchmark_ref": "meta_leads/arts_entertainment/2025"
+        },
+        {
+          "platform": "google_search",
+          "audience_package": "Moms with Kids",
+          "spend": 45.31,
+          "cpc": 1.63,
+          "cvr": 0.0591,
+          "clicks": 27.8,
+          "conversions": 1.6,
+          "formula": "clicks=45.31/1.63; conversions=clicks*0.0591",
+          "benchmark_ref": "google_search/arts_entertainment/2026"
+        },
+        {
+          "platform": "google_pmax",
+          "audience_package": "Moms with Kids",
+          "spend": 36.25,
+          "cpc": 1.63,
+          "cvr": 0.0591,
+          "clicks": 22.2,
+          "conversions": 1.3,
+          "formula": "clicks=36.25/1.63; conversions=clicks*0.0591",
+          "benchmark_ref": "google_search/arts_entertainment/2026"
+        },
+        {
+          "platform": "google_youtube",
+          "audience_package": "Moms with Kids",
+          "spend": 27.19,
+          "cpc": 1.63,
+          "cvr": 0.0591,
+          "clicks": 16.7,
+          "conversions": 1.0,
+          "formula": "clicks=27.19/1.63; conversions=clicks*0.0591",
+          "benchmark_ref": "google_search/arts_entertainment/2026"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Packet budget_range min=max=145 daily (Campaign Brief $8,000 until Nov 1). Flight 2026-09-08 to 2026-11-01 = 55 days. Single number so Good = 80% ($116/day, $6,380 flight), Better = 100% ($145/day, $7,975 flight), Best = 125% ($181.25/day, $9,968.75 flight).",
+    "Better flight total is $25 under the $8,000 Brief because $8,000/55 is about $145.45 and the packet locked daily at $145.",
+    "Spend source is the Campaign Brief $8,000 (~$145/day). CX $26,000/90-day pitch is not used.",
+    "Platform mix this flight: Meta 40% / Google Search 25% / PMax 20% / YouTube 15%. Meta stays the largest line (CX: Meta severely lacking). Search stays above PMax so intent query traffic is not absorbed into PMax. YouTube is the leanest dedicated line (~$22/day at Better).",
+    "Audience spend: majority Moms with Kids prospecting (all Search + PMax + YouTube + 75% of Meta, about 90% of daily). Smaller Past visitors / first-party retarget on Meta only (25% of Meta, about 10% of daily). PMax uses Past visitors as a first-party signal overlay, not a second PMax campaign / spend line. Search and YouTube stay prospecting at this daily rate. New boardwalk visitors is the same demo as Moms with Kids (prospecting layer), not a separate spend line.",
+    "Meta CPC $1.08 and CVR 0.0934 from meta_leads/arts_entertainment/2025 (WordStream 2025 leads-objective). Search / PMax / YouTube CPC $1.63 and CVR 0.0591 from google_search/arts_entertainment/2026 (WordStream 2026 search median).",
+    "KPI is site traffic, not leads. Catalog CVRs are lead/search-conversion definitions. estimated_conversions cite those rows for planning math only — they are not a traffic CVR and no traffic-objective CVR was invented. Use estimated_clicks as the traffic volume number.",
+    "PMax and YouTube have no row in benchmarks/cpc-cvr.json. google_search/arts_entertainment/2026 is used directionally for those clicks/conversions (same catalog-only proxy as DGen). Actual PMax buying mixes Search/Display/YouTube/Discover; actual YouTube buying is CPV/CPM. Search CPC will not match either.",
+    "Meta row is leads-objective CPC used as a directional click cost for a traffic flight. Replace with account trailing traffic CPC when live.",
+    "Formulas: clicks = spend / cpc; conversions = clicks * cvr; estimated_cpc = daily spend / sum(unrounded line clicks). Blended CPC is about $1.35 across tiers because Meta (40%) is cheaper than the Search/PMax/YouTube proxy (60%)."
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: write-copy
-description: Write platform ad copy to B-Team paste rules. Fixed copy only for LinkedIn/TikTok.
+description: Write platform ad copy to B-Team paste rules. YouTube when listed; fixed copy only for LinkedIn/TikTok.
 ---
 
 # Write copy
@@ -21,6 +21,7 @@ One tab per unit (campaign type × ad set / ad group; split further if there are
 - Google Search: `Search — {theme}` (e.g. `Search — Solar`, `Search — Roof + Solar`)
 - Google Demand Gen: `DGen — {audience}`
 - Google PMax: `PMax — {audience}`
+- YouTube: `YouTube — {audience}`
 
 Each unit has its **own landing page**.
 
@@ -37,7 +38,7 @@ When Meta is requested, per ad set:
 - **20** descriptions, **< 35** characters
 - CTA from `catalogs/meta/cta-enum.json`
 
-## Google (GAds)
+## Google Search
 
 When Google Search is requested, per Search ad group:
 
@@ -45,12 +46,16 @@ When Google Search is requested, per Search ad group:
 - **20** descriptions, **< 91** characters
 - **No long headlines**
 
-When PMax or Demand Gen is requested, per ad/asset group:
+## Google PMax / Demand Gen / YouTube
+
+When PMax, Demand Gen, or YouTube is requested, per ad/asset group:
 
 - **20** long headlines, **75–90** characters, **title case**
-- **20** headlines and **20** descriptions as above
+- **20** headlines and **20** descriptions as Search above
 
-Store Search and DGen/PMax in separate objects so Search never carries long headlines.
+Store Search separately so it never carries long headlines. Store YouTube in `youtube` (do not skip YouTube when it is on the packet).
+
+Use `research.successful_ad_examples` for angle inspiration only — do not paste competitor copy.
 
 ## A/B schedule
 

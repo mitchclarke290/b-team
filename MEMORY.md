@@ -1,9 +1,14 @@
 # MEMORY.md
 
+- **Receipt (standing rule):** Always confirm receipt of Mitchell’s messages in `#the-b-team` with a short ack in the same turn — even if work continues in the background. Do not stay silent after he sends instructions. Ack *before* starting a long write; never wait until the job finishes to say you got the message.
+- **Subagent announcement (standing rule):** Whenever a specialist subagent is spawned/activated, post a short announcement in `#the-b-team` in the same turn: specialist name (`research` / `targeting` / `copy` / `search` / `budget` / `qa`), client slug, and what it is doing. Announce at start, not only at completion.
+- **Failure notification (standing rule):** On any failure — subagent launch/run error, catalog `pending` blocker, script/validation failure, auth/API error — immediately post in `#the-b-team` (`C0BNAKHB29W`) with (a) what failed, (b) the specific error/output, and (c) the steps being taken to resolve it, before continuing other work. Never let a silent retry loop masquerade as "still running."
 - The Briefs Team (B-Team) lives at `~/.openclaw/workspaces/b-team`. Agent id: `b-team`.
 - Sister agent Ads Janitor: `~/.openclaw/workspaces/ads-janitor` (live-account cleanup).
 - Sister agent The Campaign Team (C-Team): `~/.openclaw/workspaces/c-team` — builds campaigns in-platform from a confirmed brief **or a Campaign Brief Doc link**. Slack `#the-c-team` (`C0BQCBUG65P`). B-Team does not mutate ad accounts; C-Team will ask for MCC + client account IDs.
-- v1 platforms: Meta + Google only. Include only the platforms Mitchell lists for that flight.
+- **Budget source (standing rule):** Always use the budget listed on the Campaign Brief (`budget_range` from the Brief). Do not substitute CX pitch numbers, verbal estimates, or later upsell figures unless Mitchell explicitly overrides the Brief budget for that flight.
+- **Platforms:** Build targeting/sections only for platforms listed on the Campaign Brief this flight. Suggest any ad platform in Slack + `brief.json` `recommendations`. Meta/Google targeting = catalogs only. Other Brief-listed platforms = researched labels/attributes, or a high-level demographics profile plus a `nothing_else_found` flag — never hallucinated interests.
+- **Research time:** Up to 45 minutes; make the most of the window. Stop early only if the specialist truly has enough. Generally find cited examples of successful ads like the client's.
 - Setup checklist: `SETUP.md`.
 - Geo: if zips are pending, ship labels only (`Included service area (list pending)`). Do not invent cities, zips, utilities, or addresses in the brief.
 - Paste rules live in `catalogs/character-limits.json` → `brief_paste_rules` and the copy/search/targeting skills.
@@ -12,7 +17,9 @@
 - Ad copy in brief.md is always a bullet list. Do not put labels like `Ad set: Homeowners` or `Search — …` inside copy. One live-Doc tab per campaign type × ad set/ad group (and per ad/angle when landing pages differ).
 - Sitelink titles and structured snippet headers are headings — not bullets, not bold; what sits under them is bullets. In the live Doc these cells are style-cleared before writing, because replacement text inherits whatever bold/bullet formatting the cell already had.
 - Anything this flight does not need gets deleted from the live Doc, not labelled "Skipped": unused copy template tabs, `Fixed Ad Copy` without LinkedIn/TikTok, `In-Platform | …` sections for platforms not on the flight, and anything below the Budget Breakdown table. `--keep-unused` opts out.
-- Child copy tab geometry is in `template/doc-fill-map.json` → `copy_units.table_geometry`, copied from the live Simply Solar Doc after Mitchell corrected the GAds landing-page and copy tables. Search copy splits 195.75 / 415.5; DGen copy 191.25 / 214.5 / 205.5; landing page 611.25pt. MAds stays 611.2 / 334.5 / 136.5 / 140.2. Header rows black with bold white text. Do not scale these down to the 468pt text frame.
+- **Cover tab:** Never edit the first tab (`Campaign Brief`). It is intake/data gathering only. Fill starts at Budget Breakdown — even when live write is confirmed.
+- **Live Doc formatting:** Targeting client description goes into the existing initial table as the clearest interpretation of the client's desires, then create/readable profile tables for each targeting profile. All created tables must have header rows with black backgrounds and bold white text.
+- Child copy tab geometry: tables are **page-content width** (US Letter / 1" margins ≈ 468pt), centered in the text frame — do not use the old 611pt overflow. Ratios stay Simply Solar; landing/keywords/negatives are full content width. Header rows black with bold white text.
 - Google copy: 20 headlines (<31), 20 descriptions (<91). Long headlines (75–90, **title case**) only for DGen/PMax. Search has no long headlines.
 - Budget Breakdown is the Good/Better/Best table only. Keep formula lines in `budget.json`; do not print a Math section.
 - Search ad groups: 40 unique phrase/exact keywords each; 30 negatives each; 100 universal negatives.

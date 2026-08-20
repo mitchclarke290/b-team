@@ -2,7 +2,7 @@
   "status": "mapped",
   "notes": "Live Campaign Brief Docs are multi-tab. Fill uses gog docs cell-update per tab. Never fill Launch Checklist or Ad Previews. Default is dry-run; --confirm required to write. Create one child tab under Ad Copy per campaign type × ad set/ad group (and per ad/angle when landing pages differ). Leave template MAds - Ad Group / GAds - Ad Group unused. Do not insert a Math section on Budget Breakdown. Sitelink titles are plain paragraphs, never bullets or markdown bold.",
   "template_doc_id": "1IxPmVt1OoRmy2Q3s4Ma1qlwVMYoRrUWLJ10OD-glswQ",
-  "never_fill_tabs": ["Launch Checklist", "Ad Previews"],
+  "never_fill_tabs": ["Campaign Brief", "Launch Checklist", "Ad Previews", "Live Ad Screenshots"],
   "tabs": {
     "Campaign Brief": {
       "table_index": 1,
@@ -144,23 +144,24 @@
       "meta": "MAds — {audience}",
       "search": "Search — {theme}",
       "dgen": "DGen — {audience}",
-      "pmax": "PMax — {audience}"
+      "pmax": "PMax — {audience}",
+      "youtube": "YouTube — {audience}"
     },
     "table_geometry": {
-      "notes": "Copied from the live Simply Solar Doc after Mitchell corrected GAds landing-page and copy tables (Search — Solar, DGen — Homeowners). Points, not printable-width fractions. Header rows are black with bold white text.",
+      "notes": "Page-content width (US Letter / 1in margins ≈ 468pt), centered in the text frame. Header rows black with bold white text. Do not use the 611pt overflow.",
       "mads": {
-        "landing_page": [611.2],
-        "copy": [334.5, 136.5, 140.2]
+        "landing_page": [468.0],
+        "copy": [256.2, 104.5, 107.3]
       },
       "search": {
-        "landing_page": [611.25],
-        "copy": [195.75, 415.5],
-        "keywords": [237.75],
-        "negatives": [237.0]
+        "landing_page": [468.0],
+        "copy": [149.9, 318.1],
+        "keywords": [468.0],
+        "negatives": [468.0]
       },
       "dgen": {
-        "landing_page": [611.25],
-        "copy": [191.25, 214.5, 205.5]
+        "landing_page": [468.0],
+        "copy": [146.5, 164.3, 157.2]
       }
     }
   }

@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "slug": "jenkinsons",
+  "scope": "copy rewrite 22:09 EDT \u2014 flight count overrides, skip Boo creative",
+  "failures": [],
+  "warnings": [
+    {
+      "specialist": "copy",
+      "path": "copy.gads.pmax.asset_groups[1].long_headlines[1]",
+      "reason": "Title-cased 'From' \u2192 'from' on merge (Jenkinson's Is Ready for You long headline)."
+    },
+    {
+      "specialist": "copy",
+      "path": "copy counts",
+      "reason": "Mitchell override: Meta 5/5/5; Google 15 short headlines, 5 descriptions, 5 long headlines (PMax/YouTube). Default 20-count QA does not apply this flight."
+    },
+    {
+      "specialist": "copy",
+      "path": "copy.gads.search Boo at the Boardwalk",
+      "reason": "Boo Search ad group copy skipped. Keywords remain. Live Doc Search \u2014 Boo tab copy will be cleared on --only-copy; keywords stay."
+    }
+  ],
+  "checks": {
+    "meta_units": 3,
+    "search_copy_groups": 3,
+    "pmax_units": 3,
+    "youtube_units": 3,
+    "banned_boo_halloween_in_ad_copy": false,
+    "reused_lines_vs_prior_copy": 0,
+    "cta": "LEARN_MORE",
+    "fixed": "skipped"
+  }
+}

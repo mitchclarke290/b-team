@@ -1,0 +1,80 @@
+{
+  "vertical": "meal_delivery_dtc",
+  "vertical_note": "Fresh, chef-prepared healthy meal delivery (DTC ecommerce). No exact benchmarks/cpc-cvr.json row for meal delivery; budget specialist should flag and use closest DTC/ecommerce proxy or mark pending.",
+  "offer": "30% off for new customers, back-to-school season. Flight Aug 24 - Oct 3 2026. Replaces the BETTERWITHBRO evergreen new-customer campaign at same budget. CTA: Order Now.",
+  "icp": "Health-conscious adults who want convenient, high-protein, chef-prepared meals without cooking/prep. Core: busy people balancing work/family/fitness. For back-to-school, the lead ICP is PARENTS (time-strapped households heading back into the school-year routine) plus fitness/macro-focused eaters and busy professionals. National shipping + NJ-area local delivery/pickup.",
+  "geo_from_site": "NJ-based (local delivery + pickup in NJ / tri-state); ships nationally. Exact service-area zips not published on crawled pages.",
+  "geo_needs_confirmation": true,
+  "tone": {
+    "adjectives": ["energetic", "motivational", "approachable", "confident", "健康-focused/clean", "bro-friendly/casual", "no-nonsense"],
+    "example_phrases": [
+      "The #1 Rated Healthy & Fresh Meal Delivery",
+      "Fuel your goals, your way.",
+      "Fresh. Healthy. Convenient.",
+      "No prep. No mess. Ready to heat and eat in minutes.",
+      "How We Keep It Clean, Bro"
+    ],
+    "sources": ["https://eatcleanbro.com/ (homepage hero + section headers, crawled 2026-08-14)"]
+  },
+  "proof_points": [
+    "Registered Dietitian approved / certified meals",
+    "Chef-crafted, cooked to perfection",
+    "Fresh & Never Frozen; no preservatives, no artificial flavors, only best ingredients",
+    "Ready to heat and eat in minutes (no prep, no mess)",
+    "Shipping, local delivery, and pick-up available",
+    "Over 6,000 people love ECB (social proof / reviews)",
+    "Macros calculated per meal (protein/fat/carbs/calories listed on each meal)",
+    "Rotating specials / creative menu variety"
+  ],
+  "competitors": [
+    "Factor (Factor75) - fresh, never-frozen prepared meals, dietitian-designed",
+    "Trifecta Nutrition - macro-based / fitness meal delivery",
+    "Freshly - prepared fresh meals (DTC)",
+    "Territory Foods - fresh chef-prepared meals",
+    "CookUnity - chef-prepared fresh meals",
+    "Kettlebell Kitchen / local NJ meal-prep shops (regional overlap)"
+  ],
+  "back_to_school_playbook": {
+    "note": "web_search + subagent runtime were unavailable this session; the following is standard DTC/meal-delivery BTS best practice, not fresh cited pages. Budget/copy specialists should treat as directional and cite live sources if tools recover.",
+    "themes": [
+      "Reclaim the routine: back-to-school = households resetting into hectic weekday schedules; position meals as the fix for the 'no time to cook once school starts' pain.",
+      "Time-savings + health for parents: 'One less thing to worry about after drop-off / practice / homework.'",
+      "Fixed-window urgency: BTS promos run a defined window (late Aug - early Oct here) with countdown/limited-time framing to drive first orders.",
+      "New-customer acquisition offer (% off first order/subscription) is the standard BTS hook for meal delivery; 30% off maps directly.",
+      "Bundle/subscribe-and-save nudges to convert the one-time BTS buyer into a subscriber.",
+      "Segment creative: parents (feed the family fast / fuel busy kids-and-work weeks) vs self-focused (get back on track after summer)."
+    ]
+  },
+  "claims_ok": [
+    "Dietitian-approved / dietitian-certified",
+    "Chef-crafted / chef-prepared",
+    "Fresh, never frozen",
+    "No preservatives, no artificial flavors",
+    "Ready in minutes, no prep",
+    "30% off for new customers (back-to-school)",
+    "Macros listed per meal",
+    "6,000+ happy customers / highly rated"
+  ],
+  "claims_avoid": [
+    "Specific health/medical/weight-loss guarantees",
+    "Invented star ratings or exact review counts beyond '6,000+' shown on site",
+    "Delivery-time or nationwide-coverage promises not confirmed by client",
+    "Specific pricing beyond the 30%-off new-customer offer"
+  ],
+  "client_description": "Eat Clean Bro is a New Jersey-based fresh, chef-prepared healthy meal delivery service offering dietitian-approved, never-frozen meals with calculated macros. Meals arrive ready to heat and eat via national shipping, local delivery, and pickup. This flight runs a back-to-school new-customer sale: 30% off, Aug 24 - Oct 3.",
+  "audience_targeting_details": "Meta (Sales): Advantage+ Shopping, excluding past purchasers, organized under a Parents package. Google PMax: single asset group under a Parents package using Past Purchasers as first-party data + Previous Purchaser Lookalike/LAL signal, plus 14-day website retargeting. New-customer acquisition focus.",
+  "audience_packages": [
+    { "name": "Parents", "fixed": true, "rationale": "Client-specified core package for BTS. Time-strapped parents resetting into the school-year routine; strongest BTS narrative fit. Anchors both the Meta Sales ad set and the Google PMax asset group.", "meta_fit": "Advantage+ audience suggestion / broad with parent signals; exclude past purchasers.", "pmax_fit": "Parent-of-school-age signals + Past Purchasers first-party + Previous Purchaser LAL." },
+    { "name": "Fitness & Macro-Trackers", "fixed": false, "rationale": "Strong existing ECB affinity (macros listed per meal, 'fuel your goals'). Get-back-on-track-after-summer angle pairs with BTS timing. Good secondary if budget allows a second ad set.", "meta_fit": "Advantage+ broad or interest seeds around fitness/high-protein.", "pmax_fit": "Fitness/nutrition audience signals." },
+    { "name": "Busy Professionals", "fixed": false, "rationale": "Convenience-first ICP already visible in testimonials ('working 6 days a week', 'when I get home from a long day'). Overlaps parents but broadens reach for the same time-savings message.", "meta_fit": "Advantage+ broad; time-savings creative.", "pmax_fit": "Broad + first-party signals." },
+    { "name": "14-Day Site Retargeting", "fixed": true, "rationale": "Client-specified. Recent site visitors who did not purchase; highest-intent warm pool for the 30% new-customer close.", "meta_fit": "Website Custom Audience 14-day, exclude purchasers.", "pmax_fit": "Not a separate PMax asset group; covered by PMax audience signals + retargeting handled on Meta." }
+  ],
+  "channel_recommendations": [],
+  "landing_pages": [
+    { "url": "https://eatcleanbro.com/ (dedicated BTS 30%-off LP PENDING from client)", "angle": "Back-to-school 30% off new customers (all packages)", "form_quality": "none", "use_now": true, "cpc_lp_suggested": true, "note": "Homepage is a Shopify storefront, not an offer LP. Strongly recommend a dedicated BTS 30%-off new-customer landing page with the promo, proof points, and clear Order Now path. Client has one 'pending'." },
+    { "url": "https://eatcleanbro.com/collections/best-sellers", "angle": "Best-sellers / broad appeal (Parents, Busy Professionals)", "form_quality": "none", "use_now": true, "cpc_lp_suggested": false },
+    { "url": "https://eatcleanbro.com/collections/high-protein", "angle": "Fitness & Macro-Trackers", "form_quality": "none", "use_now": true, "cpc_lp_suggested": false },
+    { "url": "https://eatcleanbro.com/products/custom-meal-builder", "angle": "Personalization / build-your-own (Parents family variety)", "form_quality": "none", "use_now": false, "cpc_lp_suggested": false },
+    { "url": "https://eatcleanbro.com/ (Subscription Bundle section)", "angle": "Subscribe-and-save (convert BTS buyer to subscriber)", "form_quality": "none", "use_now": false, "cpc_lp_suggested": false }
+  ]
+}

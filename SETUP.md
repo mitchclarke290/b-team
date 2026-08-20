@@ -11,6 +11,7 @@ Fill these in conversation. Mitchell may say **pass** — leave `status: pending
 | 5 | Sample client packet (Simply Solar CX + Campaign Brief) | filled | `intake/_sample.json` / `intake/simply-solar.json` |
 | 6 | Slack channel for this team (`C0BNAKHB29W`) | filled | `openclaw.json` bindings |
 | 7 | Google Docs OAuth + confirmation-gated fill | filled (auth) | `gog` + `scripts/fill_campaign_brief_doc.py` |
+| 8 | Keyword Planner (read-only Ads API / MCP) | optional | `keywords` specialist uses it when available; SERPs still required |
 
 Already seeded from official docs (do not re-ask unless you want a subset):
 

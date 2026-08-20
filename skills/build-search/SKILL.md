@@ -1,19 +1,23 @@
 ---
 name: build-search
-description: Search ad-group keywords, PMax themes, universal/ad-group negatives, and paste-ready assets.
+description: Paste-ready RSA, Google assets/extensions, and keyword lists copied from keywords.json.
 ---
 
 # Build search assets
 
-Read packet + research.json. Write `briefs/<slug>/search.json`.
+Read packet + research.json + `briefs/<slug>/keywords.json` (required when Search or PMax is on). Write `briefs/<slug>/search.json`.
+
+## Keywords come from the keywords specialist
+
+Do **not** invent a parallel keyword list. Copy positives, per-group negatives, universal negatives, and PMax themes from `keywords.json`. You may drop a term that breaks match-type / char-limit / duplicate rules, and you may fill a shortfall only from `serp_notes` in that file. If `keywords.json` is missing or `status` is not `ok`, fail rather than free-typing 40 keywords.
 
 ## Search ad groups
 
-Name every ad group `{audience} | {theme}` using `research.audience_packages`. Live Doc tab: `Search — {theme}`.
+Name every ad group `{audience} | {theme}` using `research.audience_packages` (same names as `keywords.json`). Live Doc tab: `Search — {theme}`.
 
 For **each** Search ad group:
 
-- **40** unique keywords
+- **40** unique keywords (from keywords.json)
 - Mix of `PHRASE` and `EXACT` only (no Broad positives)
 - No duplicate keyword text inside the group (including across match types)
 - ≤ 80 chars
@@ -21,7 +25,7 @@ For **each** Search ad group:
 
 ## PMax
 
-For **each** PMax asset group: **50** search themes, ≤ 80 chars, no match type. Skip this section if PMax is not on the Campaign Brief.
+For **each** PMax asset group: **50** search themes from `keywords.json`, ≤ 80 chars, no match type. Skip this section if PMax is not on the Campaign Brief.
 
 ## Negatives
 

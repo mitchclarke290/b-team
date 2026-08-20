@@ -1,6 +1,6 @@
 ---
 name: plan-budget
-description: Fill the Budget Breakdown Good/Better/Best table from a range using benchmarks/cpc-cvr.json. Show the math.
+description: Fill the Budget Breakdown Good/Better/Best table from the Campaign Brief range using benchmarks/cpc-cvr.json. Show the math.
 ---
 
 # Plan budget
@@ -9,6 +9,7 @@ Read packet `budget_range` + `briefs/<slug>/research.json`. Write `briefs/<slug>
 
 ## Law
 
+- **Spend source:** Always the Campaign Brief number in packet `budget_range`. Do not substitute CX pitch, verbal estimates, or later upsell figures unless Mitchell explicitly overrides the Brief budget for this flight.
 - Only use rows in `benchmarks/cpc-cvr.json`.
 - If that file `status` is `pending`, set `"status": "pending"`, still emit Good/Better/Best rows with spend from the range and blank CPC/clicks/conversions, plus the benchmark rows you need.
 - Tiers from a min–max range: **Good** = min, **Better** = midpoint, **Best** = max. If only one number is given, Good = 80%, Better = 100%, Best = 125% (note that assumption).

@@ -213,6 +213,23 @@ def main(slug: str) -> int:
                                 f"copy.gads.{name}.long_headlines[{i}] must be title case: {text!r}"
                             )
 
+    needs_kw = "google_search" in platforms or "google_pmax" in platforms
+    kw_p = brief_dir / "keywords.json"
+    if needs_kw:
+        if not kw_p.exists():
+            failures.append("keywords.json missing (Search/PMax on packet)")
+        else:
+            kdata = load(kw_p)
+            if kdata.get("status") not in ("ok", "skipped"):
+                failures.append(f"keywords.json status {kdata.get('status')!r} must be ok or skipped")
+            if kdata.get("status") == "ok":
+                planner = (kdata.get("keyword_planner") or {}).get("status")
+                if planner not in ("ok", "unavailable"):
+                    warnings.append("keywords.keyword_planner.status should be ok or unavailable")
+                serp = kdata.get("serp_notes") or []
+                if len(serp) < 3:
+                    warnings.append(f"keywords.serp_notes has {len(serp)}, expected several live SERP reviews")
+
     search_p = brief_dir / "search.json"
     if search_p.exists():
         search = load(search_p)

@@ -19,17 +19,18 @@ Use `sessions_spawn` with `context: "isolated"` and a stable `taskName`:
 | taskName | Skill | Writes |
 | --- | --- | --- |
 | `research` | `research-client` | `briefs/<slug>/research.json` |
+| `keywords` | `research-keywords` | `briefs/<slug>/keywords.json` |
 | `targeting` | `select-targeting` | `briefs/<slug>/targeting.json` |
 | `copy` | `write-copy` | `briefs/<slug>/copy.json` |
 | `search` | `build-search` | `briefs/<slug>/search.json` |
 | `budget` | `plan-budget` | `briefs/<slug>/budget.json` |
 | `qa` | `qa-brief` | `briefs/<slug>/qa.json` |
 
-Pipeline skill for the parent: `orchestrate-brief`. After spawning required children, call `sessions_yield`. Do not poll.
+Pipeline skill for the parent: `orchestrate-brief`. After spawning required children, announce each activation in `#the-b-team`, then call `sessions_yield`. Do not poll.
 
-## Catalogs are law
+## Catalogs are law (Meta / Google)
 
-If a catalog file has `"status": "pending"`, that section cannot be filled. Stop and ask Mitchell (or honor a prior "pass").
+If a Meta or Google catalog file has `"status": "pending"`, that catalog subsection cannot be filled with invented IDs. Stop and ask Mitchell (or honor a prior "pass"). Other Brief-listed platforms (and Google surfaces with no catalog) use researched labels or a high-level demographics profile plus a flag.
 
 ## Google Doc fill
 

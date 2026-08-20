@@ -44,7 +44,7 @@
     "universal_negative_keywords": 100,
     "ad_group_negative_keywords": 30,
     "google_headlines": { "count": 20, "max_chars": 30 },
-    "google_long_headlines": { "count": 20, "min_chars": 75, "max_chars": 90, "title_case": true, "platforms": ["google_pmax", "google_dgen"] },
+    "google_long_headlines": { "count": 20, "min_chars": 75, "max_chars": 90, "title_case": true, "platforms": ["google_pmax", "google_dgen", "google_youtube"] },
     "google_descriptions": { "count": 20, "max_chars": 90 },
     "meta_primary_text": { "count": 20, "min_chars": 120, "max_chars": 200 },
     "meta_headlines": { "count": 20, "max_chars": 34 },

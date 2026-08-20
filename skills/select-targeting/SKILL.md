@@ -1,6 +1,6 @@
 ---
 name: select-targeting
-description: Fill Targeting/Audience tables from catalogs. Meta + Google in v1; other platforms skipped unless requested.
+description: Fill Targeting/Audience tables. Meta + Google from catalogs; other Brief-listed platforms from researched labels.
 ---
 
 # Select targeting
@@ -19,11 +19,12 @@ Read the packet + `briefs/<slug>/research.json`. Write `briefs/<slug>/targeting.
 - **Search History Seed:** ≥ **50** unique seeds per Google audience. Keyword, competitor, and complementary query space (not a match-type keyword list).
 - **Browsing History Seed:** ≥ **25** unique URLs per Google audience. Competitors + complementary only. **Never include the client website** (any URL on the packet domain).
 - **Display names:** brief.md lists **only the final parameter** (e.g. `Homeowners`), never the catalog path. JSON may keep `id` for QA.
-- LinkedIn / LSA / TikTok: `"status": "skipped"` unless the packet lists that platform.
+- **Non-catalog / other platforms listed on the Brief** (YouTube topics, placements, video keywords; LinkedIn; TikTok; etc.): do **not** skip and do **not** invent. Use labels and attributes from `research.non_catalog_targeting_clues` (or other cited research). If nothing sourced exists, write a high-level demographics profile (age/gender/geo/parental from the ICP) and set `nothing_else_found: true` with a one-line flag.
+- Platforms **not** on the packet: `"status": "skipped"`.
 
 `client_description` and the shared Targeting/Audience table describe the ICP; in-platform tables are the actual buys, nested under each audience name.
 
-Every catalog pick in JSON must include `id` (for QA) plus `label` (paste name).
+Every Meta/Google catalog pick in JSON must include `id` (for QA) plus `label` (paste name). Non-catalog labels have `label` + `source` and no fake `id`.
 
 ## Output shape
 
@@ -34,6 +35,14 @@ Every catalog pick in JSON must include `id` (for QA) plus `label` (paste name).
   "shared": { "status": "ok", "audiences": [{ "name": "Homeowners" }] },
   "google": { "status": "ok", "audiences": [{ "name": "Homeowners" }] },
   "meta": { "status": "ok", "audiences": [{ "name": "Homeowners" }] },
+  "youtube_content": {
+    "status": "ok|nothing_else_found|skipped",
+    "topics": [],
+    "placements": [],
+    "video_keywords": [],
+    "nothing_else_found": false,
+    "flag": ""
+  },
   "linkedin": { "status": "skipped" },
   "lsa": { "status": "skipped" },
   "tiktok": { "status": "skipped" }

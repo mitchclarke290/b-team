@@ -15,3 +15,5 @@ Mitchell runs paid media (Adapting Social). The Briefs Team (B-Team) produces cl
 - Targeting must be pick-from-list, not free-typed.
 - Copy must respect platform character limits.
 - Say "pass" is allowed on setup questions; circle back later.
+- Always ack his Slack messages with a short receipt confirmation, even if work continues in the background.
+- Announce in `#the-b-team` whenever a specialist subagent is activated.

@@ -1,0 +1,28 @@
+{
+  "slug": "eat-clean-bro",
+  "client_name": "Eat Clean Bro",
+  "campaign_goal": "New Customers (back-to-school sale)",
+  "website_urls": ["https://eatcleanbro.com/"],
+  "budget_range": {
+    "currency": "USD",
+    "period": "daily",
+    "label": "Google PMax $300/day; Meta $150/day (fixed per-platform daily budgets, not a range)"
+  },
+  "strategy_due_date": "2026-08-14",
+  "estimated_flight": { "start": "2026-08-24", "end": "2026-10-03" },
+  "cx_notes": "Back-to-school sale. Typical BTS promo. Very open to suggestions for targeting groups. Do research into other back-to-school sales and best-practice marketing. Replacing the BETTERWITHBRO campaign (same budget) with Back to School details. Audience = same new-customer targeting as BetterWithBro.",
+  "am_notes": "Google: PMax > Parents ad set. Meta: Sales > Parents ad set. Targeting: Advantage+ excluding past purchasers (Meta); Previous Purchaser LAL / Past Purchasers as first-party data in PMax (same asset group as Google targeting); 14-Day Website Retargeting. Overwrite Doc where it doesn't match template.",
+  "geo": null,
+  "geo_needs_confirmation": true,
+  "campaign_brief_url": "https://docs.google.com/document/d/1RD9N8lb-ZVqXXJLZH3ScAj4A1gqDWxzF-rVBgMXWVzQ/edit",
+  "platforms": ["meta", "google_pmax"],
+  "google_campaign_types": { "search": false, "pmax": true, "dgen": false, "youtube": false },
+  "offer": "30% off for new customers for back-to-school season",
+  "call_to_action": "Order Now",
+  "creative_assets_url": "Pending a shoot from ECB",
+  "lead_follow_up": { "retargeting_ad": true, "email_automation": true, "sms_automation": true },
+  "landing_pages": ["https://eatcleanbro.com/"],
+  "exclusions_notes": "Meta: exclude past purchasers (Advantage+). PMax: exclude existing/past customers from new-customer goal where possible; use Past Purchasers as first-party audience signal + Previous Purchaser LAL.",
+  "special_ad_category": "NONE",
+  "notes": "Campaign structure per Slack: Google PMax (Parents), Meta Sales (Parents). Doc platforms cell = 'Meta / Google Ads PMax' -> PMax only, no Search. Landing page pending from client; BTS promo LP would be ideal. Mitchell invited targeting-group suggestions."
+}

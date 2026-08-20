@@ -1,0 +1,40 @@
+{
+  "mcpServers": {
+    "google-ads": {
+      "command": "pipx",
+      "args": [
+        "run",
+        "--spec",
+        "git+https://github.com/googleads/google-ads-mcp.git",
+        "google-ads-mcp"
+      ],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "/Users/mitchellclarke/.config/gcloud/application_default_credentials.json",
+        "GOOGLE_PROJECT_ID": "ad-ops-maintenance-agents",
+        "GOOGLE_CLOUD_PROJECT": "ad-ops-maintenance-agents",
+        "GOOGLE_ADS_DEVELOPER_TOKEN": "q_eR624d7G0B9BTyFjp0pw",
+        "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "8423405897"
+      }
+    },
+    "openclaw": {
+      "url": "http://127.0.0.1:63738/mcp",
+      "alwaysLoad": true,
+      "headers": {
+        "Authorization": "Bearer 491f9c19adbdf52a5b53a74d3632fc40e148205736f6f74b83ce7527d600bdd7",
+        "x-session-key": "agent:b-team:subagent:37606760-5b13-4bb8-8ed6-803541a8c50b",
+        "x-openclaw-session-id": "c762f176-18d3-4a83-8725-682122193b77",
+        "x-openclaw-agent-id": "b-team",
+        "x-openclaw-account-id": "default",
+        "x-openclaw-message-channel": "slack",
+        "x-openclaw-current-channel-id": "channel:C0BNAKHB29W",
+        "x-openclaw-current-thread-ts": "",
+        "x-openclaw-current-message-id": "",
+        "x-openclaw-current-inbound-audio": "",
+        "x-openclaw-inbound-event-kind": "",
+        "x-openclaw-source-reply-delivery-mode": "",
+        "x-openclaw-require-explicit-message-target": "true",
+        "x-openclaw-cli-capture-key": ""
+      }
+    }
+  }
+}

@@ -185,6 +185,26 @@
       }
     },
     "research": { "type": "object" },
+    "recommendations": {
+      "type": "object",
+      "description": "Non-Doc field. Channel recommendations beyond the built platforms. Slack-callout + traceability only; never rendered as a campaign section or written to the live Doc.",
+      "properties": {
+        "channels": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["channel", "rationale"],
+            "properties": {
+              "channel": { "type": "string" },
+              "suggested_budget": { "type": "string" },
+              "rationale": { "type": "string" },
+              "source": { "type": "string" },
+              "posted_to_slack": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
     "qa": {
       "type": "object",
       "required": ["passed"],

@@ -4,7 +4,7 @@
 Safety:
   Default is dry-run (prints the plan, writes nothing).
   --confirm is required to mutate the Doc.
-  Never fills the Launch Checklist or Ad Previews tabs.
+  Never fills the Campaign Brief cover tab, Launch Checklist, Ad Previews, or Live Ad Screenshots.
   Refuses the blank template Doc unless --allow-template is set.
 
 Usage:
@@ -32,8 +32,16 @@ from copy_text import title_case_headline
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE_DOC_ID = "1IxPmVt1OoRmy2Q3s4Ma1qlwVMYoRrUWLJ10OD-glswQ"
-NEVER_FILL_TABS = frozenset({"Launch Checklist", "Ad Previews"})
+NEVER_FILL_TABS = frozenset({"Campaign Brief", "Launch Checklist", "Ad Previews", "Live Ad Screenshots"})
 DOC_ID_RE = re.compile(r"/document/d/([a-zA-Z0-9_-]+)")
+COPY_ONLY_PREFIXES = ("MAds —", "Search —", "PMax —", "DGen —", "YouTube —")
+COPY_ONLY_TABS = frozenset({"A/B Schedule"})
+
+
+def is_copy_only_op(op: "Op") -> bool:
+    if op.tab in COPY_ONLY_TABS:
+        return True
+    return any(op.tab.startswith(prefix) for prefix in COPY_ONLY_PREFIXES)
 
 
 def load_json(path: Path):
@@ -179,6 +187,46 @@ def skip_if_needed(block: dict, label: str) -> str | None:
     return None
 
 
+def find_named_audience(block: dict, name: str) -> dict:
+    for aud in platform_audiences(block or {}):
+        if aud.get("name") == name:
+            return aud
+    return {}
+
+
+def merge_profile(targeting: dict, name: str) -> dict:
+    """One audience dict: shared + google + meta fields, non-empty wins later."""
+    merged: dict = {"name": name}
+    for key in (
+        "age_range",
+        "gender",
+        "income",
+        "geo_targets",
+        "interests_behaviors",
+        "custom_audiences",
+        "search_history_seed",
+        "browsing_history_seed",
+        "exclusions",
+    ):
+        values = []
+        for block_name in ("shared", "google", "meta"):
+            found = find_named_audience(targeting.get(block_name) or {}, name).get(key) or []
+            if found:
+                values = found
+        merged[key] = values
+    return merged
+
+
+def client_desire_audience(targeting: dict) -> dict:
+    """Initial targeting table: one ICP reading, not stacked per-profile cells."""
+    packages = targeting.get("audience_packages") or []
+    primary = (packages[0] or {}).get("name") if packages else ""
+    if primary:
+        return merge_profile(targeting, primary)
+    shared = platform_audiences(targeting.get("shared") or {})
+    return shared[0] if shared else {}
+
+
 def money(n) -> str:
     if n is None or n == "":
         return ""
@@ -224,28 +272,59 @@ def snippets_md(snippets: list) -> str:
 
 
 COPY_PARENT_TAB = "Ad Copy"
-# Geometry copied from the live Simply Solar Doc after Mitchell corrected the GAds
-# landing-page and copy tables (Search — Solar / DGen — Homeowners, 2026-08-14).
-# Total ~611.25pt is wider than the 468pt text frame and is what looks flush.
+# Copy tables sit in the text frame (US Letter / 1" margins ≈ 468pt). The old 611pt
+# overflow pushed them past the right margin. Keep Simply Solar column *ratios*,
+# scaled to page content width so the table is centered on the page.
 HEADER_BG = "#000000"
 HEADER_TEXT = "#FFFFFF"
-FULL_TABLE_WIDTH = 611.25
-KEYWORD_WIDTH = 237.75
-NEGATIVE_WIDTH = 237.0
+PAGE_CONTENT_WIDTH = 468.0
+LABEL_COL_WIDTH = 140.0
 
+
+def scale_widths(parts: list[float], total: float = PAGE_CONTENT_WIDTH) -> list[float]:
+    s = sum(parts) or 1.0
+    scaled = [round(total * w / s, 2) for w in parts]
+    scaled[-1] = round(total - sum(scaled[:-1]), 2)
+    return scaled
+
+
+FULL_TABLE_WIDTH = PAGE_CONTENT_WIDTH
 MADS_TABLES = [
-    {"values": [["Landing Page"], [""]], "widths": [611.2]},
-    {"values": [["Primary texts", "Headlines", "Descriptions"], ["", "", ""]], "widths": [334.5, 136.5, 140.2]},
+    {"values": [["Landing Page"], [""]], "widths": [FULL_TABLE_WIDTH]},
+    {"values": [["Primary texts", "Headlines", "Descriptions"], ["", "", ""]], "widths": scale_widths([334.5, 136.5, 140.2])},
 ]
 SEARCH_TABLES = [
     {"values": [["Landing Page"], [""]], "widths": [FULL_TABLE_WIDTH]},
-    {"values": [["Short Headlines", "Descriptions"], ["", ""]], "widths": [195.75, 415.5]},
-    {"values": [["Keywords"], [""]], "widths": [KEYWORD_WIDTH]},
-    {"values": [["Negative Keywords"], [""]], "widths": [NEGATIVE_WIDTH]},
+    {"values": [["Short Headlines", "Descriptions"], ["", ""]], "widths": scale_widths([195.75, 415.5])},
+    {"values": [["Keywords"], [""]], "widths": [FULL_TABLE_WIDTH]},
+    {"values": [["Negative Keywords"], [""]], "widths": [FULL_TABLE_WIDTH]},
 ]
 DGEN_TABLES = [
     {"values": [["Landing Page"], [""]], "widths": [FULL_TABLE_WIDTH]},
-    {"values": [["Short Headlines", "Long Headlines", "Descriptions"], ["", "", ""]], "widths": [191.25, 214.5, 205.5]},
+    {"values": [["Short Headlines", "Long Headlines", "Descriptions"], ["", "", ""]], "widths": scale_widths([191.25, 214.5, 205.5])},
+]
+UNIV_TABLES = [
+    {"values": [["Keywords"], [""]], "widths": [FULL_TABLE_WIDTH]},
+    {"values": [["Negative Keywords"], [""]], "widths": [FULL_TABLE_WIDTH]},
+]
+ASSETS_TABLES = [
+    {"values": [["Type", "Details"], ["Callouts", ""], ["Structured snippets", ""], ["Sitelinks", ""]], "widths": scale_widths([90, 378])},
+]
+AB_TABLES = [
+    {"values": [["", "Title", "Description"], ["Week 0", "", ""], ["Week 2", "", ""], ["Week 4", "", ""]], "widths": scale_widths([80, 140, 248])},
+]
+CLIENT_TARGETING_FIELDS = [
+    ("age_range", "Age Range"),
+    ("gender", "Gender"),
+    ("income", "Income"),
+    ("geo_targets", "Geo-Targets"),
+    ("interests_behaviors", "Interests & Behaviors"),
+    ("custom_audiences", "Custom Audiences"),
+    ("exclusions", "Exclusions"),
+]
+PROFILE_TARGETING_FIELDS = CLIENT_TARGETING_FIELDS[:] + [
+    ("search_history_seed", "Search History Seed"),
+    ("browsing_history_seed", "Browsing History Seed"),
 ]
 
 
@@ -279,13 +358,88 @@ def pmax_tab_title(pool: dict) -> str:
     return f"PMax — {strip_unit_label(str(name))}"
 
 
+def youtube_tab_title(pool: dict) -> str:
+    name = pool.get("name") or pool.get("audience") or "Audience"
+    return f"YouTube — {strip_unit_label(str(name))}"
+
+
+def nested_copy_units(pool: dict) -> list:
+    if not isinstance(pool, dict):
+        return []
+    for key in ("asset_groups", "ad_groups"):
+        units = pool.get(key)
+        if isinstance(units, list) and units:
+            return units
+    if pool.get("status") == "skipped":
+        return []
+    if pool.get("headlines") or pool.get("long_headlines") or pool.get("short_headlines"):
+        return [pool]
+    return []
+
+
+def match_search_copy(group: dict, search_pool: dict) -> dict:
+    copies = (search_pool or {}).get("ad_groups") or []
+    name = group.get("name") or ""
+    theme = group.get("theme") or after_pipe(name)
+    tab = search_tab_title(group)
+    for cg in copies:
+        if cg.get("name") == name or cg.get("theme") == theme or after_pipe(cg.get("name") or "") == theme:
+            return cg
+        if search_tab_title(cg) == tab:
+            return cg
+    return {}
+
+
+def group_key(group: dict) -> str:
+    name = group.get("name") or ""
+    theme = group.get("theme") or after_pipe(name) or strip_unit_label(name)
+    return (theme or name or "").strip().lower()
+
+
+def merge_search_group(base: dict, copy_group: dict) -> dict:
+    """Keep keywords/negatives from the researched Search group, copy from copy.json."""
+    merged = dict(base or {})
+    merged.update(copy_group or {})
+    for key in ("keywords", "negative_keywords"):
+        if key in (base or {}) and key not in (copy_group or {}):
+            merged[key] = base[key]
+    return merged
+
+
+def active_search_groups(search: dict, search_pool: dict) -> tuple[list[dict], list[dict]]:
+    """Return Search groups to write plus researched groups removed from copy.
+
+    When copy.json carries an explicit ad_groups list, that list is the source of
+    truth for copy-tab creation. This lets a copy-only rewrite intentionally drop
+    an old ad group (e.g. Boo at the Boardwalk) without rebuilding it from the
+    keyword artifact. Keywords/negatives are preserved by matching back to the
+    researched Search group when present.
+    """
+    base_groups = (search or {}).get("ad_groups") or ([search["ad_group"]] if (search or {}).get("ad_group") else [])
+    copy_groups = (search_pool or {}).get("ad_groups") or []
+    if not copy_groups:
+        return base_groups, []
+
+    by_key = {group_key(g): g for g in base_groups}
+    by_tab = {search_tab_title(g): g for g in base_groups}
+    active: list[dict] = []
+    active_tabs: set[str] = set()
+    for cg in copy_groups:
+        base = by_key.get(group_key(cg)) or by_tab.get(search_tab_title(cg)) or {}
+        merged = merge_search_group(base, cg)
+        active.append(merged)
+        active_tabs.add(search_tab_title(merged))
+    removed = [g for g in base_groups if search_tab_title(g) not in active_tabs]
+    return active, removed
+
+
 def kw_lines(items, *, keywords: bool) -> str:
     if keywords:
         return bullets([{"text": fmt_kw(k)} for k in (items or [])])
     return bullets([{"text": k.get("text", k) if isinstance(k, dict) else k} for k in (items or [])])
 
 
-def append_ensure(ops: list, tab: str, tables: list, rebuild: bool = False) -> None:
+def append_ensure(ops: list, tab: str, tables: list, rebuild: bool = True) -> None:
     ops.append(Op("ensure_tab", tab, "create tab", tab, parent=COPY_PARENT_TAB))
     ops.append(Op("ensure_tables", tab, "create tables", f"{len(tables)} tables", tables=tables, rebuild=rebuild))
 
@@ -316,35 +470,7 @@ def build_ops(brief: dict, fill_map: dict) -> list[Op]:
     remove_unused = bool(fill_map.get("remove_unused", True))
     ops: list[Op] = []
 
-    cover_tab = tabs["Campaign Brief"]
-    cover_values = {
-        "client_name": cover.get("client_name") or "",
-        "campaign_goal": cover.get("campaign_goal") or "",
-        "ad_budget": cover.get("ad_budget") or "",
-        "strategy_due_date": cover.get("strategy_due_date") or "",
-        "estimated_flight": flight_md(cover.get("estimated_flight") or {}),
-        "platforms": platforms_md(cover),
-        "new_ad_accounts": enum_other(cover.get("new_ad_accounts") or "", cover.get("new_ad_accounts_other") or ""),
-        "whatconverts": enum_other(cover.get("whatconverts") or "", cover.get("whatconverts_other") or ""),
-        "audience_targeting_details": cover.get("audience_targeting_details") or "",
-        "offer_or_promo": cover.get("offer_or_promo") or "",
-        "call_to_action": cover.get("call_to_action") or copy.get("cta_label") or "",
-        "creative_assets_url": cover.get("creative_assets_url") or "",
-        "lead_follow_up": lead_follow_up_md(cover.get("lead_follow_up") or {}),
-        "notes_or_requests": cover.get("notes_or_requests") or "",
-    }
-    for key, row in cover_tab["rows"].items():
-        ops.append(
-            Op(
-                "cell",
-                "Campaign Brief",
-                key,
-                cover_values.get(key, ""),
-                table=cover_tab["table_index"],
-                row=row,
-                col=cover_tab["value_col"],
-            )
-        )
+    # Never write the Campaign Brief cover tab — intake only.
 
     btab = tabs["Budget Breakdown"]
     for tier in budget.get("tiers") or []:
@@ -364,69 +490,55 @@ def build_ops(brief: dict, fill_map: dict) -> list[Op]:
     if remove_unused:
         # The tab is the Good/Better/Best table only. Formulas live in budget.json.
         ops.append(Op("delete_after_table", "Budget Breakdown", "remove content below the budget table", "Math and notes belong in budget.json."))
-
-    ttab = tabs["Targeting/Audience"]
     ops.append(
         Op(
-            "insert_after",
-            "Targeting/Audience",
-            "client_description",
-            targeting.get("client_description") or "",
-            anchor=ttab["client_description_anchor"],
+            "style_header",
+            "Budget Breakdown",
+            "header row",
+            "black header / white text",
+            table=btab["table_index"],
+            cols=5,
+            widths=scale_widths([90, 95, 90, 95, 98]),
         )
     )
 
-    def fill_audience_table(tab_name, table_index, rows_map, block, skip_label, platform):
-        skipped = skip_if_needed(block, skip_label)
-        audiences = platform_audiences(block) if not skipped else []
-        for field, row in rows_map.items():
-            if skipped:
-                content = skipped if field == next(iter(rows_map)) else ""
-            else:
-                content = audience_field(audiences, field)
+    packages = [p.get("name") for p in (targeting.get("audience_packages") or []) if p.get("name")]
+    ops.append(
+        Op(
+            "rebuild_targeting",
+            "Targeting/Audience",
+            "rebuild client + profile tables",
+            ", ".join(packages) or "client table",
+            packages=packages,
+        )
+    )
+    client_aud = client_desire_audience(targeting)
+    for i, (field, _label) in enumerate(CLIENT_TARGETING_FIELDS, start=2):
+        ops.append(
+            Op(
+                "cell",
+                "Targeting/Audience",
+                f"client {field}",
+                audience_field([client_aud], field),
+                table=1,
+                row=i,
+                col=2,
+            )
+        )
+    for pi, name in enumerate(packages, start=2):
+        profile = merge_profile(targeting, name)
+        for ri, (field, _label) in enumerate(PROFILE_TARGETING_FIELDS, start=2):
             ops.append(
                 Op(
                     "cell",
-                    tab_name,
-                    f"{skip_label} {field}",
-                    content,
-                    table=table_index,
-                    row=row,
-                    col=2,
-                    platform=platform,
-                    field=field,
-                )
-            )
-
-    platform_specs = [
-        ("shared", ttab["tables"]["shared"], ttab["shared_meta_tiktok_rows"], targeting.get("shared") or {}, "shared"),
-        ("linkedin", ttab["tables"]["linkedin"], ttab["linkedin_rows"], targeting.get("linkedin") or {}, "LinkedIn"),
-        ("google", ttab["tables"]["google"], ttab["google_rows"], targeting.get("google") or {}, "Google"),
-        ("lsa", ttab["tables"]["lsa"], ttab["lsa_rows"], targeting.get("lsa") or {}, "LSA"),
-        ("meta", ttab["tables"]["meta"], ttab["shared_meta_tiktok_rows"], targeting.get("meta") or {}, "Meta"),
-        ("tiktok", ttab["tables"]["tiktok"], ttab["shared_meta_tiktok_rows"], targeting.get("tiktok") or {}, "TikTok"),
-    ]
-    # Removals run before the writes below: deleting a section shifts every later table index.
-    if remove_unused:
-        for key, _table, _rows, block, label in platform_specs:
-            if key == "shared" or not skip_if_needed(block, label):
-                continue
-            ops.append(
-                Op(
-                    "delete_section",
                     "Targeting/Audience",
-                    f"remove {label} section",
-                    f"In-Platform | {label} (not on this flight)",
-                    platform=key,
-                    heading=f"In-Platform | {label}",
+                    f"{name} {field}",
+                    audience_field([profile], field),
+                    table=pi,
+                    row=ri,
+                    col=2,
                 )
             )
-    for key, table_index, rows_map, block, label in platform_specs:
-        if key != "shared" and skip_if_needed(block, label):
-            if not remove_unused:
-                fill_audience_table("Targeting/Audience", table_index, rows_map, block, label, key)
-            continue
-        fill_audience_table("Targeting/Audience", table_index, rows_map, block, label, key)
 
     fixed = copy.get("fixed") or {}
     ftab = tabs["Fixed Ad Copy"]
@@ -449,10 +561,16 @@ def build_ops(brief: dict, fill_map: dict) -> list[Op]:
     mads = copy.get("mads") or {}
     ad_sets = mads.get("ad_sets") or ([mads] if mads.get("primary_text") else [])
     units_cfg = fill_map.get("copy_units") or {}
-    # Copy lives on one child tab per ad set / ad group, so the generic template tabs are dead weight.
-    for tab in units_cfg.get("unused_template_tabs") or []:
-        if remove_unused:
+    ops.append(Op("ensure_tab", COPY_PARENT_TAB, "create Ad Copy parent", COPY_PARENT_TAB))
+    if remove_unused:
+        for tab in ["Meta Ad Previews/Copy", "Google Ads - Ad Group"] + list(units_cfg.get("unused_template_tabs") or []):
             ops.append(Op("delete_tab", tab, "remove unused tab", "Copy lives on the child tabs under Ad Copy."))
+    ops.append(Op("ensure_tab", "GAds - Universal Keywords", "create tab", "GAds - Universal Keywords"))
+    ops.append(Op("ensure_tables", "GAds - Universal Keywords", "create tables", "2 tables", tables=UNIV_TABLES, rebuild=True))
+    ops.append(Op("ensure_tab", "GAds - Assets & Extensions", "create tab", "GAds - Assets & Extensions"))
+    ops.append(Op("ensure_tables", "GAds - Assets & Extensions", "create tables", "1 table", tables=ASSETS_TABLES, rebuild=True))
+    ops.append(Op("ensure_tab", "A/B Schedule", "create tab", "A/B Schedule"))
+    ops.append(Op("ensure_tables", "A/B Schedule", "create tables", "1 table", tables=AB_TABLES, rebuild=True))
     plat = cover.get("platforms") or {}
     gplat = plat.get("google_ads") or {}
     if plat.get("meta", True):
@@ -468,46 +586,70 @@ def build_ops(brief: dict, fill_map: dict) -> list[Op]:
     search_pool = gads.get("search") or {}
     dgen_pool = gads.get("dgen") or {}
     pmax_pool = gads.get("pmax") or {}
-    ad_groups = search.get("ad_groups") or ([search["ad_group"]] if search.get("ad_group") else [])
+    ad_groups, removed_search_groups = active_search_groups(search, search_pool)
 
     search_hl = search_pool.get("headlines") or search_pool.get("short_headlines")
     search_desc = search_pool.get("descriptions")
     if gplat.get("search", bool(ad_groups)):
         for group in ad_groups:
             tab = search_tab_title(group)
+            cg = match_search_copy(group, search_pool)
+            hl = cg.get("headlines") or cg.get("short_headlines") or search_hl
+            desc = cg.get("descriptions") or search_desc
             append_ensure(ops, tab, SEARCH_TABLES)
-            landing = group.get("landing_page") or search_pool.get("landing_page") or gads.get("landing_page") or ""
+            landing = group.get("landing_page") or cg.get("landing_page") or search_pool.get("landing_page") or gads.get("landing_page") or ""
             ops.append(Op("cell", tab, "landing_page", landing, table=1, row=2, col=1))
-            ops.append(Op("cell", tab, "short_headlines", copy_lines(search_hl), table=2, row=2, col=1))
-            ops.append(Op("cell", tab, "descriptions", copy_lines(search_desc), table=2, row=2, col=2))
+            ops.append(Op("cell", tab, "short_headlines", copy_lines(hl), table=2, row=2, col=1))
+            ops.append(Op("cell", tab, "descriptions", copy_lines(desc), table=2, row=2, col=2))
             ops.append(Op("cell", tab, "keywords", kw_lines(group.get("keywords"), keywords=True), table=3, row=2, col=1))
             ops.append(Op("cell", tab, "negative_keywords", kw_lines(group.get("negative_keywords"), keywords=False), table=4, row=2, col=1))
+        if remove_unused:
+            for group in removed_search_groups:
+                ops.append(Op("delete_tab", search_tab_title(group), "remove skipped Search copy tab", "Search ad group removed from this copy rewrite."))
 
     if gplat.get("dgen", bool(dgen_pool)) and dgen_pool:
-        tab = dgen_tab_title(dgen_pool)
-        append_ensure(ops, tab, DGEN_TABLES)
-        ops.append(Op("cell", tab, "landing_page", dgen_pool.get("landing_page") or gads.get("landing_page") or "", table=1, row=2, col=1))
-        ops.append(Op("cell", tab, "short_headlines", copy_lines(dgen_pool.get("headlines") or dgen_pool.get("short_headlines")), table=2, row=2, col=1))
-        ops.append(Op("cell", tab, "long_headlines", copy_lines(dgen_pool.get("long_headlines"), title_case=True), table=2, row=2, col=2))
-        ops.append(Op("cell", tab, "descriptions", copy_lines(dgen_pool.get("descriptions")), table=2, row=2, col=3))
+        for pool in nested_copy_units(dgen_pool) or ([dgen_pool] if dgen_pool else []):
+            tab = dgen_tab_title(pool)
+            append_ensure(ops, tab, DGEN_TABLES)
+            ops.append(Op("cell", tab, "landing_page", pool.get("landing_page") or gads.get("landing_page") or "", table=1, row=2, col=1))
+            ops.append(Op("cell", tab, "short_headlines", copy_lines(pool.get("headlines") or pool.get("short_headlines")), table=2, row=2, col=1))
+            ops.append(Op("cell", tab, "long_headlines", copy_lines(pool.get("long_headlines"), title_case=True), table=2, row=2, col=2))
+            ops.append(Op("cell", tab, "descriptions", copy_lines(pool.get("descriptions")), table=2, row=2, col=3))
+        if remove_unused and not pmax_pool:
+            for pool in nested_copy_units(dgen_pool) or ([dgen_pool] if dgen_pool else []):
+                ops.append(Op("delete_tab", pmax_tab_title(pool), "remove renamed PMax copy tab", "PMax renamed to DGen for this flight."))
 
-    if gplat.get("pmax") and pmax_pool:
-        tab = pmax_tab_title(pmax_pool)
-        append_ensure(ops, tab, DGEN_TABLES)
-        ops.append(Op("cell", tab, "landing_page", pmax_pool.get("landing_page") or gads.get("landing_page") or "", table=1, row=2, col=1))
-        ops.append(Op("cell", tab, "short_headlines", copy_lines(pmax_pool.get("headlines") or pmax_pool.get("short_headlines")), table=2, row=2, col=1))
-        ops.append(Op("cell", tab, "long_headlines", copy_lines(pmax_pool.get("long_headlines"), title_case=True), table=2, row=2, col=2))
-        ops.append(Op("cell", tab, "descriptions", copy_lines(pmax_pool.get("descriptions")), table=2, row=2, col=3))
+    if gplat.get("pmax"):
+        for pool in nested_copy_units(pmax_pool):
+            tab = pmax_tab_title(pool)
+            append_ensure(ops, tab, DGEN_TABLES)
+            ops.append(Op("cell", tab, "landing_page", pool.get("landing_page") or gads.get("landing_page") or "", table=1, row=2, col=1))
+            ops.append(Op("cell", tab, "short_headlines", copy_lines(pool.get("headlines") or pool.get("short_headlines")), table=2, row=2, col=1))
+            ops.append(Op("cell", tab, "long_headlines", copy_lines(pool.get("long_headlines"), title_case=True), table=2, row=2, col=2))
+            ops.append(Op("cell", tab, "descriptions", copy_lines(pool.get("descriptions")), table=2, row=2, col=3))
+
+    youtube = copy.get("youtube") or {}
+    if gplat.get("youtube"):
+        for pool in nested_copy_units(youtube):
+            tab = youtube_tab_title(pool)
+            append_ensure(ops, tab, DGEN_TABLES)
+            ops.append(Op("cell", tab, "landing_page", pool.get("landing_page") or youtube.get("landing_page") or gads.get("landing_page") or "", table=1, row=2, col=1))
+            ops.append(Op("cell", tab, "short_headlines", copy_lines(pool.get("headlines") or pool.get("short_headlines")), table=2, row=2, col=1))
+            ops.append(Op("cell", tab, "long_headlines", copy_lines(pool.get("long_headlines"), title_case=True), table=2, row=2, col=2))
+            ops.append(Op("cell", tab, "descriptions", copy_lines(pool.get("descriptions")), table=2, row=2, col=3))
 
     univ = search.get("universal") or {}
     utab = tabs["GAds - Universal Keywords"]
     univ_pos = bullets([{"text": fmt_kw(k)} for k in univ.get("keywords") or []])
     univ_neg = bullets([{"text": k.get("text", k) if isinstance(k, dict) else k} for k in univ.get("negative_keywords") or []])
+    ops.append(Op("style_header", "GAds - Universal Keywords", "keywords header", "", table=1, cols=1, widths=[FULL_TABLE_WIDTH]))
+    ops.append(Op("style_header", "GAds - Universal Keywords", "negatives header", "", table=2, cols=1, widths=[FULL_TABLE_WIDTH]))
     ops.append(Op("cell", "GAds - Universal Keywords", "keywords", univ_pos, table=utab["keywords_table"], row=utab["keywords_row"], col=1))
     ops.append(Op("cell", "GAds - Universal Keywords", "negative_keywords", univ_neg, table=utab["negatives_table"], row=utab["negatives_row"], col=1))
 
     assets = search.get("assets") or {}
     atab = tabs["GAds - Assets & Extensions"]
+    ops.append(Op("style_header", "GAds - Assets & Extensions", "header row", "", table=1, cols=2, widths=scale_widths([90, 378])))
     # These cells mix a plain title with a bullet list. Replacement text inherits the
     # bold/bullet styling already in the cell, so clear it before writing.
     ops.append(Op("cell", "GAds - Assets & Extensions", "callouts", bullets(assets.get("callouts")), table=atab["table_index"], row=atab["rows"]["callouts"], col=atab["value_col"], reset_style=True))
@@ -515,6 +657,7 @@ def build_ops(brief: dict, fill_map: dict) -> list[Op]:
     ops.append(Op("cell", "GAds - Assets & Extensions", "sitelinks", sitelinks_md(assets.get("sitelinks") or []), table=atab["table_index"], row=atab["rows"]["sitelinks"], col=atab["value_col"], reset_style=True))
 
     stab = tabs["A/B Schedule"]
+    ops.append(Op("style_header", "A/B Schedule", "header row", "", table=1, cols=3, widths=scale_widths([80, 140, 248])))
     by_week = {item.get("week"): item for item in ab}
     for week, row in stab["week_rows"].items():
         item = by_week.get(week) or {}
@@ -646,6 +789,10 @@ def preflight(ops: list[Op], doc_id: str, account: str, fill_map: dict) -> tuple
     live_tabs = flatten_tab_titles(json.loads(proc.stdout or "null"))
     created_tabs = {op.tab for op in ops if op.kind == "ensure_tab"}
     provisioned = {op.tab: len(op.kwargs.get("tables") or []) for op in ops if op.kind == "ensure_tables"}
+    rebuild_tabs = {op.tab for op in ops if op.kind == "rebuild_targeting"}
+    for op in ops:
+        if op.kind == "rebuild_targeting":
+            provisioned[op.tab] = 1 + len(op.kwargs.get("packages") or [])
 
     layout = resolve_targeting_layout(doc_id, account) if TARGETING_TAB in live_tabs else {}
     if layout:
@@ -664,7 +811,7 @@ def preflight(ops: list[Op], doc_id: str, account: str, fill_map: dict) -> tuple
             drift.extend(header_drift(tab, tables_by_tab[tab], expected))
 
     for op in ops:
-        if op.kind in ("ensure_tab", "ensure_tables"):
+        if op.kind in ("ensure_tab", "ensure_tables", "rebuild_targeting", "style_header"):
             continue
         if op.kind == "delete_tab":
             if op.tab not in live_tabs:
@@ -692,6 +839,8 @@ def preflight(ops: list[Op], doc_id: str, account: str, fill_map: dict) -> tuple
             op.kwargs["table"] = target["table"]
             op.kwargs["row"] = row
         if op.kind != "cell":
+            continue
+        if op.tab in rebuild_tabs:
             continue
         size = dims.get(op.tab, {}).get(op.kwargs.get("table"))
         if not size:
@@ -724,7 +873,7 @@ def print_plan(ops: list[Op], doc_id: str, slug: str, notes: list[str] | None = 
     print(f"slug: {slug}")
     print(f"doc:  https://docs.google.com/document/d/{doc_id}/edit")
     print(f"ops:  {writes} writes of {len(ops)} planned")
-    print("skip: Launch Checklist, Ad Previews")
+    print("skip: Campaign Brief cover, Launch Checklist, Ad Previews")
     for note in notes or []:
         print(f"note: {note}")
     print()
@@ -999,9 +1148,10 @@ def style_table(op: Op, doc_id: str, account: str, index: int, spec: dict, curre
         ],
         account,
     )
-    # gog only takes text styling one cell at a time.
+    # gog only takes text styling one cell at a time. Empty header cells have no
+    # editable text, so skip those without failing the whole fill.
     for col in range(1, cols + 1):
-        run_gog(
+        proc = run_gog(
             [
                 "docs",
                 "cell-style",
@@ -1014,7 +1164,11 @@ def style_table(op: Op, doc_id: str, account: str, index: int, spec: dict, curre
                 f"--tab={op.tab}",
             ],
             account,
+            check=False,
         )
+        err = f"{proc.stderr or ''}{proc.stdout or ''}".lower()
+        if proc.returncode != 0 and "no editable text" not in err:
+            proc.check_returncode()
 
 
 def clear_tab_tables(doc_id: str, tab: str, account: str) -> None:
@@ -1031,6 +1185,77 @@ def clear_tab_tables(doc_id: str, tab: str, account: str) -> None:
         ["docs", "delete", doc_id, f"--tab={tab}", f"--start={start}", f"--end={end}", "-y", "--no-input"],
         account,
     )
+
+
+def insert_markdown(doc_id: str, tab: str, account: str, text: str, index: int) -> None:
+    with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False) as tmp:
+        tmp.write(text)
+        path = tmp.name
+    try:
+        run_gog(
+            ["docs", "insert", doc_id, f"--tab={tab}", f"--index={index}", "--markdown", f"--file={path}"],
+            account,
+        )
+    finally:
+        Path(path).unlink(missing_ok=True)
+
+
+def wipe_tab_body(doc_id: str, tab: str, account: str) -> None:
+    elements = doc_structure(doc_id, tab, account)
+    if not elements:
+        return
+    start = elements[0].get("startIndex") or 1
+    end = (elements[-1].get("endIndex") or start) - 1
+    if end > start:
+        run_gog(
+            ["docs", "delete", doc_id, f"--tab={tab}", f"--start={start}", f"--end={end}", "-y", "--no-input"],
+            account,
+        )
+
+
+def apply_rebuild_targeting(op: Op, doc_id: str, account: str) -> None:
+    packages = op.kwargs.get("packages") or []
+    wipe_tab_body(doc_id, op.tab, account)
+    insert_markdown(doc_id, op.tab, account, "Client\n\n", 1)
+    client_labels = [label for _f, label in CLIENT_TARGETING_FIELDS]
+    profile_labels = [label for _f, label in PROFILE_TARGETING_FIELDS]
+    value_w = round(PAGE_CONTENT_WIDTH - LABEL_COL_WIDTH, 2)
+    widths = [LABEL_COL_WIDTH, value_w]
+
+    def add_table(header: str, labels: list[str]) -> None:
+        values = [["Parameter", header]] + [[lab, ""] for lab in labels]
+        run_gog(
+            [
+                "docs",
+                "insert-table",
+                f"--rows={len(values)}",
+                f"--cols=2",
+                "--at-end",
+                f"--values-json={json.dumps(values)}",
+                f"--tab={op.tab}",
+                doc_id,
+            ],
+            account,
+        )
+
+    add_table("Client", client_labels)
+    for name in packages:
+        elements = doc_structure(doc_id, op.tab, account)
+        idx = max(1, (elements[-1].get("endIndex") or 2) - 1) if elements else 1
+        insert_markdown(doc_id, op.tab, account, f"{name}\n\n", idx)
+        add_table(name, profile_labels)
+    n_tables = 1 + len(packages)
+    for index in range(1, n_tables + 1):
+        style_table(op, doc_id, account, index, {"widths": widths}, None)
+
+
+def apply_style_header(op: Op, doc_id: str, account: str) -> None:
+    widths = op.kwargs.get("widths") or []
+    cols = int(op.kwargs.get("cols") or len(widths) or 1)
+    if not widths:
+        widths = [round(PAGE_CONTENT_WIDTH / cols, 2)] * cols
+        widths[-1] = round(PAGE_CONTENT_WIDTH - sum(widths[:-1]), 2)
+    style_table(op, doc_id, account, int(op.kwargs.get("table") or 1), {"widths": widths}, None)
 
 
 def apply_ensure_tables(op: Op, doc_id: str, account: str) -> None:
@@ -1147,6 +1372,10 @@ def apply_one(op: Op, doc_id: str, account: str, layout: LiveLayout | None = Non
         apply_ensure_tab(op, doc_id, account)
     elif op.kind == "ensure_tables":
         apply_ensure_tables(op, doc_id, account)
+    elif op.kind == "rebuild_targeting":
+        apply_rebuild_targeting(op, doc_id, account)
+    elif op.kind == "style_header":
+        apply_style_header(op, doc_id, account)
     elif op.kind == "delete_tab":
         apply_delete_tab(op, doc_id, account)
     elif op.kind == "delete_section":
@@ -1252,6 +1481,11 @@ def main() -> int:
     parser.add_argument("--no-preflight", dest="preflight", action="store_false", help="Skip live layout checks (use the static map as-is)")
     parser.add_argument("--accept-doc-layout", action="store_true", help="Write even though the live Doc structure differs from this build")
     parser.add_argument("--keep-unused", action="store_true", help="Keep tabs and platform sections this flight does not use (default: delete them)")
+    parser.add_argument(
+        "--only-copy",
+        action="store_true",
+        help="Write MAds/Search/PMax/DGen/YouTube copy tabs + A/B Schedule only (skip budget, targeting, keywords assets, deletions)",
+    )
     args = parser.parse_args()
 
     if args.confirm and args.dry_run:
@@ -1281,6 +1515,8 @@ def main() -> int:
     if args.keep_unused:
         fill_map["remove_unused"] = False
     ops = build_ops(brief, fill_map)
+    if args.only_copy:
+        ops = [op for op in ops if is_copy_only_op(op)]
     for op in ops:
         if op.tab in never:
             print(f"internal error: op targets never-fill tab {op.tab}", file=sys.stderr)
@@ -1300,6 +1536,8 @@ def main() -> int:
             notes = ["preflight skipped — could not read the live Doc layout"]
         if verified and not drift:
             notes.append("live Doc structure matches this build")
+    if args.only_copy:
+        notes.append(f"only-copy: {len(ops)} ops (ad copy tabs + A/B; budget/targeting/assets skipped)")
     print_plan(ops, doc_id, args.slug, notes)
     if not write:
         return 0
