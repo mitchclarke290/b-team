@@ -1,0 +1,11 @@
+{
+  "passed": false,
+  "failures": [
+    "copy.gads.search.headlines has 0 items, need exactly 20",
+    "copy.gads.search.descriptions has 0 items, need exactly 6",
+    "copy.gads.youtube.headlines has 0 items, need exactly 20",
+    "copy.gads.youtube.descriptions has 0 items, need exactly 7",
+    "copy.gads.youtube.long_headlines has 0 items, need exactly 7"
+  ],
+  "warnings": []
+}

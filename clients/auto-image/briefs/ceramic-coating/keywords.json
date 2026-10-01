@@ -1,0 +1,1434 @@
+{
+  "status": "ok",
+  "keyword_planner": {
+    "status": "unavailable",
+    "reason": "No read-only Google Ads Keyword Planner or Ads MCP lookup was available in this run; no volumes, competition, or CPC values were inferred.",
+    "customer_id_used": null
+  },
+  "seeds": [
+    {
+      "query": "ceramic coating near me",
+      "source": "research"
+    },
+    {
+      "query": "car ceramic coating near me",
+      "source": "research"
+    },
+    {
+      "query": "ceramic coating Brick NJ",
+      "source": "research"
+    },
+    {
+      "query": "ceramic coating East Brunswick NJ",
+      "source": "research"
+    },
+    {
+      "query": "ceramic coating Sea Girt NJ",
+      "source": "research"
+    },
+    {
+      "query": "ceramic coating Tinton Falls NJ",
+      "source": "research"
+    },
+    {
+      "query": "ceramic coating quote near me",
+      "source": "research"
+    },
+    {
+      "query": "ceramic coating cost NJ",
+      "source": "research"
+    },
+    {
+      "query": "paint correction and ceramic coating near me",
+      "source": "research"
+    },
+    {
+      "query": "car paint protection near me",
+      "source": "research"
+    },
+    {
+      "query": "nano ceramic coating near me",
+      "source": "research"
+    },
+    {
+      "query": "ceramic coating vs paint protection film",
+      "source": "research"
+    }
+  ],
+  "serp_notes": [
+    {
+      "query": "ceramic coating Brick NJ",
+      "source_url": "https://www.rcautosalon.com/",
+      "organic_titles": [
+        "Ceramic Coating | RC Auto Salon",
+        "Ceramic Coating NJ | Car Surface Shielding - Auto Image"
+      ],
+      "paa": [],
+      "related": [],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "ceramic coating East Brunswick NJ",
+      "source_url": "https://www.autoimage.com/ceramic-coating/",
+      "organic_titles": [
+        "Ceramic Coating NJ | Car Surface Shielding - Auto Image"
+      ],
+      "paa": [],
+      "related": [],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "ceramic coating Sea Girt NJ",
+      "source_url": "https://daylansmobiledetailing.com/ceramic-coating-sea-girt/",
+      "organic_titles": [
+        "Best Car Ceramic Coating Near Me In Sea Girt, NJ | Daylan's Detailing",
+        "High-quality Ceramic Coatings Service in Sea Girt, NJ",
+        "Ceramic Coating | Optic Auto Studio"
+      ],
+      "paa": [],
+      "related": [],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "ceramic coating Tinton Falls NJ",
+      "source_url": "https://www.elbowgreasenj.com/ceramic-coatings",
+      "organic_titles": [
+        "Premier Car Ceramic Coating in Tinton Falls",
+        "Ceramic Car Coating Near Me in Tinton Falls, NJ | Nano Ceramic Coating",
+        "Ceramic coating in Tinton Falls, NJ"
+      ],
+      "paa": [],
+      "related": [],
+      "ads_seen": [],
+      "intent": "commercial"
+    }
+  ],
+  "ad_groups": [
+    {
+      "name": "Local Paint-Protection Intenders | Ceramic Coating Near Me",
+      "audience": "Local Paint-Protection Intenders",
+      "theme": "Ceramic Coating Near Me",
+      "keywords": [
+        {
+          "text": "ceramic coating near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "car ceramic coating near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "auto ceramic coating near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic car coating near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating brick nj",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating brick township nj",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating east brunswick nj",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating sea girt nj",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating tinton falls nj",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating monmouth county nj",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating ocean county nj",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating new jersey",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "car ceramic coating brick nj",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "car ceramic coating east brunswick nj",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "car ceramic coating sea girt nj",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "car ceramic coating tinton falls nj",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "auto ceramic coating brick township",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "auto ceramic coating east brunswick",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "auto ceramic coating sea girt",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "auto ceramic coating tinton falls",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "professional ceramic coating near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "professional ceramic coating nj",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating shop near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating installer near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating service near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating company near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "vehicle ceramic coating near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic paint coating near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "nano ceramic coating near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "paint protection ceramic coating",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "car paint protection near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "vehicle paint protection near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating paint protection",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating for cars near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating for suv near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating for truck near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating for new car near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating for tesla near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating appointment near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating consultation near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "windshield replacement",
+          "match": "BROAD"
+        },
+        {
+          "text": "auto body repair",
+          "match": "BROAD"
+        },
+        {
+          "text": "collision center",
+          "match": "BROAD"
+        },
+        {
+          "text": "dent repair",
+          "match": "BROAD"
+        },
+        {
+          "text": "paintless dent",
+          "match": "BROAD"
+        },
+        {
+          "text": "oil change",
+          "match": "BROAD"
+        },
+        {
+          "text": "brake repair",
+          "match": "BROAD"
+        },
+        {
+          "text": "transmission repair",
+          "match": "BROAD"
+        },
+        {
+          "text": "tire rotation",
+          "match": "BROAD"
+        },
+        {
+          "text": "wheel alignment",
+          "match": "BROAD"
+        },
+        {
+          "text": "mechanic shop",
+          "match": "BROAD"
+        },
+        {
+          "text": "smog check",
+          "match": "BROAD"
+        },
+        {
+          "text": "state inspection",
+          "match": "BROAD"
+        },
+        {
+          "text": "towing service",
+          "match": "BROAD"
+        },
+        {
+          "text": "junk yard",
+          "match": "BROAD"
+        },
+        {
+          "text": "salvage yard",
+          "match": "BROAD"
+        },
+        {
+          "text": "auto scrap",
+          "match": "BROAD"
+        },
+        {
+          "text": "car wash subscription",
+          "match": "BROAD"
+        },
+        {
+          "text": "self service car wash",
+          "match": "BROAD"
+        },
+        {
+          "text": "touchless car wash",
+          "match": "BROAD"
+        },
+        {
+          "text": "mobile pressure wash",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic tint removal",
+          "match": "BROAD"
+        },
+        {
+          "text": "vinyl wrap removal",
+          "match": "BROAD"
+        },
+        {
+          "text": "plasti dip",
+          "match": "BROAD"
+        },
+        {
+          "text": "bed liner",
+          "match": "BROAD"
+        },
+        {
+          "text": "rust proofing",
+          "match": "BROAD"
+        },
+        {
+          "text": "undercoating",
+          "match": "BROAD"
+        },
+        {
+          "text": "upholstery repair",
+          "match": "BROAD"
+        },
+        {
+          "text": "leather restoration",
+          "match": "BROAD"
+        },
+        {
+          "text": "headliner replacement",
+          "match": "BROAD"
+        }
+      ]
+    },
+    {
+      "name": "Local Paint-Protection Intenders | Ceramic Coating Cost & Quote",
+      "audience": "Local Paint-Protection Intenders",
+      "theme": "Ceramic Coating Cost & Quote",
+      "keywords": [
+        {
+          "text": "ceramic coating quote",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating quote near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating free quote",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating estimate",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating estimate near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating pricing",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating prices",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating cost",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating cost near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "car ceramic coating cost",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "car ceramic coating pricing",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "professional ceramic coating cost",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating packages",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating package price",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating service price",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating price nj",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating cost nj",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating quote nj",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating quote brick nj",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating quote east brunswick",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating quote sea girt",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating quote tinton falls",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "car ceramic coating quote",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "car ceramic coating estimate",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "auto ceramic coating quote",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "auto ceramic coating estimate",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating paint correction cost",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "paint correction ceramic coating price",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "paint correction and ceramic coating",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating with paint correction",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating for new car cost",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating for suv cost",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating for truck cost",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating for tesla cost",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating consultation",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating book appointment",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "book ceramic coating",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "schedule ceramic coating",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating installer quote",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ceramic coating shop quote",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "financing bad credit",
+          "match": "BROAD"
+        },
+        {
+          "text": "zero down payment",
+          "match": "BROAD"
+        },
+        {
+          "text": "monthly installments",
+          "match": "BROAD"
+        },
+        {
+          "text": "lease takeover",
+          "match": "BROAD"
+        },
+        {
+          "text": "car payment calculator",
+          "match": "BROAD"
+        },
+        {
+          "text": "kelly blue book value",
+          "match": "BROAD"
+        },
+        {
+          "text": "trade in value",
+          "match": "BROAD"
+        },
+        {
+          "text": "vehicle history report",
+          "match": "BROAD"
+        },
+        {
+          "text": "carfax report",
+          "match": "BROAD"
+        },
+        {
+          "text": "insurance claim",
+          "match": "BROAD"
+        },
+        {
+          "text": "insurance deductible",
+          "match": "BROAD"
+        },
+        {
+          "text": "warranty claim",
+          "match": "BROAD"
+        },
+        {
+          "text": "class action lawsuit",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating failure",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating peeling",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating ruined paint",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating scam",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating myths",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating vs wrap pros cons",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating lifespan forum",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating comparison test",
+          "match": "BROAD"
+        },
+        {
+          "text": "cost of ceramic coating machine",
+          "match": "BROAD"
+        },
+        {
+          "text": "cost to start ceramic coating business",
+          "match": "BROAD"
+        },
+        {
+          "text": "average ceramic coating profit margin",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating pricing formula",
+          "match": "BROAD"
+        },
+        {
+          "text": "wholesale ceramic coating cost",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating labor rate",
+          "match": "BROAD"
+        },
+        {
+          "text": "hourly rate detailer",
+          "match": "BROAD"
+        },
+        {
+          "text": "estimate software for detailers",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating invoice template",
+          "match": "BROAD"
+        }
+      ]
+    }
+  ],
+  "pmax_search_themes": [],
+  "universal": {
+    "negative_keywords": [
+      {
+        "text": "diy",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "do it yourself",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "kit",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "kits",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "spray",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "spray coating",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "ceramic spray",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "ceramic wax",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "wax",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "car wax",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "sealant",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "paint sealant",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "polish",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "polishing",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "compound",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "buffing",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "how to",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "what is",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "reddit",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "youtube",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "tiktok",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "instagram",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "amazon",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "walmart",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "ebay",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "aliexpress",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "temu",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "wholesale",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "bulk",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "supplier",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "distributor",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "manufacturer",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "training",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "course",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "classes",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "certification",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "certified",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "school",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "job",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "career",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "careers",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "employment",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "apprentice",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "internship",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "franchise",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "franchising",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "business for sale",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "equipment",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "machine",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "machines",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "buffer",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "polisher",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "orbital",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "microfiber",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "towel",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "towels",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "applicator",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "applicators",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "coating bottle",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "coating product",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "consumer product",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "reviews",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "review",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "complaints",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "complaint",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "refund",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "return",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "coupon",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "coupons",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "promo code",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "discount code",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "cheap",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "cheapest",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "free coating giveaway",
+        "match": "BROAD",
+        "reason": "Universal exclusion: giveaway intent, not a service quote."
+      },
+      {
+        "text": "used",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "for sale",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "marketplace",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "rental",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "rent",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "lease",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "motorcycle",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "motorcycles",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "boat",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "boats",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "rv",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "rvs",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "aircraft",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "airplane",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "bicycle",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "bike",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "bikes",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "home",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "house",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "countertop",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "countertops",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "floor",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      },
+      {
+        "text": "floors",
+        "match": "BROAD",
+        "reason": "Universal exclusion: non-service, DIY/product, employment, research, retail, or out-of-scope intent."
+      }
+    ]
+  }
+}

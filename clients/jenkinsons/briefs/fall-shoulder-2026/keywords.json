@@ -1,0 +1,587 @@
+{
+  "status": "ok",
+  "flight": "fall-shoulder-2026",
+  "google_campaign_types": {
+    "search": false,
+    "pmax": true
+  },
+  "keyword_planner": {
+    "status": "unavailable",
+    "reason": "Google Ads MCP has no GenerateKeywordIdeas (tools: customers_list_accessible_customers, metadata_get_resource_metadata, search_search only). keyword_plan_idea selectable fields empty. search_search on testing CID 1657939311: customer not yet enabled or deactivated. MCC 5671434588 and other list_accessible IDs as customer_id: User doesn't have permission (login-customer-id header required; MCP search_search has no login-customer-id parameter). CID 8423405897 returned no keyword_plan rows. Finished from live SERPs + official LPs; volumes/CPC not invented. No live delivery writes.",
+    "customer_id_used": "1657939311",
+    "client_customer_id": null,
+    "asked_mitchell_for_client_id": false,
+    "login_mcc_attempted": "5671434588",
+    "accessible_customer_ids_seen": [
+      "4034708842",
+      "9419845260",
+      "5671434588",
+      "5395393623",
+      "4564045062",
+      "8423405897",
+      "4218637990",
+      "9966718192"
+    ]
+  },
+  "seeds": [
+    {
+      "query": "boo at the boardwalk jenkinsons",
+      "source": "research"
+    },
+    {
+      "query": "family halloween events jersey shore",
+      "source": "research"
+    },
+    {
+      "query": "kids halloween events ocean county nj",
+      "source": "research"
+    },
+    {
+      "query": "trick or treating point pleasant beach",
+      "source": "site"
+    },
+    {
+      "query": "jenkinsons aquarium point pleasant",
+      "source": "research"
+    },
+    {
+      "query": "aquarium near me new jersey",
+      "source": "research"
+    },
+    {
+      "query": "point pleasant boardwalk amusement park",
+      "source": "research"
+    },
+    {
+      "query": "jenkinsons amusement park hours",
+      "source": "site"
+    },
+    {
+      "query": "jenkinsons arcade point pleasant",
+      "source": "research"
+    },
+    {
+      "query": "arcade birthday parties point pleasant",
+      "source": "cx"
+    },
+    {
+      "query": "jenkinsons birthday party arcade",
+      "source": "site"
+    },
+    {
+      "query": "things to do point pleasant beach fall",
+      "source": "research"
+    },
+    {
+      "query": "half price rides jenkinsons",
+      "source": "site"
+    },
+    {
+      "query": "jersey shore boardwalk fall",
+      "source": "research"
+    }
+  ],
+  "serp_notes": [
+    {
+      "query": "boo at the boardwalk jenkinsons",
+      "source_url": "https://www.google.com/search?q=boo+at+the+boardwalk+jenkinsons",
+      "organic_titles": [
+        "Boo at the Boardwalk | Boardwalk — jenkinsons.com/booattheboardwalk/",
+        "Boo at the Boardwalk event pages (Oct 17/18/24/25 2026) — jenkinsons.com/event/boo-at-the-boardwalk/",
+        "Boo at the Boardwalk — oceancountytourism.com"
+      ],
+      "paa": [
+        "When is Boo at the Boardwalk 2026?",
+        "Is Boo at the Boardwalk free?",
+        "Is Boo at the Boardwalk scary for little kids?"
+      ],
+      "related": [
+        "boo at the boardwalk 2026",
+        "jenkinsons halloween",
+        "family halloween point pleasant beach",
+        "trick or treating jenkinsons",
+        "bootastic package jenkinsons"
+      ],
+      "ads_seen": [],
+      "intent": "commercial",
+      "note": "Organic is owned LP + Ocean County Tourism syndication. Site H1: family-friendly Halloween / spook-tacular / afternoon 12–4pm Oct 17, 18, 24, 25 2026. Bootastic details coming soon — do not theme on 2025 prices. No paid ads visible in this SERP snapshot."
+    },
+    {
+      "query": "family halloween events jersey shore",
+      "source_url": "https://www.google.com/search?q=family+halloween+events+jersey+shore",
+      "organic_titles": [
+        "Boo at the Boardwalk | jenkinsons.com",
+        "Cape May Zoo Boo at the Zoo (Oct 24 2026)",
+        "All Hallows Eve trick-or-treating — Allaire Village, Wall Township (Oct 25 2026)"
+      ],
+      "paa": [
+        "What family Halloween events are at the Jersey Shore?",
+        "Where can kids trick or treat in Ocean County?"
+      ],
+      "related": [
+        "boo at the zoo cape may",
+        "kids halloween events new jersey",
+        "family friendly halloween nj",
+        "trick or treating jersey shore"
+      ],
+      "ads_seen": [],
+      "intent": "commercial",
+      "note": "Jenkinson’s ranks in the family-Halloween cluster vs zoo/historic-village alternatives. Competitor language is daytime trick-or-treat, not Fright Fest."
+    },
+    {
+      "query": "kids halloween events ocean county nj",
+      "source_url": "https://www.google.com/search?q=kids+halloween+events+ocean+county+nj",
+      "organic_titles": [
+        "Boo at the Boardwalk | jenkinsons.com/booattheboardwalk/",
+        "Ocean County Tourism — Boo at the Boardwalk Oct 25",
+        "Pine Beach Trunk or Treat Oct 17",
+        "Long Beach Township Trunk or Treat Oct 23"
+      ],
+      "paa": [
+        "What Halloween events are in Ocean County NJ for kids?"
+      ],
+      "related": [
+        "trunk or treat ocean county",
+        "halloween events point pleasant beach",
+        "family halloween toms river"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "jenkinsons aquarium point pleasant",
+      "source_url": "https://www.google.com/search?q=jenkinsons+aquarium+point+pleasant",
+      "organic_titles": [
+        "Aquarium | Point Pleasant Beach, NJ — jenkinsons.com/aquarium/",
+        "Directions & Parking — jenkinsons.com/directions/",
+        "Pricing & Hours — jenkinsons.com/plan-your-visit/pricing/",
+        "Hours & Admission — jenkinsons.com/aquarium/hours-admission/"
+      ],
+      "paa": [
+        "How much is Jenkinson's Aquarium?",
+        "Is Jenkinson's Aquarium open year round?",
+        "What time does Jenkinson's Aquarium close?"
+      ],
+      "related": [
+        "jenkinsons aquarium hours",
+        "jenkinsons aquarium tickets",
+        "aquarium point pleasant beach",
+        "jenkinsons aquarium penguins"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "aquarium near me new jersey",
+      "source_url": "https://www.google.com/search?q=aquarium+near+me+new+jersey",
+      "organic_titles": [
+        "Adventure Aquarium — Camden",
+        "SEA LIFE New Jersey — American Dream",
+        "Jenkinson's Aquarium — Point Pleasant Beach",
+        "Atlantic City Aquarium",
+        "Woodbridge Aquarium & Wildlife Center"
+      ],
+      "paa": [
+        "What aquarium is closest to me in New Jersey?",
+        "Is Adventure Aquarium better than Jenkinson's?"
+      ],
+      "related": [
+        "best aquarium in new jersey",
+        "aquarium jersey shore",
+        "indoor aquarium nj kids"
+      ],
+      "ads_seen": [
+        "SEA LIFE tickets language in organic snippet (Tickets from $31) — not a confirmed Google text ad in this snapshot"
+      ],
+      "intent": "commercial",
+      "note": "National/NJ-wide aquarium query is competitor-heavy. PMax themes should geo-qualify (Point Pleasant / Ocean / Shore) rather than generic aquarium near me."
+    },
+    {
+      "query": "point pleasant boardwalk amusement park",
+      "source_url": "https://www.google.com/search?q=point+pleasant+boardwalk+amusement+park",
+      "organic_titles": [
+        "Jenkinson's Boardwalk homepage",
+        "Jenkinsons' Rides | Amusement Park — jenkinsons.com/amusement-park/",
+        "Ride Park Schedule",
+        "Pricing & Hours"
+      ],
+      "paa": [
+        "Is Jenkinson's amusement park open in the fall?",
+        "How many rides does Jenkinson's have?",
+        "Are there unlimited ride wristbands?"
+      ],
+      "related": [
+        "jenkinsons rides",
+        "point pleasant beach amusement park",
+        "jersey shore amusement park",
+        "jenkinsons amusement park hours"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "jenkinsons amusement park hours",
+      "source_url": "https://www.google.com/search?q=jenkinsons+amusement+park+hours",
+      "organic_titles": [
+        "Amusement Park Hours 12pm-6pm event (e.g. 2026-09-13)",
+        "Amusement Park page — Fall Special: Half Price Rides listed Sep 19–Oct 25 dates",
+        "Pricing & Hours"
+      ],
+      "paa": [
+        "What time does Jenkinson's amusement park open?",
+        "Is Jenkinson's open on weekdays in October?"
+      ],
+      "related": [
+        "jenkinsons ride schedule",
+        "jenkinsons hours today",
+        "jenkinsons fall hours",
+        "half price rides jenkinsons"
+      ],
+      "ads_seen": [],
+      "intent": "commercial",
+      "note": "Hours queries are high-intent visit planning. Fall special half-price ride dates appear in organic ride-park SERP."
+    },
+    {
+      "query": "jenkinsons arcade point pleasant",
+      "source_url": "https://www.google.com/search?q=jenkinsons+arcade+point+pleasant",
+      "organic_titles": [
+        "Arcades | Boardwalk — jenkinsons.com/arcades/",
+        "Pricing & Hours arcade block",
+        "Jenkinson's South Arcade venue page (year-round)",
+        "FAQs — aquarium, South Arcade, Pavilion Arcade, Sweet Shop open daily year-round"
+      ],
+      "paa": [
+        "Is Jenkinson's arcade open in the winter?",
+        "What time is half price games at Jenkinson's?"
+      ],
+      "related": [
+        "jenkinsons south arcade",
+        "pavilion arcade point pleasant",
+        "arcade happy hour jenkinsons",
+        "boardwalk arcade point pleasant beach"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "arcade birthday parties point pleasant",
+      "source_url": "https://www.google.com/search?q=arcade+birthday+parties+point+pleasant",
+      "organic_titles": [
+        "Birthdays | Boardwalk — jenkinsons.com/birthdays/",
+        "Groups & Parties — jenkinsons.com/groups-parties/",
+        "Arcades page (South Arcade party room)"
+      ],
+      "paa": [
+        "How much is an arcade birthday party at Jenkinson's?",
+        "Do they have a private party room?"
+      ],
+      "related": [
+        "jenkinsons south arcade birthday",
+        "kids birthday party point pleasant beach",
+        "arcade party ocean county"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "jenkinsons birthday party arcade",
+      "source_url": "https://www.google.com/search?q=jenkinsons+birthday+party+arcade",
+      "organic_titles": [
+        "Birthdays — Deluxe Arcade Party Package, 500 Boardwalk",
+        "Groups & Parties — Fall/Winter discounted rates called out",
+        "Winter blog — arcade parties year-round"
+      ],
+      "paa": [
+        "Can I book a Jenkinson's birthday party in the fall?"
+      ],
+      "related": [
+        "jenkinsons ride park birthday",
+        "aquarium birthday party jenkinsons",
+        "kids party room point pleasant"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "things to do point pleasant beach fall",
+      "source_url": "https://www.google.com/search?q=things+to+do+point+pleasant+beach+fall",
+      "organic_titles": [
+        "Fall Events and Family Fun at Jenkinson's Boardwalk",
+        "Boo at the Boardwalk",
+        "48th Annual Festival of the Sea (downtown, Sep 19 2026)",
+        "Fall Fireworks Festival Riverfront Park Oct 10",
+        "Witches Walk Oct 29 — Chamber"
+      ],
+      "paa": [
+        "What is there to do in Point Pleasant Beach in October?",
+        "Is the boardwalk open in the fall?"
+      ],
+      "related": [
+        "point pleasant beach october",
+        "jenkinsons fall events",
+        "festival of the sea point pleasant",
+        "family fun jersey shore fall"
+      ],
+      "ads_seen": [],
+      "intent": "mixed",
+      "note": "Owned fall blog ranks; nearby municipal/chamber events compete. PMax should keep themes on boardwalk/aquarium/arcade/Boo, not Festival of the Sea or Witches Walk."
+    }
+  ],
+  "ad_groups": [
+    {
+      "name": "Moms with Kids | Boo at the Boardwalk",
+      "audience": "Moms with Kids",
+      "theme": "Boo at the Boardwalk",
+      "note": "PMax-only flight: these are search-theme seeds / future Search inventory, not live Search ad groups. Search is off this flight.",
+      "keywords": [
+        {"text": "boo at the boardwalk", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "boo at the boardwalk", "match": "EXACT", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "boo at the boardwalk jenkinsons", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "boo at the boardwalk 2026", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons halloween", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons halloween", "match": "EXACT", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "family halloween point pleasant", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "family halloween jersey shore", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "trick or treating point pleasant beach", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "kids halloween ocean county nj", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "halloween event point pleasant beach", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "family friendly halloween jersey shore", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "afternoon halloween event for kids nj", "match": "PHRASE", "source": "site", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons trick or treat", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null}
+      ],
+      "negative_keywords": [
+        {"text": "fright fest", "match": "BROAD", "reason": "Six Flags 13+ haunt, not Boo"},
+        {"text": "haunted house", "match": "BROAD", "reason": "adult scare product"},
+        {"text": "haunted maze", "match": "BROAD", "reason": "adult scare product"},
+        {"text": "boo at the zoo", "match": "PHRASE", "reason": "Cape May Zoo competitor event"},
+        {"text": "allaire", "match": "BROAD", "reason": "Allaire Village Halloween competitor"},
+        {"text": "trunk or treat", "match": "BROAD", "reason": "municipal events, not the boardwalk"},
+        {"text": "jobs", "match": "BROAD", "reason": "hiring"},
+        {"text": "webcam", "match": "BROAD", "reason": "informational cam"}
+      ]
+    },
+    {
+      "name": "Moms with Kids | Weekend amusement park",
+      "audience": "Moms with Kids",
+      "theme": "Weekend amusement park",
+      "keywords": [
+        {"text": "jenkinsons amusement park", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons amusement park", "match": "EXACT", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons amusement park hours", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "point pleasant boardwalk amusement park", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "point pleasant beach amusement park", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons rides", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "half price rides jenkinsons", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons fall hours", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons ride schedule", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jersey shore amusement park", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "family rides point pleasant", "match": "PHRASE", "source": "research", "avg_monthly_searches": null, "competition": null},
+        {"text": "patriots run jenkinsons", "match": "PHRASE", "source": "research", "avg_monthly_searches": null, "competition": null}
+      ],
+      "negative_keywords": [
+        {"text": "jobs", "match": "BROAD", "reason": "hiring"},
+        {"text": "for sale", "match": "BROAD", "reason": "equipment/real estate"},
+        {"text": "webcam", "match": "BROAD", "reason": "live cam"},
+        {"text": "six flags", "match": "BROAD", "reason": "competitor park"},
+        {"text": "moreys", "match": "BROAD", "reason": "Wildwood competitor"},
+        {"text": "casino pier", "match": "BROAD", "reason": "Seaside competitor"},
+        {"text": "keansburg", "match": "BROAD", "reason": "Monmouth competitor"}
+      ]
+    },
+    {
+      "name": "Moms with Kids | Aquarium and arcade",
+      "audience": "Moms with Kids",
+      "theme": "Aquarium and arcade",
+      "keywords": [
+        {"text": "jenkinsons aquarium", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons aquarium", "match": "EXACT", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons aquarium point pleasant", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "aquarium point pleasant beach", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons aquarium hours", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons aquarium tickets", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jersey shore aquarium", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons arcade", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons south arcade", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "point pleasant arcade", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "boardwalk arcade point pleasant", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "arcade happy hour jenkinsons", "match": "PHRASE", "source": "site", "avg_monthly_searches": null, "competition": null},
+        {"text": "indoor activities point pleasant beach", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null}
+      ],
+      "negative_keywords": [
+        {"text": "adventure aquarium", "match": "BROAD", "reason": "Camden competitor"},
+        {"text": "sea life", "match": "BROAD", "reason": "American Dream competitor"},
+        {"text": "jobs", "match": "BROAD", "reason": "hiring"},
+        {"text": "volunteer", "match": "BROAD", "reason": "off-ICP"},
+        {"text": "homework", "match": "BROAD", "reason": "school research"},
+        {"text": "webcam", "match": "BROAD", "reason": "penguin cam informational"}
+      ]
+    },
+    {
+      "name": "Moms with Kids | Birthday parties",
+      "audience": "Moms with Kids",
+      "theme": "Birthday parties",
+      "keywords": [
+        {"text": "arcade birthday parties point pleasant", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons birthday party", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons arcade birthday", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons south arcade party", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "kids birthday party point pleasant beach", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "arcade birthday party ocean county", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "aquarium birthday party jenkinsons", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "kids birthday party boardwalk nj", "match": "PHRASE", "source": "research", "avg_monthly_searches": null, "competition": null},
+        {"text": "group events jenkinsons", "match": "PHRASE", "source": "site", "avg_monthly_searches": null, "competition": null}
+      ],
+      "negative_keywords": [
+        {"text": "jobs", "match": "BROAD", "reason": "hiring"},
+        {"text": "sweet 16 nightclub", "match": "BROAD", "reason": "wrong venue type"},
+        {"text": "wedding", "match": "BROAD", "reason": "inlet/banquet not this offer row"},
+        {"text": "quinceanera", "match": "BROAD", "reason": "off package"}
+      ]
+    },
+    {
+      "name": "New boardwalk visitors | Fall boardwalk",
+      "audience": "New boardwalk visitors",
+      "theme": "Fall boardwalk",
+      "keywords": [
+        {"text": "things to do point pleasant beach fall", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "things to do ocean county nj kids", "match": "PHRASE", "source": "research", "avg_monthly_searches": null, "competition": null},
+        {"text": "things to do monmouth county nj kids", "match": "PHRASE", "source": "research", "avg_monthly_searches": null, "competition": null},
+        {"text": "fall boardwalk jersey shore", "match": "PHRASE", "source": "research", "avg_monthly_searches": null, "competition": null},
+        {"text": "point pleasant beach with kids", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "family day trip jersey shore fall", "match": "PHRASE", "source": "research", "avg_monthly_searches": null, "competition": null},
+        {"text": "jersey shore with kids october", "match": "PHRASE", "source": "research", "avg_monthly_searches": null, "competition": null},
+        {"text": "boardwalk open in fall nj", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons boardwalk fall", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "family entertainment point pleasant beach", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null}
+      ],
+      "negative_keywords": [
+        {"text": "hotels", "match": "BROAD", "reason": "lodging not visits"},
+        {"text": "rentals", "match": "BROAD", "reason": "vacation rental"},
+        {"text": "real estate", "match": "BROAD", "reason": "housing"},
+        {"text": "webcam", "match": "BROAD", "reason": "surf cam"},
+        {"text": "festival of the sea", "match": "PHRASE", "reason": "downtown chamber event, not Jenkinson’s"},
+        {"text": "witches walk", "match": "PHRASE", "reason": "downtown chamber event"}
+      ]
+    },
+    {
+      "name": "Past visitors / first-party | Boo at the Boardwalk",
+      "audience": "Past visitors / first-party",
+      "theme": "Boo at the Boardwalk",
+      "keywords": [
+        {"text": "jenkinsons boo", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "boo at the boardwalk dates", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons halloween 2026", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null},
+        {"text": "bootastic package", "match": "PHRASE", "source": "site", "avg_monthly_searches": null, "competition": null},
+        {"text": "jenkinsons october hours", "match": "PHRASE", "source": "serp", "avg_monthly_searches": null, "competition": null}
+      ],
+      "negative_keywords": [
+        {"text": "2024", "match": "BROAD", "reason": "stale year"},
+        {"text": "2025", "match": "BROAD", "reason": "prior-year recap, not this flight"},
+        {"text": "fright fest", "match": "BROAD", "reason": "wrong Halloween product"}
+      ]
+    }
+  ],
+  "pmax_search_themes": [
+    "boo at the boardwalk",
+    "jenkinsons halloween",
+    "family halloween point pleasant",
+    "trick or treating point pleasant beach",
+    "family halloween jersey shore",
+    "kids halloween ocean county nj",
+    "halloween event point pleasant beach",
+    "afternoon halloween event jersey shore",
+    "family friendly halloween new jersey",
+    "halloween trick or treat boardwalk",
+    "jenkinsons amusement park",
+    "point pleasant boardwalk amusement park",
+    "jersey shore amusement park",
+    "jenkinsons rides",
+    "jenkinsons amusement park hours",
+    "half price rides jenkinsons",
+    "fall amusement park jersey shore",
+    "weekend amusement park point pleasant",
+    "family rides point pleasant beach",
+    "patriots run jenkinsons",
+    "kiddie rides point pleasant",
+    "boardwalk rides jersey shore",
+    "jenkinsons aquarium",
+    "aquarium point pleasant",
+    "aquarium point pleasant beach",
+    "jersey shore aquarium",
+    "aquarium ocean county nj",
+    "aquarium monmouth county nj",
+    "indoor aquarium jersey shore",
+    "penguins sharks point pleasant",
+    "jenkinsons arcade",
+    "jenkinsons south arcade",
+    "point pleasant arcade",
+    "boardwalk arcade jersey shore",
+    "arcade happy hour point pleasant",
+    "indoor arcade point pleasant beach",
+    "jenkinsons birthday party",
+    "arcade birthday party point pleasant",
+    "kids birthday party boardwalk",
+    "aquarium birthday party jenkinsons",
+    "group events jenkinsons",
+    "kids birthday party ocean county",
+    "things to do point pleasant beach fall",
+    "things to do ocean county nj kids",
+    "things to do monmouth county nj kids",
+    "fall boardwalk jersey shore",
+    "point pleasant beach with kids",
+    "family day trip jersey shore fall",
+    "indoor activities point pleasant beach",
+    "jenkinsons boardwalk fall",
+    "jersey shore with kids october",
+    "boardwalk open in fall nj",
+    "sweet shop point pleasant boardwalk",
+    "mini golf point pleasant beach",
+    "family entertainment point pleasant beach",
+    "jenkinsons south"
+  ],
+  "universal": {
+    "negative_keywords": [
+      {"text": "jobs", "match": "BROAD", "reason": "hiring / careers"},
+      {"text": "hiring", "match": "BROAD", "reason": "hiring"},
+      {"text": "career", "match": "BROAD", "reason": "hiring"},
+      {"text": "salary", "match": "BROAD", "reason": "jobs"},
+      {"text": "indeed", "match": "BROAD", "reason": "jobs board"},
+      {"text": "diy", "match": "BROAD", "reason": "off-ICP"},
+      {"text": "wholesale", "match": "BROAD", "reason": "off-ICP"},
+      {"text": "used rides for sale", "match": "PHRASE", "reason": "equipment resale"},
+      {"text": "webcam", "match": "BROAD", "reason": "live cam / weather cam"},
+      {"text": "live cam", "match": "PHRASE", "reason": "surf cam"},
+      {"text": "wikipedia", "match": "BROAD", "reason": "informational"},
+      {"text": "reddit", "match": "BROAD", "reason": "forum research"},
+      {"text": "youtube", "match": "BROAD", "reason": "video watch, not visit"},
+      {"text": "fright fest", "match": "BROAD", "reason": "Six Flags haunt"},
+      {"text": "haunted house", "match": "BROAD", "reason": "adult scare"},
+      {"text": "haunted maze", "match": "BROAD", "reason": "adult scare"},
+      {"text": "not recommended under 13", "match": "PHRASE", "reason": "Fright Fest framing"},
+      {"text": "six flags", "match": "BROAD", "reason": "competitor"},
+      {"text": "great adventure", "match": "BROAD", "reason": "competitor"},
+      {"text": "moreys piers", "match": "PHRASE", "reason": "competitor"},
+      {"text": "casino pier", "match": "PHRASE", "reason": "competitor"},
+      {"text": "keansburg amusement", "match": "PHRASE", "reason": "competitor"},
+      {"text": "adventure aquarium", "match": "PHRASE", "reason": "competitor"},
+      {"text": "sea life american dream", "match": "PHRASE", "reason": "competitor"},
+      {"text": "iplay america", "match": "PHRASE", "reason": "indoor competitor unless intended"},
+      {"text": "hotels", "match": "BROAD", "reason": "lodging"},
+      {"text": "airbnb", "match": "BROAD", "reason": "lodging"},
+      {"text": "vrbo", "match": "BROAD", "reason": "lodging"},
+      {"text": "real estate", "match": "BROAD", "reason": "housing"},
+      {"text": "apartments", "match": "BROAD", "reason": "housing"},
+      {"text": "for sale", "match": "BROAD", "reason": "listings"},
+      {"text": "coupon", "match": "BROAD", "reason": "scraper/deal sites; confirm before spend"},
+      {"text": "stubhub", "match": "BROAD", "reason": "resale tickets"},
+      {"text": "craigslist", "match": "BROAD", "reason": "classifieds"},
+      {"text": "homework", "match": "BROAD", "reason": "school reports"},
+      {"text": "field trip worksheet", "match": "PHRASE", "reason": "school research"},
+      {"text": "webcam penguins", "match": "PHRASE", "reason": "informational cam"},
+      {"text": "stock footage", "match": "BROAD", "reason": "media licensing"},
+      {"text": "logo png", "match": "PHRASE", "reason": "asset scrape"},
+      {"text": "festival of the sea", "match": "PHRASE", "reason": "downtown chamber event"},
+      {"text": "witches walk point pleasant", "match": "PHRASE", "reason": "downtown chamber event"}
+    ]
+  }
+}

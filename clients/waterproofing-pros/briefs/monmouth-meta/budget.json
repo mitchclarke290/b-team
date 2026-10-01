@@ -1,0 +1,81 @@
+{
+  "status": "ok",
+  "currency": "USD",
+  "period": "monthly",
+  "tiers": [
+    {
+      "name": "Good",
+      "suggested_ad_spend": 400,
+      "estimated_cpc": 2.23,
+      "estimated_clicks": 179.4,
+      "estimated_conversions": 9.4,
+      "benchmark_ref": "meta_leads/home_home_improvement/2025",
+      "lines": [
+        {
+          "platform": "meta_leads",
+          "audience_package": "Reactive Wet-Basement Homeowners",
+          "spend": 400.0,
+          "cpc": 2.23,
+          "cvr": 0.0522,
+          "clicks": 179.4,
+          "conversions": 9.4,
+          "formula": "clicks=400.00/2.23; conversions=clicks*0.0522",
+          "benchmark_ref": "meta_leads/home_home_improvement/2025"
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "suggested_ad_spend": 500,
+      "estimated_cpc": 2.23,
+      "estimated_clicks": 224.2,
+      "estimated_conversions": 11.7,
+      "benchmark_ref": "meta_leads/home_home_improvement/2025",
+      "lines": [
+        {
+          "platform": "meta_leads",
+          "audience_package": "Reactive Wet-Basement Homeowners",
+          "spend": 500.0,
+          "cpc": 2.23,
+          "cvr": 0.0522,
+          "clicks": 224.2,
+          "conversions": 11.7,
+          "formula": "clicks=500.00/2.23; conversions=clicks*0.0522",
+          "benchmark_ref": "meta_leads/home_home_improvement/2025"
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "suggested_ad_spend": 625,
+      "estimated_cpc": 2.23,
+      "estimated_clicks": 280.3,
+      "estimated_conversions": 14.6,
+      "benchmark_ref": "meta_leads/home_home_improvement/2025",
+      "lines": [
+        {
+          "platform": "meta_leads",
+          "audience_package": "Reactive Wet-Basement Homeowners",
+          "spend": 625.0,
+          "cpc": 2.23,
+          "cvr": 0.0522,
+          "clicks": 280.3,
+          "conversions": 14.6,
+          "formula": "clicks=625.00/2.23; conversions=clicks*0.0522",
+          "benchmark_ref": "meta_leads/home_home_improvement/2025"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Spend source is Campaign Brief budget_range $500/month only. Do not substitute CX LSA ~$3k/month or the CX 50-leads/week goal.",
+    "Packet budget_range is a single number (min=max=$500/month), so tiers use the single-number rule: Good = 80% ($400), Better = 100% ($500), Best = 125% ($625).",
+    "Platform mix: Meta only (100%). No Google Search/PMax/DGen/YouTube spend in this table.",
+    "Planning CPC $2.23 and click-to-lead CVR 0.0522 cite meta_leads/home_home_improvement/2025 (WordStream 2025 Home & Home Improvement Meta leads median). Implied CPL = 2.23/0.0522 \u2248 $42.72.",
+    "Related unused catalog row: google_search/home_home_improvement/2026 (CPC $8.33, CVR 0.0805) is not applied because this flight is Meta-only.",
+    "Audience package: 100% Reactive Wet-Basement Homeowners.",
+    "Formulas (JSON only; do not print a Math section in brief.md or the live Doc Budget Breakdown): clicks = spend / cpc; conversions = clicks * cvr; estimated_cpc = spend / clicks. Estimates are directional medians, not forecasts or lead-quality guarantees.",
+    "Volume flag: at Better ($500) this table implies ~11.7 Meta lead events/month if performance matched the median \u2014 not 50 leads/week.",
+    "Mitchell 2026-09-16: delivery is boosted posts, not lead-form ads. CPC/CVR still cite meta_leads/home_home_improvement/2025 as a directional proxy \u2014 boosts often track CPM/engagement more than form leads."
+  ]
+}

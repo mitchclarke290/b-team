@@ -11,13 +11,14 @@ Fill these in conversation. Mitchell may say **pass** — leave `status: pending
 | 5 | Sample client packet (Simply Solar CX + Campaign Brief) | filled | `intake/_sample.json` / `intake/simply-solar.json` |
 | 6 | Slack channel for this team (`C0BNAKHB29W`) | filled | `openclaw.json` bindings |
 | 7 | Google Docs OAuth + confirmation-gated fill | filled (auth) | `gog` + `scripts/fill_campaign_brief_doc.py` |
-| 8 | Keyword Planner (read-only Ads API / MCP) | optional | `keywords` specialist uses it when available; SERPs still required |
+| 8 | Keyword Planner (Ads API / MCP) | optional | Planner host CID `3077854578`; login MCC `5671434588`. Ask for the *client* CID only on the initial brief request. Planner/research writes OK; never write live delivery. |
 
 Already seeded from official docs (do not re-ask unless you want a subset):
 
 - Google demographic enums, devices, match types, structured-snippet headers
 - Meta age/gender/special-ad-category/placement controls, CTA enum
-- Character limits for Google RSA + assets and Meta primary/headline/description
+- Character limits for Google RSA + assets and Meta primary (120–300 chars, complete energetic sentences)/headline/description
+- Client workspace hierarchy: `clients/<client-slug>/CLIENT_MEMORY.md` and `clients/<client-slug>/briefs/<flight-slug>/BRIEF_MEMORY.md` plus flight artifacts.
 
 ## Google Docs OAuth (B-Team live Doc fill)
 
@@ -102,9 +103,9 @@ If Simply Solar fails with 403/404, the signed-in account needs **edit** access 
 
 ### 7. Fill the live Campaign Brief (confirmation required)
 
-The live Doc is **multi-tab tables**. Cell map: `template/doc-fill-map.json`. Fill creates one child tab under **Ad Copy** per campaign type × ad set/ad group (e.g. `MAds — Homeowners`, `Search — Solar`, `Search — Roof + Solar`, `DGen — Homeowners`). No Math block on Budget Breakdown.
+The live Doc is **multi-tab tables**. Cell map: `template/doc-fill-map.json`. Fill creates one child tab under **Ad Copy** using `{Platform abbr} | {Campaign type} | {Audience} | {Topic}` (shortest unique; e.g. `TAds | Video | Families`, `GAds | Search | Solar`). Reuse a tab that already exists. The Fixed Ad Copy table is a guideline only — not a live tab. No Math block on Budget Breakdown.
 
-**Unused elements are deleted, not labelled.** The template tabs `MAds - Ad Group` / `GAds - Ad Group` go away once per-unit child tabs exist, `Fixed Ad Copy` goes away unless LinkedIn/TikTok copy was produced, any `In-Platform | …` section for a platform that is not on the flight is removed with its table, and anything sitting below the Budget Breakdown table (old Math blocks) is cleared. Deletions run before the writes, and targeting tables are re-resolved afterwards so the shifted indices stay correct. `--keep-unused` leaves everything in place.
+**Unused elements are deleted, not labelled.** The template tabs `MAds - Ad Group` / `GAds - Ad Group` go away once per-unit child tabs exist, `Fixed Ad Copy` is removed (it is a guideline table, not a live tab), any `In-Platform | …` section for a platform that is not on the flight is removed with its table, and anything sitting below the Budget Breakdown table (old Math blocks) is cleared. Deletions run before the writes, and targeting tables are re-resolved afterwards so the shifted indices stay correct. `--keep-unused` leaves everything in place.
 
 **Child copy tabs are styled like the live corrected GAds tables.** Geometry lives in `template/doc-fill-map.json` → `copy_units.table_geometry`. Landing Page is 611.25pt; Search copy columns 195.75 / 415.5; DGen copy 191.25 / 214.5 / 205.5; Search keyword tables 237.75 / 237. MAds stays 611.2 with copy 334.5 / 136.5 / 140.2. Header rows are black with bold white text. Widths are re-applied on each run only where they drift.
 

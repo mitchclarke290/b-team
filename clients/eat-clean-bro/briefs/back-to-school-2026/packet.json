@@ -1,0 +1,48 @@
+{
+  "slug": "eat-clean-bro",
+  "client_name": "Eat Clean Bro",
+  "campaign_goal": "New Customers (Back to School 30% off promotion)",
+  "website_urls": [
+    "https://eatcleanbro.com/"
+  ],
+  "budget_range": {
+    "currency": "USD",
+    "period": "daily",
+    "min": 450,
+    "max": 450,
+    "label": "Google PMax $400/day; Meta $50/day ($450/day total fixed per-platform daily budget)"
+  },
+  "strategy_due_date": "2026-08-14",
+  "estimated_flight": {
+    "start": "2026-08-24",
+    "end": "2026-10-03"
+  },
+  "cx_notes": "Back-to-school sale. 30% off for new customers for back-to-school season. Campaign messaging and targeting centered strictly on Back-to-School and the ECB 30% off promotion (parents, family meal prep, school routine reset). General fitness/macro-trackers and busy professionals groups are excluded for this flight. Replacing BETTERWITHBRO campaign with Back to School details.",
+  "am_notes": "Google: Performance Max > Parents / Back-to-School asset group ($400/day). Meta: Sales > Parents / Back-to-School ad set ($50/day). Exclude past purchasers on Meta (Advantage+ / Custom Audience exclusion); use Past Purchasers and Previous Purchaser Lookalikes as 1st-party audience signals in PMax. 14-Day Website Retargeting where applicable.",
+  "geo": null,
+  "geo_needs_confirmation": true,
+  "campaign_brief_url": "https://docs.google.com/document/d/1RD9N8lb-ZVqXXJLZH3ScAj4A1gqDWxzF-rVBgMXWVzQ/edit",
+  "platforms": [
+    "meta",
+    "google_pmax"
+  ],
+  "google_campaign_types": {
+    "search": false,
+    "pmax": true,
+    "dgen": false,
+    "youtube": false
+  },
+  "offer": "30% off for new customers for back-to-school season",
+  "call_to_action": "Order Now",
+  "creative_assets_url": "Pending a shoot from ECB",
+  "lead_follow_up": {
+    "retargeting_ad": true,
+    "email_automation": true,
+    "sms_automation": true
+  },
+  "landing_pages": [
+    "https://eatcleanbro.com/"
+  ],
+  "exclusions_notes": "Meta: exclude past purchasers (Advantage+ / custom audiences). PMax: optimize for new customer acquisition, utilize existing customer lists as audience signals.",
+  "special_ad_category": "NONE"
+}

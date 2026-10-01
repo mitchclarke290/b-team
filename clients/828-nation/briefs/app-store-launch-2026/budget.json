@@ -1,0 +1,490 @@
+{
+  "status": "ok",
+  "forecast_type": "best_judgment",
+  "assumptions_required": true,
+  "currency": "USD",
+  "period": "monthly",
+  "platform": "apple_search_ads",
+  "placement": "Search Results only",
+  "audience_package": "Faith Community Seekers",
+  "campaign": "US | Search Results | Faith Community Seekers",
+  "app": {
+    "name": "828 Nation: Community",
+    "adam_id": 6761372238,
+    "artist_id": 1889180421,
+    "storefront": "US",
+    "ratings": 0
+  },
+  "spend_source": {
+    "packet_field": "budget_range",
+    "min": 500,
+    "max": 500,
+    "confirmed_monthly": 500,
+    "label": "Mitchell 2026-08-19: Apple Ads budget is $500 monthly. Brief $1,000/mo Google & Search is not this flight."
+  },
+  "doc_table": {
+    "live_headers": [
+      "Recommended Budget Tiers",
+      "Suggested Ad Spend",
+      "Estimated Clicks",
+      "Current Conversion Rate"
+    ],
+    "header_notes": "Live tab is 4 columns. There is no Estimated CPC column. ASA bills CPT (cost per tap), not Google CPC. Estimated Clicks = taps. Current Conversion Rate = estimated tap-to-install CR (no account history). Installs and CPT are packed into those two metric cells so headers stay Mitchell's skeleton.",
+    "do_not_print_math_on_tab": true
+  },
+  "metric_definitions": {
+    "cpt": "Cost per tap. Apple Search Ads Search Results auction unit. Spend / taps. Not CPC.",
+    "cpc": "Do not use as an ASA bid metric. estimated_cpc in this file is an alias of blended CPT only so the existing schema field is populated.",
+    "clicks": "Taps. Formula: spend / blended_cpt.",
+    "conversion_rate": "Tap-to-install CR = installs / taps. Not a Google Ads lead CVR.",
+    "conversions": "App installs (downloads). Formula: taps * tap_to_install_cr.",
+    "cpi": "Cost per install = spend / installs = CPT / CR."
+  },
+  "planning_constants": {
+    "blended_cpt_usd": 2.0,
+    "tap_to_install_cr": 0.38,
+    "implied_cpi_usd": 5.2631578947368425,
+    "implied_cpi_rounded": 5.26,
+    "why_conservative": [
+      "New 0-rating Social Networking listing: no social proof, no CPP confirmed, first-month delivery.",
+      "Mix is 20% brand / 60% generic / 20% capped Search Match; competitor paused. Generic-heavy, not brand-cheap.",
+      "US + 18–34 + 14 states shrinks the auction; do not assume AM 'low CPC' until live CPT prints.",
+      "Use one blended CPT/CR across Good/Better/Best so volume scales with spend only. Launch spend stays Better $500."
+    ]
+  },
+  "sources": [
+    {
+      "id": "apptweak_asa_2026",
+      "publisher": "AppTweak",
+      "title": "Apple Ads benchmarks 2026: CPT, CPI, CR & TTR by category",
+      "url": "https://www.apptweak.com/en/aso-blog/apple-ads-benchmarks",
+      "sample": "~3,500 apps, ~50,000 campaigns, ~$1B spend (2025 data published 2026)",
+      "used": {
+        "us_search_results_cpt": 1.91,
+        "us_search_results_cpi": 4.06,
+        "us_social_networking_cpt": 1.64,
+        "us_social_networking_cpi": 3.9,
+        "us_social_networking_cr": 0.59,
+        "global_search_results_cr": 0.56
+      },
+      "note": "Category CPT and CPI are independently aggregated medians (1.64/3.90 implies ~42% CR, while reported Social CR is 59%). Planning uses a conservative CR haircut rather than mixing those medians into one implied CPI."
+    },
+    {
+      "id": "adapty_asa_2026",
+      "publisher": "Adapty",
+      "title": "Apple Ads benchmarks 2026: CPT, TTR, CPA, and more across 90 countries",
+      "url": "https://adapty.io/blog/apple-ads-benchmarks-2026/",
+      "used": {
+        "us_cpt": 1.58,
+        "us_cpa": 2.51,
+        "us_cr": 0.6271
+      }
+    },
+    {
+      "id": "splitmetrics_asa_2025",
+      "publisher": "SplitMetrics",
+      "title": "Apple Ads Cost: How to Evaluate CPT, CPA, CR, TTR (Search Results Benchmarks Report 2026 / 2025 data)",
+      "url": "https://splitmetrics.com/blog/apple-search-ads-cost/",
+      "used": {
+        "overall_search_results_cpt": 2.25,
+        "overall_search_results_cpa": 3.76,
+        "overall_search_results_cr": 0.662
+      }
+    },
+    {
+      "id": "mobileaction_asa_2026_social_cr",
+      "publisher": "MobileAction",
+      "title": "Conversion rate of search results ads (Apple Ads 2026 benchmark report)",
+      "url": "https://www.mobileaction.co/report/apple-ads-2026-benchmark-report/conversion-rate-search-results-ads/",
+      "used": {
+        "social_networking_cr": 0.5465
+      }
+    },
+    {
+      "id": "admiral_asa_generic_cr",
+      "publisher": "Admiral Media",
+      "title": "Apple Search Ads Benchmarks: CPT, CPI, TTR & ROAS by App",
+      "url": "https://admiral.media/apple-search-ads-benchmarks/",
+      "used": {
+        "branded_cr_range": "0.45-0.65",
+        "generic_cr_range": "0.30-0.50"
+      }
+    }
+  ],
+  "benchmark": {
+    "file": "benchmarks/cpc-cvr.json",
+    "file_status": "filled",
+    "apple_search_ads_row": "missing",
+    "proxy_used": false,
+    "note": "No apple_search_ads row in cpc-cvr.json. Google/Meta rows were not used. Forecast CPT/CR come from the external ASA sources listed in sources[], then haircut for a 0-rating faith/community app."
+  },
+  "flight": {
+    "start": "2026-08-24",
+    "end": "2026-09-24",
+    "launch_weekday_rule": "Go live Monday 2026-08-24 (not Sunday night) so tech can resolve post-soft-launch errors.",
+    "monthly_cap": 500,
+    "do_not_prorate_flight_days": true,
+    "prorate_note": "Packet period is monthly. Do not scale $500 into a 32-day flight total. Campaign daily cap exists only to stay inside the $500 monthly ceiling."
+  },
+  "formulas": {
+    "taps": "suggested_ad_spend / blended_cpt",
+    "installs": "taps * tap_to_install_cr",
+    "blended_cpt": "2.00",
+    "tap_to_install_cr": "0.38",
+    "cpi": "suggested_ad_spend / installs",
+    "tier_spend": "Good=0.80*500; Better=1.00*500; Best=1.25*500 (plan-budget single-number rule). Launch = Better only."
+  },
+  "tiers": [
+    {
+      "name": "Good",
+      "suggested_ad_spend": 400,
+      "estimated_cpc": 2.0,
+      "estimated_cpt": 2.0,
+      "estimated_clicks": 200,
+      "estimated_taps": 200,
+      "estimated_conversions": 76,
+      "estimated_installs": 76,
+      "estimated_cvr": 0.38,
+      "estimated_cpa": 5.26,
+      "doc_writes": {
+        "suggested_ad_spend": "$400",
+        "estimated_clicks": "200 taps (est. CPT $2.00)",
+        "current_conversion_rate": "est. 38% tap→install (~76 installs)"
+      },
+      "benchmark_ref": "apptweak_asa_2026+splitmetrics_asa_2025+adapty_asa_2026; conservative CPT $2.00 / CR 38%",
+      "tier_note": "Skill single-number 80% of confirmed $500. Lower-spend option if delivery is messy. Not the launch cap.",
+      "lines": [
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Brand",
+          "priority": "must_build",
+          "search_match": "off",
+          "spend": 80,
+          "spend_share": 0.2,
+          "cpt": 1.4,
+          "cpc": 1.4,
+          "cvr": 0.48,
+          "clicks": 57,
+          "taps": 57,
+          "conversions": 27,
+          "installs": 27,
+          "formula": "spend=0.20*400; taps=80/1.40; installs=taps*0.48; rounded",
+          "benchmark_ref": "admiral_asa_generic_cr branded band + apptweak_asa_2026 Social CPT $1.64 (brand cheaper than generic)"
+        },
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Christian Community",
+          "priority": "must_build",
+          "search_match": "off",
+          "spend": 240,
+          "spend_share": 0.6,
+          "cpt": 2.1,
+          "cpc": 2.1,
+          "cvr": 0.36,
+          "clicks": 114,
+          "taps": 114,
+          "conversions": 41,
+          "installs": 41,
+          "formula": "spend=0.60*400; taps=240/2.10; installs=taps*0.36; rounded",
+          "benchmark_ref": "apptweak_asa_2026 US CPT $1.91 / Social $1.64; haircut CR into Admiral generic 30–50%"
+        },
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Search Match discovery",
+          "priority": "must_build_capped",
+          "search_match": "on",
+          "spend": 80,
+          "spend_share": 0.2,
+          "cpt": 2.3,
+          "cpc": 2.3,
+          "cvr": 0.32,
+          "clicks": 35,
+          "taps": 35,
+          "conversions": 11,
+          "installs": 11,
+          "formula": "spend=0.20*400; taps=80/2.30; installs=taps*0.32; rounded",
+          "benchmark_ref": "splitmetrics_asa_2025 higher CPT context; discovery weaker intent than Exact generic"
+        },
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Competitor tests",
+          "priority": "optional_paused",
+          "search_match": "off",
+          "spend": 0,
+          "spend_share": 0,
+          "cpt": null,
+          "cpc": null,
+          "cvr": null,
+          "clicks": 0,
+          "taps": 0,
+          "conversions": 0,
+          "installs": 0,
+          "formula": "paused at launch; $0 of this tier",
+          "benchmark_ref": "n/a paused"
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "suggested_ad_spend": 500,
+      "estimated_cpc": 2.0,
+      "estimated_cpt": 2.0,
+      "estimated_clicks": 250,
+      "estimated_taps": 250,
+      "estimated_conversions": 95,
+      "estimated_installs": 95,
+      "estimated_cvr": 0.38,
+      "estimated_cpa": 5.26,
+      "doc_writes": {
+        "suggested_ad_spend": "$500",
+        "estimated_clicks": "250 taps (est. CPT $2.00)",
+        "current_conversion_rate": "est. 38% tap→install (~95 installs)"
+      },
+      "benchmark_ref": "apptweak_asa_2026+splitmetrics_asa_2025+adapty_asa_2026; conservative CPT $2.00 / CR 38%",
+      "tier_note": "Confirmed Mitchell 2026-08-19 monthly Apple Ads spend. Use this tier for launch. Do not raise campaign budget above $500.",
+      "lines": [
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Brand",
+          "priority": "must_build",
+          "search_match": "off",
+          "spend": 100,
+          "spend_share": 0.2,
+          "cpt": 1.4,
+          "cpc": 1.4,
+          "cvr": 0.48,
+          "clicks": 71,
+          "taps": 71,
+          "conversions": 34,
+          "installs": 34,
+          "formula": "spend=0.20*500; taps=100/1.40; installs=taps*0.48; rounded",
+          "benchmark_ref": "admiral_asa_generic_cr branded band + apptweak_asa_2026 Social CPT $1.64"
+        },
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Christian Community",
+          "priority": "must_build",
+          "search_match": "off",
+          "spend": 300,
+          "spend_share": 0.6,
+          "cpt": 2.1,
+          "cpc": 2.1,
+          "cvr": 0.36,
+          "clicks": 143,
+          "taps": 143,
+          "conversions": 51,
+          "installs": 51,
+          "formula": "spend=0.60*500; taps=300/2.10; installs=taps*0.36; rounded",
+          "benchmark_ref": "apptweak_asa_2026 US CPT $1.91; Admiral generic CR"
+        },
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Search Match discovery",
+          "priority": "must_build_capped",
+          "search_match": "on",
+          "spend": 100,
+          "spend_share": 0.2,
+          "cpt": 2.3,
+          "cpc": 2.3,
+          "cvr": 0.32,
+          "clicks": 43,
+          "taps": 43,
+          "conversions": 14,
+          "installs": 14,
+          "formula": "spend=0.20*500; taps=100/2.30; installs=taps*0.32; rounded",
+          "benchmark_ref": "splitmetrics_asa_2025 CPT context; discovery weaker intent"
+        },
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Competitor tests",
+          "priority": "optional_paused",
+          "search_match": "off",
+          "spend": 0,
+          "spend_share": 0,
+          "cpt": null,
+          "cpc": null,
+          "cvr": null,
+          "clicks": 0,
+          "taps": 0,
+          "conversions": 0,
+          "installs": 0,
+          "formula": "paused; do not fund conquest until brand+generic are stable inside $500",
+          "benchmark_ref": "n/a paused"
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "suggested_ad_spend": 625,
+      "estimated_cpc": 2.0,
+      "estimated_cpt": 2.0,
+      "estimated_clicks": 313,
+      "estimated_taps": 313,
+      "estimated_conversions": 119,
+      "estimated_installs": 119,
+      "estimated_cvr": 0.38,
+      "estimated_cpa": 5.25,
+      "doc_writes": {
+        "suggested_ad_spend": "$625",
+        "estimated_clicks": "313 taps (est. CPT $2.00)",
+        "current_conversion_rate": "est. 38% tap→install (~119 installs)"
+      },
+      "benchmark_ref": "apptweak_asa_2026+splitmetrics_asa_2025+adapty_asa_2026; conservative CPT $2.00 / CR 38%",
+      "tier_note": "Skill single-number 125% of $500. Not approved. Do not spend $625 unless Mitchell raises the monthly cap.",
+      "lines": [
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Brand",
+          "priority": "must_build",
+          "search_match": "off",
+          "spend": 125,
+          "spend_share": 0.2,
+          "cpt": 1.4,
+          "cpc": 1.4,
+          "cvr": 0.48,
+          "clicks": 89,
+          "taps": 89,
+          "conversions": 43,
+          "installs": 43,
+          "formula": "spend=0.20*625; taps=125/1.40; installs=taps*0.48; rounded; unauthorized unless budget is raised",
+          "benchmark_ref": "admiral_asa_generic_cr branded band + apptweak_asa_2026 Social CPT $1.64"
+        },
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Christian Community",
+          "priority": "must_build",
+          "search_match": "off",
+          "spend": 375,
+          "spend_share": 0.6,
+          "cpt": 2.1,
+          "cpc": 2.1,
+          "cvr": 0.36,
+          "clicks": 179,
+          "taps": 179,
+          "conversions": 64,
+          "installs": 64,
+          "formula": "spend=0.60*625; taps=375/2.10; installs=taps*0.36; rounded; unauthorized unless budget is raised",
+          "benchmark_ref": "apptweak_asa_2026 US CPT $1.91; Admiral generic CR"
+        },
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Search Match discovery",
+          "priority": "must_build_capped",
+          "search_match": "on",
+          "spend": 125,
+          "spend_share": 0.2,
+          "cpt": 2.3,
+          "cpc": 2.3,
+          "cvr": 0.32,
+          "clicks": 54,
+          "taps": 54,
+          "conversions": 17,
+          "installs": 17,
+          "formula": "spend=0.20*625; taps=125/2.30; installs=taps*0.32; rounded; unauthorized unless budget is raised",
+          "benchmark_ref": "splitmetrics_asa_2025 CPT context; discovery weaker intent"
+        },
+        {
+          "platform": "apple_search_ads",
+          "audience_package": "Faith Community Seekers",
+          "ad_group": "Faith Community Seekers | Competitor tests",
+          "priority": "optional_paused",
+          "search_match": "off",
+          "spend": 0,
+          "spend_share": 0,
+          "cpt": null,
+          "cpc": null,
+          "cvr": null,
+          "clicks": 0,
+          "taps": 0,
+          "conversions": 0,
+          "installs": 0,
+          "formula": "still paused in this unapproved stretch; $0",
+          "benchmark_ref": "n/a paused"
+        }
+      ]
+    }
+  ],
+  "allocation_logic": {
+    "confirmed_tier": "Better",
+    "confirmed_monthly_usd": 500,
+    "campaign_daily_cap_usd": 16.67,
+    "campaign_daily_cap_formula": "500/30; Apple Ads campaign daily budget only — not CPT and not a volume forecast",
+    "one_campaign_reason": "Apple four-theme outline (brand/category/competitor/discovery as separate campaigns) starves at $500/month. Collapse to one US Search Results campaign with themed ad groups (apple-asa-keywords recommended_structure).",
+    "mix": {
+      "brand": 0.2,
+      "generic_christian_community": 0.6,
+      "search_match_discovery": 0.2,
+      "competitor": 0.0
+    },
+    "mix_rationale": [
+      "Brand 20% ($100 at Better): must-build protection for listing name/seller queries; new 0-rating app will not need a large brand pool, but Search Match must stay off so discovery cannot steal brand.",
+      "Christian Community 60% ($300 at Better): must-build majority on Exact generic faith-community / Christian social queries from apple-asa-keywords.json.",
+      "Search Match discovery 20% ($100 at Better): must-build but capped. No bidded keywords. Harvest only after exact-negating brand/generic/competitor terms.",
+      "Competitor $0 paused: optional_start_paused in keywords. Do not conquest YouVersion/Hallow/Churchome.",
+      "Skip Today tab, Search tab, and Product Pages placements until Search Results is stable."
+    ],
+    "native_controls": {
+      "campaign_daily_budget": "Set once on US | Search Results | Faith Community Seekers (~$16.67).",
+      "ad_group_daily_budget": "Apple Search Ads does not give a reliable per-ad-group daily budget equivalent to these line spends. $100/$300/$100 are monitoring shares, not UI fields to invent.",
+      "bids": "Manage Bids (manual max CPT). Start from the account suggested default max CPT. Planning CPT $2.00 is a forecast average paid, not a max CPT to type blindly if the UI suggests otherwise.",
+      "do_not_use": "Maximize Conversions / Automated Ad Group (locks Search Match ON and blocks keyword-level bids)."
+    }
+  },
+  "launch_pacing": {
+    "go_live": "2026-08-24",
+    "not_before": "Monday morning Eastern — do not enable Sunday night 2026-08-23",
+    "day_1_to_3": [
+      "Campaign daily cap stays $16.67. Do not raise it to 'catch up' spend.",
+      "Confirm Search Match OFF on Brand, Christian Community, and Competitor; ON only on Discovery.",
+      "Confirm Exact match on all positives before save (new keywords default Broad and cannot be edited after save).",
+      "Watch Search Terms for dating/singles bleed; Broad negatives from apple-asa-keywords.json must be Broad in the UI (Apple defaults negatives to Exact).",
+      "Do not unpause Competitor tests."
+    ],
+    "week_1": [
+      "If Discovery share of spend is clearly running ahead of Brand+Generic, lower only the Discovery default max CPT using the UI suggestion ladder.",
+      "Graduate clean Discovery queries to Exact in Brand or Christian Community, then Exact-negative them in Discovery.",
+      "If an ad group is On Hold (audience under 5000 after 18–34 + 14 states + Personalized Ads Off drop-off), do not expand nationwide or under-18; ask Mitchell."
+    ],
+    "rest_of_flight": [
+      "Keep the monthly ceiling at $500. Good ($400) is a lower-spend option if delivery is messy; Best ($625) is not authorized.",
+      "Competitor remains $0 unless brand+generic are stable and Mitchell approves moving share out of Generic — still no YouVersion/Hallow/Churchome.",
+      "Do not add Today / Search tab / Product Pages to spend this $500."
+    ]
+  },
+  "guardrails": [
+    "Spend source is packet budget_range $500 monthly. Ignore CX pitch, $1,000 Google & Search, and any 80/125% tier except as labeled skill scaffolding.",
+    "Do not proxy google_search/* or meta_leads/* from benchmarks/cpc-cvr.json.",
+    "Bid strategy: Manage Bids only. Maximize Conversions is a launch blocker.",
+    "Search Results only. No Today tab, Search tab, or Product Pages.",
+    "Geo: US campaign country; ad-group admin areas TX, FL, TN, GA, AL, OK, MO, AR, NC, SC, KY, OH, IN, KS only.",
+    "Age 18–34. Do not target under 18.",
+    "Advertiser/app: 828 Nation LLC adamId 6761372238 / artistId 1889180421. Do not bill 828 Media, LLC.",
+    "Positioning: faith/community conversation. Not dating. Not church-ops. Not Android.",
+    "special_ad_category on packet is NONE; do not invent Apple political-ad spend rules."
+  ],
+  "questions": [
+    "What suggested default max CPT does the Apple Ads UI show for this app/storefront?",
+    "Is there a CPA or CPT cap Mitchell wants applied after the first live days?",
+    "Can the account restrict the 14 listed states via ad-group location refinement?",
+    "Do custom product pages exist in App Store Connect?",
+    "When (if ever) should Competitor tests take share from Generic inside the same $500?"
+  ],
+  "notes": [
+    "status=ok is a best-judgment forecast, not account history. Replace CPT/CR with live Search Results averages after week 1.",
+    "Tiers follow plan-budget single-number rule (Good 80% / Better 100% / Best 125%) of the confirmed $500. Launch uses Better only.",
+    "Blended table math (what was written to the live Doc): taps = spend / 2.00; installs = taps * 0.38. Good 200 taps / 76 installs; Better 250 / 95; Best 313 / 119.",
+    "Line CPT/CR (Brand 1.40/48%, Generic 2.10/36%, Discovery 2.30/32%) is the mix model. The Doc table uses the blended $2.00 / 38% so one number fits Mitchell's 4-column skeleton.",
+    "Do not print a Math section on the live Doc Budget Breakdown tab."
+  ]
+}

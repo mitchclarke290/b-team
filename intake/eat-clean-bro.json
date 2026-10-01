@@ -1,28 +1,51 @@
 {
   "slug": "eat-clean-bro",
   "client_name": "Eat Clean Bro",
-  "campaign_goal": "New Customers (back-to-school sale)",
-  "website_urls": ["https://eatcleanbro.com/"],
+  "campaign_goal": "New Customers",
+  "website_urls": [
+    "https://eatcleanbro.com/"
+  ],
   "budget_range": {
     "currency": "USD",
     "period": "daily",
-    "label": "Google PMax $300/day; Meta $150/day (fixed per-platform daily budgets, not a range)"
+    "min": 450,
+    "max": 450,
+    "label": "Campaign Brief Google $400/day + Meta $50/day"
   },
-  "strategy_due_date": "2026-08-14",
-  "estimated_flight": { "start": "2026-08-24", "end": "2026-10-03" },
-  "cx_notes": "Back-to-school sale. Typical BTS promo. Very open to suggestions for targeting groups. Do research into other back-to-school sales and best-practice marketing. Replacing the BETTERWITHBRO campaign (same budget) with Back to School details. Audience = same new-customer targeting as BetterWithBro.",
-  "am_notes": "Google: PMax > Parents ad set. Meta: Sales > Parents ad set. Targeting: Advantage+ excluding past purchasers (Meta); Previous Purchaser LAL / Past Purchasers as first-party data in PMax (same asset group as Google targeting); 14-Day Website Retargeting. Overwrite Doc where it doesn't match template.",
-  "geo": null,
+  "strategy_due_date": "",
+  "estimated_flight": {
+    "start": "2026-10-03",
+    "end": "2026-11-30"
+  },
+  "new_ad_accounts": "other",
+  "cx_notes": "",
+  "am_notes": "Live Doc 1FipJYvIjlvEiOK628QjYLrUybtkM1JLXZwSMo5QrBOs. Mitchell 2026-09-28: build Meta and Google PMax only. CID 283-763-7005. Geo: eastern half of the US (labels; do not invent zips). Redo research with current rules (industry TOV Google searches including competitor sites). Cover: same targeting as BETTERWITHBRO plus this geo override. Offer: busy-season convenience + 30% off new customers. CTA Order Now. Creative pending from client.",
+  "campaign_brief_url": "https://docs.google.com/document/d/1FipJYvIjlvEiOK628QjYLrUybtkM1JLXZwSMo5QrBOs/edit",
+  "geo": "Eastern half of the United States (Mitchell 2026-09-28). Labels only; do not invent zip or city lists.",
   "geo_needs_confirmation": true,
-  "campaign_brief_url": "https://docs.google.com/document/d/1RD9N8lb-ZVqXXJLZH3ScAj4A1gqDWxzF-rVBgMXWVzQ/edit",
-  "platforms": ["meta", "google_pmax"],
-  "google_campaign_types": { "search": false, "pmax": true, "dgen": false, "youtube": false },
-  "offer": "30% off for new customers for back-to-school season",
+  "google_ads_customer_id": "2837637005",
+  "platforms": [
+    "meta",
+    "google_pmax"
+  ],
+  "google_campaign_types": {
+    "search": false,
+    "pmax": true,
+    "dgen": false,
+    "youtube": false
+  },
+  "offer": "Busy with school, sports, dinners, holiday prep? Eat Clean Bro has you covered. Focus on convenience during Busy Season. 30% off for new customers.",
   "call_to_action": "Order Now",
-  "creative_assets_url": "Pending a shoot from ECB",
-  "lead_follow_up": { "retargeting_ad": true, "email_automation": true, "sms_automation": true },
-  "landing_pages": ["https://eatcleanbro.com/"],
-  "exclusions_notes": "Meta: exclude past purchasers (Advantage+). PMax: exclude existing/past customers from new-customer goal where possible; use Past Purchasers as first-party audience signal + Previous Purchaser LAL.",
+  "creative_assets_url": "Pending from client",
+  "lead_follow_up": {
+    "retargeting_ad": true,
+    "email_automation": true,
+    "sms_automation": true
+  },
+  "landing_pages": [
+    "https://eatcleanbro.com/"
+  ],
+  "exclusions_notes": "Cover notes cell empty. Prior BTS flight excluded past purchasers on Meta; confirm if that still applies. Do not invent.",
   "special_ad_category": "NONE",
-  "notes": "Campaign structure per Slack: Google PMax (Parents), Meta Sales (Parents). Doc platforms cell = 'Meta / Google Ads PMax' -> PMax only, no Search. Landing page pending from client; BTS promo LP would be ideal. Mitchell invited targeting-group suggestions."
+  "notes": "Mitchell 2026-09-28: Meta + PMax. Eastern US. CID 2837637005. Redo research."
 }

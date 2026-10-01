@@ -31,35 +31,44 @@
       "short_headlines": { "max_chars": 30, "min": 1, "max": 20, "cjk_double_width": true },
       "long_headlines": { "max_chars": 90, "min_chars": 75, "min": 1, "max": 20, "cjk_double_width": true },
       "descriptions": { "max_chars": 90, "min": 1, "max": 20, "cjk_double_width": true },
-      "notes": "Brief paste rules request 20 headlines and 20 descriptions. Search has no long headlines. DGen/PMax long headlines must be 75–90 characters and title case."
+      "notes": "Brief paste rules request 20 headlines. Search has 6 descriptions and no long headlines. DGen/PMax/YouTube have 7 descriptions and 7 long headlines; long headlines must be 75–90 characters and title case."
     },
     "keyword": { "max_chars": 80 },
-    "search_theme": { "max_chars": 80, "max_per_asset_group": 50 }
+    "search_theme": { "max_chars": 80, "max_per_asset_group": 50, "notes": "Phrases only. Never questions (no ?, no PAA interrogatives)." }
   },
   "brief_paste_rules": {
     "search_history_seed_min": 50,
     "browsing_history_seed_min": 25,
     "search_ad_group_keywords": 40,
     "pmax_search_themes": 50,
+    "pmax_campaign_negative_keywords": 100,
     "universal_negative_keywords": 100,
     "ad_group_negative_keywords": 30,
+    "google_callouts_min": 4,
+    "google_sitelinks_min": 4,
+    "google_structured_snippets_min": 1,
     "google_headlines": { "count": 20, "max_chars": 30 },
-    "google_long_headlines": { "count": 20, "min_chars": 75, "max_chars": 90, "title_case": true, "platforms": ["google_pmax", "google_dgen", "google_youtube"] },
-    "google_descriptions": { "count": 20, "max_chars": 90 },
-    "meta_primary_text": { "count": 20, "min_chars": 120, "max_chars": 200 },
-    "meta_headlines": { "count": 20, "max_chars": 34 },
-    "meta_descriptions": { "count": 20, "max_chars": 34 },
+    "google_long_headlines": { "count": 7, "min_chars": 75, "max_chars": 90, "title_case": true, "platforms": ["google_pmax", "google_dgen", "google_youtube"] },
+    "google_descriptions": { "search_count": 6, "non_search_count": 7, "max_chars": 90 },
+    "meta_primary_text": { "count": 7, "min_chars": 120, "max_chars": 300, "notes": "Use complete sentences. Avoid loose fragments. Rare, deliberate list-style impact fragments only when emphasizing items at the end of a complete thought." },
+    "meta_headlines": { "count": 7, "max_chars": 34 },
+    "meta_descriptions": { "count": 7, "max_chars": 34 },
     "fixed_ad_copy_platforms": ["linkedin", "tiktok"],
-    "brief_md": "Paste-ready text only. No character counts. No labels like Ad set: or Search — inside copy lists (those are tab/section titles only). All lists including ad copy are bullets. One heading/tab per campaign type × ad set/ad group (and per ad/angle when landing pages differ). Long headlines are always title case. Sitelink titles and structured snippet headers are headings — not bullets, not bold; the descriptions, URL, and snippet values under them are bullets. Targeting shows final labels only. Never include the client website in browsing history seed. Name every audience, ad set, and ad group. Do not print a Math section on Budget Breakdown; keep formulas in budget.json."
+    "tiktok_ad_copy": { "max_chars": 100, "max_lines": 1, "notes": "One line for the whole ad. No separate headline/description in the brief. catalogs/platforms/tiktok.md" },
+    "linkedin_headline": { "max_chars": 70, "notes": "Recommended official length; do not use 200 max in briefs. catalogs/platforms/linkedin.md" },
+    "linkedin_intro": { "max_chars": 150, "notes": "Introductory text. Do not use 600 max in briefs." },
+    "pinterest_title": { "max_chars": 40, "official_max": 100, "notes": "Help: first ~40 often show in feed; official max 100. catalogs/platforms/pinterest.md" },
+    "platform_format_docs": "catalogs/platforms/",
+    "brief_md": "Paste-ready text only. No character counts. No labels like Ad set: or Search — inside copy lists (those are tab/section titles only). All lists including ad copy are bullets. Child tabs: Platform abbr | Campaign type | Audience | Topic (shortest unique). Each variation set must deliberately diversify angles across tone, benefit versus feature framing, proof, objection handling, outcome, use case, and word choice while retaining the approved core message. Long headlines are always title case. Sitelink titles and structured snippet headers are headings — not bullets, not bold; the descriptions, URL, and snippet values under them are bullets. Targeting shows final labels only. Never include the client website in browsing history seed. Name every audience, ad set, and ad group. Do not print a Math section on Budget Breakdown; keep formulas in budget.json."
   },
   "meta": {
     "primary_text": {
       "recommended_visible_chars": 125,
       "brief_min_chars": 120,
-      "brief_max_chars": 200,
+      "brief_max_chars": 300,
       "hard_max_chars": 2200,
       "enforce": "brief_max_chars",
-      "notes": "B-Team briefs use 120–200 characters for primary text, mixed lengths. Official Feed may truncate past ~125."
+      "notes": "B-Team briefs use 120–300 characters for primary text, complete energetic sentences, avoiding choppy fragments. List-style emphasis fragments should be used very sparingly."
     },
     "headline": {
       "recommended_visible_chars": 40,
@@ -75,5 +84,19 @@
     },
     "cta": "catalogs/meta/cta-enum.json",
     "variations_per_field": { "min": 1, "max": 5 }
+  },
+  "tiktok": {
+    "ad_copy": { "max_chars": 100, "max_lines": 1, "enforce": "max_chars" },
+    "notes": "B-Team Fixed Ad Copy is one line ≤100 for the whole ad. See catalogs/platforms/tiktok.md"
+  },
+  "linkedin": {
+    "headline": { "recommended_chars": 70, "max_chars": 200, "enforce": "recommended_chars" },
+    "introductory_text": { "recommended_chars": 150, "max_chars": 600, "enforce": "recommended_chars" },
+    "lan_description": { "max_chars": 70 },
+    "notes": "Fixed Ad Copy: headline + intro. See catalogs/platforms/linkedin.md"
+  },
+  "reddit": {
+    "headline": { "max_chars": 300, "recommended_chars": 100, "safer_chars": 80, "enforce": "recommended_chars" },
+    "notes": "Not Fixed Ad Copy unless Mitchell lists Reddit on the Brief. catalogs/platforms/reddit.md"
   }
 }

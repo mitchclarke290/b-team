@@ -1,0 +1,106 @@
+{
+  "client_description": "Auto Image is a New Jersey automotive customization and protection provider established in 1987. This flight promotes professional ceramic coating and free-quote lead capture within 15-mile radii of Brick, East Brunswick, Sea Girt, and Tinton Falls for local owners seeking durable paint protection and a glossy finish.",
+  "geo_needs_confirmation": false,
+  "special_ad_category": "NONE",
+  "audience_packages": [
+    {
+      "name": "Warm Vehicle-Protection Audiences",
+      "rationale": "Prioritize site visitors, Facebook/Instagram engagers, video viewers, and actual-lead/customer audiences as directed in the packet; use lookalikes only when source-list quality and size are viable."
+    },
+    {
+      "name": "Local Paint-Protection Intenders",
+      "rationale": "Capture local owners age 28+ showing explicit ceramic-coating, paint-correction, PPF, and premium-detailing intent; Google Search is the primary high-intent acquisition layer."
+    }
+  ],
+  "shared": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "Warm Vehicle-Protection Audiences",
+        "age_range": ["28+"],
+        "gender": ["All"],
+        "income": [],
+        "geo_targets": ["15-mile radius around Brick, NJ 08723", "15-mile radius around East Brunswick, NJ 08816", "15-mile radius around Sea Girt, NJ 08750", "15-mile radius around Tinton Falls, NJ 07753"],
+        "interests_behaviors": [],
+        "custom_audiences": ["Website visitors", "Facebook/Instagram engagers", "Video viewers", "Actual leads/customers", "Lookalikes from actual leads/customers when source list is viable"],
+        "exclusions": ["Non-service areas outside the four specified 15-mile radii", "Exclude prior leads/customers from prospecting layers where applicable"]
+      },
+      {
+        "name": "Local Paint-Protection Intenders",
+        "age_range": ["28+"],
+        "gender": ["All"],
+        "income": [],
+        "geo_targets": ["15-mile radius around Brick, NJ 08723", "15-mile radius around East Brunswick, NJ 08816", "15-mile radius around Sea Girt, NJ 08750", "15-mile radius around Tinton Falls, NJ 07753"],
+        "interests_behaviors": ["Vehicles (Automobiles)", "Vehicles (Electric vehicle)", "Vehicles (SUVs)", "Vehicles (Trucks)", "Shopping (Luxury goods)", "Auto Enthusiasts", "Performance & Luxury Vehicle Enthusiasts", "Truck & SUV Enthusiasts", "Auto Parts & Accessories", "Motor Vehicles by Condition (New)", "Motor Vehicles by Type (Luxury Vehicles)", "Motor Vehicles by Type (Sports Cars)"],
+        "custom_audiences": ["Exclude prior leads/customers from cold-acquisition layers where list coverage permits"],
+        "exclusions": ["Non-service areas outside the four specified 15-mile radii", "Do not use loose proxy interests such as CarMax, Kelley Blue Book, or Parents"]
+      }
+    ]
+  },
+  "google": {
+    "status": "ok",
+    "campaign_types": {"search": true, "pmax": false, "dgen": false, "youtube": false},
+    "audiences": [
+      {
+        "name": "Warm Vehicle-Protection Audiences",
+        "campaign_types": ["search"],
+        "age_range": [{"id": "AGE_RANGE_25_34", "label": "25–34"}, {"id": "AGE_RANGE_35_44", "label": "35–44"}, {"id": "AGE_RANGE_45_54", "label": "45–54"}, {"id": "AGE_RANGE_55_64", "label": "55–64"}, {"id": "AGE_RANGE_65_UP", "label": "65+"}],
+        "gender": [{"id": "MALE", "label": "Male"}, {"id": "FEMALE", "label": "Female"}],
+        "income": [],
+        "geo_targets": ["15-mile radius around Brick, NJ 08723", "15-mile radius around East Brunswick, NJ 08816", "15-mile radius around Sea Girt, NJ 08750", "15-mile radius around Tinton Falls, NJ 07753"],
+        "custom_audiences": ["Customer Match — actual leads/customers", "Website remarketing — ceramic-coating and adjacent paint-protection visitors", "Google-engaged users where tagging is available"],
+        "search_history_seed": ["ceramic coating near me", "ceramic coating quote", "ceramic coating estimate", "ceramic coating price", "car ceramic coating near me", "auto ceramic coating near me", "ceramic coating installer near me", "professional ceramic coating", "ceramic coating shop near me", "ceramic coating Brick NJ", "ceramic coating East Brunswick NJ", "ceramic coating Sea Girt NJ", "ceramic coating Tinton Falls NJ", "ceramic coating Monmouth County", "ceramic coating Ocean County NJ", "ceramic coating Middlesex County NJ", "paint protection near me", "paint protection film near me", "paint correction near me", "car paint correction near me", "auto detailing near me", "premium auto detailing", "car detailing Brick NJ", "car detailing East Brunswick NJ", "car detailing Sea Girt NJ", "car detailing Tinton Falls NJ", "car paint protection", "hydrophobic car coating", "car exterior protection", "protect car paint from UV", "protect car paint from salt", "new car ceramic coating", "used car ceramic coating", "luxury car ceramic coating", "SUV ceramic coating", "truck ceramic coating", "Tesla ceramic coating near me", "BMW ceramic coating near me", "Audi ceramic coating near me", "Porsche ceramic coating near me", "Mercedes ceramic coating near me", "paint correction and ceramic coating", "ceramic coating and PPF", "PPF installer near me", "window tint and ceramic coating", "car detailing free quote", "car coating consultation", "best ceramic coating shop NJ", "ceramic coating warranty", "ceramic coating maintenance", "ceramic coating before and after", "Elbow Grease Detailing ceramic coating", "Daylan's Detailing ceramic coating", "NJ Car Shine ceramic coating", "Tino's Suds ceramic coating", "ceramic coating package near me", "ceramic coating appointment", "local ceramic coating specialist", "car detailing paint protection", "ceramic coating vs wax"],
+        "browsing_history_seed": ["https://www.elbowgreasenj.com/ceramic-coatings", "https://daylansmobiledetailing.com/ceramic-coating-sea-girt/", "https://www.njcarshine.com/", "https://www.tinossuds.com/", "https://www.xpel.com/", "https://ceramicpro.com/", "https://gtechniq.com/", "https://www.carpro-us.com/", "https://www.gyeonusa.com/", "https://adamspolishes.com/", "https://www.chemicalguys.com/", "https://www.meguiars.com/", "https://www.detailersdomain.com/", "https://www.autogeek.net/", "https://www.detailedimage.com/", "https://www.caranddriver.com/car-accessories/", "https://www.motortrend.com/features/", "https://www.roadandtrack.com/car-culture/", "https://www.thedrive.com/guides-and-gear", "https://www.jdpower.com/cars", "https://www.edmunds.com/car-care/", "https://www.kbb.com/car-advice/", "https://www.tesla.com/", "https://www.bmwusa.com/", "https://www.audiusa.com/", "https://www.mbusa.com/", "https://www.porsche.com/usa/", "https://www.lexus.com/", "https://www.rivian.com/", "https://www.caranddriver.com/features/"],
+        "interests_behaviors": [],
+        "exclusions": ["Non-service areas outside the four specified 15-mile radii", "Use first-party audiences in observation/remarketing-compatible setup; custom segments are not available on Search"],
+        "suggestions_not_in_catalog": ["Search History Seed and Browsing History Seed are retained for future Google video/PMax custom-segment use; this flight is Search only, so they are not Search targeting controls."]
+      },
+      {
+        "name": "Local Paint-Protection Intenders",
+        "campaign_types": ["search"],
+        "age_range": [{"id": "AGE_RANGE_25_34", "label": "25–34"}, {"id": "AGE_RANGE_35_44", "label": "35–44"}, {"id": "AGE_RANGE_45_54", "label": "45–54"}, {"id": "AGE_RANGE_55_64", "label": "55–64"}, {"id": "AGE_RANGE_65_UP", "label": "65+"}],
+        "gender": [{"id": "MALE", "label": "Male"}, {"id": "FEMALE", "label": "Female"}],
+        "income": [],
+        "geo_targets": ["15-mile radius around Brick, NJ 08723", "15-mile radius around East Brunswick, NJ 08816", "15-mile radius around Sea Girt, NJ 08750", "15-mile radius around Tinton Falls, NJ 07753"],
+        "custom_audiences": ["Exclude Customer Match and website-converter lists from cold-acquisition layer where available"],
+        "search_history_seed": ["ceramic coating near me", "ceramic coating quote near me", "ceramic coating cost NJ", "ceramic coating price NJ", "best ceramic coating NJ", "ceramic coating installer NJ", "ceramic coating Brick NJ", "ceramic coating East Brunswick NJ", "ceramic coating Sea Girt NJ", "ceramic coating Tinton Falls NJ", "ceramic coating Point Pleasant", "ceramic coating Red Bank NJ", "ceramic coating Freehold NJ", "ceramic coating Middletown NJ", "ceramic coating Manalapan NJ", "ceramic coating Marlboro NJ", "ceramic coating Old Bridge NJ", "ceramic coating Edison NJ", "ceramic coating New Jersey Shore", "car ceramic coating near me", "professional ceramic coating near me", "auto ceramic coating near me", "ceramic paint protection", "paint protection for car", "paint correction and ceramic coating", "car paint correction near me", "swirl removal near me", "scratch correction car near me", "clear coat protection", "hydrophobic coating for car", "UV protection for car paint", "protect car paint from road salt", "new car paint protection", "luxury car paint protection", "sports car ceramic coating", "Tesla paint protection", "EV ceramic coating", "SUV paint protection", "truck ceramic coating", "black car ceramic coating", "ceramic coating vs wax", "ceramic coating vs sealant", "ceramic coating vs PPF", "paint protection film near me", "PPF and ceramic coating", "auto detailing ceramic coating", "premium detailing near me", "car detailing and paint correction", "ceramic coating appointment", "ceramic coating free quote", "ceramic coating consultation", "Elbow Grease Detailing Tinton Falls", "Daylan's Detailing Sea Girt", "NJ Car Shine East Brunswick", "Tino's Suds detailing", "ceramic pro installer NJ", "XPEL ceramic coating NJ", "Gtechniq ceramic coating NJ", "CarPro CQuartz installer NJ", "Gyeon ceramic coating NJ"],
+        "browsing_history_seed": ["https://www.elbowgreasenj.com/ceramic-coatings", "https://daylansmobiledetailing.com/ceramic-coating-sea-girt/", "https://www.njcarshine.com/", "https://www.tinossuds.com/", "https://www.xpel.com/", "https://ceramicpro.com/", "https://gtechniq.com/", "https://www.carpro-us.com/", "https://www.gyeonusa.com/", "https://www.iglcoatingsusa.com/", "https://www.systemx.com/", "https://www.modesta.co/", "https://www.kamikaze-collection.com/", "https://adamspolishes.com/", "https://www.chemicalguys.com/", "https://www.meguiars.com/", "https://www.turtlewax.com/", "https://www.detailersdomain.com/", "https://www.autogeek.net/", "https://www.detailedimage.com/", "https://www.caranddriver.com/car-accessories/", "https://www.motortrend.com/features/", "https://www.roadandtrack.com/car-culture/", "https://www.thedrive.com/guides-and-gear", "https://www.jdpower.com/cars", "https://www.edmunds.com/car-care/", "https://www.tesla.com/", "https://www.bmwusa.com/", "https://www.audiusa.com/", "https://www.porsche.com/usa/"],
+        "interests_behaviors": [{"id": "affinity/vehicles_transportation/auto_enthusiasts", "label": "Auto Enthusiasts"}, {"id": "affinity/vehicles_transportation/performance_luxury_vehicle_enthusiasts", "label": "Performance & Luxury Vehicle Enthusiasts"}, {"id": "affinity/vehicles_transportation/truck_suv_enthusiasts", "label": "Truck & SUV Enthusiasts"}, {"id": "affinity/shoppers/luxury_shoppers", "label": "Luxury Shoppers"}, {"id": "in_market/autos_vehicles/auto_parts_accessories", "label": "Auto Parts & Accessories"}, {"id": "in_market/autos_vehicles/motor_vehicles_by_condition_new", "label": "Motor Vehicles by Condition (New)"}, {"id": "in_market/autos_vehicles/motor_vehicles_by_type_luxury_vehicles", "label": "Motor Vehicles by Type (Luxury Vehicles)"}, {"id": "in_market/autos_vehicles/motor_vehicles_by_type_sports_cars", "label": "Motor Vehicles by Type (Sports Cars)"}],
+        "exclusions": ["Non-service areas outside the four specified 15-mile radii", "Do not use loose proxy interests such as CarMax, Kelley Blue Book, or Parents", "Use audience segments in observation on Search; bid to proven search intent rather than restricting eligible query reach."],
+        "suggestions_not_in_catalog": ["Ceramic coating, paint correction, PPF, and detailing do not appear as exact Google catalog segments; use the closest approved auto and luxury-vehicle segments in observation, with keyword intent as the Search targeting mechanism."]
+      }
+    ]
+  },
+  "meta": {
+    "status": "ok",
+    "special_ad_category": "NONE",
+    "cta": "GET_QUOTE",
+    "audiences": [
+      {
+        "name": "Warm Vehicle-Protection Audiences",
+        "age_range": [{"min": 28, "max": 65, "label": "28–65+"}],
+        "gender": [{"id": 0, "label": "All"}],
+        "income": [],
+        "geo_targets": ["15-mile radius around Brick, NJ 08723", "15-mile radius around East Brunswick, NJ 08816", "15-mile radius around Sea Girt, NJ 08750", "15-mile radius around Tinton Falls, NJ 07753"],
+        "interests_behaviors": [],
+        "custom_audiences": ["Website Custom Audience — ceramic-coating and adjacent paint-protection visitors", "Facebook/Instagram engagers", "Video viewers", "Customer/lead custom audience", "1%–3% lookalike from actual leads/customers only when source list is viable"],
+        "exclusions": ["Exclude submitted leads/customers from retargeting once converted", "Meta detailed-targeting exclusions are removed; enforce the four service radii and use audience exclusions where available."]
+      },
+      {
+        "name": "Local Paint-Protection Intenders",
+        "age_range": [{"min": 28, "max": 65, "label": "28–65+"}],
+        "gender": [{"id": 0, "label": "All"}],
+        "income": [],
+        "geo_targets": ["15-mile radius around Brick, NJ 08723", "15-mile radius around East Brunswick, NJ 08816", "15-mile radius around Sea Girt, NJ 08750", "15-mile radius around Tinton Falls, NJ 07753"],
+        "interests_behaviors": [{"id": "interests/hobbies_and_activities/vehicles_automobiles", "label": "Vehicles (Automobiles)"}, {"id": "interests/hobbies_and_activities/vehicles_electric_vehicle", "label": "Vehicles (Electric vehicle)"}, {"id": "interests/hobbies_and_activities/vehicles_suvs", "label": "Vehicles (SUVs)"}, {"id": "interests/hobbies_and_activities/vehicles_trucks", "label": "Vehicles (Trucks)"}, {"id": "interests/shopping_and_fashion/shopping_luxury_goods", "label": "Shopping (Luxury goods)"}],
+        "custom_audiences": ["Exclude customer/lead custom audience", "Exclude website-converter audience"],
+        "exclusions": ["Non-service areas outside the four specified 15-mile radii", "Do not use loose proxy interests such as CarMax, Kelley Blue Book, or Parents", "Meta detailed-targeting exclusions are removed; use first-party audience exclusions for customer suppression where available."],
+        "suggestions_not_in_catalog": ["Exact Meta interests for ceramic coating, paint correction, PPF, and auto detailing are not in the approved pick-list; use approved vehicle and luxury-shopping signals with Advantage+ detailed targeting as a suggestion, not a hard restriction."]
+      }
+    ]
+  },
+  "youtube_content": {"status": "skipped", "topics": [], "placements": [], "video_keywords": [], "nothing_else_found": false, "flag": "YouTube is not on this Brief."},
+  "linkedin": {"status": "skipped"},
+  "lsa": {"status": "skipped"},
+  "tiktok": {"status": "skipped"}
+}

@@ -90,6 +90,7 @@
       "type": "object",
       "properties": {
         "client_description": { "type": "string" },
+        "client_description_table": { "type": "object" },
         "shared": { "$ref": "#/$defs/audience_block" },
         "linkedin": { "$ref": "#/$defs/audience_block" },
         "google": { "$ref": "#/$defs/google_audience_block" },
@@ -141,6 +142,15 @@
             "long_headlines": { "type": "array" },
             "descriptions": { "type": "array" }
           }
+        },
+        "youtube": {
+          "type": "object",
+          "properties": {
+            "landing_page": { "type": "string" },
+            "headlines": { "type": "array" },
+            "long_headlines": { "type": "array" },
+            "descriptions": { "type": "array" }
+          }
         }
       }
     },
@@ -184,7 +194,24 @@
         }
       }
     },
-    "research": { "type": "object" },
+    "research": {
+      "type": "object",
+      "properties": {
+        "industry_copy_angles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "angle": { "type": "string" },
+              "why_it_works": { "type": "string" },
+              "application_notes": { "type": "string" },
+              "source": { "type": "string" },
+              "durable": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
     "recommendations": {
       "type": "object",
       "description": "Non-Doc field. Channel recommendations beyond the built platforms. Slack-callout + traceability only; never rendered as a campaign section or written to the live Doc.",

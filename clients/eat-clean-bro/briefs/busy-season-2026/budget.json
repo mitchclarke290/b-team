@@ -1,0 +1,212 @@
+{
+  "status": "ok",
+  "client_slug": "eat-clean-bro",
+  "flight_slug": "busy-season-2026",
+  "budget_source": "Campaign Brief",
+  "currency": "USD",
+  "period": "daily",
+  "built_platforms": [
+    "meta",
+    "google_pmax"
+  ],
+  "vertical": "restaurants_food",
+  "timing": {
+    "flight_start": "2026-10-03",
+    "flight_end": "2026-11-30",
+    "days_in_flight": 59,
+    "month_day_basis": 30
+  },
+  "tiers": [
+    {
+      "name": "Good",
+      "multiplier": 0.8,
+      "suggested_ad_spend": 360.0,
+      "daily_spend": 360.0,
+      "monthly_spend": 10800.0,
+      "flight_total": 21240.0,
+      "estimated_cpc": 1.65,
+      "estimated_clicks": 218.2,
+      "estimated_conversions": 16.6,
+      "benchmark_ref": "google_search/restaurants_food/2026; meta_leads/restaurants_food/2025",
+      "lines": [
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "allocation_pct": 88.89,
+          "daily_spend": 320.0,
+          "monthly_spend": 9600.0,
+          "spend": 320.0,
+          "cpc": 1.95,
+          "cvr": 0.0411,
+          "clicks": 164.1,
+          "conversions": 6.7,
+          "benchmark_ref": "google_search/restaurants_food/2026",
+          "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+          "estimated_daily_clicks": 164.1,
+          "estimated_daily_conversions": 6.7,
+          "estimated_monthly_clicks": 4923.1,
+          "estimated_monthly_conversions": 202.3,
+          "audience_packages": [
+            "High-Protein Achievers",
+            "Time-Starved Professionals",
+            "Active Health-Conscious Households",
+            "Best Sellers & Introductory Offer"
+          ]
+        },
+        {
+          "platform": "meta",
+          "campaign_type": "Advantage+ / Purchase",
+          "allocation_pct": 11.11,
+          "daily_spend": 40.0,
+          "monthly_spend": 1200.0,
+          "spend": 40.0,
+          "cpc": 0.74,
+          "cvr": 0.1825,
+          "clicks": 54.1,
+          "conversions": 9.9,
+          "benchmark_ref": "meta_leads/restaurants_food/2025",
+          "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+          "estimated_daily_clicks": 54.1,
+          "estimated_daily_conversions": 9.9,
+          "estimated_monthly_clicks": 1621.6,
+          "estimated_monthly_conversions": 295.9,
+          "audience_packages": [
+            "High-Protein Achievers",
+            "Time-Starved Professionals",
+            "Active Health-Conscious Households",
+            "Best Sellers & Introductory Offer"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "multiplier": 1.0,
+      "suggested_ad_spend": 450.0,
+      "daily_spend": 450.0,
+      "monthly_spend": 13500.0,
+      "flight_total": 26550.0,
+      "estimated_cpc": 1.65,
+      "estimated_clicks": 272.7,
+      "estimated_conversions": 20.7,
+      "benchmark_ref": "google_search/restaurants_food/2026; meta_leads/restaurants_food/2025",
+      "lines": [
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "allocation_pct": 88.89,
+          "daily_spend": 400.0,
+          "monthly_spend": 12000.0,
+          "spend": 400.0,
+          "cpc": 1.95,
+          "cvr": 0.0411,
+          "clicks": 205.1,
+          "conversions": 8.4,
+          "benchmark_ref": "google_search/restaurants_food/2026",
+          "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+          "estimated_daily_clicks": 205.1,
+          "estimated_daily_conversions": 8.4,
+          "estimated_monthly_clicks": 6153.8,
+          "estimated_monthly_conversions": 252.9,
+          "audience_packages": [
+            "High-Protein Achievers",
+            "Time-Starved Professionals",
+            "Active Health-Conscious Households",
+            "Best Sellers & Introductory Offer"
+          ]
+        },
+        {
+          "platform": "meta",
+          "campaign_type": "Advantage+ / Purchase",
+          "allocation_pct": 11.11,
+          "daily_spend": 50.0,
+          "monthly_spend": 1500.0,
+          "spend": 50.0,
+          "cpc": 0.74,
+          "cvr": 0.1825,
+          "clicks": 67.6,
+          "conversions": 12.3,
+          "benchmark_ref": "meta_leads/restaurants_food/2025",
+          "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+          "estimated_daily_clicks": 67.6,
+          "estimated_daily_conversions": 12.3,
+          "estimated_monthly_clicks": 2027.0,
+          "estimated_monthly_conversions": 369.9,
+          "audience_packages": [
+            "High-Protein Achievers",
+            "Time-Starved Professionals",
+            "Active Health-Conscious Households",
+            "Best Sellers & Introductory Offer"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "multiplier": 1.25,
+      "suggested_ad_spend": 562.5,
+      "daily_spend": 562.5,
+      "monthly_spend": 16875.0,
+      "flight_total": 33187.5,
+      "estimated_cpc": 1.65,
+      "estimated_clicks": 340.9,
+      "estimated_conversions": 25.9,
+      "benchmark_ref": "google_search/restaurants_food/2026; meta_leads/restaurants_food/2025",
+      "lines": [
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "allocation_pct": 88.89,
+          "daily_spend": 500.0,
+          "monthly_spend": 15000.0,
+          "spend": 500.0,
+          "cpc": 1.95,
+          "cvr": 0.0411,
+          "clicks": 256.4,
+          "conversions": 10.5,
+          "benchmark_ref": "google_search/restaurants_food/2026",
+          "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+          "estimated_daily_clicks": 256.4,
+          "estimated_daily_conversions": 10.5,
+          "estimated_monthly_clicks": 7692.3,
+          "estimated_monthly_conversions": 316.2,
+          "audience_packages": [
+            "High-Protein Achievers",
+            "Time-Starved Professionals",
+            "Active Health-Conscious Households",
+            "Best Sellers & Introductory Offer"
+          ]
+        },
+        {
+          "platform": "meta",
+          "campaign_type": "Advantage+ / Purchase",
+          "allocation_pct": 11.11,
+          "daily_spend": 62.5,
+          "monthly_spend": 1875.0,
+          "spend": 62.5,
+          "cpc": 0.74,
+          "cvr": 0.1825,
+          "clicks": 84.5,
+          "conversions": 15.4,
+          "benchmark_ref": "meta_leads/restaurants_food/2025",
+          "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+          "estimated_daily_clicks": 84.5,
+          "estimated_daily_conversions": 15.4,
+          "estimated_monthly_clicks": 2533.8,
+          "estimated_monthly_conversions": 462.4,
+          "audience_packages": [
+            "High-Protein Achievers",
+            "Time-Starved Professionals",
+            "Active Health-Conscious Households",
+            "Best Sellers & Introductory Offer"
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Spend locked to Campaign Brief: Google $400/day + Meta $50/day ($450/day Better).",
+    "PMax proxies google_search/restaurants_food/2026 ($1.95 CPC, 4.11% CVR).",
+    "Meta uses meta_leads/restaurants_food/2025 ($0.74 CPC, 18.25% CVR)."
+  ]
+}

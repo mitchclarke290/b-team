@@ -5,11 +5,12 @@ description: Fill the Budget Breakdown Good/Better/Best table from the Campaign 
 
 # Plan budget
 
-Read packet `budget_range` + `briefs/<slug>/research.json`. Write `briefs/<slug>/budget.json` as the Doc **Budget Breakdown** table.
+Read packet `budget_range` + `research.json` + `BRIEF_MEMORY.md` (under `clients/<client-slug>/briefs/<flight-slug>/` or `briefs/<slug>/`). Consult `clients/<client-slug>/CLIENT_MEMORY.md` as well. Write `budget.json` in the active brief directory as the Doc **Budget Breakdown** table.
 
 ## Law
 
 - **Spend source:** Always the Campaign Brief number in packet `budget_range`. Do not substitute CX pitch, verbal estimates, or later upsell figures unless Mitchell explicitly overrides the Brief budget for this flight.
+- **Additional range:** If packet `budget_range_expansion` (or BRIEF_MEMORY) names a second range Mitchell asked for, emit a second Good/Better/Best set as `ranges` (or `tiers` + `tiers_expansion`). Keep the Brief-range table as the primary Doc Budget Breakdown. Rebuild CPC/clicks/conversions from `keywords.json` Planner/SERP findings when present — do not reuse stale invented CPCs. Still cite `benchmarks/cpc-cvr.json` rows and show the formula in JSON only.
 - Only use rows in `benchmarks/cpc-cvr.json`.
 - If that file `status` is `pending`, set `"status": "pending"`, still emit Good/Better/Best rows with spend from the range and blank CPC/clicks/conversions, plus the benchmark rows you need.
 - Tiers from a min–max range: **Good** = min, **Better** = midpoint, **Best** = max. If only one number is given, Good = 80%, Better = 100%, Best = 125% (note that assumption).

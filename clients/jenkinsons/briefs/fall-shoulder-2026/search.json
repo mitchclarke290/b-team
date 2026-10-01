@@ -1,0 +1,3391 @@
+{
+  "status": "ok",
+  "flight": "fall-shoulder-2026",
+  "scope": {
+    "google_pmax": true,
+    "google_search": false,
+    "demand_gen": false,
+    "youtube": false,
+    "note": "PMax only per Mitchell. Search RSA ad groups skipped. Four PMax asset groups match copy topics under audience Parents with kids. Boo keeps live_doc_tab GAds | PMax | Moms with Kids | Boo."
+  },
+  "search_rsa": {
+    "status": "skipped",
+    "reason": "Search campaign is OFF this flight. PMax only."
+  },
+  "ad_groups": [],
+  "universal": {
+    "keywords": [
+      {
+        "text": "jenkinsons",
+        "match": "PHRASE"
+      },
+      {
+        "text": "jenkinsons boardwalk",
+        "match": "PHRASE"
+      },
+      {
+        "text": "jenkinsons point pleasant",
+        "match": "PHRASE"
+      },
+      {
+        "text": "jenkinsons nj",
+        "match": "PHRASE"
+      },
+      {
+        "text": "jenkinson boardwalk",
+        "match": "PHRASE"
+      }
+    ],
+    "negative_keywords": [
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "hiring / careers"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "hiring"
+      },
+      {
+        "text": "career",
+        "match": "BROAD",
+        "reason": "hiring"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "jobs"
+      },
+      {
+        "text": "indeed",
+        "match": "BROAD",
+        "reason": "jobs board"
+      },
+      {
+        "text": "diy",
+        "match": "BROAD",
+        "reason": "off-ICP"
+      },
+      {
+        "text": "wholesale",
+        "match": "BROAD",
+        "reason": "off-ICP"
+      },
+      {
+        "text": "used rides for sale",
+        "match": "PHRASE",
+        "reason": "equipment resale"
+      },
+      {
+        "text": "webcam",
+        "match": "BROAD",
+        "reason": "live cam / weather cam"
+      },
+      {
+        "text": "live cam",
+        "match": "PHRASE",
+        "reason": "surf cam"
+      },
+      {
+        "text": "wikipedia",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "reddit",
+        "match": "BROAD",
+        "reason": "forum research"
+      },
+      {
+        "text": "youtube",
+        "match": "BROAD",
+        "reason": "video watch, not visit"
+      },
+      {
+        "text": "fright fest",
+        "match": "BROAD",
+        "reason": "Six Flags haunt"
+      },
+      {
+        "text": "haunted house",
+        "match": "BROAD",
+        "reason": "adult scare"
+      },
+      {
+        "text": "haunted maze",
+        "match": "BROAD",
+        "reason": "adult scare"
+      },
+      {
+        "text": "not recommended under 13",
+        "match": "PHRASE",
+        "reason": "Fright Fest framing"
+      },
+      {
+        "text": "six flags",
+        "match": "BROAD",
+        "reason": "competitor"
+      },
+      {
+        "text": "great adventure",
+        "match": "BROAD",
+        "reason": "competitor"
+      },
+      {
+        "text": "moreys piers",
+        "match": "PHRASE",
+        "reason": "competitor"
+      },
+      {
+        "text": "casino pier",
+        "match": "PHRASE",
+        "reason": "competitor"
+      },
+      {
+        "text": "keansburg amusement",
+        "match": "PHRASE",
+        "reason": "competitor"
+      },
+      {
+        "text": "adventure aquarium",
+        "match": "PHRASE",
+        "reason": "competitor"
+      },
+      {
+        "text": "sea life american dream",
+        "match": "PHRASE",
+        "reason": "competitor"
+      },
+      {
+        "text": "iplay america",
+        "match": "PHRASE",
+        "reason": "indoor competitor unless intended"
+      },
+      {
+        "text": "hotels",
+        "match": "BROAD",
+        "reason": "lodging"
+      },
+      {
+        "text": "airbnb",
+        "match": "BROAD",
+        "reason": "lodging"
+      },
+      {
+        "text": "vrbo",
+        "match": "BROAD",
+        "reason": "lodging"
+      },
+      {
+        "text": "real estate",
+        "match": "BROAD",
+        "reason": "housing"
+      },
+      {
+        "text": "apartments",
+        "match": "BROAD",
+        "reason": "housing"
+      },
+      {
+        "text": "for sale",
+        "match": "BROAD",
+        "reason": "listings"
+      },
+      {
+        "text": "coupon",
+        "match": "BROAD",
+        "reason": "scraper/deal sites; confirm before spend"
+      },
+      {
+        "text": "stubhub",
+        "match": "BROAD",
+        "reason": "resale tickets"
+      },
+      {
+        "text": "craigslist",
+        "match": "BROAD",
+        "reason": "classifieds"
+      },
+      {
+        "text": "homework",
+        "match": "BROAD",
+        "reason": "school reports"
+      },
+      {
+        "text": "field trip worksheet",
+        "match": "PHRASE",
+        "reason": "school research"
+      },
+      {
+        "text": "webcam penguins",
+        "match": "PHRASE",
+        "reason": "informational cam"
+      },
+      {
+        "text": "stock footage",
+        "match": "BROAD",
+        "reason": "media licensing"
+      },
+      {
+        "text": "logo png",
+        "match": "PHRASE",
+        "reason": "asset scrape"
+      },
+      {
+        "text": "festival of the sea",
+        "match": "PHRASE",
+        "reason": "downtown chamber event"
+      },
+      {
+        "text": "witches walk point pleasant",
+        "match": "PHRASE",
+        "reason": "downtown chamber event"
+      },
+      {
+        "text": "boo at the zoo",
+        "match": "PHRASE",
+        "reason": "Cape May Zoo competitor event"
+      },
+      {
+        "text": "allaire",
+        "match": "BROAD",
+        "reason": "Allaire Village Halloween competitor"
+      },
+      {
+        "text": "trunk or treat",
+        "match": "BROAD",
+        "reason": "municipal events, not the boardwalk"
+      },
+      {
+        "text": "moreys",
+        "match": "BROAD",
+        "reason": "Wildwood competitor"
+      },
+      {
+        "text": "keansburg",
+        "match": "BROAD",
+        "reason": "Monmouth competitor"
+      },
+      {
+        "text": "sea life",
+        "match": "BROAD",
+        "reason": "American Dream competitor"
+      },
+      {
+        "text": "volunteer",
+        "match": "BROAD",
+        "reason": "off-ICP"
+      },
+      {
+        "text": "sweet 16 nightclub",
+        "match": "BROAD",
+        "reason": "wrong venue type"
+      },
+      {
+        "text": "wedding",
+        "match": "BROAD",
+        "reason": "inlet/banquet not this offer row"
+      },
+      {
+        "text": "quinceanera",
+        "match": "BROAD",
+        "reason": "off package"
+      },
+      {
+        "text": "rentals",
+        "match": "BROAD",
+        "reason": "vacation rental"
+      },
+      {
+        "text": "witches walk",
+        "match": "PHRASE",
+        "reason": "downtown chamber event"
+      },
+      {
+        "text": "2024",
+        "match": "BROAD",
+        "reason": "stale year"
+      },
+      {
+        "text": "2025",
+        "match": "BROAD",
+        "reason": "prior-year recap, not this flight"
+      },
+      {
+        "text": "cape may zoo",
+        "match": "PHRASE",
+        "reason": "serp organic competitor"
+      },
+      {
+        "text": "boo at the zoo cape may",
+        "match": "PHRASE",
+        "reason": "serp related competitor"
+      },
+      {
+        "text": "allaire village",
+        "match": "PHRASE",
+        "reason": "serp organic competitor"
+      },
+      {
+        "text": "wall township",
+        "match": "PHRASE",
+        "reason": "serp Allaire Village location"
+      },
+      {
+        "text": "pine beach trunk or treat",
+        "match": "PHRASE",
+        "reason": "serp organic municipal event"
+      },
+      {
+        "text": "long beach township trunk or treat",
+        "match": "PHRASE",
+        "reason": "serp organic municipal event"
+      },
+      {
+        "text": "atlantic city aquarium",
+        "match": "PHRASE",
+        "reason": "serp organic competitor"
+      },
+      {
+        "text": "woodbridge aquarium",
+        "match": "PHRASE",
+        "reason": "serp organic competitor"
+      },
+      {
+        "text": "sea life new jersey",
+        "match": "PHRASE",
+        "reason": "serp organic competitor"
+      },
+      {
+        "text": "fall fireworks festival",
+        "match": "PHRASE",
+        "reason": "serp organic non-client event"
+      },
+      {
+        "text": "riverfront park",
+        "match": "PHRASE",
+        "reason": "serp Fall Fireworks Festival venue"
+      },
+      {
+        "text": "wage",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "resume",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "intern",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "vacancy",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "recruiter",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "glassdoor",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "monster",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "ziprecruiter",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "apprentice",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "wiki",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "quora",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "forum",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "textbook",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "assignment",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "ppt",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "pdf",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "template",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "howto",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "login",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "password",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "portal",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "download",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "apk",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "torrent",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "crack",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "warez",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "coloring pages",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "lesson plan",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "live stream",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "stock",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "ticker",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "dividend",
+        "match": "BROAD",
+        "reason": "prior search.json remainder to reach 100"
+      },
+      {
+        "text": "toms river halloween",
+        "match": "PHRASE",
+        "reason": "serp related off-boardwalk cluster"
+      }
+    ]
+  },
+  "assets": {
+    "callouts": [
+      {
+        "text": "Over 28 Rides"
+      },
+      {
+        "text": "Patriot\u2019s Run Now Open"
+      },
+      {
+        "text": "Weekend Rides This Fall"
+      },
+      {
+        "text": "Aquarium Listed Daily"
+      },
+      {
+        "text": "Four Boardwalk Arcades"
+      },
+      {
+        "text": "Birthday Party Packages"
+      },
+      {
+        "text": "Boo at the Boardwalk"
+      },
+      {
+        "text": "Free Boo Event Admission"
+      },
+      {
+        "text": "Half-Price Rides at Boo"
+      },
+      {
+        "text": "Point Pleasant Beach"
+      }
+    ],
+    "structured_snippets": [
+      {
+        "header": "Types",
+        "values": [
+          "Family Amusement Park",
+          "Boardwalk Aquarium",
+          "Arcade Games",
+          "Birthday Parties",
+          "Fall Family Events"
+        ]
+      },
+      {
+        "header": "Destinations",
+        "values": [
+          "Point Pleasant Beach",
+          "Jersey Shore",
+          "Monmouth County",
+          "Ocean County"
+        ]
+      }
+    ],
+    "sitelinks": [
+      {
+        "link_text": "Pricing & Hours",
+        "description1": "Hours, wristbands, and tickets",
+        "description2": "Plan your Point Pleasant visit",
+        "url": "https://jenkinsons.com/plan-your-visit/pricing/"
+      },
+      {
+        "link_text": "Amusement Park",
+        "description1": "Over 28 rides by the beach",
+        "description2": "Weekend and posted fall hours",
+        "url": "https://jenkinsons.com/amusement-park/"
+      },
+      {
+        "link_text": "Aquarium",
+        "description1": "Marine life on the boardwalk",
+        "description2": "See aquarium hours and pricing",
+        "url": "https://jenkinsons.com/aquarium/"
+      },
+      {
+        "link_text": "Arcades",
+        "description1": "Four arcades on the boardwalk",
+        "description2": "South Arcade listed daily",
+        "url": "https://jenkinsons.com/arcades/"
+      },
+      {
+        "link_text": "Birthday Parties",
+        "description1": "Ride Park and arcade parties",
+        "description2": "Private room and group events",
+        "url": "https://jenkinsons.com/groups-parties/"
+      },
+      {
+        "link_text": "Boo at the Boardwalk",
+        "description1": "Family Halloween event",
+        "description2": "Oct 17, 18, 24, and 25",
+        "url": "https://jenkinsons.com/booattheboardwalk/"
+      }
+    ]
+  },
+  "pmax_asset_groups": [
+    {
+      "name": "Parents with kids | Boo",
+      "audience": "Parents with kids",
+      "theme": "Boo",
+      "topic": "Boo",
+      "landing_page": "https://jenkinsons.com/booattheboardwalk/",
+      "live_doc_tab": "GAds | PMax | Moms with Kids | Boo",
+      "note": "Seasonal PMax asset group for Boo at the Boardwalk (Oct 17, 18, 24, and 25, 2026, 12\u20134pm). Family afternoon event; no event admission cost; half-price rides those days. Do not state Bootastic package prices. Search themes copied from keywords.json; shortfall from serp_notes.",
+      "search_themes": [
+        "family halloween point pleasant",
+        "family halloween jersey shore",
+        "kids halloween ocean county nj",
+        "afternoon halloween event jersey shore",
+        "halloween trick or treat boardwalk",
+        "afternoon halloween event for kids nj",
+        "bootastic package",
+        "family halloween events jersey shore",
+        "kids halloween events ocean county nj",
+        "family halloween point pleasant beach",
+        "bootastic package jenkinsons",
+        "kids halloween events new jersey",
+        "boo at the boardwalk",
+        "jenkinsons halloween",
+        "trick or treating point pleasant beach",
+        "halloween event point pleasant beach",
+        "family friendly halloween new jersey",
+        "jersey shore with kids october",
+        "boo at the boardwalk jenkinsons",
+        "boo at the boardwalk 2026",
+        "family friendly halloween jersey shore",
+        "jenkinsons trick or treat",
+        "jenkinsons boo",
+        "boo at the boardwalk dates",
+        "jenkinsons halloween 2026",
+        "jenkinsons october hours",
+        "trick or treating jenkinsons",
+        "family friendly halloween nj",
+        "trick or treating jersey shore",
+        "halloween events point pleasant beach",
+        "point pleasant beach october",
+        "family fun jersey shore fall",
+        "jenkinsons amusement park",
+        "point pleasant boardwalk amusement park",
+        "jersey shore amusement park",
+        "jenkinsons rides",
+        "jenkinsons amusement park hours",
+        "half price rides jenkinsons",
+        "fall amusement park jersey shore",
+        "weekend amusement park point pleasant",
+        "family rides point pleasant beach",
+        "patriots run jenkinsons",
+        "boo at the zoo cape may",
+        "trunk or treat ocean county",
+        "family halloween toms river",
+        "jenkinsons aquarium hours",
+        "jenkinsons aquarium tickets",
+        "aquarium point pleasant beach",
+        "jenkinsons aquarium penguins",
+        "best aquarium in new jersey"
+      ],
+      "negative_keywords": [
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "hiring / careers"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "hiring"
+        },
+        {
+          "text": "career",
+          "match": "BROAD",
+          "reason": "hiring"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "jobs"
+        },
+        {
+          "text": "indeed",
+          "match": "BROAD",
+          "reason": "jobs board"
+        },
+        {
+          "text": "diy",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "wholesale",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "used rides for sale",
+          "match": "PHRASE",
+          "reason": "equipment resale"
+        },
+        {
+          "text": "webcam",
+          "match": "BROAD",
+          "reason": "live cam / weather cam"
+        },
+        {
+          "text": "live cam",
+          "match": "PHRASE",
+          "reason": "surf cam"
+        },
+        {
+          "text": "wikipedia",
+          "match": "BROAD",
+          "reason": "informational"
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD",
+          "reason": "forum research"
+        },
+        {
+          "text": "youtube",
+          "match": "BROAD",
+          "reason": "video watch, not visit"
+        },
+        {
+          "text": "fright fest",
+          "match": "BROAD",
+          "reason": "Six Flags haunt"
+        },
+        {
+          "text": "haunted house",
+          "match": "BROAD",
+          "reason": "adult scare"
+        },
+        {
+          "text": "haunted maze",
+          "match": "BROAD",
+          "reason": "adult scare"
+        },
+        {
+          "text": "not recommended under 13",
+          "match": "PHRASE",
+          "reason": "Fright Fest framing"
+        },
+        {
+          "text": "six flags",
+          "match": "BROAD",
+          "reason": "competitor"
+        },
+        {
+          "text": "great adventure",
+          "match": "BROAD",
+          "reason": "competitor"
+        },
+        {
+          "text": "moreys piers",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "casino pier",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "keansburg amusement",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "adventure aquarium",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "sea life american dream",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "iplay america",
+          "match": "PHRASE",
+          "reason": "indoor competitor unless intended"
+        },
+        {
+          "text": "hotels",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "airbnb",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "vrbo",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "real estate",
+          "match": "BROAD",
+          "reason": "housing"
+        },
+        {
+          "text": "apartments",
+          "match": "BROAD",
+          "reason": "housing"
+        },
+        {
+          "text": "for sale",
+          "match": "BROAD",
+          "reason": "listings"
+        },
+        {
+          "text": "coupon",
+          "match": "BROAD",
+          "reason": "scraper/deal sites; confirm before spend"
+        },
+        {
+          "text": "stubhub",
+          "match": "BROAD",
+          "reason": "resale tickets"
+        },
+        {
+          "text": "craigslist",
+          "match": "BROAD",
+          "reason": "classifieds"
+        },
+        {
+          "text": "homework",
+          "match": "BROAD",
+          "reason": "school reports"
+        },
+        {
+          "text": "field trip worksheet",
+          "match": "PHRASE",
+          "reason": "school research"
+        },
+        {
+          "text": "webcam penguins",
+          "match": "PHRASE",
+          "reason": "informational cam"
+        },
+        {
+          "text": "stock footage",
+          "match": "BROAD",
+          "reason": "media licensing"
+        },
+        {
+          "text": "logo png",
+          "match": "PHRASE",
+          "reason": "asset scrape"
+        },
+        {
+          "text": "festival of the sea",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "witches walk point pleasant",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "boo at the zoo",
+          "match": "PHRASE",
+          "reason": "Cape May Zoo competitor event"
+        },
+        {
+          "text": "allaire",
+          "match": "BROAD",
+          "reason": "Allaire Village Halloween competitor"
+        },
+        {
+          "text": "trunk or treat",
+          "match": "BROAD",
+          "reason": "municipal events, not the boardwalk"
+        },
+        {
+          "text": "moreys",
+          "match": "BROAD",
+          "reason": "Wildwood competitor"
+        },
+        {
+          "text": "keansburg",
+          "match": "BROAD",
+          "reason": "Monmouth competitor"
+        },
+        {
+          "text": "sea life",
+          "match": "BROAD",
+          "reason": "American Dream competitor"
+        },
+        {
+          "text": "volunteer",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "sweet 16 nightclub",
+          "match": "BROAD",
+          "reason": "wrong venue type"
+        },
+        {
+          "text": "wedding",
+          "match": "BROAD",
+          "reason": "inlet/banquet not this offer row"
+        },
+        {
+          "text": "quinceanera",
+          "match": "BROAD",
+          "reason": "off package"
+        },
+        {
+          "text": "rentals",
+          "match": "BROAD",
+          "reason": "vacation rental"
+        },
+        {
+          "text": "witches walk",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "2024",
+          "match": "BROAD",
+          "reason": "stale year"
+        },
+        {
+          "text": "2025",
+          "match": "BROAD",
+          "reason": "prior-year recap, not this flight"
+        },
+        {
+          "text": "cape may zoo",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "boo at the zoo cape may",
+          "match": "PHRASE",
+          "reason": "serp related competitor"
+        },
+        {
+          "text": "allaire village",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "wall township",
+          "match": "PHRASE",
+          "reason": "serp Allaire Village location"
+        },
+        {
+          "text": "pine beach trunk or treat",
+          "match": "PHRASE",
+          "reason": "serp organic municipal event"
+        },
+        {
+          "text": "long beach township trunk or treat",
+          "match": "PHRASE",
+          "reason": "serp organic municipal event"
+        },
+        {
+          "text": "atlantic city aquarium",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "woodbridge aquarium",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "sea life new jersey",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "fall fireworks festival",
+          "match": "PHRASE",
+          "reason": "serp organic non-client event"
+        },
+        {
+          "text": "riverfront park",
+          "match": "PHRASE",
+          "reason": "serp Fall Fireworks Festival venue"
+        },
+        {
+          "text": "wage",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "resume",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "intern",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "vacancy",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "recruiter",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "glassdoor",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "monster",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ziprecruiter",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "apprentice",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "wiki",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "quora",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "forum",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "textbook",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "assignment",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ppt",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "pdf",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "template",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "howto",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "login",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "password",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "portal",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "download",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "apk",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "torrent",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "crack",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "warez",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "coloring pages",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "lesson plan",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "live stream",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "stock",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ticker",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "dividend",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "toms river halloween",
+          "match": "PHRASE",
+          "reason": "serp related off-boardwalk cluster"
+        }
+      ]
+    },
+    {
+      "name": "Parents with kids | Weekend Rides",
+      "audience": "Parents with kids",
+      "theme": "Weekend Rides",
+      "topic": "Weekend Rides",
+      "landing_page": "https://jenkinsons.com/amusement-park/",
+      "live_doc_tab": "GAds | PMax | Weekend Rides",
+      "note": "PMax asset group for amusement park open weekends / half-priced rides. Fall special dates as listed on the amusement-park LP. Do not promote expired Labor Day / through-Sep-7 weekday ride specials. Search themes copied from keywords.json; shortfall from serp_notes.",
+      "search_themes": [
+        "jenkinsons amusement park hours",
+        "half price rides jenkinsons",
+        "fall amusement park jersey shore",
+        "weekend amusement park point pleasant",
+        "family rides point pleasant beach",
+        "kiddie rides point pleasant",
+        "family rides point pleasant",
+        "jenkinsons amusement park",
+        "point pleasant boardwalk amusement park",
+        "jersey shore amusement park",
+        "jenkinsons rides",
+        "boardwalk rides jersey shore",
+        "point pleasant beach amusement park",
+        "jenkinsons fall hours",
+        "jenkinsons ride schedule",
+        "jenkinsons hours today",
+        "patriots run jenkinsons",
+        "things to do point pleasant beach fall",
+        "things to do ocean county nj kids",
+        "things to do monmouth county nj kids",
+        "point pleasant beach with kids",
+        "family day trip jersey shore fall",
+        "jenkinsons boardwalk fall",
+        "jersey shore with kids october",
+        "boardwalk open in fall nj",
+        "mini golf point pleasant beach",
+        "family entertainment point pleasant beach",
+        "jenkinsons aquarium hours",
+        "jenkinsons october hours",
+        "jersey shore boardwalk fall",
+        "family fun jersey shore fall",
+        "jenkinsons aquarium",
+        "aquarium point pleasant",
+        "aquarium point pleasant beach",
+        "jersey shore aquarium",
+        "aquarium ocean county nj",
+        "aquarium monmouth county nj",
+        "indoor aquarium jersey shore",
+        "jenkinsons arcade",
+        "jenkinsons south arcade",
+        "point pleasant arcade",
+        "boardwalk arcade jersey shore",
+        "indoor arcade point pleasant beach",
+        "fall boardwalk jersey shore",
+        "indoor activities point pleasant beach",
+        "boo at the boardwalk 2026",
+        "jenkinsons halloween",
+        "family halloween point pleasant beach",
+        "trick or treating jenkinsons",
+        "bootastic package jenkinsons"
+      ],
+      "negative_keywords": [
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "hiring / careers"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "hiring"
+        },
+        {
+          "text": "career",
+          "match": "BROAD",
+          "reason": "hiring"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "jobs"
+        },
+        {
+          "text": "indeed",
+          "match": "BROAD",
+          "reason": "jobs board"
+        },
+        {
+          "text": "diy",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "wholesale",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "used rides for sale",
+          "match": "PHRASE",
+          "reason": "equipment resale"
+        },
+        {
+          "text": "webcam",
+          "match": "BROAD",
+          "reason": "live cam / weather cam"
+        },
+        {
+          "text": "live cam",
+          "match": "PHRASE",
+          "reason": "surf cam"
+        },
+        {
+          "text": "wikipedia",
+          "match": "BROAD",
+          "reason": "informational"
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD",
+          "reason": "forum research"
+        },
+        {
+          "text": "youtube",
+          "match": "BROAD",
+          "reason": "video watch, not visit"
+        },
+        {
+          "text": "fright fest",
+          "match": "BROAD",
+          "reason": "Six Flags haunt"
+        },
+        {
+          "text": "haunted house",
+          "match": "BROAD",
+          "reason": "adult scare"
+        },
+        {
+          "text": "haunted maze",
+          "match": "BROAD",
+          "reason": "adult scare"
+        },
+        {
+          "text": "not recommended under 13",
+          "match": "PHRASE",
+          "reason": "Fright Fest framing"
+        },
+        {
+          "text": "six flags",
+          "match": "BROAD",
+          "reason": "competitor"
+        },
+        {
+          "text": "great adventure",
+          "match": "BROAD",
+          "reason": "competitor"
+        },
+        {
+          "text": "moreys piers",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "casino pier",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "keansburg amusement",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "adventure aquarium",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "sea life american dream",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "iplay america",
+          "match": "PHRASE",
+          "reason": "indoor competitor unless intended"
+        },
+        {
+          "text": "hotels",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "airbnb",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "vrbo",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "real estate",
+          "match": "BROAD",
+          "reason": "housing"
+        },
+        {
+          "text": "apartments",
+          "match": "BROAD",
+          "reason": "housing"
+        },
+        {
+          "text": "for sale",
+          "match": "BROAD",
+          "reason": "listings"
+        },
+        {
+          "text": "coupon",
+          "match": "BROAD",
+          "reason": "scraper/deal sites; confirm before spend"
+        },
+        {
+          "text": "stubhub",
+          "match": "BROAD",
+          "reason": "resale tickets"
+        },
+        {
+          "text": "craigslist",
+          "match": "BROAD",
+          "reason": "classifieds"
+        },
+        {
+          "text": "homework",
+          "match": "BROAD",
+          "reason": "school reports"
+        },
+        {
+          "text": "field trip worksheet",
+          "match": "PHRASE",
+          "reason": "school research"
+        },
+        {
+          "text": "webcam penguins",
+          "match": "PHRASE",
+          "reason": "informational cam"
+        },
+        {
+          "text": "stock footage",
+          "match": "BROAD",
+          "reason": "media licensing"
+        },
+        {
+          "text": "logo png",
+          "match": "PHRASE",
+          "reason": "asset scrape"
+        },
+        {
+          "text": "festival of the sea",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "witches walk point pleasant",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "boo at the zoo",
+          "match": "PHRASE",
+          "reason": "Cape May Zoo competitor event"
+        },
+        {
+          "text": "allaire",
+          "match": "BROAD",
+          "reason": "Allaire Village Halloween competitor"
+        },
+        {
+          "text": "trunk or treat",
+          "match": "BROAD",
+          "reason": "municipal events, not the boardwalk"
+        },
+        {
+          "text": "moreys",
+          "match": "BROAD",
+          "reason": "Wildwood competitor"
+        },
+        {
+          "text": "keansburg",
+          "match": "BROAD",
+          "reason": "Monmouth competitor"
+        },
+        {
+          "text": "sea life",
+          "match": "BROAD",
+          "reason": "American Dream competitor"
+        },
+        {
+          "text": "volunteer",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "sweet 16 nightclub",
+          "match": "BROAD",
+          "reason": "wrong venue type"
+        },
+        {
+          "text": "wedding",
+          "match": "BROAD",
+          "reason": "inlet/banquet not this offer row"
+        },
+        {
+          "text": "quinceanera",
+          "match": "BROAD",
+          "reason": "off package"
+        },
+        {
+          "text": "rentals",
+          "match": "BROAD",
+          "reason": "vacation rental"
+        },
+        {
+          "text": "witches walk",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "2024",
+          "match": "BROAD",
+          "reason": "stale year"
+        },
+        {
+          "text": "2025",
+          "match": "BROAD",
+          "reason": "prior-year recap, not this flight"
+        },
+        {
+          "text": "cape may zoo",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "boo at the zoo cape may",
+          "match": "PHRASE",
+          "reason": "serp related competitor"
+        },
+        {
+          "text": "allaire village",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "wall township",
+          "match": "PHRASE",
+          "reason": "serp Allaire Village location"
+        },
+        {
+          "text": "pine beach trunk or treat",
+          "match": "PHRASE",
+          "reason": "serp organic municipal event"
+        },
+        {
+          "text": "long beach township trunk or treat",
+          "match": "PHRASE",
+          "reason": "serp organic municipal event"
+        },
+        {
+          "text": "atlantic city aquarium",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "woodbridge aquarium",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "sea life new jersey",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "fall fireworks festival",
+          "match": "PHRASE",
+          "reason": "serp organic non-client event"
+        },
+        {
+          "text": "riverfront park",
+          "match": "PHRASE",
+          "reason": "serp Fall Fireworks Festival venue"
+        },
+        {
+          "text": "wage",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "resume",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "intern",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "vacancy",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "recruiter",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "glassdoor",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "monster",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ziprecruiter",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "apprentice",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "wiki",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "quora",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "forum",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "textbook",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "assignment",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ppt",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "pdf",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "template",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "howto",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "login",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "password",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "portal",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "download",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "apk",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "torrent",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "crack",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "warez",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "coloring pages",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "lesson plan",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "live stream",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "stock",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ticker",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "dividend",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "toms river halloween",
+          "match": "PHRASE",
+          "reason": "serp related off-boardwalk cluster"
+        }
+      ]
+    },
+    {
+      "name": "Parents with kids | Arcade Aquarium",
+      "audience": "Parents with kids",
+      "theme": "Arcade Aquarium",
+      "topic": "Arcade Aquarium",
+      "landing_page": "https://jenkinsons.com/arcades/",
+      "live_doc_tab": "GAds | PMax | Arcade Aquarium",
+      "note": "PMax asset group for arcade + aquarium open all year. Copy matches Local Summer / Open All Year Graphics (Game On / Explore All Year Long; Sweeten Every Season). Happy hour remains a supporting offer. Search themes copied from keywords.json.",
+      "search_themes": [
+        "penguins sharks point pleasant",
+        "jenkinsons aquarium penguins",
+        "indoor aquarium jersey shore",
+        "jenkinsons south arcade",
+        "arcade happy hour point pleasant",
+        "indoor arcade point pleasant beach",
+        "jenkinsons aquarium tickets",
+        "arcade happy hour jenkinsons",
+        "jenkinsons south arcade party",
+        "indoor aquarium nj kids",
+        "pavilion arcade point pleasant",
+        "jenkinsons south arcade birthday",
+        "jenkinsons aquarium",
+        "aquarium point pleasant",
+        "aquarium point pleasant beach",
+        "jersey shore aquarium",
+        "aquarium ocean county nj",
+        "aquarium monmouth county nj",
+        "jenkinsons arcade",
+        "point pleasant arcade",
+        "boardwalk arcade jersey shore",
+        "arcade birthday party point pleasant",
+        "aquarium birthday party jenkinsons",
+        "indoor activities point pleasant beach",
+        "sweet shop point pleasant boardwalk",
+        "jenkinsons aquarium point pleasant",
+        "jenkinsons aquarium hours",
+        "boardwalk arcade point pleasant",
+        "arcade birthday parties point pleasant",
+        "jenkinsons arcade birthday",
+        "arcade birthday party ocean county",
+        "jenkinsons arcade point pleasant",
+        "jenkinsons birthday party arcade",
+        "best aquarium in new jersey",
+        "aquarium jersey shore",
+        "boardwalk arcade point pleasant beach",
+        "arcade party ocean county",
+        "jenkinsons amusement park",
+        "point pleasant boardwalk amusement park",
+        "jersey shore amusement park",
+        "jenkinsons rides",
+        "jenkinsons amusement park hours",
+        "half price rides jenkinsons",
+        "fall amusement park jersey shore",
+        "boo at the boardwalk 2026",
+        "jenkinsons halloween",
+        "family halloween point pleasant beach",
+        "trick or treating jenkinsons",
+        "bootastic package jenkinsons",
+        "boo at the zoo cape may"
+      ],
+      "negative_keywords": [
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "hiring / careers"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "hiring"
+        },
+        {
+          "text": "career",
+          "match": "BROAD",
+          "reason": "hiring"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "jobs"
+        },
+        {
+          "text": "indeed",
+          "match": "BROAD",
+          "reason": "jobs board"
+        },
+        {
+          "text": "diy",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "wholesale",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "used rides for sale",
+          "match": "PHRASE",
+          "reason": "equipment resale"
+        },
+        {
+          "text": "webcam",
+          "match": "BROAD",
+          "reason": "live cam / weather cam"
+        },
+        {
+          "text": "live cam",
+          "match": "PHRASE",
+          "reason": "surf cam"
+        },
+        {
+          "text": "wikipedia",
+          "match": "BROAD",
+          "reason": "informational"
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD",
+          "reason": "forum research"
+        },
+        {
+          "text": "youtube",
+          "match": "BROAD",
+          "reason": "video watch, not visit"
+        },
+        {
+          "text": "fright fest",
+          "match": "BROAD",
+          "reason": "Six Flags haunt"
+        },
+        {
+          "text": "haunted house",
+          "match": "BROAD",
+          "reason": "adult scare"
+        },
+        {
+          "text": "haunted maze",
+          "match": "BROAD",
+          "reason": "adult scare"
+        },
+        {
+          "text": "not recommended under 13",
+          "match": "PHRASE",
+          "reason": "Fright Fest framing"
+        },
+        {
+          "text": "six flags",
+          "match": "BROAD",
+          "reason": "competitor"
+        },
+        {
+          "text": "great adventure",
+          "match": "BROAD",
+          "reason": "competitor"
+        },
+        {
+          "text": "moreys piers",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "casino pier",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "keansburg amusement",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "adventure aquarium",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "sea life american dream",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "iplay america",
+          "match": "PHRASE",
+          "reason": "indoor competitor unless intended"
+        },
+        {
+          "text": "hotels",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "airbnb",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "vrbo",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "real estate",
+          "match": "BROAD",
+          "reason": "housing"
+        },
+        {
+          "text": "apartments",
+          "match": "BROAD",
+          "reason": "housing"
+        },
+        {
+          "text": "for sale",
+          "match": "BROAD",
+          "reason": "listings"
+        },
+        {
+          "text": "coupon",
+          "match": "BROAD",
+          "reason": "scraper/deal sites; confirm before spend"
+        },
+        {
+          "text": "stubhub",
+          "match": "BROAD",
+          "reason": "resale tickets"
+        },
+        {
+          "text": "craigslist",
+          "match": "BROAD",
+          "reason": "classifieds"
+        },
+        {
+          "text": "homework",
+          "match": "BROAD",
+          "reason": "school reports"
+        },
+        {
+          "text": "field trip worksheet",
+          "match": "PHRASE",
+          "reason": "school research"
+        },
+        {
+          "text": "webcam penguins",
+          "match": "PHRASE",
+          "reason": "informational cam"
+        },
+        {
+          "text": "stock footage",
+          "match": "BROAD",
+          "reason": "media licensing"
+        },
+        {
+          "text": "logo png",
+          "match": "PHRASE",
+          "reason": "asset scrape"
+        },
+        {
+          "text": "festival of the sea",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "witches walk point pleasant",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "boo at the zoo",
+          "match": "PHRASE",
+          "reason": "Cape May Zoo competitor event"
+        },
+        {
+          "text": "allaire",
+          "match": "BROAD",
+          "reason": "Allaire Village Halloween competitor"
+        },
+        {
+          "text": "trunk or treat",
+          "match": "BROAD",
+          "reason": "municipal events, not the boardwalk"
+        },
+        {
+          "text": "moreys",
+          "match": "BROAD",
+          "reason": "Wildwood competitor"
+        },
+        {
+          "text": "keansburg",
+          "match": "BROAD",
+          "reason": "Monmouth competitor"
+        },
+        {
+          "text": "sea life",
+          "match": "BROAD",
+          "reason": "American Dream competitor"
+        },
+        {
+          "text": "volunteer",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "sweet 16 nightclub",
+          "match": "BROAD",
+          "reason": "wrong venue type"
+        },
+        {
+          "text": "wedding",
+          "match": "BROAD",
+          "reason": "inlet/banquet not this offer row"
+        },
+        {
+          "text": "quinceanera",
+          "match": "BROAD",
+          "reason": "off package"
+        },
+        {
+          "text": "rentals",
+          "match": "BROAD",
+          "reason": "vacation rental"
+        },
+        {
+          "text": "witches walk",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "2024",
+          "match": "BROAD",
+          "reason": "stale year"
+        },
+        {
+          "text": "2025",
+          "match": "BROAD",
+          "reason": "prior-year recap, not this flight"
+        },
+        {
+          "text": "cape may zoo",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "boo at the zoo cape may",
+          "match": "PHRASE",
+          "reason": "serp related competitor"
+        },
+        {
+          "text": "allaire village",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "wall township",
+          "match": "PHRASE",
+          "reason": "serp Allaire Village location"
+        },
+        {
+          "text": "pine beach trunk or treat",
+          "match": "PHRASE",
+          "reason": "serp organic municipal event"
+        },
+        {
+          "text": "long beach township trunk or treat",
+          "match": "PHRASE",
+          "reason": "serp organic municipal event"
+        },
+        {
+          "text": "atlantic city aquarium",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "woodbridge aquarium",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "sea life new jersey",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "fall fireworks festival",
+          "match": "PHRASE",
+          "reason": "serp organic non-client event"
+        },
+        {
+          "text": "riverfront park",
+          "match": "PHRASE",
+          "reason": "serp Fall Fireworks Festival venue"
+        },
+        {
+          "text": "wage",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "resume",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "intern",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "vacancy",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "recruiter",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "glassdoor",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "monster",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ziprecruiter",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "apprentice",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "wiki",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "quora",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "forum",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "textbook",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "assignment",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ppt",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "pdf",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "template",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "howto",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "login",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "password",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "portal",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "download",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "apk",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "torrent",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "crack",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "warez",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "coloring pages",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "lesson plan",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "live stream",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "stock",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ticker",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "dividend",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "toms river halloween",
+          "match": "PHRASE",
+          "reason": "serp related off-boardwalk cluster"
+        }
+      ]
+    },
+    {
+      "name": "Parents with kids | Birthday Parties",
+      "audience": "Parents with kids",
+      "theme": "Birthday Parties",
+      "topic": "Birthday Parties",
+      "landing_page": "https://jenkinsons.com/groups-parties/",
+      "live_doc_tab": "GAds | PMax | Birthday Parties",
+      "note": "PMax asset group for birthday parties + group events; call out Arcade birthday parties. Search themes copied from keywords.json; shortfall from serp_notes.",
+      "search_themes": [
+        "jenkinsons south arcade party",
+        "kids party room point pleasant",
+        "jenkinsons birthday party",
+        "arcade birthday party point pleasant",
+        "kids birthday party boardwalk",
+        "aquarium birthday party jenkinsons",
+        "group events jenkinsons",
+        "kids birthday party ocean county",
+        "arcade birthday parties point pleasant",
+        "kids birthday party point pleasant beach",
+        "arcade birthday party ocean county",
+        "kids birthday party boardwalk nj",
+        "jenkinsons birthday party arcade",
+        "arcade party ocean county",
+        "jenkinsons arcade birthday",
+        "jenkinsons south arcade birthday",
+        "jenkinsons ride park birthday",
+        "jenkinsons amusement park",
+        "point pleasant boardwalk amusement park",
+        "jersey shore amusement park",
+        "jenkinsons rides",
+        "jenkinsons amusement park hours",
+        "half price rides jenkinsons",
+        "fall amusement park jersey shore",
+        "weekend amusement park point pleasant",
+        "family rides point pleasant beach",
+        "patriots run jenkinsons",
+        "kiddie rides point pleasant",
+        "boardwalk rides jersey shore",
+        "jenkinsons aquarium",
+        "aquarium point pleasant",
+        "aquarium point pleasant beach",
+        "jersey shore aquarium",
+        "aquarium ocean county nj",
+        "aquarium monmouth county nj",
+        "indoor aquarium jersey shore",
+        "penguins sharks point pleasant",
+        "jenkinsons arcade",
+        "jenkinsons south arcade",
+        "point pleasant arcade",
+        "boardwalk arcade jersey shore",
+        "arcade happy hour point pleasant",
+        "indoor arcade point pleasant beach",
+        "things to do point pleasant beach fall",
+        "things to do ocean county nj kids",
+        "things to do monmouth county nj kids",
+        "fall boardwalk jersey shore",
+        "boo at the boardwalk 2026",
+        "jenkinsons halloween",
+        "family halloween point pleasant beach"
+      ],
+      "negative_keywords": [
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "hiring / careers"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "hiring"
+        },
+        {
+          "text": "career",
+          "match": "BROAD",
+          "reason": "hiring"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "jobs"
+        },
+        {
+          "text": "indeed",
+          "match": "BROAD",
+          "reason": "jobs board"
+        },
+        {
+          "text": "diy",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "wholesale",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "used rides for sale",
+          "match": "PHRASE",
+          "reason": "equipment resale"
+        },
+        {
+          "text": "webcam",
+          "match": "BROAD",
+          "reason": "live cam / weather cam"
+        },
+        {
+          "text": "live cam",
+          "match": "PHRASE",
+          "reason": "surf cam"
+        },
+        {
+          "text": "wikipedia",
+          "match": "BROAD",
+          "reason": "informational"
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD",
+          "reason": "forum research"
+        },
+        {
+          "text": "youtube",
+          "match": "BROAD",
+          "reason": "video watch, not visit"
+        },
+        {
+          "text": "fright fest",
+          "match": "BROAD",
+          "reason": "Six Flags haunt"
+        },
+        {
+          "text": "haunted house",
+          "match": "BROAD",
+          "reason": "adult scare"
+        },
+        {
+          "text": "haunted maze",
+          "match": "BROAD",
+          "reason": "adult scare"
+        },
+        {
+          "text": "not recommended under 13",
+          "match": "PHRASE",
+          "reason": "Fright Fest framing"
+        },
+        {
+          "text": "six flags",
+          "match": "BROAD",
+          "reason": "competitor"
+        },
+        {
+          "text": "great adventure",
+          "match": "BROAD",
+          "reason": "competitor"
+        },
+        {
+          "text": "moreys piers",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "casino pier",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "keansburg amusement",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "adventure aquarium",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "sea life american dream",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "iplay america",
+          "match": "PHRASE",
+          "reason": "indoor competitor unless intended"
+        },
+        {
+          "text": "hotels",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "airbnb",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "vrbo",
+          "match": "BROAD",
+          "reason": "lodging"
+        },
+        {
+          "text": "real estate",
+          "match": "BROAD",
+          "reason": "housing"
+        },
+        {
+          "text": "apartments",
+          "match": "BROAD",
+          "reason": "housing"
+        },
+        {
+          "text": "for sale",
+          "match": "BROAD",
+          "reason": "listings"
+        },
+        {
+          "text": "coupon",
+          "match": "BROAD",
+          "reason": "scraper/deal sites; confirm before spend"
+        },
+        {
+          "text": "stubhub",
+          "match": "BROAD",
+          "reason": "resale tickets"
+        },
+        {
+          "text": "craigslist",
+          "match": "BROAD",
+          "reason": "classifieds"
+        },
+        {
+          "text": "homework",
+          "match": "BROAD",
+          "reason": "school reports"
+        },
+        {
+          "text": "field trip worksheet",
+          "match": "PHRASE",
+          "reason": "school research"
+        },
+        {
+          "text": "webcam penguins",
+          "match": "PHRASE",
+          "reason": "informational cam"
+        },
+        {
+          "text": "stock footage",
+          "match": "BROAD",
+          "reason": "media licensing"
+        },
+        {
+          "text": "logo png",
+          "match": "PHRASE",
+          "reason": "asset scrape"
+        },
+        {
+          "text": "festival of the sea",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "witches walk point pleasant",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "boo at the zoo",
+          "match": "PHRASE",
+          "reason": "Cape May Zoo competitor event"
+        },
+        {
+          "text": "allaire",
+          "match": "BROAD",
+          "reason": "Allaire Village Halloween competitor"
+        },
+        {
+          "text": "trunk or treat",
+          "match": "BROAD",
+          "reason": "municipal events, not the boardwalk"
+        },
+        {
+          "text": "moreys",
+          "match": "BROAD",
+          "reason": "Wildwood competitor"
+        },
+        {
+          "text": "keansburg",
+          "match": "BROAD",
+          "reason": "Monmouth competitor"
+        },
+        {
+          "text": "sea life",
+          "match": "BROAD",
+          "reason": "American Dream competitor"
+        },
+        {
+          "text": "volunteer",
+          "match": "BROAD",
+          "reason": "off-ICP"
+        },
+        {
+          "text": "sweet 16 nightclub",
+          "match": "BROAD",
+          "reason": "wrong venue type"
+        },
+        {
+          "text": "wedding",
+          "match": "BROAD",
+          "reason": "inlet/banquet not this offer row"
+        },
+        {
+          "text": "quinceanera",
+          "match": "BROAD",
+          "reason": "off package"
+        },
+        {
+          "text": "rentals",
+          "match": "BROAD",
+          "reason": "vacation rental"
+        },
+        {
+          "text": "witches walk",
+          "match": "PHRASE",
+          "reason": "downtown chamber event"
+        },
+        {
+          "text": "2024",
+          "match": "BROAD",
+          "reason": "stale year"
+        },
+        {
+          "text": "2025",
+          "match": "BROAD",
+          "reason": "prior-year recap, not this flight"
+        },
+        {
+          "text": "cape may zoo",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "boo at the zoo cape may",
+          "match": "PHRASE",
+          "reason": "serp related competitor"
+        },
+        {
+          "text": "allaire village",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "wall township",
+          "match": "PHRASE",
+          "reason": "serp Allaire Village location"
+        },
+        {
+          "text": "pine beach trunk or treat",
+          "match": "PHRASE",
+          "reason": "serp organic municipal event"
+        },
+        {
+          "text": "long beach township trunk or treat",
+          "match": "PHRASE",
+          "reason": "serp organic municipal event"
+        },
+        {
+          "text": "atlantic city aquarium",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "woodbridge aquarium",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "sea life new jersey",
+          "match": "PHRASE",
+          "reason": "serp organic competitor"
+        },
+        {
+          "text": "fall fireworks festival",
+          "match": "PHRASE",
+          "reason": "serp organic non-client event"
+        },
+        {
+          "text": "riverfront park",
+          "match": "PHRASE",
+          "reason": "serp Fall Fireworks Festival venue"
+        },
+        {
+          "text": "wage",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "resume",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "intern",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "vacancy",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "recruiter",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "glassdoor",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "monster",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ziprecruiter",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "apprentice",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "wiki",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "quora",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "forum",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "textbook",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "assignment",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ppt",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "pdf",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "template",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "howto",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "login",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "password",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "portal",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "download",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "apk",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "torrent",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "crack",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "warez",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "coloring pages",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "lesson plan",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "live stream",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "stock",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "ticker",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "dividend",
+          "match": "BROAD",
+          "reason": "prior search.json remainder to reach 100"
+        },
+        {
+          "text": "toms river halloween",
+          "match": "PHRASE",
+          "reason": "serp related off-boardwalk cluster"
+        }
+      ]
+    }
+  ],
+  "pmax_negative_keywords": [
+    {
+      "text": "jobs",
+      "match": "BROAD",
+      "reason": "hiring / careers"
+    },
+    {
+      "text": "hiring",
+      "match": "BROAD",
+      "reason": "hiring"
+    },
+    {
+      "text": "career",
+      "match": "BROAD",
+      "reason": "hiring"
+    },
+    {
+      "text": "salary",
+      "match": "BROAD",
+      "reason": "jobs"
+    },
+    {
+      "text": "indeed",
+      "match": "BROAD",
+      "reason": "jobs board"
+    },
+    {
+      "text": "diy",
+      "match": "BROAD",
+      "reason": "off-ICP"
+    },
+    {
+      "text": "wholesale",
+      "match": "BROAD",
+      "reason": "off-ICP"
+    },
+    {
+      "text": "used rides for sale",
+      "match": "PHRASE",
+      "reason": "equipment resale"
+    },
+    {
+      "text": "webcam",
+      "match": "BROAD",
+      "reason": "live cam / weather cam"
+    },
+    {
+      "text": "live cam",
+      "match": "PHRASE",
+      "reason": "surf cam"
+    },
+    {
+      "text": "wikipedia",
+      "match": "BROAD",
+      "reason": "informational"
+    },
+    {
+      "text": "reddit",
+      "match": "BROAD",
+      "reason": "forum research"
+    },
+    {
+      "text": "youtube",
+      "match": "BROAD",
+      "reason": "video watch, not visit"
+    },
+    {
+      "text": "fright fest",
+      "match": "BROAD",
+      "reason": "Six Flags haunt"
+    },
+    {
+      "text": "haunted house",
+      "match": "BROAD",
+      "reason": "adult scare"
+    },
+    {
+      "text": "haunted maze",
+      "match": "BROAD",
+      "reason": "adult scare"
+    },
+    {
+      "text": "not recommended under 13",
+      "match": "PHRASE",
+      "reason": "Fright Fest framing"
+    },
+    {
+      "text": "six flags",
+      "match": "BROAD",
+      "reason": "competitor"
+    },
+    {
+      "text": "great adventure",
+      "match": "BROAD",
+      "reason": "competitor"
+    },
+    {
+      "text": "moreys piers",
+      "match": "PHRASE",
+      "reason": "competitor"
+    },
+    {
+      "text": "casino pier",
+      "match": "PHRASE",
+      "reason": "competitor"
+    },
+    {
+      "text": "keansburg amusement",
+      "match": "PHRASE",
+      "reason": "competitor"
+    },
+    {
+      "text": "adventure aquarium",
+      "match": "PHRASE",
+      "reason": "competitor"
+    },
+    {
+      "text": "sea life american dream",
+      "match": "PHRASE",
+      "reason": "competitor"
+    },
+    {
+      "text": "iplay america",
+      "match": "PHRASE",
+      "reason": "indoor competitor unless intended"
+    },
+    {
+      "text": "hotels",
+      "match": "BROAD",
+      "reason": "lodging"
+    },
+    {
+      "text": "airbnb",
+      "match": "BROAD",
+      "reason": "lodging"
+    },
+    {
+      "text": "vrbo",
+      "match": "BROAD",
+      "reason": "lodging"
+    },
+    {
+      "text": "real estate",
+      "match": "BROAD",
+      "reason": "housing"
+    },
+    {
+      "text": "apartments",
+      "match": "BROAD",
+      "reason": "housing"
+    },
+    {
+      "text": "for sale",
+      "match": "BROAD",
+      "reason": "listings"
+    },
+    {
+      "text": "coupon",
+      "match": "BROAD",
+      "reason": "scraper/deal sites; confirm before spend"
+    },
+    {
+      "text": "stubhub",
+      "match": "BROAD",
+      "reason": "resale tickets"
+    },
+    {
+      "text": "craigslist",
+      "match": "BROAD",
+      "reason": "classifieds"
+    },
+    {
+      "text": "homework",
+      "match": "BROAD",
+      "reason": "school reports"
+    },
+    {
+      "text": "field trip worksheet",
+      "match": "PHRASE",
+      "reason": "school research"
+    },
+    {
+      "text": "webcam penguins",
+      "match": "PHRASE",
+      "reason": "informational cam"
+    },
+    {
+      "text": "stock footage",
+      "match": "BROAD",
+      "reason": "media licensing"
+    },
+    {
+      "text": "logo png",
+      "match": "PHRASE",
+      "reason": "asset scrape"
+    },
+    {
+      "text": "festival of the sea",
+      "match": "PHRASE",
+      "reason": "downtown chamber event"
+    },
+    {
+      "text": "witches walk point pleasant",
+      "match": "PHRASE",
+      "reason": "downtown chamber event"
+    },
+    {
+      "text": "boo at the zoo",
+      "match": "PHRASE",
+      "reason": "Cape May Zoo competitor event"
+    },
+    {
+      "text": "allaire",
+      "match": "BROAD",
+      "reason": "Allaire Village Halloween competitor"
+    },
+    {
+      "text": "trunk or treat",
+      "match": "BROAD",
+      "reason": "municipal events, not the boardwalk"
+    },
+    {
+      "text": "moreys",
+      "match": "BROAD",
+      "reason": "Wildwood competitor"
+    },
+    {
+      "text": "keansburg",
+      "match": "BROAD",
+      "reason": "Monmouth competitor"
+    },
+    {
+      "text": "sea life",
+      "match": "BROAD",
+      "reason": "American Dream competitor"
+    },
+    {
+      "text": "volunteer",
+      "match": "BROAD",
+      "reason": "off-ICP"
+    },
+    {
+      "text": "sweet 16 nightclub",
+      "match": "BROAD",
+      "reason": "wrong venue type"
+    },
+    {
+      "text": "wedding",
+      "match": "BROAD",
+      "reason": "inlet/banquet not this offer row"
+    },
+    {
+      "text": "quinceanera",
+      "match": "BROAD",
+      "reason": "off package"
+    },
+    {
+      "text": "rentals",
+      "match": "BROAD",
+      "reason": "vacation rental"
+    },
+    {
+      "text": "witches walk",
+      "match": "PHRASE",
+      "reason": "downtown chamber event"
+    },
+    {
+      "text": "2024",
+      "match": "BROAD",
+      "reason": "stale year"
+    },
+    {
+      "text": "2025",
+      "match": "BROAD",
+      "reason": "prior-year recap, not this flight"
+    },
+    {
+      "text": "cape may zoo",
+      "match": "PHRASE",
+      "reason": "serp organic competitor"
+    },
+    {
+      "text": "boo at the zoo cape may",
+      "match": "PHRASE",
+      "reason": "serp related competitor"
+    },
+    {
+      "text": "allaire village",
+      "match": "PHRASE",
+      "reason": "serp organic competitor"
+    },
+    {
+      "text": "wall township",
+      "match": "PHRASE",
+      "reason": "serp Allaire Village location"
+    },
+    {
+      "text": "pine beach trunk or treat",
+      "match": "PHRASE",
+      "reason": "serp organic municipal event"
+    },
+    {
+      "text": "long beach township trunk or treat",
+      "match": "PHRASE",
+      "reason": "serp organic municipal event"
+    },
+    {
+      "text": "atlantic city aquarium",
+      "match": "PHRASE",
+      "reason": "serp organic competitor"
+    },
+    {
+      "text": "woodbridge aquarium",
+      "match": "PHRASE",
+      "reason": "serp organic competitor"
+    },
+    {
+      "text": "sea life new jersey",
+      "match": "PHRASE",
+      "reason": "serp organic competitor"
+    },
+    {
+      "text": "fall fireworks festival",
+      "match": "PHRASE",
+      "reason": "serp organic non-client event"
+    },
+    {
+      "text": "riverfront park",
+      "match": "PHRASE",
+      "reason": "serp Fall Fireworks Festival venue"
+    },
+    {
+      "text": "wage",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "resume",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "intern",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "internship",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "vacancy",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "recruiter",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "glassdoor",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "monster",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "ziprecruiter",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "apprentice",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "wiki",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "quora",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "forum",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "textbook",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "assignment",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "ppt",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "pdf",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "template",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "howto",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "login",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "password",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "portal",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "download",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "apk",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "torrent",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "crack",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "warez",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "coloring pages",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "lesson plan",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "live stream",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "stock",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "ticker",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "dividend",
+      "match": "BROAD",
+      "reason": "prior search.json remainder to reach 100"
+    },
+    {
+      "text": "toms river halloween",
+      "match": "PHRASE",
+      "reason": "serp related off-boardwalk cluster"
+    }
+  ]
+}

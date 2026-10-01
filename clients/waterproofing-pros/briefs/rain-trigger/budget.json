@@ -1,0 +1,213 @@
+{
+  "status": "ok",
+  "client_slug": "waterproofing-pros",
+  "flight_slug": "rain-trigger",
+  "budget_source": "Campaign Brief packet.budget_range",
+  "currency": "USD",
+  "period": "daily",
+  "vertical": "home_home_improvement",
+  "built_platforms": [
+    "google_pmax",
+    "meta"
+  ],
+  "not_built": [
+    "google_search",
+    "google_dgen",
+    "youtube",
+    "google_lsa"
+  ],
+  "single_number_tier_rule": "packet budget_range min = max = 164.38 per day, so Good = 80%, Better = 100%, Best = 125%. Cents use half-up.",
+  "google_script_pool": {
+    "daily": 164.38,
+    "components": [
+      {
+        "campaign": "The Waterproofing Pros",
+        "campaign_id": "22443512049",
+        "type": "Search",
+        "daily": 75.75,
+        "role": "paused into Rain | PMax when rain mode starts; not a built section"
+      },
+      {
+        "campaign": "Basement Waterproofing Service",
+        "campaign_id": "22038128058",
+        "type": "PMax",
+        "daily": 88.63,
+        "role": "paused into Rain | PMax when rain mode starts"
+      }
+    ],
+    "formula": "75.75 + 88.63 = 164.38",
+    "source": "Live Google Ads read 2026-09-30, customer 1173238911, login MCC 5671434588. Recorded in packet.budget_range and BRIEF_MEMORY.md."
+  },
+  "benchmarks_used": [
+    {
+      "benchmark_ref": "google_search/home_home_improvement/2026",
+      "platform": "google_pmax",
+      "cpc": 8.33,
+      "cvr": 0.0805,
+      "source": "benchmarks/cpc-cvr.json",
+      "note": "No PMax row exists. Planning CPC and CVR for Rain | PMax use this Google search Home & Home Improvement median. keywords.json has Planner top-of-page bid bands and a click/impression Search read with no cost, so those were not turned into a CPC."
+    },
+    {
+      "benchmark_ref": "meta_leads/home_home_improvement/2025",
+      "platform": "meta",
+      "cpc": 2.23,
+      "cvr": 0.0522,
+      "source": "benchmarks/cpc-cvr.json",
+      "note": "Rates only. Meta daily dollars were not read."
+    }
+  ],
+  "external_or_excluded_budgets": [
+    {
+      "platform": "google_lsa",
+      "campaign_id": "23045604477",
+      "daily_spend": 378.0,
+      "status": "outside_this_flight",
+      "notes": "LSA $378/day stays separate. It is not in the $164.38 script-controlled Google total and is not a built section."
+    }
+  ],
+  "meta_gap": {
+    "status": "unread",
+    "ad_account_id": "660415213082390",
+    "reason": "No Meta token. The daily total of ACTIVE Meta campaigns was not read on 2026-09-30.",
+    "planning_figure_in_packet_or_research": null,
+    "rule": "At trigger time, Rain | Website Leads takes the live sum of ACTIVE Meta campaign daily budgets. This file does not invent that dollar amount."
+  },
+  "tiers": [
+    {
+      "name": "Good",
+      "description": "80% of the $164.38/day script-controlled Google total",
+      "multiplier": 0.8,
+      "suggested_ad_spend": 131.5,
+      "estimated_cpc": 8.33,
+      "estimated_clicks": 15.8,
+      "estimated_conversions": 1.3,
+      "benchmark_ref": "google_search/home_home_improvement/2026",
+      "blend_note": "estimated_cpc is the Google line only. Meta spend was not read, so it is not in the blend.",
+      "lines": [
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "campaign_name": "Rain | PMax",
+          "audience_package": "Reactive Storm-Triggered Homeowners",
+          "daily_spend": 131.5,
+          "spend": 131.5,
+          "cpc": 8.33,
+          "cvr": 0.0805,
+          "clicks": 15.8,
+          "conversions": 1.3,
+          "benchmark_ref": "google_search/home_home_improvement/2026",
+          "formula": "daily_spend = round_half_up(164.38 * 0.80) = 131.50; clicks = 131.50 / 8.33 = 15.7863 → 15.8; conversions = 15.7863 * 0.0805 = 1.2708 → 1.3"
+        },
+        {
+          "platform": "meta",
+          "campaign_type": "Website leads",
+          "campaign_name": "Rain | Website Leads",
+          "audience_package": "Reactive Storm-Triggered Homeowners",
+          "status": "unread",
+          "daily_spend": null,
+          "spend": null,
+          "clicks": null,
+          "conversions": null,
+          "cpc": 2.23,
+          "cvr": 0.0522,
+          "benchmark_ref": "meta_leads/home_home_improvement/2025",
+          "formula": "clicks = live_active_meta_daily_total * 0.80 / 2.23; conversions = clicks * 0.0522. live_active_meta_daily_total was not read (no Meta token). No packet or research Meta planning dollar was available."
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "description": "Campaign Brief script-controlled Google total, $164.38/day",
+      "multiplier": 1.0,
+      "suggested_ad_spend": 164.38,
+      "estimated_cpc": 8.33,
+      "estimated_clicks": 19.7,
+      "estimated_conversions": 1.6,
+      "benchmark_ref": "google_search/home_home_improvement/2026",
+      "blend_note": "estimated_cpc is the Google line only. Meta spend was not read, so it is not in the blend.",
+      "lines": [
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "campaign_name": "Rain | PMax",
+          "audience_package": "Reactive Storm-Triggered Homeowners",
+          "daily_spend": 164.38,
+          "spend": 164.38,
+          "cpc": 8.33,
+          "cvr": 0.0805,
+          "clicks": 19.7,
+          "conversions": 1.6,
+          "benchmark_ref": "google_search/home_home_improvement/2026",
+          "formula": "daily_spend = 164.38 * 1.00 = 164.38; clicks = 164.38 / 8.33 = 19.7335 → 19.7; conversions = 19.7335 * 0.0805 = 1.5885 → 1.6"
+        },
+        {
+          "platform": "meta",
+          "campaign_type": "Website leads",
+          "campaign_name": "Rain | Website Leads",
+          "audience_package": "Reactive Storm-Triggered Homeowners",
+          "status": "unread",
+          "daily_spend": null,
+          "spend": null,
+          "clicks": null,
+          "conversions": null,
+          "cpc": 2.23,
+          "cvr": 0.0522,
+          "benchmark_ref": "meta_leads/home_home_improvement/2025",
+          "formula": "clicks = live_active_meta_daily_total * 1.00 / 2.23; conversions = clicks * 0.0522. live_active_meta_daily_total was not read (no Meta token). No packet or research Meta planning dollar was available."
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "description": "125% of the $164.38/day script-controlled Google total",
+      "multiplier": 1.25,
+      "suggested_ad_spend": 205.48,
+      "estimated_cpc": 8.33,
+      "estimated_clicks": 24.7,
+      "estimated_conversions": 2.0,
+      "benchmark_ref": "google_search/home_home_improvement/2026",
+      "blend_note": "estimated_cpc is the Google line only. Meta spend was not read, so it is not in the blend.",
+      "lines": [
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "campaign_name": "Rain | PMax",
+          "audience_package": "Reactive Storm-Triggered Homeowners",
+          "daily_spend": 205.48,
+          "spend": 205.48,
+          "cpc": 8.33,
+          "cvr": 0.0805,
+          "clicks": 24.7,
+          "conversions": 2.0,
+          "benchmark_ref": "google_search/home_home_improvement/2026",
+          "formula": "daily_spend = round_half_up(164.38 * 1.25) = round_half_up(205.475) = 205.48; clicks = 205.48 / 8.33 = 24.6675 → 24.7; conversions = 24.6675 * 0.0805 = 1.9857 → 2.0"
+        },
+        {
+          "platform": "meta",
+          "campaign_type": "Website leads",
+          "campaign_name": "Rain | Website Leads",
+          "audience_package": "Reactive Storm-Triggered Homeowners",
+          "status": "unread",
+          "daily_spend": null,
+          "spend": null,
+          "clicks": null,
+          "conversions": null,
+          "cpc": 2.23,
+          "cvr": 0.0522,
+          "benchmark_ref": "meta_leads/home_home_improvement/2025",
+          "formula": "clicks = live_active_meta_daily_total * 1.25 / 2.23; conversions = clicks * 0.0522. live_active_meta_daily_total was not read (no Meta token). No packet or research Meta planning dollar was available."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Spend source is the Campaign Brief daily figure $164.38, the script-controlled Google total (Search $75.75 + existing PMax $88.63). This flight is a reallocation, not new Google spend.",
+    "Built platforms are Google PMax (Rain | PMax) and Meta website leads (Rain | Website Leads). Search, Demand Gen, YouTube, and LSA are not budget lines.",
+    "LSA $378/day is excluded. Account spend can rise on rain days because LSA keeps running.",
+    "Google planning rates are google_search/home_home_improvement/2026: CPC 8.33, CVR 0.0805. There is no PMax benchmark row.",
+    "Meta planning rates are meta_leads/home_home_improvement/2025: CPC 2.23, CVR 0.0522. Meta daily total was not read. Packet and research.json give no Meta planning dollar, so Meta spend, clicks, and conversions are null.",
+    "Tier table clicks and conversions are the Google PMax line only. estimated_cpc is not a Google-plus-Meta blend because Meta dollars are unknown.",
+    "Single-number rule: Good $131.50/day, Better $164.38/day, Best $205.48/day. A 30-day view of those Google totals is $3,945.00, $4,931.40, and $6,164.40.",
+    "keywords.json Planner bids are top-of-page bands, not a CPC. The last-30-day Search read has impressions and clicks and no cost. Neither replaced the benchmark CPC."
+  ]
+}

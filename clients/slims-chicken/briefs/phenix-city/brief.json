@@ -1,0 +1,551 @@
+{
+  "$schema": "template/output-schema.json",
+  "slug": "slims-chicken",
+  "flight_slug": "phenix-city",
+  "cover": {
+    "client_name": "Slim's Chicken (Phenix City)",
+    "campaign_goal": "80k in sales per week (currently 70k)",
+    "ad_budget": "$3200/month",
+    "strategy_due_date": "7/29/26",
+    "estimated_flight": {
+      "start": "August 3",
+      "end": "Ongoing"
+    },
+    "platforms": {
+      "meta": false,
+      "google_ads": {
+        "enabled": false,
+        "search": false,
+        "pmax": false,
+        "dgen": false,
+        "youtube": false
+      },
+      "linkedin": false,
+      "tiktok": true,
+      "lsa": false
+    },
+    "audience_targeting_details": "One package at $3,200/month: families in the Phenix City + Columbus state-line trade area (middle-aged parents; mix of Phenix City value-seeking households and higher-income GA-side families). Interests/behaviors for TikTok: Food & Beverage / Restaurants & Dining, cooking & recipes, team sports / football gameday, parenting. Location: city/metro + radius around the US-280 store (zips pending confirmation). Exclude other Slim markets. Do not use race as a targeting input.",
+    "offer_or_promo": "$5 off when they sign up for Slims Rewards; $1 20 oz drinks, $3 fried sides, $5 jar desserts on app or online orders",
+    "call_to_action": "Visit us & Order Catering",
+    "creative_assets_url": "Video 1\u20137 (size references on Campaign Brief cover)",
+    "lead_follow_up": {
+      "retargeting_ad": true,
+      "email_automation": true,
+      "sms_automation": true
+    },
+    "notes_or_requests": "Phenix City location only. Platforms on Brief: TikTok only. Do not claim better customer service than Chick-fil-A. Geo labels only until zips confirmed. CX address 2041 US HWY 290 \u2014 research points to 2041 US Highway 280 / Phenix Corners.",
+    "campaign_brief_url": "https://docs.google.com/document/d/1KAvbZayld6a2tTawgtQjdP4g101KCsM0jf-7YnvBA_M/edit"
+  },
+  "budget": {
+    "status": "ok",
+    "currency": "USD",
+    "period": "monthly",
+    "platform": "tiktok",
+    "audience_package": "Families",
+    "spend_source": {
+      "packet_field": "budget_range",
+      "min": 3200,
+      "max": 3200,
+      "confirmed_monthly": 3200,
+      "label": "$3200/month",
+      "note": "Campaign Brief number only. Ignore CX 1% of sales / ~$280k monthly revenue as a media budget."
+    },
+    "benchmark": {
+      "file": "benchmarks/cpc-cvr.json",
+      "file_status": "filled",
+      "tiktok_row": "missing",
+      "closest_row": "meta_leads/restaurants_food/2025",
+      "proxy_used": true,
+      "cpc": 0.74,
+      "cvr": 0.1825,
+      "note": "No tiktok/* row in cpc-cvr.json. Closest restaurants_food row for this TikTok-only flight is meta_leads/restaurants_food/2025 (paid-social analog). google_search/restaurants_food/2026 was not used. CPC/CVR are catalog medians, not invented Planner numbers."
+    },
+    "formulas": {
+      "tier_spend": "Single-number rule (min=max=$3200): Good=0.80*3200; Better=1.00*3200; Best=1.25*3200. Launch = Better only.",
+      "clicks": "clicks = spend / cpc",
+      "conversions": "conversions = clicks * cvr",
+      "estimated_cpc": "blended CPC across requested platforms; this flight is 100% TikTok so estimated_cpc = line CPC"
+    },
+    "allocation": {
+      "confirmed_tier": "Better",
+      "confirmed_monthly_usd": 3200,
+      "campaign_daily_cap_usd": 106.67,
+      "campaign_daily_cap_formula": "3200/30",
+      "mix": {
+        "tiktok": 1.0
+      },
+      "mix_rationale": "Brief platforms are TikTok only. 100% of Brief spend on one Families package (research: $3,200/mo cannot fund a clean AL vs GA split). Meta / GBP / Search stay recommendations, not budget lines."
+    },
+    "tiers": [
+      {
+        "name": "Good",
+        "suggested_ad_spend": 2560,
+        "estimated_cpc": 0.74,
+        "estimated_clicks": 3459.5,
+        "estimated_conversions": 631.4,
+        "benchmark_ref": "meta_leads/restaurants_food/2025",
+        "tier_note": "Skill single-number 80% of Brief $3,200. Lower-spend option. Not the launch cap.",
+        "lines": [
+          {
+            "platform": "tiktok",
+            "audience_package": "Families",
+            "ad_group": "TAds | Video | Families",
+            "spend": 2560,
+            "spend_share": 1.0,
+            "cpc": 0.74,
+            "cvr": 0.1825,
+            "clicks": 3459.5,
+            "conversions": 631.4,
+            "formula": "spend=0.80*3200=2560; clicks=2560/0.74; conversions=clicks*0.1825",
+            "benchmark_ref": "meta_leads/restaurants_food/2025"
+          }
+        ]
+      },
+      {
+        "name": "Better",
+        "suggested_ad_spend": 3200,
+        "estimated_cpc": 0.74,
+        "estimated_clicks": 4324.3,
+        "estimated_conversions": 789.2,
+        "benchmark_ref": "meta_leads/restaurants_food/2025",
+        "tier_note": "Brief-confirmed $3,200/month. Use this tier for launch. Daily cap ~$106.67 (3200/30).",
+        "lines": [
+          {
+            "platform": "tiktok",
+            "audience_package": "Families",
+            "ad_group": "TAds | Video | Families",
+            "spend": 3200,
+            "spend_share": 1.0,
+            "cpc": 0.74,
+            "cvr": 0.1825,
+            "clicks": 4324.3,
+            "conversions": 789.2,
+            "formula": "spend=1.00*3200=3200; clicks=3200/0.74; conversions=clicks*0.1825",
+            "benchmark_ref": "meta_leads/restaurants_food/2025"
+          }
+        ]
+      },
+      {
+        "name": "Best",
+        "suggested_ad_spend": 4000,
+        "estimated_cpc": 0.74,
+        "estimated_clicks": 5405.4,
+        "estimated_conversions": 986.5,
+        "benchmark_ref": "meta_leads/restaurants_food/2025",
+        "tier_note": "Skill single-number 125% of $3,200. Not approved. Do not spend $4,000 unless Mitchell raises the monthly cap.",
+        "lines": [
+          {
+            "platform": "tiktok",
+            "audience_package": "Families",
+            "ad_group": "TAds | Video | Families",
+            "spend": 4000,
+            "spend_share": 1.0,
+            "cpc": 0.74,
+            "cvr": 0.1825,
+            "clicks": 5405.4,
+            "conversions": 986.5,
+            "formula": "spend=1.25*3200=4000; clicks=4000/0.74; conversions=clicks*0.1825; unauthorized unless budget is raised",
+            "benchmark_ref": "meta_leads/restaurants_food/2025"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Packet min=max=$3,200 monthly, so Good=$2,560 / Better=$3,200 / Best=$4,000 (80% / 100% / 125% single-number assumption). Launch uses Better only.",
+      "100% TikTok / Families (TAds | Video | Families). Do not allocate Brief dollars to Meta, GBP, or Search in this table.",
+      "CPC $0.74 and CVR 0.1825 from meta_leads/restaurants_food/2025 (WordStream 2025 Restaurants & Food Meta leads median). No TikTok row in benchmarks/cpc-cvr.json; this is the closest restaurants_food catalog row, used as a directional paid-social proxy \u2014 not a Planner CPC.",
+      "Conversion math is click-to-lead catalog CVR, not store visits or ~$19 AOV guest counts. Treat conversions as directional, not forecasted dine-in tickets.",
+      "Do not print a Math section in brief.md or on the live Doc Budget Breakdown tab.",
+      "No keywords.json this flight (Search/PMax off); nothing to rebuild CPC from Planner."
+    ]
+  },
+  "targeting": {
+    "client_description": "Reach middle-aged people with families at this Phenix City Slim Chickens only \u2014 a new-to-the-area store that needs local awareness so people actually visit and order catering. Cover and CX also want families on the Georgia side of the state line who will cross over for a meal. Operator notes about value-seeking Phenix City, higher-income Georgia-side families, and the Black community describe who they care about as a market, not who we buy against. Do not expand to other Slim Chickens cities. Rewards $5-off signup and app LTOs are offers, not a second audience.",
+    "geo_needs_confirmation": true,
+    "special_ad_category": "NONE",
+    "cta": "Visit us & Order Catering",
+    "audience_packages": [
+      {
+        "name": "Families",
+        "rationale": "Matches existing live Doc tab TAds | Video | Families. ICP is family meal + hosting at one new store; $3,200/mo cannot fund a clean AL vs GA split. One package covers Phenix City and GA-side families with geo, not two ad groups."
+      }
+    ],
+    "shared": {
+      "status": "ok",
+      "note": "ICP table only. In-platform buy is TikTok under Families. Do not paste Search History Seed or Browsing History Seed onto TikTok. Do not encode race or household income as targeting.",
+      "audiences": [
+        {
+          "name": "Families",
+          "age_range": [
+            "25\u201354"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [],
+          "geo_targets": [
+            "Included service area (list pending): Phenix City, Alabama",
+            "Included service area (list pending): Georgia side of the state line \u2014 Columbus / Columbus metro labels only",
+            "Radius around the Phenix City store (2041 US Highway 280 / Phenix Corners) once zip is confirmed \u2014 do not invent zips",
+            "Excluded service area (list pending): other Slim Chickens markets"
+          ],
+          "interests_behaviors": [
+            "Restaurants & Dining",
+            "Cooking & Recipes",
+            "Snacks",
+            "Team Sports (football / gameday)",
+            "Parenting / family lifestyle"
+          ],
+          "custom_audiences": [
+            "TikTok pixel / site visitors and video viewers if the pixel is live (packet retargeting checkbox)",
+            "Spark Ads / local creator amplification if local UGC exists (buy type, not a geo/interest)"
+          ],
+          "exclusions": [
+            "This flight is Phenix City only \u2014 do not build other Slim Chickens locations",
+            "Excluded service area (list pending)",
+            "Do not target race, 'Black community,' or income as an interest or demographic",
+            "18\u201324 is an optional reach test inside this same Families package, not a second audience"
+          ]
+        }
+      ]
+    },
+    "google": {
+      "status": "skipped",
+      "reason": "Packet google_campaign_types are all false; Brief platforms are TikTok only.",
+      "campaign_types": {
+        "search": false,
+        "pmax": false,
+        "dgen": false,
+        "youtube": false
+      }
+    },
+    "meta": {
+      "status": "skipped",
+      "reason": "Meta is not on this Brief. Facebook/Instagram remain a channel recommendation only."
+    },
+    "youtube_content": {
+      "status": "skipped",
+      "topics": [],
+      "placements": [],
+      "video_keywords": [],
+      "nothing_else_found": false,
+      "flag": "YouTube is not a built campaign type on this Brief."
+    },
+    "linkedin": {
+      "status": "skipped"
+    },
+    "lsa": {
+      "status": "skipped"
+    },
+    "tiktok": {
+      "status": "ok",
+      "nothing_else_found": false,
+      "note": "Non-catalog labels from research.non_catalog_targeting_clues. No invented Meta/Google catalog IDs. No Search History Seed or Browsing History Seed.",
+      "audiences": [
+        {
+          "name": "Families",
+          "age_range": [
+            {
+              "label": "25\u201354",
+              "source": "research.non_catalog_targeting_clues; research.icp (middle-aged families); packet/CX cover"
+            }
+          ],
+          "gender": [
+            {
+              "label": "All",
+              "source": "research.icp; packet AM notes (families, not a gender split)"
+            }
+          ],
+          "income": [],
+          "geo_targets": [
+            {
+              "label": "Included service area (list pending): United States \u2192 Alabama \u2192 Phenix City",
+              "source": "research.non_catalog_targeting_clues; https://ads.tiktok.com/resources/help/article/location-targeting?lang=en; packet.geo"
+            },
+            {
+              "label": "Included service area (list pending): United States \u2192 Georgia \u2192 Columbus / Columbus metro (state-line families)",
+              "source": "research.non_catalog_targeting_clues; research.geo_from_site; packet.geo"
+            },
+            {
+              "label": "Radius around 2041 US Highway 280, Phenix City, AL (Phenix Corners) once zip/address is confirmed \u2014 do not invent zips",
+              "source": "research.address_verification; research.non_catalog_targeting_clues"
+            }
+          ],
+          "interests_behaviors": [
+            {
+              "label": "Food & Beverage \u2192 Restaurants & Dining",
+              "source": "research.non_catalog_targeting_clues; https://tikadtools.com/blog/tiktok-interests-list/; https://www.stackmatix.com/blog/tiktok-advertising-restaurants-local"
+            },
+            {
+              "label": "Food & Beverage \u2192 Cooking & Recipes",
+              "source": "research.non_catalog_targeting_clues; https://tikadtools.com/blog/tiktok-interests-list/"
+            },
+            {
+              "label": "Food & Beverage \u2192 Snacks",
+              "source": "research.non_catalog_targeting_clues; https://tikadtools.com/blog/tiktok-interests-list/"
+            },
+            {
+              "label": "Sports & Outdoors \u2192 Team Sports (football / gameday)",
+              "source": "research.non_catalog_targeting_clues; research.industry_copy_angles (catering / hosting / gameday); CX football/weekends packed"
+            },
+            {
+              "label": "Parenting / family lifestyle (use the Ads Manager parenting or family lifestyle interest if shown)",
+              "source": "research.non_catalog_targeting_clues; research.icp"
+            },
+            {
+              "label": "Video interactions with restaurant / food / hashtag content (behavior, confirm in-platform)",
+              "source": "research.non_catalog_targeting_clues"
+            }
+          ],
+          "custom_audiences": [
+            {
+              "label": "TikTok pixel site visitors and video viewers if the pixel is live (packet retargeting_ad)",
+              "source": "packet.lead_follow_up.retargeting_ad"
+            },
+            {
+              "label": "Spark Ads / creator amplification if local UGC exists",
+              "source": "research.non_catalog_targeting_clues; research.successful_ad_examples (AdParlor Slim Chickens; CFA nano-creators)"
+            }
+          ],
+          "exclusions": [
+            "This flight is the Phenix City store only \u2014 do not include other Slim Chickens cities or markets",
+            "Excluded service area (list pending)",
+            "Do not target race, 'Black community,' or income as a TikTok interest or demographic",
+            "Local hashtags such as Phenix City / Columbus food are creative tags, not a targeting ID \u2014 confirm in-platform before treating as interest",
+            "CX 2041 US HWY 290 is a typo; research verified 2041 US Highway 280 \u2014 still do not print a zip unless Mitchell confirms"
+          ],
+          "suggestions_not_in_catalog": [
+            "18\u201324 optional test inside Families only (AdParlor national Slim skew was 18\u201334); do not spawn a second package",
+            "Household income mix (Phenix City value-seeking vs GA-side higher-income) is ICP narrative, not a TikTok targeting parameter"
+          ]
+        }
+      ]
+    }
+  },
+  "copy": {
+    "slug": "slims-chicken",
+    "cta_label": "Visit us & Order Catering",
+    "audience_package": "Families",
+    "landing_page_notes": "All TikTok units use the stock Phenix City menu/location URL. Do not invent a dedicated LP URL. Suggested custom LPs stay concepts-only in research. Rewards education can click through to slimchickens.com/rewards as secondary; primary destination stays the location menu.",
+    "copy_revamp": {
+      "researched_at": "2026-09-14",
+      "notes": "Post copy-language refresh. Captions sell feeling, offer, and CTA. Do not narrate Video 1\u20137. Creative Image is filename only (hyperlink when creative_url exists). No invented prices. No CFA service comparison. Rewards $5 off $10+ (14-day signup gift) on some lines only."
+    },
+    "fixed": {
+      "status": "ok",
+      "platform": "tiktok",
+      "landing_page": "https://www.slimchickens.com/menu/slim-chickens-alabama-phenix-city",
+      "variants": [
+        {
+          "audience": "Families",
+          "campaign_type": "Video",
+          "unit_heading": "TAds | Video | Families",
+          "live_doc_tab": "TAds | Video | Families",
+          "angle": "easy_exit",
+          "creative_name": "SIPS_Shorts_01_v4.mp4",
+          "creative_url": "https://www.dropbox.com/scl/fo/3u0hn5hvxh3uc7g1z76c7/?rlkey=73n9tj50abqsndm6q7lmj2g2f",
+          "creative_image": "SIPS_Shorts_01_v4.mp4",
+          "headline": "",
+          "description": "",
+          "ad_copy": "Treat yourself tonight! Slim Chickens Phenix City\u2014your new chicken go-to. Visit us!",
+          "creative_text": ""
+        },
+        {
+          "audience": "Families",
+          "campaign_type": "Video",
+          "unit_heading": "TAds | Video | Families",
+          "live_doc_tab": "TAds | Video | Families",
+          "angle": "sauce_pick",
+          "creative_name": "SIPS_Shorts_04_V3.mp4",
+          "creative_url": "https://www.dropbox.com/scl/fo/3u0hn5hvxh3uc7g1z76c7/?rlkey=73n9tj50abqsndm6q7lmj2g2f",
+          "creative_image": "SIPS_Shorts_04_V3.mp4",
+          "headline": "",
+          "description": "",
+          "ad_copy": "Join Rewards: $5 off $10+ for 14 days. Sauce night starts now. Visit Phenix City!",
+          "creative_text": ""
+        },
+        {
+          "audience": "Families",
+          "campaign_type": "Video",
+          "unit_heading": "TAds | Video | Families",
+          "live_doc_tab": "TAds | Video | Families",
+          "angle": "table_hospitality",
+          "creative_name": "SLIMS_AnthemCutdown_03_V3.mp4",
+          "creative_url": "https://www.dropbox.com/scl/fo/3u0hn5hvxh3uc7g1z76c7/?rlkey=73n9tj50abqsndm6q7lmj2g2f",
+          "creative_image": "SLIMS_AnthemCutdown_03_V3.mp4",
+          "headline": "",
+          "description": "",
+          "ad_copy": "Sit down\u2014we got you. Hand-breaded chicken to the table. Visit Slim Chickens Phenix City!",
+          "creative_text": ""
+        },
+        {
+          "audience": "Families",
+          "campaign_type": "Video",
+          "unit_heading": "TAds | Video | Families",
+          "live_doc_tab": "TAds | Video | Families",
+          "angle": "crew_night",
+          "creative_name": "CAPCUT_02_Adam_2.mp4",
+          "creative_url": "https://www.dropbox.com/scl/fo/3u0hn5hvxh3uc7g1z76c7/?rlkey=73n9tj50abqsndm6q7lmj2g2f",
+          "creative_image": "CAPCUT_02_Adam_2.mp4",
+          "headline": "",
+          "description": "",
+          "ad_copy": "Weekend crew hungry? Order catering and crush it. Slim Chickens Phenix City!",
+          "creative_text": ""
+        },
+        {
+          "audience": "Families",
+          "campaign_type": "Video",
+          "unit_heading": "TAds | Video | Families",
+          "live_doc_tab": "TAds | Video | Families",
+          "angle": "hangout",
+          "creative_name": "CAPCUT_03_Adam_2.mp4",
+          "creative_url": "https://www.dropbox.com/scl/fo/3u0hn5hvxh3uc7g1z76c7/?rlkey=73n9tj50abqsndm6q7lmj2g2f",
+          "creative_image": "CAPCUT_03_Adam_2.mp4",
+          "headline": "",
+          "description": "",
+          "ad_copy": "Hangout just leveled up. Tenders, waffles, jars. Visit Slim Chickens Phenix City!",
+          "creative_text": ""
+        },
+        {
+          "audience": "Families",
+          "campaign_type": "Video",
+          "unit_heading": "TAds | Video | Families",
+          "live_doc_tab": "TAds | Video | Families",
+          "angle": "long_drive_right_stop",
+          "creative_name": "SIPS_Shorts_02_v4.mp4",
+          "creative_url": "https://www.dropbox.com/scl/fo/3u0hn5hvxh3uc7g1z76c7/AGQ4FGoDHr8lYiF00R3c67M/SIPS_Shorts_02_v4.mp4?rlkey=73n9tj50abqsndm6q7lmj2g2f",
+          "creative_image": "SIPS_Shorts_02_v4.mp4",
+          "headline": "",
+          "description": "",
+          "ad_copy": "Make the trip count! Fresh, hand-breaded chicken. Visit Slim Chickens Phenix City!",
+          "creative_text": ""
+        },
+        {
+          "audience": "Families",
+          "campaign_type": "Video",
+          "unit_heading": "TAds | Video | Families",
+          "live_doc_tab": "TAds | Video | Families",
+          "angle": "sauce_loyalty_chaos",
+          "creative_name": "SLIM_MTG_Roadtrip_CounterChoice_Selfie_V5.mp4",
+          "creative_url": "https://www.dropbox.com/scl/fo/3u0hn5hvxh3uc7g1z76c7/AKMoZbhPbirAnpUa--Dbt_A/SLIM_MTG_Roadtrip_CounterChoice_Selfie_V5.mp4?rlkey=73n9tj50abqsndm6q7lmj2g2f",
+          "creative_image": "SLIM_MTG_Roadtrip_CounterChoice_Selfie_V5.mp4",
+          "headline": "",
+          "description": "",
+          "ad_copy": "Keep the sauces you love. $5 off $10+ on Rewards. Visit Slim Chickens Phenix City!",
+          "creative_text": ""
+        }
+      ]
+    },
+    "mads": {
+      "status": "skipped",
+      "reason": "Meta not on Campaign Brief this flight."
+    },
+    "gads": {
+      "search": {
+        "status": "skipped"
+      },
+      "pmax": {
+        "status": "skipped"
+      },
+      "dgen": {
+        "status": "skipped"
+      }
+    },
+    "youtube": {
+      "status": "skipped"
+    },
+    "ab_schedule": [
+      {
+        "week": "Week 0",
+        "title": "Go-to energy + sauce Rewards",
+        "description": "Launch SIPS_Shorts_01 (new-go-to / treat-yourself visit) and SIPS_Shorts_04 (sauce-night + Slims Rewards $5 off $10+ / 14-day signup gift). Captions sell feeling and offer, not burned-in VO."
+      },
+      {
+        "week": "Week 2",
+        "title": "Table hospitality + crew catering",
+        "description": "Weight SLIMS_AnthemCutdown_03 (table hospitality / visit) and CAPCUT_02 (weekend crew / Order Catering). Do not add a Chick-fil-A service comparison."
+      },
+      {
+        "week": "Week 4",
+        "title": "Hangout menu + loyalty Rewards",
+        "description": "Keep all seven reviewed videos. Lean CAPCUT_03 (hangout + menu breadth) and CounterChoice (sauce loyalty + Rewards $5). SIPS_02 stays drive-worth-it / visit. Confirm Punchh 14-day signup gift still live before extra offer overlays."
+      }
+    ]
+  },
+  "search": {
+    "status": "skipped",
+    "reason": "Search/PMax off; TikTok-only flight."
+  },
+  "qa": {
+    "passed": true,
+    "client_slug": "slims-chicken",
+    "flight_slug": "phenix-city",
+    "platforms": [
+      "tiktok"
+    ],
+    "validator": {
+      "command": "python3 scripts/validate_brief.py clients/slims-chicken/briefs/phenix-city",
+      "exit_code": 0,
+      "note": "TikTok-only. Fixed ad_copy is one line \u2264100. Creative Image is filename only."
+    },
+    "failures": [],
+    "warnings": [
+      {
+        "specialist": "budget",
+        "path": "budget.benchmark",
+        "reason": "No tiktok/* row. CPC $0.74 / CVR 0.1825 from meta_leads/restaurants_food/2025 as paid-social proxy. Conversions are catalog lead CVR, not dine-in tickets."
+      },
+      {
+        "specialist": "copy",
+        "path": "copy.fixed.variants[].creative_url",
+        "reason": "creative_url blank on all seven \u2014 packet has no Dropbox/asset URL. Live Doc Creative Image will be filename only until Mitchell supplies links."
+      },
+      {
+        "specialist": "targeting",
+        "path": "targeting.tiktok / packet.geo",
+        "reason": "geo_needs_confirmation remains true. Labels only (Phenix City + Columbus metro). Address note HWY 290 vs US-280 is flagged, not invented zips."
+      }
+    ],
+    "checks": {
+      "tiktok_fixed_variants": 7,
+      "tiktok_ad_copy_max_100": true,
+      "ad_copy_lens": [
+        83,
+        81,
+        88,
+        76,
+        81,
+        82,
+        82
+      ],
+      "audience_package": "Families",
+      "meta_skipped": true,
+      "google_skipped": true,
+      "copy_revamp": true
+    }
+  },
+  "recommendations": {
+    "channels": [
+      {
+        "channel": "Facebook / Instagram (Meta)",
+        "suggested_budget": "If added later: ~$800\u2013$1,200/mo of a larger mix; do not take it from TikTok unless Mitchell adds Meta to the Brief.",
+        "rationale": "CX traction list included Facebook/Instagram. National Slim already amplified creator food video on Meta (AdParlor). Local families 30\u201354 still reachable on IG/FB; Cane's maintains a large Meta creative set. Recommendation only \u2014 Brief is TikTok-only.",
+        "source": "CX notes; https://devadparlor.wpengine.com/success-story/custom-influencer-strategy-drives-qsr-promo-awareness/; https://www.opus.pro/agent/ads-library/raising-canes-ads"
+      },
+      {
+        "channel": "Google Business Profile (organic + local pack)",
+        "suggested_budget": "Ops time / $0 media; optional Local Services-style is N/A. If paid: $200\u2013$400/mo Local campaigns later.",
+        "rationale": "CX said they lack GBP and also want GBP traction. High-intent 'chicken near me / tenders Phenix City' still goes through Maps. Third-party listings already show 2041 US-280.",
+        "source": "CX notes; https://www.restaurantji.com/al/phenix-city/slim-chickens-/; https://www.grubhub.com/restaurant/slim-chickens-2041-us-highway-280-phenix-city/11926568"
+      },
+      {
+        "channel": "Google Search (brand + chicken-near-me)",
+        "suggested_budget": "If added: ~$400\u2013$800/mo test; not in this flight.",
+        "rationale": "New brand in-market; Search captures Cane's/CFA/Zaxby's conquest and branded 'Slim Chickens Phenix City' lookups. ATC could not be read this pass, so this is category-logic plus missing GBP, not a copied Google ad.",
+        "source": "Category competitive density (CFA x2, Cane's, Zaxby's, Wingstop on 280); geo_needs_confirmation"
+      }
+    ],
+    "posted_to_slack": true
+  },
+  "geo_needs_confirmation": true
+}

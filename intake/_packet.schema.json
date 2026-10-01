@@ -52,6 +52,10 @@
     "geo": { "type": "string" },
     "geo_needs_confirmation": { "type": "boolean" },
     "campaign_brief_url": { "type": "string" },
+    "google_ads_customer_id": {
+      "type": "string",
+      "description": "Client Google Ads CID digits only. Optional. Planner host CID defaults to 3077854578; login MCC 5671434588. Ask only at initial brief request."
+    },
     "google_campaign_types": {
       "type": "object",
       "properties": {

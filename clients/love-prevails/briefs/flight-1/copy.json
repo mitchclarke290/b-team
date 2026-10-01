@@ -1,0 +1,916 @@
+{
+  "cta_label": "Get help today / Speak with someone who understands",
+  "audience_packages": [
+    "Families Seeking Help",
+    "People Seeking Sober Support"
+  ],
+  "landing_page_notes": "One primary URL per named unit. Intervention \u2192 intervention-guidance. Sober Transport \u2192 sober-transport-assistance. Sober Companion \u2192 companion/peer service page (weak form). Site Wix forms are weak; dedicated CPC LPs still recommended. Do not send paid traffic to homepage or About as primary. Claims: no nonprofit-status claim, no current peer-certification claim, no outcome rates, no rejected-account creative as a model. Intervention and Sober Transport speak to families (you / your loved one). Sober Companion stays first-person help-for-me.",
+  "fixed": {
+    "status": "skipped",
+    "reason": "LinkedIn not on this-flight build (Mitchell confirmed cover checkbox unchecked).",
+    "variants": []
+  },
+  "mads": {
+    "cta": "CONTACT_US",
+    "ad_sets": [
+      {
+        "name": "Families Seeking Help | Intervention",
+        "audience": "Families Seeking Help",
+        "topic": "Intervention",
+        "unit_heading": "MAds | Leads | Intervention",
+        "live_doc_tab": "MAds | Leads | Intervention",
+        "landing_page": "https://www.loveprevailsllc.com/service-page/intervention-guidance",
+        "cta": "CONTACT_US",
+        "primary_text": [
+          {
+            "text": "You do not have to carry this alone. Love Prevails sits with families who feel hopeless watching a spouse, child, parent, or sibling struggle. Speak with someone who understands."
+          },
+          {
+            "text": "Talk with someone who has sat in both chairs. Tairah built Love Prevails from recovery and from walking her own family through this fear, so your first conversation is human, not a call-center script. Get help today."
+          },
+          {
+            "text": "A love-based intervention is invitational, not a public showdown. We consult, prepare your family, and facilitate a structured conversation about your loved one. Speak with someone who understands."
+          },
+          {
+            "text": "Waiting for rock bottom is not a plan. If your loved one needs help now, start with a complimentary consult and a calm next step. Get help today."
+          },
+          {
+            "text": "Here is the path: consult, prepare, facilitated conversation, then next steps. Love Prevails maps that with you so hiring help for your loved one is a conversation, not a guess. Get help today."
+          },
+          {
+            "text": "Love Prevails travels to families in Colorado, California, and nationwide. You stay the client. Your loved one is who we help reach. Speak with someone who understands. Get help today."
+          },
+          {
+            "text": "Hopeless is a feeling, not a strategy. Book a complimentary conversation and sit with someone who understands what your family is carrying. Get help today."
+          }
+        ],
+        "headlines": [
+          {
+            "text": "You Are Not Alone"
+          },
+          {
+            "text": "Help for Your Loved One"
+          },
+          {
+            "text": "Love-Based Family Intervention"
+          },
+          {
+            "text": "Don't Wait for Rock Bottom"
+          },
+          {
+            "text": "Complimentary Family Consult"
+          },
+          {
+            "text": "We Travel to Your Family"
+          },
+          {
+            "text": "Get Help Today"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Families are the client here."
+          },
+          {
+            "text": "Lived experience, calm guidance."
+          },
+          {
+            "text": "Invitational, not a showdown."
+          },
+          {
+            "text": "Complimentary first conversation."
+          },
+          {
+            "text": "Colorado, California, nationwide."
+          },
+          {
+            "text": "You hire help for them."
+          },
+          {
+            "text": "Speak with someone who gets it."
+          }
+        ]
+      },
+      {
+        "name": "Families Seeking Help | Sober Transport",
+        "audience": "Families Seeking Help",
+        "topic": "Sober Transport",
+        "unit_heading": "MAds | Leads | Sober Transport",
+        "live_doc_tab": "MAds | Leads | Sober Transport",
+        "landing_page": "https://www.loveprevailsllc.com/service-page/sober-transport-assistance",
+        "cta": "CONTACT_US",
+        "primary_text": [
+          {
+            "text": "When your loved one says yes to treatment, the ride there is still fragile. Love Prevails offers sober transport so you are not sending them alone. Get help today."
+          },
+          {
+            "text": "Saying yes is one step. Getting your loved one to treatment sober is another. Sit with someone who understands the trip families fear, not a random rideshare. Speak with someone who understands."
+          },
+          {
+            "text": "You do not have to leave the journey to a program to chance. Sober transport keeps the hours between their agreement and arrival structured and calm. Get help today."
+          },
+          {
+            "text": "Need a supported ride for your loved one, including travel that can meet them where they are? Love Prevails plans sober transport nationwide. Speak with someone who understands."
+          },
+          {
+            "text": "The window after they agree to go is fragile. Sober transport is built for that stretch so the plan your family just made actually happens. Get help today."
+          },
+          {
+            "text": "This is family-hired sober transport: you arrange the ride so your loved one travels sober into treatment. Speak with someone who understands."
+          },
+          {
+            "text": "Start with a complimentary conversation about getting them there. No shock stories. Just a calm plan for your loved one's ride into care. Get help today."
+          }
+        ],
+        "headlines": [
+          {
+            "text": "Get Them to Treatment"
+          },
+          {
+            "text": "Ride for Your Loved One"
+          },
+          {
+            "text": "After They Say Yes"
+          },
+          {
+            "text": "Nationwide Sober Transport"
+          },
+          {
+            "text": "Not a Random Rideshare"
+          },
+          {
+            "text": "Family-Hired Transport"
+          },
+          {
+            "text": "Get Help Today"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "You hire the ride for them."
+          },
+          {
+            "text": "Get your loved one to care."
+          },
+          {
+            "text": "Plan the trip, not a scramble."
+          },
+          {
+            "text": "Complimentary first conversation."
+          },
+          {
+            "text": "Colorado, California, nationwide."
+          },
+          {
+            "text": "Speak with someone who gets it."
+          },
+          {
+            "text": "They arrive with a calm plan."
+          }
+        ]
+      },
+      {
+        "name": "People Seeking Sober Support | Sober Companion",
+        "audience": "People Seeking Sober Support",
+        "topic": "Sober Companion",
+        "unit_heading": "MAds | Leads | Sober Companion",
+        "live_doc_tab": "MAds | Leads | Sober Companion",
+        "landing_page": "https://www.loveprevailsllc.com/sober-peer-service",
+        "cta": "CONTACT_US",
+        "primary_text": [
+          {
+            "text": "Leaving treatment is a new chapter, not the finish line. A sober companion walks with you through daily structure and the next stretch. Speak with someone who understands."
+          },
+          {
+            "text": "If you want someone beside you after a program, Love Prevails offers sober companion support for you, not a family-only intervention. Get help today."
+          },
+          {
+            "text": "You do not have to rebuild the first weeks alone. A companion can sit with routines, check-ins, and the ordinary hours that get hard. Speak with someone who understands."
+          },
+          {
+            "text": "This is personal support for the person in recovery. Talk through sober companion help without a shock pitch or a facility hard sell. Get help today."
+          },
+          {
+            "text": "Need continuity after treatment, not another brochure? Ask about a sober companion who understands the work of staying well. Speak with someone who understands."
+          },
+          {
+            "text": "Love Prevails works with you after placement: companion support, practical next steps, and a calm conversation first. Complimentary consult. Get help today."
+          },
+          {
+            "text": "Start with a conversation about the support you want beside you. No invented success rates. Just someone who understands. Get help today."
+          }
+        ],
+        "headlines": [
+          {
+            "text": "Sober Companion for You"
+          },
+          {
+            "text": "Support After Treatment"
+          },
+          {
+            "text": "Walk the Next Chapter"
+          },
+          {
+            "text": "Daily Structure, Real Help"
+          },
+          {
+            "text": "Not a Facility Hard Sell"
+          },
+          {
+            "text": "Speak With Someone Who Gets It"
+          },
+          {
+            "text": "Get Help Today"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Help for you after a program."
+          },
+          {
+            "text": "Companion support, not a pitch."
+          },
+          {
+            "text": "Daily hours that get hard."
+          },
+          {
+            "text": "Complimentary first conversation."
+          },
+          {
+            "text": "Colorado, California, nationwide."
+          },
+          {
+            "text": "Speak with someone who gets it."
+          },
+          {
+            "text": "Continuity after you leave care."
+          }
+        ]
+      }
+    ]
+  },
+  "gads": {
+    "search": {
+      "status": "ok",
+      "ad_groups": [
+        {
+          "name": "Families Seeking Help | Intervention",
+          "audience": "Families Seeking Help",
+          "theme": "Intervention",
+          "unit_heading": "GAds | Search | Intervention",
+          "live_doc_tab": "GAds | Search | Intervention",
+          "landing_page": "https://www.loveprevailsllc.com/service-page/intervention-guidance",
+          "headlines": [
+            {
+              "text": "Family Intervention Help"
+            },
+            {
+              "text": "You Are Not Alone"
+            },
+            {
+              "text": "Speak With Us Today"
+            },
+            {
+              "text": "Love-Based Intervention"
+            },
+            {
+              "text": "Help for Your Loved One"
+            },
+            {
+              "text": "Colorado Family Help"
+            },
+            {
+              "text": "California Intervention"
+            },
+            {
+              "text": "We Travel to Your Family"
+            },
+            {
+              "text": "Professional Interventionist"
+            },
+            {
+              "text": "Calm Family Intervention"
+            },
+            {
+              "text": "Don't Wait for Rock Bottom"
+            },
+            {
+              "text": "Complimentary Consult"
+            },
+            {
+              "text": "Get Help Today"
+            },
+            {
+              "text": "Lived Experience, Real Care"
+            },
+            {
+              "text": "Plan a Family Intervention"
+            },
+            {
+              "text": "Spouse or Adult Child Help"
+            },
+            {
+              "text": "Nationwide Interventionist"
+            },
+            {
+              "text": "Speak With Love Prevails"
+            },
+            {
+              "text": "Sit With a Structured Plan"
+            },
+            {
+              "text": "Families Are the Client"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Families do not have to face this alone. Speak with someone who understands."
+            },
+            {
+              "text": "Complimentary consult for a spouse, child, parent, or sibling. Get help today."
+            },
+            {
+              "text": "Lived experience, not a call center. Love Prevails travels to families nationwide."
+            },
+            {
+              "text": "Consult, prepare your family, then a facilitated talk about your loved one."
+            },
+            {
+              "text": "A love-based plan for families who need help now. Start with a conversation."
+            },
+            {
+              "text": "Calm, confident family intervention support. Get help today with Love Prevails."
+            }
+          ]
+        },
+        {
+          "name": "Families Seeking Help | Sober Transport",
+          "audience": "Families Seeking Help",
+          "theme": "Sober Transport",
+          "unit_heading": "GAds | Search | Sober Transport",
+          "live_doc_tab": "GAds | Search | Sober Transport",
+          "landing_page": "https://www.loveprevailsllc.com/service-page/sober-transport-assistance",
+          "headlines": [
+            {
+              "text": "Get Them to Treatment"
+            },
+            {
+              "text": "Ride for Your Loved One"
+            },
+            {
+              "text": "Supported Travel to Care"
+            },
+            {
+              "text": "After They Say Yes"
+            },
+            {
+              "text": "Nationwide Sober Transport"
+            },
+            {
+              "text": "Plan Their Ride In"
+            },
+            {
+              "text": "Family-Hired Transport"
+            },
+            {
+              "text": "Not a Random Rideshare"
+            },
+            {
+              "text": "Get Help Today"
+            },
+            {
+              "text": "Complimentary Consult"
+            },
+            {
+              "text": "Speak With Love Prevails"
+            },
+            {
+              "text": "Colorado Sober Transport"
+            },
+            {
+              "text": "California Sober Transport"
+            },
+            {
+              "text": "Door to Treatment Travel"
+            },
+            {
+              "text": "Keep Their Yes Intact"
+            },
+            {
+              "text": "Sober Escort for Family"
+            },
+            {
+              "text": "Travel With Real Support"
+            },
+            {
+              "text": "Ask About Their Ride"
+            },
+            {
+              "text": "Help Getting Them There"
+            },
+            {
+              "text": "They Arrive With Support"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Need a supported ride for your loved one? Hire sober transport. Get help today."
+            },
+            {
+              "text": "Hours after they agree to go are fragile. Plan sober travel with someone who understands."
+            },
+            {
+              "text": "Nationwide sober transport, not a random rideshare. Complimentary consult. Speak with us."
+            },
+            {
+              "text": "Keep the trip to a program structured. Love Prevails plans the ride your family is hiring."
+            },
+            {
+              "text": "Families arrange transport so a loved one reaches treatment. Get help today."
+            },
+            {
+              "text": "Calm conversation about getting your loved one there. Speak with someone who understands."
+            }
+          ]
+        },
+        {
+          "name": "People Seeking Sober Support | Sober Companion",
+          "audience": "People Seeking Sober Support",
+          "theme": "Sober Companion",
+          "unit_heading": "GAds | Search | Sober Companion",
+          "live_doc_tab": "GAds | Search | Sober Companion",
+          "landing_page": "https://www.loveprevailsllc.com/sober-peer-service",
+          "headlines": [
+            {
+              "text": "Sober Companion for You"
+            },
+            {
+              "text": "Support After Treatment"
+            },
+            {
+              "text": "Walk With You After Care"
+            },
+            {
+              "text": "Daily Recovery Support"
+            },
+            {
+              "text": "Not a Facility Hard Sell"
+            },
+            {
+              "text": "Get Help Today"
+            },
+            {
+              "text": "Complimentary Consult"
+            },
+            {
+              "text": "Speak With Love Prevails"
+            },
+            {
+              "text": "Companion After a Program"
+            },
+            {
+              "text": "Stay Supported After Rehab"
+            },
+            {
+              "text": "Help for the Next Chapter"
+            },
+            {
+              "text": "Colorado Companion Support"
+            },
+            {
+              "text": "California Companion Help"
+            },
+            {
+              "text": "Someone Beside You"
+            },
+            {
+              "text": "Structure for Early Days"
+            },
+            {
+              "text": "Ask About Companion Care"
+            },
+            {
+              "text": "Personal Support, Not Rehab"
+            },
+            {
+              "text": "Talk Through Aftercare Help"
+            },
+            {
+              "text": "Lived Understanding, Calm"
+            },
+            {
+              "text": "You Are Not Alone"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Want someone walking with you after treatment? Ask about companion support today."
+            },
+            {
+              "text": "Help for you, not a family intervention hire. Complimentary consult. Speak with us."
+            },
+            {
+              "text": "Daily structure after a program, without a facility hard sell. Speak with us today."
+            },
+            {
+              "text": "Companion support for the person in recovery. Start with a conversation."
+            },
+            {
+              "text": "Leaving care is a new chapter. Sit with calm companion help. Get help today."
+            },
+            {
+              "text": "No invented success rates. Just a conversation about support beside you after treatment."
+            }
+          ]
+        }
+      ]
+    },
+    "dgen": {
+      "status": "skipped",
+      "reason": "Demand Gen is not on this flight."
+    },
+    "pmax": {
+      "status": "skipped",
+      "reason": "Performance Max is not on this flight."
+    }
+  },
+  "youtube": {
+    "ad_groups": [
+      {
+        "name": "Families Seeking Help | Intervention",
+        "audience": "Families Seeking Help",
+        "topic": "Intervention",
+        "unit_heading": "GAds | YouTube | Intervention",
+        "live_doc_tab": "GAds | YouTube | Intervention",
+        "landing_page": "https://www.loveprevailsllc.com/service-page/intervention-guidance",
+        "headlines": [
+          {
+            "text": "You Are Not Alone"
+          },
+          {
+            "text": "Family Intervention Help"
+          },
+          {
+            "text": "Speak With Someone Who Gets"
+          },
+          {
+            "text": "A Plan Built on Love"
+          },
+          {
+            "text": "Don't Wait for Rock Bottom"
+          },
+          {
+            "text": "Get Help Today"
+          },
+          {
+            "text": "Lived Experience Guidance"
+          },
+          {
+            "text": "Consult to Conversation"
+          },
+          {
+            "text": "Love Prevails for Families"
+          },
+          {
+            "text": "Calm Intervention Support"
+          },
+          {
+            "text": "We Travel to You"
+          },
+          {
+            "text": "Complimentary Consult"
+          },
+          {
+            "text": "Help for Hopeless Families"
+          },
+          {
+            "text": "Structured Family Plan"
+          },
+          {
+            "text": "Nationwide Family Support"
+          },
+          {
+            "text": "Watch, Then Talk With Us"
+          },
+          {
+            "text": "Families Are the Client"
+          },
+          {
+            "text": "Sit With a Human, Not a Script"
+          },
+          {
+            "text": "Spouse, Child, Parent, Sibling"
+          },
+          {
+            "text": "Start With a Conversation"
+          }
+        ],
+        "long_headlines": [
+          {
+            "text": "You Are Not Alone: Sit With Someone Who Understands What Your Family Is Carrying Today"
+          },
+          {
+            "text": "A Love-Based Intervention Starts With a Consult, Then a Structured Family Conversation"
+          },
+          {
+            "text": "Don't Wait for Rock Bottom; Talk Through a Calm Plan While There Is Still Time to Act"
+          },
+          {
+            "text": "Tairah Built Love Prevails from Lived Recovery So You Speak With a Person, Not a Script"
+          },
+          {
+            "text": "Complimentary Consultation for Families in Colorado, California, and Across the Country"
+          },
+          {
+            "text": "Consult, Prepare, Then a Facilitated Talk: an Invitational Path Instead of a Showdown"
+          },
+          {
+            "text": "Hopeless Is a Feeling, Not a Plan; Get Help Today and Speak With Someone Who Understands"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Family intervention support. Speak with someone who understands. Get help today."
+          },
+          {
+            "text": "Consult, prepare, then a structured conversation. Complimentary first talk."
+          },
+          {
+            "text": "Lived experience, not a shock show. Love Prevails sits with families."
+          },
+          {
+            "text": "Don't wait for rock bottom. We travel to families nationwide."
+          },
+          {
+            "text": "You are not alone. Start with a calm conversation, not a call center."
+          },
+          {
+            "text": "Love-based, invitational help so your loved one can hear a new path."
+          },
+          {
+            "text": "Watch, then talk. Get help today with someone who understands your family."
+          }
+        ]
+      },
+      {
+        "name": "Families Seeking Help | Sober Transport",
+        "audience": "Families Seeking Help",
+        "topic": "Sober Transport",
+        "unit_heading": "GAds | YouTube | Sober Transport",
+        "live_doc_tab": "GAds | YouTube | Sober Transport",
+        "landing_page": "https://www.loveprevailsllc.com/service-page/sober-transport-assistance",
+        "headlines": [
+          {
+            "text": "Get Them to Treatment"
+          },
+          {
+            "text": "Ride for Your Loved One"
+          },
+          {
+            "text": "After They Say Yes"
+          },
+          {
+            "text": "Supported Travel to Care"
+          },
+          {
+            "text": "Nationwide Sober Transport"
+          },
+          {
+            "text": "Get Help Today"
+          },
+          {
+            "text": "Not a Random Rideshare"
+          },
+          {
+            "text": "Plan Their Ride In"
+          },
+          {
+            "text": "Family-Hired Transport"
+          },
+          {
+            "text": "Complimentary Consult"
+          },
+          {
+            "text": "Speak With Love Prevails"
+          },
+          {
+            "text": "Help Getting Them There"
+          },
+          {
+            "text": "Keep Their Yes Intact"
+          },
+          {
+            "text": "Door to Treatment Travel"
+          },
+          {
+            "text": "Colorado Sober Transport"
+          },
+          {
+            "text": "California Sober Transport"
+          },
+          {
+            "text": "Travel With Real Support"
+          },
+          {
+            "text": "Ask About Their Ride"
+          },
+          {
+            "text": "They Arrive With Support"
+          },
+          {
+            "text": "Watch, Then Talk With Us"
+          }
+        ],
+        "long_headlines": [
+          {
+            "text": "When Your Loved One Says Yes to Treatment, Sober Transport Keeps That Ride Supported"
+          },
+          {
+            "text": "Saying Yes Is One Step; Getting Your Loved One to a Program Is the Fragile Window After"
+          },
+          {
+            "text": "This Is Family-Hired Sober Transport: You Arrange the Ride for Your Loved One"
+          },
+          {
+            "text": "Plan a Supported Trip Into Care Instead of Leaving Your Loved One to a Random Rideshare"
+          },
+          {
+            "text": "Nationwide Sober Transport Starts With a Complimentary Conversation, Not a Shock Ad"
+          },
+          {
+            "text": "Keep Their Travel to Treatment Structured and Speak With Someone Who Understands"
+          },
+          {
+            "text": "Get Help Today If Your Family Needs a Calm, Supported Ride Getting Them Into Care"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Sober transport your family hires. Get help today. Speak with us."
+          },
+          {
+            "text": "The ride after they say yes is fragile. Plan supported travel into treatment."
+          },
+          {
+            "text": "Not a random rideshare. Complimentary consult for sober transport."
+          },
+          {
+            "text": "You arrange the ride so your loved one arrives. Speak with someone who understands."
+          },
+          {
+            "text": "Nationwide sober transport. Start with a calm conversation about the trip."
+          },
+          {
+            "text": "Stay supported getting them to a program. Get help today with Love Prevails."
+          },
+          {
+            "text": "Watch, then talk. Ask about a supported ride getting your loved one to care."
+          }
+        ]
+      },
+      {
+        "name": "People Seeking Sober Support | Sober Companion",
+        "audience": "People Seeking Sober Support",
+        "topic": "Sober Companion",
+        "unit_heading": "GAds | YouTube | Sober Companion",
+        "live_doc_tab": "GAds | YouTube | Sober Companion",
+        "landing_page": "https://www.loveprevailsllc.com/sober-peer-service",
+        "headlines": [
+          {
+            "text": "Sober Companion for You"
+          },
+          {
+            "text": "Support After Treatment"
+          },
+          {
+            "text": "Walk the Next Chapter"
+          },
+          {
+            "text": "Daily Structure, Real Help"
+          },
+          {
+            "text": "Not a Facility Hard Sell"
+          },
+          {
+            "text": "Get Help Today"
+          },
+          {
+            "text": "Someone Beside You"
+          },
+          {
+            "text": "Complimentary Consult"
+          },
+          {
+            "text": "Speak With Love Prevails"
+          },
+          {
+            "text": "Help After a Program"
+          },
+          {
+            "text": "Stay Supported After Care"
+          },
+          {
+            "text": "Colorado Companion Help"
+          },
+          {
+            "text": "California Companion Help"
+          },
+          {
+            "text": "Personal Support, Not Rehab"
+          },
+          {
+            "text": "You Are Not Alone"
+          },
+          {
+            "text": "Ask About Companion Care"
+          },
+          {
+            "text": "Lived Understanding, Calm"
+          },
+          {
+            "text": "Early Days, Real Company"
+          },
+          {
+            "text": "Talk Through Aftercare Help"
+          },
+          {
+            "text": "Watch, Then Talk With Us"
+          }
+        ],
+        "long_headlines": [
+          {
+            "text": "Leaving Treatment Is a New Chapter, Not the Finish Line; Ask About Companion Support"
+          },
+          {
+            "text": "A Sober Companion Walks With You Through Daily Structure After a Program Ends"
+          },
+          {
+            "text": "This Is Personal Support for You, Not a Family Hiring an Interventionist for Someone Else"
+          },
+          {
+            "text": "Rebuild the Ordinary Hours With Someone Beside You Instead of a Facility Hard Sell"
+          },
+          {
+            "text": "Start With a Complimentary Conversation About Companion Help After Treatment"
+          },
+          {
+            "text": "No Invented Success Rates; Speak With Someone Who Understands the Next Stretch"
+          },
+          {
+            "text": "Get Help Today If You Want Calm Continuity After Care, Not Another Brochure"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Sober companion support for you after treatment. Get help today."
+          },
+          {
+            "text": "Daily structure after a program, without a facility hard sell."
+          },
+          {
+            "text": "This is help for the person in recovery. Complimentary consult."
+          },
+          {
+            "text": "Someone beside you in the early days. Speak with someone who understands."
+          },
+          {
+            "text": "No invented success rates. Start with a calm conversation."
+          },
+          {
+            "text": "Love Prevails offers companion support after placement. Get help today."
+          },
+          {
+            "text": "Watch, then talk. Ask about walking the next chapter with real support."
+          }
+        ]
+      }
+    ]
+  },
+  "reddit": {
+    "status": "skipped",
+    "reason": "Reddit is not on this-flight build (Mitchell 2026-09-28). Recommend only until added to the cover plan.",
+    "ad_sets": []
+  },
+  "pinterest": {
+    "status": "skipped",
+    "reason": "Pinterest is not on this-flight build (Mitchell 2026-09-28). Recommend only until added to the cover plan.",
+    "ad_sets": []
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Family not-alone + family-hired transport CTA",
+      "description": "Lead Families Seeking Help (Intervention and Sober Transport) with isolation relief, you/your loved one, and cover CTA. Lead People Seeking Sober Support (Companion only) with first-person help-for-me. CONTACT_US on Meta. Hold lived-experience as proof, not trauma openers."
+    },
+    {
+      "week": "Week 2",
+      "title": "Love-based family plan vs family-hired travel",
+      "description": "Compare invitational intervention process copy against family-hired sober-transport ride copy. No outcome rates. Do not first-person the traveler on Intervention or Transport. Companion stays recipient voice."
+    },
+    {
+      "week": "Week 4",
+      "title": "Family consult vs companion continuity",
+      "description": "Weight complimentary family consult (intervention/transport) against first-person after-treatment companion continuity. Keep Tairah lived-experience on family units. Do not claim current peer certification, nonprofit status, or invented success stats."
+    }
+  ]
+}

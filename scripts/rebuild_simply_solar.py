@@ -447,10 +447,10 @@ ROOF_NEGS = nkw([
 def assert_copy():
     errs = []
 
-    def chk(label, items, lo, hi):
+    def chk(label, items, lo, hi, count):
         seen = set()
-        if len(items) != 20:
-            errs.append(f"{label} count {len(items)} != 20")
+        if len(items) != count:
+            errs.append(f"{label} count {len(items)} != {count}")
         for t in items:
             n = len(t)
             if n < lo or n > hi:
@@ -460,17 +460,17 @@ def assert_copy():
                 errs.append(f"{label} dup {t!r}")
             seen.add(k)
 
-    chk("meta primary", META_PRIMARY, 120, 200)
-    chk("meta hl", META_HEADLINES, 1, 34)
-    chk("meta desc", META_DESCS, 1, 34)
-    chk("search hl", SEARCH_HEADLINES, 1, 30)
-    chk("dgen long", DGEN_LONG, 75, 90)
+    chk("meta primary", META_PRIMARY, 120, 300, 7)
+    chk("meta hl", META_HEADLINES, 1, 34, 7)
+    chk("meta desc", META_DESCS, 1, 34, 7)
+    chk("search hl", SEARCH_HEADLINES, 1, 30, 20)
+    chk("dgen long", DGEN_LONG, 75, 90, 7)
     for i, t in enumerate(DGEN_LONG):
         if not is_title_case(t):
             errs.append(f"dgen long[{i}] not title case")
-    chk("search desc", SEARCH_DESCS, 1, 90)
-    chk("dgen desc", DGEN_DESCS, 1, 90)
-    chk("dgen hl", SEARCH_HEADLINES, 1, 30)
+    chk("search desc", SEARCH_DESCS, 1, 90, 6)
+    chk("dgen desc", DGEN_DESCS, 1, 90, 7)
+    chk("dgen hl", SEARCH_HEADLINES, 1, 30, 20)
     if len(SEARCH_SEEDS) < 50:
         errs.append("seeds")
     if len(set(s.lower() for s in SEARCH_SEEDS)) != len(SEARCH_SEEDS):

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "slug": "slims-chicken",
+  "client_name": "Slim's Chicken (Phenix City)",
+  "campaign_goal": "80k in sales per week (currently 70k)",
+  "website_urls": [
+    "https://www.slimchickens.com/menu/slim-chickens-alabama-phenix-city"
+  ],
+  "platforms": [
+    "tiktok"
+  ],
+  "budget_range": {
+    "currency": "USD",
+    "period": "monthly",
+    "min": 3200,
+    "max": 3200,
+    "label": "$3200/month"
+  },
+  "strategy_due_date": "7/29/26",
+  "estimated_flight": {
+    "start": "August 3",
+    "end": "Ongoing"
+  },
+  "cx_notes": "Phenix City, Alabama location only (Mitchell 2026-09-14). Operator Austin. Goal $80k/week (~$70k now); ~$280k monthly; ~$19 AOV; ~15k guests/week. New to the area (closest Slim Chickens ~100 miles); need brand awareness in Alabama. Southern hospitality; table-number dine-in with food brought out and dining-room attendant. Menu diversity vs tenders-only: chicken and waffles, fried sides, salads/wraps grilled or fried, grilled tenders, jar desserts, catering. Tenders brined 24h then buttermilk. App + all delivery partners. Slims Rewards $5 off on signup. Football/weekends packed. LTOs quarterly. CX traction ask also listed Facebook, Instagram, TikTok, Google Business Page — Brief platforms are TikTok only. CX address 2041 US HWY 290 Phenix City AL (verify). Ideal customer notes: Black community; lower-income Phenix City; middle-aged families; higher-income families Georgia side of the state line.",
+  "am_notes": "Audience: lower-income Phenix City; middle-aged people with families; also attract higher-income families on the Georgia side of the state line. CTA: Visit us & Order Catering. Cover differentiators: customer service (excluding Chick-fil-A from that claim), table service, menu diversity, food quality, catering.",
+  "geo": "Phenix City, Alabama (this location only); Georgia side of the state line (families, labels only)",
+  "geo_needs_confirmation": true,
+  "campaign_brief_url": "https://docs.google.com/document/d/1KAvbZayld6a2tTawgtQjdP4g101KCsM0jf-7YnvBA_M/edit",
+  "google_campaign_types": {
+    "search": false,
+    "pmax": false,
+    "dgen": false,
+    "youtube": false
+  },
+  "offer": "$5 off when they sign up for Slims Rewards; $1 20 oz drinks, $3 fried sides, $5 jar desserts on app or online orders",
+  "call_to_action": "Visit us & Order Catering",
+  "creative_assets_url": "Video 1–7 (size references on Campaign Brief cover)",
+  "lead_follow_up": {
+    "retargeting_ad": true,
+    "email_automation": true,
+    "sms_automation": true
+  },
+  "landing_pages": [
+    "https://www.slimchickens.com/menu/slim-chickens-alabama-phenix-city"
+  ],
+  "exclusions_notes": "This flight is Phenix City only — do not build other Slim Chickens locations. Do not claim better customer service than Chick-fil-A.",
+  "special_ad_category": "NONE"
+}

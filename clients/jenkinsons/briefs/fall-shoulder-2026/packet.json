@@ -1,0 +1,55 @@
+{
+  "slug": "jenkinsons",
+  "client_name": "Jenkinson’s Boardwalk",
+  "campaign_goal": "Increase website traffic. Conversion tracking connected to all Google Business Profiles.",
+  "website_urls": [
+    "https://jenkinsons.com/"
+  ],
+  "budget_range": {
+    "currency": "USD",
+    "period": "daily",
+    "min": 145,
+    "max": 145,
+    "label": "Campaign Brief $8,000 until November 1st. Flight 2026-09-08 to 2026-11-01 ≈ 55 days ≈ $145/day. Mitchell 2026-08-18: use the Brief number, not the CX $26,000/90-day pitch."
+  },
+  "strategy_due_date": "2026-08-25",
+  "estimated_flight": {
+    "start": "2026-09-08",
+    "end": "2026-11-01"
+  },
+  "new_ad_accounts": "no",
+  "cx_notes": "Approvals: Alex and Lisa (lisa.lightbody@jenkinsons.com). Season is short; an extra week is a large share of the year. Communication/reports matter; they want to hear what is underperforming and what replaced it (bi-weekly optimization + metrics emails). #1 goal: campaigns optimized to draw an audience and drive site traffic. They have zip codes, heat maps, emails, pixels — use for existing + new customers. Boardwalk is maxed with current visitors; they want new people. Marketing: PPC/SEM. Pitch spend $26,000 for 90 days (not monthly); comfortable increasing. Recs in CX: conversion tracking; PMax as phase 2. Events: movie nights, fireworks, Christmas in July; brochure of weekly promotions and summer specials. Wristband nights on rides. Specials page: https://jenkinsons.com/specials-discounts/ (load as Google assets). Summer specials are where the money is. New commercial due end of week of CX; photographer/videographer on site weekly. Meta severely lacking; FB ads currently running. ICP: moms with kids. Phase 1 = optimize what’s live (1 week). Phase 2 = build PMax from scratch (week 2). Need admin on GA, all GBPs, Google Ads (currently read-only). Year goal in CX math: +$500k revenue; ~$42k sales/month; 8,400 site visitors/month.",
+  "am_notes": "Campaign Brief 1jpA1daj3kJK3Ry9vwYNAIIm24fbP5nuIINFlQ_Diayo. Cover platforms cell: Meta / Google Ads / YouTube. Mitchell 2026-09-15: GAds = PMax only (do not build Search, DGen, or YouTube). Mitchell 2026-09-16: one ICP only — Parents with kids; copy only for the four cover Offer events; keep existing Boo copy; write the other three events as new units. Launch Mon–Thu for QA. Start Sep 8, end Nov 1. Audience: Monmouth and Ocean County + surrounding areas. Creative Drive: https://drive.google.com/drive/folders/1MHcnXVnn_gOT0slOvT_Et48sCiPtjGnv.",
+  "geo": "Included service area: Monmouth County, NJ; Ocean County, NJ; surrounding areas (list pending). Excluded service area (list pending). Do not invent zips, towns, or radii.",
+  "geo_needs_confirmation": true,
+  "campaign_brief_url": "https://docs.google.com/document/d/1jpA1daj3kJK3Ry9vwYNAIIm24fbP5nuIINFlQ_Diayo/edit",
+  "platforms": [
+    "meta",
+    "google_pmax"
+  ],
+  "google_campaign_types": {
+    "search": false,
+    "pmax": true,
+    "dgen": false,
+    "youtube": false
+  },
+  "offer": "Cover Offer or Promo: (1) Boo at the Boardwalk — no cost; LP https://jenkinsons.com/booattheboardwalk/; 2026 dates Oct 17, 18, 24, 25 12–4pm (site 2026-09-15); Bootastic package details coming soon — do not invent prices. (2) Amusement Park open weekends — half-priced rides; LP https://jenkinsons.com/amusement-park/. (3) Arcade + Aquarium open daily / year-round; Arcade Daily Happy Hour | Half Priced Games; Sweet Shop year-round (1–2 headlines if assets). (4) Birthday parties + group events — call out Arcade birthday parties; LP https://jenkinsons.com/groups-parties/.",
+  "call_to_action": "Learn More",
+  "creative_assets_url": "https://drive.google.com/drive/folders/1MHcnXVnn_gOT0slOvT_Et48sCiPtjGnv",
+  "lead_follow_up": {
+    "retargeting_ad": true,
+    "email_automation": true,
+    "sms_automation": true
+  },
+  "landing_pages": [
+    "https://jenkinsons.com/",
+    "https://jenkinsons.com/specials-discounts/",
+    "https://jenkinsons.com/aquarium/",
+    "https://jenkinsons.com/events/",
+    "https://jenkinsons.com/booattheboardwalk/"
+  ],
+  "exclusions_notes": "Do not promote expired Labor Day / through-Sep-7 summer weekday specials as live offers after Sep 8 unless confirmed. Site is Point Pleasant Beach, NJ; geo is counties + surrounding, not a national campaign.",
+  "special_ad_category": "NONE",
+  "notes": "Mitchell 2026-09-15 redo: keep existing general copy; add Boo (prior pass skipped it). GAds = PMax only. Brief $8k to Nov 1. CTA Learn More. Geo labels only. Boo LP https://jenkinsons.com/booattheboardwalk/.",
+  "creative_drive_url": "https://drive.google.com/drive/folders/1MHcnXVnn_gOT0slOvT_Et48sCiPtjGnv"
+}

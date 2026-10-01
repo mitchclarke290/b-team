@@ -1,0 +1,241 @@
+{
+  "client_description": "828 Nation is a free iOS social-networking app (828 Nation: Community) from 828 Nation LLC. It positions itself as the place conversations continue after church, conferences, classrooms, and events — a values-and-faith community feed rather than a church-event tool, Discord/Reddit substitute, or dating product. The US listing is live (v1.0.6, 0 ratings). This flight is Apple Search Ads only, $500 monthly, geo limited to 14 listed states, destination the US App Store product page (app ID 6761372238).",
+  "geo_needs_confirmation": false,
+  "special_ad_category": "NONE",
+  "cta": "Join the Conversation / Find Your People",
+  "built_platform_this_flight": "Apple Search Ads (App Store). Schema enum other.",
+  "audience_packages": [
+    {
+      "name": "Faith Community Seekers",
+      "rationale": "$500 monthly cannot fund multiple ICPs. One package: people already searching the App Store for Christian community, faith conversation, or a place to keep church/event connections going. Maps to a single Search Results campaign with themed ad groups (brand + generic faith-community + Search Match discovery; competitor tests paused). Age 18–34; confirmed by Mitchell on 2026-08-19."
+    }
+  ],
+  "shared": {
+    "status": "ok",
+    "platform": "Apple Search Ads",
+    "placement": "Search Results",
+    "audiences": [
+      {
+        "name": "Faith Community Seekers",
+        "age_range": ["18–34"],
+        "gender": ["All"],
+        "income": [],
+        "geo_targets": [
+          "Campaign country: United States",
+          "Included admin areas only (Mitchell confirmed 2026-08-19): TX, FL, TN, GA, AL, OK, MO, AR, NC, SC, KY, OH, IN, KS",
+          "Do not add nationwide US, cities, ZIP codes, or radii"
+        ],
+        "device": "iPhone",
+        "customer_type": "New users preferred; All users acceptable",
+        "interests_behaviors": [
+          {
+            "label": "Christian community",
+            "source": "intake/828-nation.json Brief audience interests"
+          },
+          {
+            "label": "Connection apps",
+            "source": "intake/828-nation.json Brief audience interests"
+          },
+          {
+            "label": "Bible study",
+            "source": "intake/828-nation.json Brief audience interests"
+          },
+          {
+            "label": "Christian social apps",
+            "source": "intake/828-nation.json Brief audience interests"
+          },
+          {
+            "label": "Faith-based discussions",
+            "source": "intake/828-nation.json Brief audience interests"
+          }
+        ],
+        "custom_audiences": [
+          "None — 0-rating launch; no first-party ASA user lists"
+        ],
+        "exclusions": [
+          "Under 18 (Mitchell 2026-08-19; CX 13+ superseded)",
+          "Dating / singles / mingle / hookup intent (not a dating app)",
+          "Nationwide US and any city/ZIP/radius",
+          "iPad as a spend split (leave iPhone-only)",
+          "Returning users as the primary customer type (no meaningful prior user pool)",
+          "828 Media, LLC (artistId 1649050790) — not the billed advertiser"
+        ]
+      }
+    ]
+  },
+  "other": {
+    "status": "ok",
+    "platform": "apple_search_ads",
+    "nothing_else_found": false,
+    "app": {
+      "name": "828 Nation: Community",
+      "subtitle": "Where Conversations Continue",
+      "adam_id": 6761372238,
+      "artist_id": 1889180421,
+      "artist_name": "828 Nation LLC",
+      "storefront": "US",
+      "listing_url": "https://apps.apple.com/us/app/828-nation-community/id6761372238",
+      "destination": "US App Store product page (default; custom product pages not confirmed in App Store Connect)"
+    },
+    "placement": {
+      "label": "Search Results",
+      "source": "briefs/828-nation/research.json non_catalog_targeting_clues; briefs/828-nation/apple-asa-keywords.json recommended_structure",
+      "do_not_build": [
+        "Today tab",
+        "Search tab",
+        "Product Pages"
+      ]
+    },
+    "bid_strategy": {
+      "label": "Manage Bids (manual max CPT)",
+      "source": "https://ads.apple.com/app-store/help/campaigns/0095-maximize-conversions",
+      "note": "Do not start on Maximize Conversions: Search Match is locked on in the Automated Ad Group and keyword-level bids cannot be managed. Max CPT/CPA not in intake — do not invent."
+    },
+    "campaigns": [
+      {
+        "name": "US | Search Results | Faith Community Seekers",
+        "audience_package": "Faith Community Seekers",
+        "countries": ["US"],
+        "placement": "Search Results",
+        "audience_settings": {
+          "age": {
+            "min": 18,
+            "max": 34,
+            "ui_bands": ["18–24", "25–34"],
+            "label": "18–34",
+            "source": "intake/828-nation.json Mitchell confirmed 2026-08-19",
+            "do_not_target_under_18": true,
+            "note": "US youngest targetable age is 18. Do not leave All Ages: listing is 13+/12+, and Apple only auto-restricts to 18+ for 15+ (or higher) rated apps. Applying age excludes users with Personalized Ads off."
+          },
+          "gender": {
+            "label": "All",
+            "source": "briefs/828-nation/apple-asa-keywords.json audience_settings_to_apply (packet did not specify)"
+          },
+          "device": {
+            "label": "iPhone",
+            "source": "briefs/828-nation/research.json audience_targeting_details; briefs/828-nation/apple-asa-keywords.json audience_settings_to_apply",
+            "verify": "Confirm iPad is off in Apple Ads UI."
+          },
+          "customer_type": {
+            "preferred": "New users",
+            "acceptable": "All users",
+            "avoid": "Returning users",
+            "source": "https://ads.apple.com/app-store/help/ad-groups/0021-modify-audience-settings",
+            "note": "New users preferred for UA on a 0-rating app. First use of New users can take up to 7 days to exclude prior downloaders. All users acceptable if New users holds the ad group. Avoid Returning users (no meaningful prior user pool)."
+          },
+          "location": {
+            "campaign_country": {
+              "label": "United States",
+              "source": "https://ads.apple.com/app-store/countries-and-regions"
+            },
+            "refinement_level": "admin_area",
+            "include_only": true,
+            "do_not_include_localities": true,
+            "admin_areas": [
+              {"label": "Texas", "code": "TX", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "Florida", "code": "FL", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "Tennessee", "code": "TN", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "Georgia", "code": "GA", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "Alabama", "code": "AL", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "Oklahoma", "code": "OK", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "Missouri", "code": "MO", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "Arkansas", "code": "AR", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "North Carolina", "code": "NC", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "South Carolina", "code": "SC", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "Kentucky", "code": "KY", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "Ohio", "code": "OH", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "Indiana", "code": "IN", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"},
+              {"label": "Kansas", "code": "KS", "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"}
+            ],
+            "count": 14,
+            "state_level_targeting_must_verify_in_apple_ads_ui": true,
+            "flag": "FLAG: State-level targeting must be verified in the Apple Ads UI. Packet forbids nationwide US. Confirm all 14 admin areas appear in the location-refinement picker and that the ad group is include-only those states (no localities, cities, ZIPs, or radii). Location refinements cannot be used on multi-country campaigns. If the picker cannot restrict to these 14 admin areas, do not fall back to nationwide — treat as a blocker.",
+            "source": "intake/828-nation.json; briefs/828-nation/research.json geo_asa_note; https://ads.apple.com/app-store/help/ad-groups/0021-modify-audience-settings"
+          }
+        },
+        "ad_groups": [
+          {
+            "name": "Faith Community Seekers | Brand",
+            "audience_package": "Faith Community Seekers",
+            "priority": "must_build",
+            "search_match": "off",
+            "audience_settings": "Same campaign audience settings (18–34, iPhone, New users preferred, 14 admin areas). Apply at ad-group level in Apple Ads."
+          },
+          {
+            "name": "Faith Community Seekers | Christian Community",
+            "audience_package": "Faith Community Seekers",
+            "priority": "must_build",
+            "search_match": "off",
+            "audience_settings": "Same campaign audience settings (18–34, iPhone, New users preferred, 14 admin areas). Apply at ad-group level in Apple Ads."
+          },
+          {
+            "name": "Faith Community Seekers | Search Match discovery",
+            "audience_package": "Faith Community Seekers",
+            "priority": "must_build_capped",
+            "search_match": "on",
+            "audience_settings": "Same campaign audience settings (18–34, iPhone, New users preferred, 14 admin areas). Apply at ad-group level in Apple Ads."
+          },
+          {
+            "name": "Faith Community Seekers | Competitor tests",
+            "audience_package": "Faith Community Seekers",
+            "priority": "optional_paused",
+            "search_match": "off",
+            "status": "optional_start_paused",
+            "audience_settings": "Same campaign audience settings if unpaused. Do not fund on $500 until brand + generic + discovery are stable."
+          }
+        ]
+      }
+    ],
+    "flags": [
+      {
+        "id": "asa_admin_area_ui_verify",
+        "severity": "blocker_if_unavailable",
+        "flag": "State-level targeting must be verified in Apple Ads UI. The 14 states (TX, FL, TN, GA, AL, OK, MO, AR, NC, SC, KY, OH, IN, KS) are confirmed by Mitchell; Apple public docs only confirm United States as a campaign country. Confirm Admin Area include-only in the ad-group location-refinement picker. Do not assume nationwide US. If admin-area restriction is unavailable, stop and ask Mitchell — do not expand geo.",
+        "source": "briefs/828-nation/research.json geo_asa_note; briefs/828-nation/apple-asa-keywords.json verify_in_apple_ads_ui Location"
+      },
+      {
+        "id": "asa_audience_volume_minimum",
+        "severity": "watch",
+        "flag": "Apple will hold an ad group if the refined audience is under 5000 customers. 18–34 + 14 states + age/geo refinements (which also drop Personalized Ads Off) may trip this. If On Hold, do not expand nationwide or under-18; ask Mitchell before loosening age/geo.",
+        "source": "briefs/828-nation/apple-asa-keywords.json verify_in_apple_ads_ui Audience volume minimum"
+      },
+      {
+        "id": "special_ad_category_none",
+        "severity": "confirm",
+        "flag": "Packet special_ad_category NONE. Listing is community/faith; archived homepage is more political. Confirm in-account whether Apple political/issues declarations apply; do not assume.",
+        "source": "intake/828-nation.json notes"
+      }
+    ],
+    "exclusions": [
+      {
+        "label": "Dating / singles / mingle / hookup / named dating apps",
+        "source": "intake/828-nation.json exclusions_notes; briefs/828-nation/apple-asa-keywords.json universal.negative_keywords"
+      },
+      {
+        "label": "Kids / teen / VBS / Sunday school queries",
+        "source": "briefs/828-nation/apple-asa-keywords.json universal.negative_keywords; paid age 18–34"
+      },
+      {
+        "label": "Android / Google Play / APK",
+        "source": "briefs/828-nation/research.json claims_avoid"
+      },
+      {
+        "label": "Church management / Planning Center / Discord / Reddit replacement queries",
+        "source": "briefs/828-nation/apple-asa-keywords.json universal.negative_keywords"
+      }
+    ]
+  },
+  "google": { "status": "skipped", "reason": "Apple Ads only this flight. Mitchell override 2026-08-19." },
+  "meta": { "status": "skipped", "reason": "Apple Ads only this flight. Mitchell override 2026-08-19." },
+  "youtube_content": {
+    "status": "skipped",
+    "topics": [],
+    "placements": [],
+    "video_keywords": [],
+    "nothing_else_found": false,
+    "flag": "Not on this flight."
+  },
+  "linkedin": { "status": "skipped", "reason": "Apple Ads only this flight." },
+  "lsa": { "status": "skipped", "reason": "Apple Ads only this flight." },
+  "tiktok": { "status": "skipped", "reason": "Apple Ads only this flight." }
+}

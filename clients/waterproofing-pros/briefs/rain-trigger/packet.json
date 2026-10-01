@@ -1,0 +1,62 @@
+{
+  "slug": "waterproofing-pros",
+  "flight_slug": "rain-trigger",
+  "client_name": "The Waterproofing Pros",
+  "campaign_goal": "Inspections booked",
+  "website_urls": [
+    "https://thewaterproofingpros.com/"
+  ],
+  "platforms": [
+    "meta",
+    "google_pmax"
+  ],
+  "budget_range": {
+    "currency": "USD",
+    "period": "daily",
+    "min": 164.38,
+    "max": 164.38,
+    "label": "Not incremental. On 2026-09-30 the Google account had three ENABLED daily budgets: Search 'The Waterproofing Pros' $75.75, PMax 'Basement Waterproofing Service' $88.63, LSA system campaign $378.00. Rain mode sets the rain campaign daily budget to the sum of campaign budgets the script can pause. Google Ads Scripts cannot see Local Services, so the script-controlled Google total is $164.38/day and LSA keeps spending. Meta uses the live sum of ACTIVE Meta campaign daily budgets at trigger time (token not available at intake). Cover text: Include as part of their current budgets."
+  },
+  "strategy_due_date": "",
+  "estimated_flight": {
+    "start": "2026-09-25",
+    "end": ""
+  },
+  "new_ad_accounts": "no",
+  "whatconverts": "other",
+  "cx_notes": "Standing CX is on the prior flight packet and CLIENT_MEMORY.md. This flight is a weather takeover, not a new always-on budget.",
+  "am_notes": "Mitchell 2026-09-30: build Google PMax and Meta website leads only. Landing page confirmed https://thewaterproofingpros.com/. Rain campaigns turn on when the forecast chance of rain is above 40% for towns within 30 miles of 5007 Industrial Road, Wall, NJ. Geotarget shrinks to the towns at or above 40% (next 24 hours). When the rain campaign starts, every other campaign on that platform pauses. Rain daily budget becomes the current overall daily budget so spend stays flat. When the forecast drops back, the rain campaign pauses and the campaigns the script paused are re-enabled. Do not run the scripts on the live accounts until Mitchell says to.",
+  "geo": "Municipalities whose Census centroid is within 30 miles of 5007 Industrial Road, Wall Township, NJ 07727. Included towns are only those with a >=40% chance of rain in the next 24 hours. Full list: towns.json.",
+  "geo_needs_confirmation": false,
+  "campaign_brief_url": "https://docs.google.com/document/d/1tiwY1UwrR5B97QMedZjaZ6FDjwH1lxvvmzjHaGOpl_Y/edit",
+  "google_ads_customer_id": "1173238911",
+  "meta_ad_account_id": "660415213082390",
+  "google_campaign_types": {
+    "search": false,
+    "pmax": true,
+    "dgen": false,
+    "youtube": false
+  },
+  "offer": "",
+  "call_to_action": "Contact us now",
+  "creative_assets_url": "https://youtube.com/shorts/uxQJJCX1ZxU?feature=share\nhttps://youtube.com/shorts/SMu9bfsRkJw?feature=share",
+  "lead_follow_up": {
+    "retargeting_ad": false,
+    "email_automation": false,
+    "sms_automation": false
+  },
+  "landing_pages": [
+    "https://thewaterproofingpros.com/"
+  ],
+  "exclusions_notes": "Build Google PMax and Meta website leads only. No Search, Demand Gen, YouTube, LinkedIn, TikTok, Reddit, or Pinterest sections. Rain campaign names the scripts look for: Google 'Rain | PMax' and Meta 'Rain | Website Leads'. Each needs its own unshared budget, built paused. Do not claim warranty terms, 0% financing, or same-day inspection until confirmed.",
+  "special_ad_category": "NONE",
+  "weather_trigger": {
+    "pop_threshold_pct": 40,
+    "forecast_hours": 24,
+    "radius_miles": 30,
+    "center": "5007 Industrial Road, Wall Township, NJ 07727",
+    "town_circle_miles": 5,
+    "pause_other_campaigns": true,
+    "budget_mode": "sum_of_active_daily_budgets_on_that_platform"
+  }
+}

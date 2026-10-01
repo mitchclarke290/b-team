@@ -1,0 +1,1342 @@
+{
+  "ad_groups": [
+    {
+      "name": "Local Paint-Protection Intenders | Ceramic Coating Near Me",
+      "audience": "Local Paint-Protection Intenders",
+      "landing_page": "https://www.autoimage.com/ceramic-coating/",
+      "keywords": [
+        {
+          "text": "ceramic coating near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "car ceramic coating near me",
+          "match": "EXACT"
+        },
+        {
+          "text": "auto ceramic coating near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic car coating near me",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating brick nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating brick township nj",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating east brunswick nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating sea girt nj",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating tinton falls nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating monmouth county nj",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating ocean county nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating new jersey",
+          "match": "EXACT"
+        },
+        {
+          "text": "car ceramic coating brick nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "car ceramic coating east brunswick nj",
+          "match": "EXACT"
+        },
+        {
+          "text": "car ceramic coating sea girt nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "car ceramic coating tinton falls nj",
+          "match": "EXACT"
+        },
+        {
+          "text": "auto ceramic coating brick township",
+          "match": "PHRASE"
+        },
+        {
+          "text": "auto ceramic coating east brunswick",
+          "match": "EXACT"
+        },
+        {
+          "text": "auto ceramic coating sea girt",
+          "match": "PHRASE"
+        },
+        {
+          "text": "auto ceramic coating tinton falls",
+          "match": "EXACT"
+        },
+        {
+          "text": "professional ceramic coating near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "professional ceramic coating nj",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating shop near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating installer near me",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating service near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating company near me",
+          "match": "EXACT"
+        },
+        {
+          "text": "vehicle ceramic coating near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic paint coating near me",
+          "match": "EXACT"
+        },
+        {
+          "text": "nano ceramic coating near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "paint protection ceramic coating",
+          "match": "EXACT"
+        },
+        {
+          "text": "car paint protection near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "vehicle paint protection near me",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating paint protection",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating for cars near me",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating for suv near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating for truck near me",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating for new car near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating for tesla near me",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating appointment near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating consultation near me",
+          "match": "EXACT"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "windshield replacement",
+          "match": "BROAD"
+        },
+        {
+          "text": "auto body repair",
+          "match": "BROAD"
+        },
+        {
+          "text": "collision center",
+          "match": "BROAD"
+        },
+        {
+          "text": "dent repair",
+          "match": "BROAD"
+        },
+        {
+          "text": "paintless dent",
+          "match": "BROAD"
+        },
+        {
+          "text": "oil change",
+          "match": "BROAD"
+        },
+        {
+          "text": "brake repair",
+          "match": "BROAD"
+        },
+        {
+          "text": "transmission repair",
+          "match": "BROAD"
+        },
+        {
+          "text": "tire rotation",
+          "match": "BROAD"
+        },
+        {
+          "text": "wheel alignment",
+          "match": "BROAD"
+        },
+        {
+          "text": "mechanic shop",
+          "match": "BROAD"
+        },
+        {
+          "text": "smog check",
+          "match": "BROAD"
+        },
+        {
+          "text": "state inspection",
+          "match": "BROAD"
+        },
+        {
+          "text": "towing service",
+          "match": "BROAD"
+        },
+        {
+          "text": "junk yard",
+          "match": "BROAD"
+        },
+        {
+          "text": "salvage yard",
+          "match": "BROAD"
+        },
+        {
+          "text": "auto scrap",
+          "match": "BROAD"
+        },
+        {
+          "text": "car wash subscription",
+          "match": "BROAD"
+        },
+        {
+          "text": "self service car wash",
+          "match": "BROAD"
+        },
+        {
+          "text": "touchless car wash",
+          "match": "BROAD"
+        },
+        {
+          "text": "mobile pressure wash",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic tint removal",
+          "match": "BROAD"
+        },
+        {
+          "text": "vinyl wrap removal",
+          "match": "BROAD"
+        },
+        {
+          "text": "plasti dip",
+          "match": "BROAD"
+        },
+        {
+          "text": "bed liner",
+          "match": "BROAD"
+        },
+        {
+          "text": "rust proofing",
+          "match": "BROAD"
+        },
+        {
+          "text": "undercoating",
+          "match": "BROAD"
+        },
+        {
+          "text": "upholstery repair",
+          "match": "BROAD"
+        },
+        {
+          "text": "leather restoration",
+          "match": "BROAD"
+        },
+        {
+          "text": "headliner replacement",
+          "match": "BROAD"
+        }
+      ]
+    },
+    {
+      "name": "Local Paint-Protection Intenders | Ceramic Coating Cost & Quote",
+      "audience": "Local Paint-Protection Intenders",
+      "landing_page": "https://www.autoimage.com/ceramic-coating/",
+      "keywords": [
+        {
+          "text": "ceramic coating quote",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating quote near me",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating free quote",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating estimate",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating estimate near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating pricing",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating prices",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating cost",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating cost near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "car ceramic coating cost",
+          "match": "EXACT"
+        },
+        {
+          "text": "car ceramic coating pricing",
+          "match": "PHRASE"
+        },
+        {
+          "text": "professional ceramic coating cost",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating packages",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating package price",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating service price",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating price nj",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating cost nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating quote nj",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating quote brick nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating quote east brunswick",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating quote sea girt",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating quote tinton falls",
+          "match": "EXACT"
+        },
+        {
+          "text": "car ceramic coating quote",
+          "match": "PHRASE"
+        },
+        {
+          "text": "car ceramic coating estimate",
+          "match": "EXACT"
+        },
+        {
+          "text": "auto ceramic coating quote",
+          "match": "PHRASE"
+        },
+        {
+          "text": "auto ceramic coating estimate",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating paint correction cost",
+          "match": "PHRASE"
+        },
+        {
+          "text": "paint correction ceramic coating price",
+          "match": "EXACT"
+        },
+        {
+          "text": "paint correction and ceramic coating",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating with paint correction",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating for new car cost",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating for suv cost",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating for truck cost",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating for tesla cost",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating consultation",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating book appointment",
+          "match": "EXACT"
+        },
+        {
+          "text": "book ceramic coating",
+          "match": "PHRASE"
+        },
+        {
+          "text": "schedule ceramic coating",
+          "match": "EXACT"
+        },
+        {
+          "text": "ceramic coating installer quote",
+          "match": "PHRASE"
+        },
+        {
+          "text": "ceramic coating shop quote",
+          "match": "EXACT"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "financing bad credit",
+          "match": "BROAD"
+        },
+        {
+          "text": "zero down payment",
+          "match": "BROAD"
+        },
+        {
+          "text": "monthly installments",
+          "match": "BROAD"
+        },
+        {
+          "text": "lease takeover",
+          "match": "BROAD"
+        },
+        {
+          "text": "car payment calculator",
+          "match": "BROAD"
+        },
+        {
+          "text": "kelly blue book value",
+          "match": "BROAD"
+        },
+        {
+          "text": "trade in value",
+          "match": "BROAD"
+        },
+        {
+          "text": "vehicle history report",
+          "match": "BROAD"
+        },
+        {
+          "text": "carfax report",
+          "match": "BROAD"
+        },
+        {
+          "text": "insurance claim",
+          "match": "BROAD"
+        },
+        {
+          "text": "insurance deductible",
+          "match": "BROAD"
+        },
+        {
+          "text": "warranty claim",
+          "match": "BROAD"
+        },
+        {
+          "text": "class action lawsuit",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating failure",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating peeling",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating ruined paint",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating scam",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating myths",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating vs wrap pros cons",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating lifespan forum",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating comparison test",
+          "match": "BROAD"
+        },
+        {
+          "text": "cost of ceramic coating machine",
+          "match": "BROAD"
+        },
+        {
+          "text": "cost to start ceramic coating business",
+          "match": "BROAD"
+        },
+        {
+          "text": "average ceramic coating profit margin",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating pricing formula",
+          "match": "BROAD"
+        },
+        {
+          "text": "wholesale ceramic coating cost",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating labor rate",
+          "match": "BROAD"
+        },
+        {
+          "text": "hourly rate detailer",
+          "match": "BROAD"
+        },
+        {
+          "text": "estimate software for detailers",
+          "match": "BROAD"
+        },
+        {
+          "text": "ceramic coating invoice template",
+          "match": "BROAD"
+        }
+      ]
+    }
+  ],
+  "ad_group": {
+    "name": "Local Paint-Protection Intenders | Ceramic Coating Near Me",
+    "audience": "Local Paint-Protection Intenders",
+    "landing_page": "https://www.autoimage.com/ceramic-coating/",
+    "keywords": [
+      {
+        "text": "ceramic coating near me",
+        "match": "PHRASE"
+      },
+      {
+        "text": "car ceramic coating near me",
+        "match": "EXACT"
+      },
+      {
+        "text": "auto ceramic coating near me",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic car coating near me",
+        "match": "EXACT"
+      },
+      {
+        "text": "ceramic coating brick nj",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic coating brick township nj",
+        "match": "EXACT"
+      },
+      {
+        "text": "ceramic coating east brunswick nj",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic coating sea girt nj",
+        "match": "EXACT"
+      },
+      {
+        "text": "ceramic coating tinton falls nj",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic coating monmouth county nj",
+        "match": "EXACT"
+      },
+      {
+        "text": "ceramic coating ocean county nj",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic coating new jersey",
+        "match": "EXACT"
+      },
+      {
+        "text": "car ceramic coating brick nj",
+        "match": "PHRASE"
+      },
+      {
+        "text": "car ceramic coating east brunswick nj",
+        "match": "EXACT"
+      },
+      {
+        "text": "car ceramic coating sea girt nj",
+        "match": "PHRASE"
+      },
+      {
+        "text": "car ceramic coating tinton falls nj",
+        "match": "EXACT"
+      },
+      {
+        "text": "auto ceramic coating brick township",
+        "match": "PHRASE"
+      },
+      {
+        "text": "auto ceramic coating east brunswick",
+        "match": "EXACT"
+      },
+      {
+        "text": "auto ceramic coating sea girt",
+        "match": "PHRASE"
+      },
+      {
+        "text": "auto ceramic coating tinton falls",
+        "match": "EXACT"
+      },
+      {
+        "text": "professional ceramic coating near me",
+        "match": "PHRASE"
+      },
+      {
+        "text": "professional ceramic coating nj",
+        "match": "EXACT"
+      },
+      {
+        "text": "ceramic coating shop near me",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic coating installer near me",
+        "match": "EXACT"
+      },
+      {
+        "text": "ceramic coating service near me",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic coating company near me",
+        "match": "EXACT"
+      },
+      {
+        "text": "vehicle ceramic coating near me",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic paint coating near me",
+        "match": "EXACT"
+      },
+      {
+        "text": "nano ceramic coating near me",
+        "match": "PHRASE"
+      },
+      {
+        "text": "paint protection ceramic coating",
+        "match": "EXACT"
+      },
+      {
+        "text": "car paint protection near me",
+        "match": "PHRASE"
+      },
+      {
+        "text": "vehicle paint protection near me",
+        "match": "EXACT"
+      },
+      {
+        "text": "ceramic coating paint protection",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic coating for cars near me",
+        "match": "EXACT"
+      },
+      {
+        "text": "ceramic coating for suv near me",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic coating for truck near me",
+        "match": "EXACT"
+      },
+      {
+        "text": "ceramic coating for new car near me",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic coating for tesla near me",
+        "match": "EXACT"
+      },
+      {
+        "text": "ceramic coating appointment near me",
+        "match": "PHRASE"
+      },
+      {
+        "text": "ceramic coating consultation near me",
+        "match": "EXACT"
+      }
+    ],
+    "negative_keywords": [
+      {
+        "text": "diy",
+        "match": "BROAD"
+      },
+      {
+        "text": "kit",
+        "match": "BROAD"
+      },
+      {
+        "text": "spray",
+        "match": "BROAD"
+      },
+      {
+        "text": "wax",
+        "match": "BROAD"
+      },
+      {
+        "text": "sealant",
+        "match": "BROAD"
+      },
+      {
+        "text": "how to",
+        "match": "BROAD"
+      },
+      {
+        "text": "tutorial",
+        "match": "BROAD"
+      },
+      {
+        "text": "training",
+        "match": "BROAD"
+      },
+      {
+        "text": "course",
+        "match": "BROAD"
+      },
+      {
+        "text": "certification",
+        "match": "BROAD"
+      },
+      {
+        "text": "jobs",
+        "match": "BROAD"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD"
+      },
+      {
+        "text": "wholesale",
+        "match": "BROAD"
+      },
+      {
+        "text": "supplier",
+        "match": "BROAD"
+      },
+      {
+        "text": "manufacturer",
+        "match": "BROAD"
+      },
+      {
+        "text": "amazon",
+        "match": "BROAD"
+      },
+      {
+        "text": "walmart",
+        "match": "BROAD"
+      },
+      {
+        "text": "ebay",
+        "match": "BROAD"
+      },
+      {
+        "text": "reddit",
+        "match": "BROAD"
+      },
+      {
+        "text": "youtube",
+        "match": "BROAD"
+      },
+      {
+        "text": "boat",
+        "match": "BROAD"
+      },
+      {
+        "text": "rv",
+        "match": "BROAD"
+      },
+      {
+        "text": "motorcycle",
+        "match": "BROAD"
+      },
+      {
+        "text": "home",
+        "match": "BROAD"
+      },
+      {
+        "text": "countertop",
+        "match": "BROAD"
+      },
+      {
+        "text": "floor",
+        "match": "BROAD"
+      },
+      {
+        "text": "window tint",
+        "match": "BROAD"
+      },
+      {
+        "text": "car wash",
+        "match": "BROAD"
+      },
+      {
+        "text": "detailing job",
+        "match": "BROAD"
+      },
+      {
+        "text": "franchise",
+        "match": "BROAD"
+      }
+    ]
+  },
+  "universal": {
+    "keywords": [],
+    "negative_keywords": [
+      {
+        "text": "diy",
+        "match": "BROAD"
+      },
+      {
+        "text": "do it yourself",
+        "match": "BROAD"
+      },
+      {
+        "text": "kit",
+        "match": "BROAD"
+      },
+      {
+        "text": "kits",
+        "match": "BROAD"
+      },
+      {
+        "text": "spray",
+        "match": "BROAD"
+      },
+      {
+        "text": "spray coating",
+        "match": "BROAD"
+      },
+      {
+        "text": "ceramic spray",
+        "match": "BROAD"
+      },
+      {
+        "text": "ceramic wax",
+        "match": "BROAD"
+      },
+      {
+        "text": "wax",
+        "match": "BROAD"
+      },
+      {
+        "text": "car wax",
+        "match": "BROAD"
+      },
+      {
+        "text": "sealant",
+        "match": "BROAD"
+      },
+      {
+        "text": "paint sealant",
+        "match": "BROAD"
+      },
+      {
+        "text": "polish",
+        "match": "BROAD"
+      },
+      {
+        "text": "polishing",
+        "match": "BROAD"
+      },
+      {
+        "text": "compound",
+        "match": "BROAD"
+      },
+      {
+        "text": "buffing",
+        "match": "BROAD"
+      },
+      {
+        "text": "how to",
+        "match": "BROAD"
+      },
+      {
+        "text": "what is",
+        "match": "BROAD"
+      },
+      {
+        "text": "reddit",
+        "match": "BROAD"
+      },
+      {
+        "text": "youtube",
+        "match": "BROAD"
+      },
+      {
+        "text": "tiktok",
+        "match": "BROAD"
+      },
+      {
+        "text": "instagram",
+        "match": "BROAD"
+      },
+      {
+        "text": "amazon",
+        "match": "BROAD"
+      },
+      {
+        "text": "walmart",
+        "match": "BROAD"
+      },
+      {
+        "text": "ebay",
+        "match": "BROAD"
+      },
+      {
+        "text": "aliexpress",
+        "match": "BROAD"
+      },
+      {
+        "text": "temu",
+        "match": "BROAD"
+      },
+      {
+        "text": "wholesale",
+        "match": "BROAD"
+      },
+      {
+        "text": "bulk",
+        "match": "BROAD"
+      },
+      {
+        "text": "supplier",
+        "match": "BROAD"
+      },
+      {
+        "text": "distributor",
+        "match": "BROAD"
+      },
+      {
+        "text": "manufacturer",
+        "match": "BROAD"
+      },
+      {
+        "text": "training",
+        "match": "BROAD"
+      },
+      {
+        "text": "course",
+        "match": "BROAD"
+      },
+      {
+        "text": "classes",
+        "match": "BROAD"
+      },
+      {
+        "text": "certification",
+        "match": "BROAD"
+      },
+      {
+        "text": "certified",
+        "match": "BROAD"
+      },
+      {
+        "text": "school",
+        "match": "BROAD"
+      },
+      {
+        "text": "jobs",
+        "match": "BROAD"
+      },
+      {
+        "text": "job",
+        "match": "BROAD"
+      },
+      {
+        "text": "career",
+        "match": "BROAD"
+      },
+      {
+        "text": "careers",
+        "match": "BROAD"
+      },
+      {
+        "text": "employment",
+        "match": "BROAD"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD"
+      },
+      {
+        "text": "apprentice",
+        "match": "BROAD"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD"
+      },
+      {
+        "text": "franchise",
+        "match": "BROAD"
+      },
+      {
+        "text": "franchising",
+        "match": "BROAD"
+      },
+      {
+        "text": "business for sale",
+        "match": "BROAD"
+      },
+      {
+        "text": "equipment",
+        "match": "BROAD"
+      },
+      {
+        "text": "machine",
+        "match": "BROAD"
+      },
+      {
+        "text": "machines",
+        "match": "BROAD"
+      },
+      {
+        "text": "buffer",
+        "match": "BROAD"
+      },
+      {
+        "text": "polisher",
+        "match": "BROAD"
+      },
+      {
+        "text": "orbital",
+        "match": "BROAD"
+      },
+      {
+        "text": "microfiber",
+        "match": "BROAD"
+      },
+      {
+        "text": "towel",
+        "match": "BROAD"
+      },
+      {
+        "text": "towels",
+        "match": "BROAD"
+      },
+      {
+        "text": "applicator",
+        "match": "BROAD"
+      },
+      {
+        "text": "applicators",
+        "match": "BROAD"
+      },
+      {
+        "text": "coating bottle",
+        "match": "BROAD"
+      },
+      {
+        "text": "coating product",
+        "match": "BROAD"
+      },
+      {
+        "text": "consumer product",
+        "match": "BROAD"
+      },
+      {
+        "text": "reviews",
+        "match": "BROAD"
+      },
+      {
+        "text": "review",
+        "match": "BROAD"
+      },
+      {
+        "text": "complaints",
+        "match": "BROAD"
+      },
+      {
+        "text": "complaint",
+        "match": "BROAD"
+      },
+      {
+        "text": "refund",
+        "match": "BROAD"
+      },
+      {
+        "text": "return",
+        "match": "BROAD"
+      },
+      {
+        "text": "coupon",
+        "match": "BROAD"
+      },
+      {
+        "text": "coupons",
+        "match": "BROAD"
+      },
+      {
+        "text": "promo code",
+        "match": "BROAD"
+      },
+      {
+        "text": "discount code",
+        "match": "BROAD"
+      },
+      {
+        "text": "cheap",
+        "match": "BROAD"
+      },
+      {
+        "text": "cheapest",
+        "match": "BROAD"
+      },
+      {
+        "text": "free coating giveaway",
+        "match": "BROAD"
+      },
+      {
+        "text": "used",
+        "match": "BROAD"
+      },
+      {
+        "text": "for sale",
+        "match": "BROAD"
+      },
+      {
+        "text": "marketplace",
+        "match": "BROAD"
+      },
+      {
+        "text": "rental",
+        "match": "BROAD"
+      },
+      {
+        "text": "rent",
+        "match": "BROAD"
+      },
+      {
+        "text": "lease",
+        "match": "BROAD"
+      },
+      {
+        "text": "motorcycle",
+        "match": "BROAD"
+      },
+      {
+        "text": "motorcycles",
+        "match": "BROAD"
+      },
+      {
+        "text": "boat",
+        "match": "BROAD"
+      },
+      {
+        "text": "boats",
+        "match": "BROAD"
+      },
+      {
+        "text": "rv",
+        "match": "BROAD"
+      },
+      {
+        "text": "rvs",
+        "match": "BROAD"
+      },
+      {
+        "text": "aircraft",
+        "match": "BROAD"
+      },
+      {
+        "text": "airplane",
+        "match": "BROAD"
+      },
+      {
+        "text": "bicycle",
+        "match": "BROAD"
+      },
+      {
+        "text": "bike",
+        "match": "BROAD"
+      },
+      {
+        "text": "bikes",
+        "match": "BROAD"
+      },
+      {
+        "text": "home",
+        "match": "BROAD"
+      },
+      {
+        "text": "house",
+        "match": "BROAD"
+      },
+      {
+        "text": "countertop",
+        "match": "BROAD"
+      },
+      {
+        "text": "countertops",
+        "match": "BROAD"
+      },
+      {
+        "text": "floor",
+        "match": "BROAD"
+      },
+      {
+        "text": "floors",
+        "match": "BROAD"
+      }
+    ]
+  },
+  "search_themes": [],
+  "assets": {
+    "callouts": [
+      {
+        "text": "Get A Free Quote"
+      },
+      {
+        "text": "Serving NJ Since 1987"
+      },
+      {
+        "text": "Premium-Grade Coatings"
+      },
+      {
+        "text": "Professional Application"
+      },
+      {
+        "text": "Hydrophobic Protection"
+      },
+      {
+        "text": "Deep Gloss Finish"
+      }
+    ],
+    "structured_snippets": [
+      {
+        "header": "Service catalog",
+        "values": [
+          "Ceramic Coating",
+          "Paint Protection Film",
+          "Auto Detailing",
+          "Window Tinting"
+        ]
+      }
+    ],
+    "sitelinks": [
+      {
+        "link_text": "Ceramic Coating",
+        "description1": "Protect Paint And Add Gloss",
+        "description2": "Request A Free Quote",
+        "url": "https://www.autoimage.com/ceramic-coating/"
+      },
+      {
+        "link_text": "Paint Protection Film",
+        "description1": "Help Shield Your Vehicle",
+        "description2": "Explore PPF Protection",
+        "url": "https://www.autoimage.com/paint-protection-film/"
+      },
+      {
+        "link_text": "Auto Detailing",
+        "description1": "Professional Vehicle Care",
+        "description2": "Explore Detailing Services",
+        "url": "https://www.autoimage.com/auto-detailing/"
+      },
+      {
+        "link_text": "View Our Gallery",
+        "description1": "See Completed Vehicle Work",
+        "description2": "Browse Ceramic Coating Jobs",
+        "url": "https://www.autoimage.com/gallery/"
+      },
+      {
+        "link_text": "Contact Auto Image",
+        "description1": "Choose Your NJ Location",
+        "description2": "Get Your Free Quote",
+        "url": "https://www.autoimage.com/contact-us/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5013 @@
+{
+  "slug": "eat-clean-bro",
+  "flight_slug": "busy-season-2026",
+  "cover": {
+    "client_name": "Eat Clean Bro",
+    "campaign_goal": "New Customers",
+    "ad_budget": "Campaign Brief Google $400/day + Meta $50/day",
+    "strategy_due_date": "",
+    "estimated_flight": {
+      "start": "2026-10-03",
+      "end": "2026-11-30",
+      "note": "Ads should be launched Monday-Thursday for quality assurance."
+    },
+    "platforms": {
+      "meta": true,
+      "google_ads": {
+        "enabled": true,
+        "search": false,
+        "pmax": true,
+        "dgen": false,
+        "youtube": false
+      },
+      "linkedin": false,
+      "tiktok": false,
+      "reddit": false,
+      "pinterest": false,
+      "lsa": false
+    },
+    "new_ad_accounts": "other",
+    "whatconverts": "no",
+    "audience_targeting_details": "Health-conscious adults, fitness achievers, busy professionals, and active households (ages 25\u201354) across the Eastern United States seeking fresh, chef-prepared, macro-balanced meals delivered to the door \u2014 never frozen, with a 30% off introductory offer for new customers.",
+    "offer_or_promo": "Busy with school, sports, dinners, holiday prep? Eat Clean Bro has you covered. Focus on convenience during Busy Season. 30% off for new customers.",
+    "call_to_action": "Order Now",
+    "creative_assets_url": "Pending from client",
+    "lead_follow_up": {
+      "retargeting_ad": true,
+      "email_automation": true,
+      "sms_automation": true
+    },
+    "notes_or_requests": "Live Doc 1FipJYvIjlvEiOK628QjYLrUybtkM1JLXZwSMo5QrBOs. Mitchell 2026-09-28: build Meta and Google PMax only. CID 283-763-7005. Geo: eastern half of the US (labels; do not invent zips). Redo research with current rules (industry TOV Google searches including competitor sites). Cover: same targeting as BETTERWITHBRO plus this geo override. Offer: busy-season convenience + 30% off new customers. CTA Order Now. Creative pending from client."
+  },
+  "budget": {
+    "status": "ok",
+    "client_slug": "eat-clean-bro",
+    "flight_slug": "busy-season-2026",
+    "budget_source": "Campaign Brief",
+    "currency": "USD",
+    "period": "daily",
+    "built_platforms": [
+      "meta",
+      "google_pmax"
+    ],
+    "vertical": "restaurants_food",
+    "timing": {
+      "flight_start": "2026-10-03",
+      "flight_end": "2026-11-30",
+      "days_in_flight": 59,
+      "month_day_basis": 30
+    },
+    "tiers": [
+      {
+        "name": "Good",
+        "multiplier": 0.8,
+        "suggested_ad_spend": 360.0,
+        "daily_spend": 360.0,
+        "monthly_spend": 10800.0,
+        "flight_total": 21240.0,
+        "estimated_cpc": 1.65,
+        "estimated_clicks": 218.2,
+        "estimated_conversions": 16.6,
+        "benchmark_ref": "google_search/restaurants_food/2026; meta_leads/restaurants_food/2025",
+        "lines": [
+          {
+            "platform": "google_pmax",
+            "campaign_type": "Performance Max",
+            "allocation_pct": 88.89,
+            "daily_spend": 320.0,
+            "monthly_spend": 9600.0,
+            "spend": 320.0,
+            "cpc": 1.95,
+            "cvr": 0.0411,
+            "clicks": 164.1,
+            "conversions": 6.7,
+            "benchmark_ref": "google_search/restaurants_food/2026",
+            "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+            "estimated_daily_clicks": 164.1,
+            "estimated_daily_conversions": 6.7,
+            "estimated_monthly_clicks": 4923.1,
+            "estimated_monthly_conversions": 202.3,
+            "audience_packages": [
+              "High-Protein Achievers",
+              "Time-Starved Professionals",
+              "Active Health-Conscious Households",
+              "Best Sellers & Introductory Offer"
+            ]
+          },
+          {
+            "platform": "meta",
+            "campaign_type": "Advantage+ / Purchase",
+            "allocation_pct": 11.11,
+            "daily_spend": 40.0,
+            "monthly_spend": 1200.0,
+            "spend": 40.0,
+            "cpc": 0.74,
+            "cvr": 0.1825,
+            "clicks": 54.1,
+            "conversions": 9.9,
+            "benchmark_ref": "meta_leads/restaurants_food/2025",
+            "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+            "estimated_daily_clicks": 54.1,
+            "estimated_daily_conversions": 9.9,
+            "estimated_monthly_clicks": 1621.6,
+            "estimated_monthly_conversions": 295.9,
+            "audience_packages": [
+              "High-Protein Achievers",
+              "Time-Starved Professionals",
+              "Active Health-Conscious Households",
+              "Best Sellers & Introductory Offer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Better",
+        "multiplier": 1.0,
+        "suggested_ad_spend": 450.0,
+        "daily_spend": 450.0,
+        "monthly_spend": 13500.0,
+        "flight_total": 26550.0,
+        "estimated_cpc": 1.65,
+        "estimated_clicks": 272.7,
+        "estimated_conversions": 20.7,
+        "benchmark_ref": "google_search/restaurants_food/2026; meta_leads/restaurants_food/2025",
+        "lines": [
+          {
+            "platform": "google_pmax",
+            "campaign_type": "Performance Max",
+            "allocation_pct": 88.89,
+            "daily_spend": 400.0,
+            "monthly_spend": 12000.0,
+            "spend": 400.0,
+            "cpc": 1.95,
+            "cvr": 0.0411,
+            "clicks": 205.1,
+            "conversions": 8.4,
+            "benchmark_ref": "google_search/restaurants_food/2026",
+            "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+            "estimated_daily_clicks": 205.1,
+            "estimated_daily_conversions": 8.4,
+            "estimated_monthly_clicks": 6153.8,
+            "estimated_monthly_conversions": 252.9,
+            "audience_packages": [
+              "High-Protein Achievers",
+              "Time-Starved Professionals",
+              "Active Health-Conscious Households",
+              "Best Sellers & Introductory Offer"
+            ]
+          },
+          {
+            "platform": "meta",
+            "campaign_type": "Advantage+ / Purchase",
+            "allocation_pct": 11.11,
+            "daily_spend": 50.0,
+            "monthly_spend": 1500.0,
+            "spend": 50.0,
+            "cpc": 0.74,
+            "cvr": 0.1825,
+            "clicks": 67.6,
+            "conversions": 12.3,
+            "benchmark_ref": "meta_leads/restaurants_food/2025",
+            "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+            "estimated_daily_clicks": 67.6,
+            "estimated_daily_conversions": 12.3,
+            "estimated_monthly_clicks": 2027.0,
+            "estimated_monthly_conversions": 369.9,
+            "audience_packages": [
+              "High-Protein Achievers",
+              "Time-Starved Professionals",
+              "Active Health-Conscious Households",
+              "Best Sellers & Introductory Offer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Best",
+        "multiplier": 1.25,
+        "suggested_ad_spend": 562.5,
+        "daily_spend": 562.5,
+        "monthly_spend": 16875.0,
+        "flight_total": 33187.5,
+        "estimated_cpc": 1.65,
+        "estimated_clicks": 340.9,
+        "estimated_conversions": 25.9,
+        "benchmark_ref": "google_search/restaurants_food/2026; meta_leads/restaurants_food/2025",
+        "lines": [
+          {
+            "platform": "google_pmax",
+            "campaign_type": "Performance Max",
+            "allocation_pct": 88.89,
+            "daily_spend": 500.0,
+            "monthly_spend": 15000.0,
+            "spend": 500.0,
+            "cpc": 1.95,
+            "cvr": 0.0411,
+            "clicks": 256.4,
+            "conversions": 10.5,
+            "benchmark_ref": "google_search/restaurants_food/2026",
+            "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+            "estimated_daily_clicks": 256.4,
+            "estimated_daily_conversions": 10.5,
+            "estimated_monthly_clicks": 7692.3,
+            "estimated_monthly_conversions": 316.2,
+            "audience_packages": [
+              "High-Protein Achievers",
+              "Time-Starved Professionals",
+              "Active Health-Conscious Households",
+              "Best Sellers & Introductory Offer"
+            ]
+          },
+          {
+            "platform": "meta",
+            "campaign_type": "Advantage+ / Purchase",
+            "allocation_pct": 11.11,
+            "daily_spend": 62.5,
+            "monthly_spend": 1875.0,
+            "spend": 62.5,
+            "cpc": 0.74,
+            "cvr": 0.1825,
+            "clicks": 84.5,
+            "conversions": 15.4,
+            "benchmark_ref": "meta_leads/restaurants_food/2025",
+            "formula": "clicks = spend / cpc; conversions = clicks * cvr",
+            "estimated_daily_clicks": 84.5,
+            "estimated_daily_conversions": 15.4,
+            "estimated_monthly_clicks": 2533.8,
+            "estimated_monthly_conversions": 462.4,
+            "audience_packages": [
+              "High-Protein Achievers",
+              "Time-Starved Professionals",
+              "Active Health-Conscious Households",
+              "Best Sellers & Introductory Offer"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Spend locked to Campaign Brief: Google $400/day + Meta $50/day ($450/day Better).",
+      "PMax proxies google_search/restaurants_food/2026 ($1.95 CPC, 4.11% CVR).",
+      "Meta uses meta_leads/restaurants_food/2025 ($0.74 CPC, 18.25% CVR)."
+    ]
+  },
+  "targeting": {
+    "client_slug": "eat-clean-bro",
+    "flight_slug": "busy-season-2026",
+    "status": "ok",
+    "special_ad_category": "NONE",
+    "geo_needs_confirmation": true,
+    "cta": "ORDER_NOW",
+    "client_description": "Health-conscious adults, fitness achievers, busy professionals, and active households (ages 25\u201354) across the Eastern United States seeking fresh, chef-prepared, macro-balanced meals delivered to the door \u2014 never frozen, with a 30% off introductory offer for new customers.",
+    "client_description_table": {
+      "age_range": "25\u201354",
+      "gender": "All (Men and Women)",
+      "income": "Middle-to-upper income (household top 10%\u201350%)",
+      "geo_targets": "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)",
+      "interests_behaviors": "High-protein nutrition, strength and fitness training, clean eating, convenient meal prep, healthy living, busy professional lifestyle, heat-and-eat convenience",
+      "exclusions": "Non-service areas outside the Eastern US delivery footprint",
+      "notes": "Fresh, chef-prepared, never-frozen meals delivered to homes and offices. Delivery windows vary by zone. Active 30% off introductory offer for new customers."
+    },
+    "audience_packages": [
+      {
+        "name": "High-Protein Achievers",
+        "rationale": "Gym-goers and macro counters shopping 40g+ protein meals without Sunday batch-cook."
+      },
+      {
+        "name": "Time-Starved Professionals",
+        "rationale": "Busy professionals replacing takeout with 2-minute chef meals."
+      },
+      {
+        "name": "Active Health-Conscious Households",
+        "rationale": "Couples and parents who want dietitian-approved weeknight dinners without cooking from scratch."
+      },
+      {
+        "name": "Best Sellers & Introductory Offer",
+        "rationale": "Intro 30% new-customer overlay on best-selling dishes (PMax/keywords brand + offer group)."
+      }
+    ],
+    "shared": {
+      "status": "ok",
+      "audiences": [
+        {
+          "name": "High-Protein Achievers",
+          "age_range": [
+            "25\u201354"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Top 10%",
+            "11\u201320%",
+            "21\u201330%",
+            "31\u201340%",
+            "41\u201350%"
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "interests_behaviors": [
+            "Physical fitness",
+            "Weight training",
+            "Bodybuilding",
+            "Nutrition",
+            "Gyms"
+          ],
+          "exclusions": [
+            "Non-service areas outside the Eastern US delivery footprint"
+          ]
+        },
+        {
+          "name": "Time-Starved Professionals",
+          "age_range": [
+            "25\u201354"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Top 10%",
+            "11\u201320%",
+            "21\u201330%",
+            "31\u201340%",
+            "41\u201350%"
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "interests_behaviors": [
+            "Restaurants (Fast casual)",
+            "Nutrition",
+            "Cooking (Recipes)",
+            "Dieting"
+          ],
+          "exclusions": [
+            "Non-service areas outside the Eastern US delivery footprint"
+          ]
+        },
+        {
+          "name": "Active Health-Conscious Households",
+          "age_range": [
+            "25\u201354"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Top 10%",
+            "11\u201320%",
+            "21\u201330%",
+            "31\u201340%",
+            "41\u201350%"
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "interests_behaviors": [
+            "Nutrition",
+            "Physical fitness",
+            "Restaurants (Fast casual)",
+            "Cooking (Recipes)"
+          ],
+          "exclusions": [
+            "Non-service areas outside the Eastern US delivery footprint"
+          ]
+        },
+        {
+          "name": "Best Sellers & Introductory Offer",
+          "age_range": [
+            "25\u201354"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Top 10%",
+            "11\u201320%",
+            "21\u201330%",
+            "31\u201340%",
+            "41\u201350%"
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "interests_behaviors": [
+            "Restaurants (Fast casual)",
+            "Nutrition",
+            "Dieting",
+            "Cooking (Recipes)"
+          ],
+          "exclusions": [
+            "Non-service areas outside the Eastern US delivery footprint"
+          ]
+        }
+      ]
+    },
+    "google": {
+      "status": "ok",
+      "campaign_types": {
+        "search": false,
+        "pmax": true,
+        "dgen": false,
+        "youtube": false
+      },
+      "search": {
+        "status": "skipped",
+        "reason": "Search is not on this Brief."
+      },
+      "pmax": {
+        "status": "ok",
+        "note": "Four asset groups matching named packages. Signals are not a hard cap."
+      },
+      "dgen": {
+        "status": "skipped",
+        "reason": "Not on this Brief."
+      },
+      "youtube": {
+        "status": "skipped",
+        "reason": "YouTube is not a built campaign type on this Brief."
+      },
+      "audiences": [
+        {
+          "name": "High-Protein Achievers",
+          "campaign_types": [
+            "pmax"
+          ],
+          "age_range": [
+            {
+              "id": "AGE_RANGE_25_34",
+              "label": "25\u201334"
+            },
+            {
+              "id": "AGE_RANGE_35_44",
+              "label": "35\u201344"
+            },
+            {
+              "id": "AGE_RANGE_45_54",
+              "label": "45\u201354"
+            }
+          ],
+          "gender": [
+            {
+              "id": "MALE",
+              "label": "Male"
+            },
+            {
+              "id": "FEMALE",
+              "label": "Female"
+            }
+          ],
+          "parental_status": [
+            {
+              "id": "PARENT",
+              "label": "Parent"
+            },
+            {
+              "id": "NOT_A_PARENT",
+              "label": "Not a parent"
+            }
+          ],
+          "income": [
+            {
+              "id": "INCOME_RANGE_90_UP",
+              "label": "Top 10%"
+            },
+            {
+              "id": "INCOME_RANGE_80_90",
+              "label": "11\u201320%"
+            },
+            {
+              "id": "INCOME_RANGE_70_80",
+              "label": "21\u201330%"
+            },
+            {
+              "id": "INCOME_RANGE_60_70",
+              "label": "31\u201340%"
+            },
+            {
+              "id": "INCOME_RANGE_50_60",
+              "label": "41\u201350%"
+            }
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "custom_audiences": [
+            "Customer Match \u2014 past purchasers as PMax audience signal",
+            "Website visitors (30\u201390 day) as audience signal",
+            "Cart abandoners (30 day) as audience signal"
+          ],
+          "search_history_seed": [
+            "high protein meal delivery",
+            "high protein prepared meals",
+            "fresh high protein meals delivered",
+            "bodybuilder meal delivery",
+            "gym meal prep delivery",
+            "macro friendly meal delivery",
+            "high protein low carb meals delivered",
+            "40g protein meal delivery",
+            "bodybuilding meal prep service",
+            "fitness meal delivery service",
+            "pre cooked gym meals",
+            "high protein dinner delivery",
+            "muscle building meal delivery",
+            "macro counted meals delivered",
+            "ready to eat high protein meals",
+            "lean protein meal prep delivery",
+            "high protein lunch delivery",
+            "clean high protein meals",
+            "high protein meal delivery service",
+            "high protein fresh meals",
+            "fresh prepared gym meals",
+            "workout meal delivery",
+            "post workout meals delivered",
+            "clean bulking meal delivery",
+            "high protein chicken meal prep",
+            "steak and rice meal prep delivery",
+            "high protein clean meals delivered",
+            "weight training meal prep",
+            "athletic meal prep service",
+            "crossfit meal delivery",
+            "macro balanced meals delivered",
+            "ready made fitness meals",
+            "chef cooked high protein meals",
+            "healthy high protein food delivery",
+            "high protein heat and eat meals",
+            "fresh high protein food delivered",
+            "high protein ready meals",
+            "macro tracked meal prep",
+            "high protein diet delivery",
+            "clean eating high protein meals",
+            "gourmet high protein meals",
+            "high protein meal delivery eastern us",
+            "high protein meals delivered fresh",
+            "bodybuilding food delivery",
+            "high protein weekly meal delivery",
+            "fresh prepared protein meals",
+            "fitness food delivery service",
+            "high protein prepped meals",
+            "clean prepared fitness food",
+            "high protein meal prep subscription"
+          ],
+          "browsing_history_seed": [
+            "https://cleaneatzkitchen.com/collections/high-protein",
+            "https://mightymeals.com/menu",
+            "https://www.factor75.com/plans",
+            "https://www.trifectanutrition.com/meal-plans",
+            "https://megafitmeals.com/meals",
+            "https://www.iconmeals.com/collections/signature-menu",
+            "https://freshnlean.com/protein-plus",
+            "https://www.cookunity.com/explore-chefs",
+            "https://eatfrescousa.com/meals",
+            "https://cateredfit.com/meal-plans",
+            "https://www.bodybuilding.com/nutrition",
+            "https://www.muscleandfitness.com/nutrition",
+            "https://www.menshealth.com/nutrition",
+            "https://www.myfitnesspal.com",
+            "https://barbend.com/nutrition",
+            "https://generationiron.com/nutrition",
+            "https://www.fitmencook.com/recipes",
+            "https://simplyplated.com/menu",
+            "https://fit-flavors.com/collections/all-meals",
+            "https://kettlebellkitchen.com",
+            "https://iceagemeals.net",
+            "https://paleopro.com",
+            "https://www.t-nation.com/diet-fat-loss",
+            "https://athleteplate.com",
+            "https://primalfusionmeals.com",
+            "https://www.trifectanutrition.com"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "affinity/sports_fitness/health_fitness_buffs",
+              "label": "Health & Fitness Buffs"
+            },
+            {
+              "id": "in_market/sports_fitness/fitness_equipment_weights",
+              "label": "Fitness Equipment (Weights)"
+            },
+            {
+              "id": "affinity/food_dining/foodies",
+              "label": "Foodies"
+            },
+            {
+              "id": "affinity/food_dining/frequently_dines_out_dinner",
+              "label": "Frequently Dines Out (Dinner)"
+            }
+          ],
+          "exclusions": [
+            "Non-service areas outside the Eastern US delivery footprint"
+          ],
+          "first_party_audiences": [
+            "Customer Match",
+            "Site visitors",
+            "Checkout abandoners"
+          ]
+        },
+        {
+          "name": "Time-Starved Professionals",
+          "campaign_types": [
+            "pmax"
+          ],
+          "age_range": [
+            {
+              "id": "AGE_RANGE_25_34",
+              "label": "25\u201334"
+            },
+            {
+              "id": "AGE_RANGE_35_44",
+              "label": "35\u201344"
+            },
+            {
+              "id": "AGE_RANGE_45_54",
+              "label": "45\u201354"
+            }
+          ],
+          "gender": [
+            {
+              "id": "MALE",
+              "label": "Male"
+            },
+            {
+              "id": "FEMALE",
+              "label": "Female"
+            }
+          ],
+          "parental_status": [
+            {
+              "id": "PARENT",
+              "label": "Parent"
+            },
+            {
+              "id": "NOT_A_PARENT",
+              "label": "Not a parent"
+            }
+          ],
+          "income": [
+            {
+              "id": "INCOME_RANGE_90_UP",
+              "label": "Top 10%"
+            },
+            {
+              "id": "INCOME_RANGE_80_90",
+              "label": "11\u201320%"
+            },
+            {
+              "id": "INCOME_RANGE_70_80",
+              "label": "21\u201330%"
+            },
+            {
+              "id": "INCOME_RANGE_60_70",
+              "label": "31\u201340%"
+            },
+            {
+              "id": "INCOME_RANGE_50_60",
+              "label": "41\u201350%"
+            }
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "custom_audiences": [
+            "Customer Match \u2014 past purchasers as PMax audience signal",
+            "Website visitors (30\u201390 day) as audience signal",
+            "Cart abandoners (30 day) as audience signal"
+          ],
+          "search_history_seed": [
+            "healthy meal delivery for busy professionals",
+            "ready to eat healthy meals delivered",
+            "heat and eat clean meals",
+            "fresh prepared meals delivered to office",
+            "busy professional meal prep service",
+            "executive healthy meal delivery",
+            "chef prepared meals ready in 2 minutes",
+            "no cooking healthy meal delivery",
+            "fresh prepared dinners delivered",
+            "healthy corporate lunch delivery",
+            "weekly prepared meal delivery",
+            "fresh never frozen meal delivery",
+            "convenience meal prep delivery",
+            "clean prepared meals delivered weekly",
+            "nutritious ready meals for work",
+            "time saving healthy meal delivery",
+            "ready to heat gourmet meals",
+            "quick healthy dinners delivered",
+            "healthy heat and serve meals",
+            "pre made meals delivered fresh",
+            "work lunch meal prep delivery",
+            "healthy takeout alternative delivery",
+            "single serve healthy prepared meals",
+            "effortless healthy eating delivery",
+            "healthy meals delivered to home",
+            "skip the grocery store meal delivery",
+            "premium prepared meal delivery",
+            "fresh dinner delivery service",
+            "healthy meals ready in microwave",
+            "weekly clean meal delivery service",
+            "pre cooked healthy meals delivered",
+            "convenient clean food delivery",
+            "healthy meals delivered no cooking",
+            "chef made meals delivered fresh",
+            "nutritious prepared meals delivery",
+            "weekday meal delivery service",
+            "fresh healthy lunches delivered",
+            "ready to eat clean food delivery",
+            "healthy dinner prep delivered",
+            "microwave ready clean meals",
+            "fast healthy meals delivered",
+            "fresh meal delivery tri state",
+            "gourmet ready to eat meals delivered",
+            "clean eating prepared dinner delivery",
+            "premium ready meals delivery",
+            "fresh chef cooked meal service",
+            "healthy weekly food delivery",
+            "instant healthy meal delivery",
+            "fresh pre cooked meals for adults",
+            "reliable fresh meal delivery"
+          ],
+          "browsing_history_seed": [
+            "https://www.factor75.com",
+            "https://www.cookunity.com",
+            "https://mightymeals.com",
+            "https://cleaneatzkitchen.com",
+            "https://freshnlean.com",
+            "https://www.bistromd.com",
+            "https://www.sunbasket.com",
+            "https://www.greenchef.com",
+            "https://www.hellofresh.com",
+            "https://www.blueapron.com",
+            "https://www.homechef.com",
+            "https://www.daily-harvest.com",
+            "https://www.thistle.co",
+            "https://www.splendidspoon.com",
+            "https://www.sakara.com",
+            "https://www.epicured.com",
+            "https://cateredfit.com",
+            "https://eatfrescousa.com",
+            "https://www.bonappetit.com",
+            "https://www.eatingwell.com",
+            "https://www.cookinglight.com",
+            "https://www.wsj.com/lifestyle",
+            "https://www.fastcompany.com",
+            "https://www.forbes.com/lifestyle",
+            "https://time.com/collection/guide-to-healthy-eating",
+            "https://www.delish.com"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "affinity/lifestyles_hobbies/business_professionals",
+              "label": "Business Professionals"
+            },
+            {
+              "id": "affinity/food_dining/foodies",
+              "label": "Foodies"
+            },
+            {
+              "id": "affinity/food_dining/frequently_dines_out_lunch",
+              "label": "Frequently Dines Out (Lunch)"
+            },
+            {
+              "id": "affinity/food_dining/cooking_enthusiasts_30_minute_chefs",
+              "label": "Cooking Enthusiasts (30 Minute Chefs)"
+            }
+          ],
+          "exclusions": [
+            "Non-service areas outside the Eastern US delivery footprint"
+          ],
+          "first_party_audiences": [
+            "Customer Match",
+            "Site visitors",
+            "Checkout abandoners"
+          ]
+        },
+        {
+          "name": "Active Health-Conscious Households",
+          "campaign_types": [
+            "pmax"
+          ],
+          "age_range": [
+            {
+              "id": "AGE_RANGE_25_34",
+              "label": "25\u201334"
+            },
+            {
+              "id": "AGE_RANGE_35_44",
+              "label": "35\u201344"
+            },
+            {
+              "id": "AGE_RANGE_45_54",
+              "label": "45\u201354"
+            }
+          ],
+          "gender": [
+            {
+              "id": "MALE",
+              "label": "Male"
+            },
+            {
+              "id": "FEMALE",
+              "label": "Female"
+            }
+          ],
+          "parental_status": [
+            {
+              "id": "PARENT",
+              "label": "Parent"
+            }
+          ],
+          "income": [
+            {
+              "id": "INCOME_RANGE_90_UP",
+              "label": "Top 10%"
+            },
+            {
+              "id": "INCOME_RANGE_80_90",
+              "label": "11\u201320%"
+            },
+            {
+              "id": "INCOME_RANGE_70_80",
+              "label": "21\u201330%"
+            },
+            {
+              "id": "INCOME_RANGE_60_70",
+              "label": "31\u201340%"
+            },
+            {
+              "id": "INCOME_RANGE_50_60",
+              "label": "41\u201350%"
+            }
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "custom_audiences": [
+            "Customer Match \u2014 past purchasers as PMax audience signal",
+            "Website visitors (30\u201390 day) as audience signal",
+            "Cart abandoners (30 day) as audience signal"
+          ],
+          "search_history_seed": [
+            "clean eating meal delivery",
+            "clean food delivery service",
+            "fresh healthy meals delivered to door",
+            "dietitian approved meal delivery",
+            "preservative free meal delivery",
+            "wholesome prepared meal delivery",
+            "all natural fresh meal prep",
+            "healthy family dinner delivery",
+            "clean eating weekly delivery",
+            "clean prepared meals for couples",
+            "real food meal delivery service",
+            "healthy prepared meals no junk",
+            "clean ingredient meal delivery",
+            "fresh nutritious meals delivered",
+            "healthy weekly meal boxes delivered",
+            "clean food prepared meals",
+            "dietitian designed meals delivered",
+            "healthy dinner delivery service",
+            "wholesome heat and eat meals",
+            "clean eating food service",
+            "fresh wholesome meals delivered",
+            "healthy lifestyle meal delivery",
+            "balanced nutrition meal delivery",
+            "clean prepared lunches and dinners",
+            "chef prepared healthy meals delivered",
+            "fresh whole food meal delivery",
+            "guilt free meal delivery service",
+            "healthy ready made dinner delivery",
+            "clean eating fresh meal service",
+            "healthy food boxes delivered fresh",
+            "nutritious dinner delivery",
+            "fresh natural meal delivery",
+            "clean eating meal prep service",
+            "quality ingredient meal delivery",
+            "fresh prepared clean eating food",
+            "wholesome pre cooked food delivery",
+            "dietitian recommended meal delivery",
+            "clean healthy meals ready to heat",
+            "fresh prepared healthy dinner",
+            "real food ready to eat meals",
+            "healthy eating made easy delivery",
+            "nutritious pre cooked meals",
+            "clean eating dinner delivery service",
+            "healthy meal service eastern us",
+            "fresh clean food delivered",
+            "wholesome ready meals delivered",
+            "clean eating delivery tri state",
+            "balanced prepared meals delivered",
+            "fresh healthy lifestyle meals",
+            "clean meal delivery service"
+          ],
+          "browsing_history_seed": [
+            "https://www.factor75.com",
+            "https://cleaneatzkitchen.com",
+            "https://mightymeals.com",
+            "https://www.cookunity.com",
+            "https://www.greenchef.com",
+            "https://www.sunbasket.com",
+            "https://www.hellofresh.com",
+            "https://www.homechef.com",
+            "https://www.blueapron.com",
+            "https://freshnlean.com",
+            "https://www.bistromd.com",
+            "https://www.eatingwell.com",
+            "https://www.parents.com/recipes/healthy",
+            "https://www.thekitchn.com",
+            "https://www.realsimple.com/food-recipes",
+            "https://www.tasteofhome.com/healthy-recipes",
+            "https://www.goodhousekeeping.com/food-recipes",
+            "https://www.foodnetwork.com/healthy",
+            "https://www.allrecipes.com/recipes/84/healthy-recipes",
+            "https://www.skinnytaste.com",
+            "https://damndelicious.net",
+            "https://pinchofyum.com",
+            "https://cookieandkate.com",
+            "https://www.wellplated.com",
+            "https://www.epicurious.com",
+            "https://www.simplyrecipes.com"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "affinity/lifestyles_hobbies/family-focused",
+              "label": "Family-Focused"
+            },
+            {
+              "id": "affinity/food_dining/foodies",
+              "label": "Foodies"
+            },
+            {
+              "id": "affinity/sports_fitness/health_fitness_buffs",
+              "label": "Health & Fitness Buffs"
+            },
+            {
+              "id": "affinity/food_dining/frequently_dines_out_dinner",
+              "label": "Frequently Dines Out (Dinner)"
+            }
+          ],
+          "exclusions": [
+            "Non-service areas outside the Eastern US delivery footprint"
+          ],
+          "first_party_audiences": [
+            "Customer Match",
+            "Site visitors",
+            "Checkout abandoners"
+          ]
+        },
+        {
+          "name": "Best Sellers & Introductory Offer",
+          "campaign_types": [
+            "pmax"
+          ],
+          "age_range": [
+            {
+              "id": "AGE_RANGE_25_34",
+              "label": "25\u201334"
+            },
+            {
+              "id": "AGE_RANGE_35_44",
+              "label": "35\u201344"
+            },
+            {
+              "id": "AGE_RANGE_45_54",
+              "label": "45\u201354"
+            }
+          ],
+          "gender": [
+            {
+              "id": "MALE",
+              "label": "Male"
+            },
+            {
+              "id": "FEMALE",
+              "label": "Female"
+            }
+          ],
+          "parental_status": [
+            {
+              "id": "PARENT",
+              "label": "Parent"
+            },
+            {
+              "id": "NOT_A_PARENT",
+              "label": "Not a parent"
+            }
+          ],
+          "income": [
+            {
+              "id": "INCOME_RANGE_90_UP",
+              "label": "Top 10%"
+            },
+            {
+              "id": "INCOME_RANGE_80_90",
+              "label": "11\u201320%"
+            },
+            {
+              "id": "INCOME_RANGE_70_80",
+              "label": "21\u201330%"
+            },
+            {
+              "id": "INCOME_RANGE_60_70",
+              "label": "31\u201340%"
+            },
+            {
+              "id": "INCOME_RANGE_50_60",
+              "label": "41\u201350%"
+            }
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "custom_audiences": [
+            "Customer Match \u2014 past purchasers as PMax audience signal",
+            "Website visitors (30\u201390 day) as audience signal",
+            "Cart abandoners (30 day) as audience signal"
+          ],
+          "search_history_seed": [
+            "eat clean bro meal delivery",
+            "eat clean bro discount code",
+            "eat clean bro new customer offer",
+            "eat clean bro 30 percent off",
+            "eat clean bro menu",
+            "eat clean bro promo",
+            "eat clean bro best sellers",
+            "eat clean bro reviews",
+            "eat clean bro order online",
+            "eat clean bro delivery area",
+            "eat clean bro new jersey delivery",
+            "eat clean bro nyc delivery",
+            "eat clean bro eastern us delivery",
+            "eat clean bro prepared meals",
+            "eat clean bro chicken parm",
+            "eat clean bro bro bq crack",
+            "fresh prepared meal delivery offer",
+            "meal prep delivery 30 off",
+            "new customer meal prep discount",
+            "first time meal delivery discount",
+            "best prepared meal delivery service",
+            "top rated meal delivery service",
+            "best fresh meal delivery service",
+            "affordable fresh meal delivery",
+            "chef prepared meal delivery deals",
+            "weekly meal prep delivery promo",
+            "fresh meal delivery coupon code",
+            "healthy meal prep delivery deal",
+            "best healthy food delivery service",
+            "fresh dinner delivery promo",
+            "fresh prepared food delivery service",
+            "meal prep service special offer",
+            "healthy meal delivery intro discount",
+            "best tasting meal prep delivery",
+            "fresh meals delivered discount",
+            "ready to eat meal delivery trial",
+            "fresh healthy food delivery offer",
+            "meal prep delivery sale",
+            "high protein meal delivery discount",
+            "clean eating meal delivery coupon",
+            "prepared meals delivery promotion",
+            "top fresh meal prep service",
+            "gourmet meal delivery new customer",
+            "order fresh meals online delivery",
+            "weekly food delivery discount",
+            "ready meals delivery promo code",
+            "healthy food delivery eastern states",
+            "order healthy meals delivered",
+            "best fresh dinner delivery",
+            "fresh meal prep intro offer"
+          ],
+          "browsing_history_seed": [
+            "https://cleaneatzkitchen.com",
+            "https://www.factor75.com",
+            "https://mightymeals.com",
+            "https://www.cookunity.com",
+            "https://www.trifectanutrition.com",
+            "https://eatfrescousa.com",
+            "https://cateredfit.com",
+            "https://megafitmeals.com",
+            "https://freshnlean.com",
+            "https://www.bistromd.com",
+            "https://www.sunbasket.com",
+            "https://www.greenchef.com",
+            "https://www.hellofresh.com",
+            "https://www.blueapron.com",
+            "https://www.homechef.com",
+            "https://www.retailmenot.com/view/factor75.com",
+            "https://www.coupons.com",
+            "https://slickdeals.net",
+            "https://www.dealnews.com",
+            "https://www.foodandwine.com",
+            "https://www.eater.com",
+            "https://www.thrillist.com/eat",
+            "https://www.tastingtable.com",
+            "https://www.saveur.com",
+            "https://www.seriouseats.com",
+            "https://www.honey.com"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "affinity/shoppers/value_seekers",
+              "label": "Value Seekers"
+            },
+            {
+              "id": "affinity/shoppers/bargain_hunters",
+              "label": "Bargain Hunters"
+            },
+            {
+              "id": "affinity/food_dining/foodies",
+              "label": "Foodies"
+            },
+            {
+              "id": "affinity/food_dining/frequently_dines_out_dinner",
+              "label": "Frequently Dines Out (Dinner)"
+            }
+          ],
+          "exclusions": [
+            "Non-service areas outside the Eastern US delivery footprint"
+          ],
+          "first_party_audiences": [
+            "Customer Match",
+            "Site visitors",
+            "Checkout abandoners"
+          ]
+        }
+      ]
+    },
+    "meta": {
+      "status": "ok",
+      "special_ad_category": "NONE",
+      "audiences": [
+        {
+          "name": "High-Protein Achievers",
+          "age_range": [
+            "25\u201354"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Top 10%",
+            "11\u201320%",
+            "21\u201330%",
+            "31\u201340%",
+            "41\u201350%"
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "interests/fitness_and_wellness/physical_fitness",
+              "label": "Physical fitness"
+            },
+            {
+              "id": "interests/fitness_and_wellness/weight_training",
+              "label": "Weight training"
+            },
+            {
+              "id": "interests/fitness_and_wellness/bodybuilding",
+              "label": "Bodybuilding"
+            },
+            {
+              "id": "interests/fitness_and_wellness/nutrition",
+              "label": "Nutrition"
+            },
+            {
+              "id": "interests/fitness_and_wellness/gyms",
+              "label": "Gyms"
+            }
+          ],
+          "custom_audiences": [
+            "Website visitors (30\u201390 days)",
+            "Video viewers and Meta engagers (90 days)",
+            "Customer Match / lapsed purchasers"
+          ],
+          "exclusions": [
+            "Recent 7-day purchasers"
+          ],
+          "cta": "ORDER_NOW",
+          "landing_page": "https://eatcleanbro.com/collections/high-protein"
+        },
+        {
+          "name": "Time-Starved Professionals",
+          "age_range": [
+            "25\u201354"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Top 10%",
+            "11\u201320%",
+            "21\u201330%",
+            "31\u201340%",
+            "41\u201350%"
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "interests/food_and_drink/restaurants_fast_casual",
+              "label": "Restaurants (Fast casual)"
+            },
+            {
+              "id": "interests/fitness_and_wellness/nutrition",
+              "label": "Nutrition"
+            },
+            {
+              "id": "interests/food_and_drink/cooking_recipes",
+              "label": "Cooking (Recipes)"
+            },
+            {
+              "id": "interests/fitness_and_wellness/dieting",
+              "label": "Dieting"
+            }
+          ],
+          "custom_audiences": [
+            "Website visitors (30\u201390 days)",
+            "Video viewers and Meta engagers (90 days)",
+            "Customer Match / lapsed purchasers"
+          ],
+          "exclusions": [
+            "Recent 7-day purchasers"
+          ],
+          "cta": "ORDER_NOW",
+          "landing_page": "https://eatcleanbro.com/collections/best-sellers"
+        },
+        {
+          "name": "Active Health-Conscious Households",
+          "age_range": [
+            "25\u201354"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Top 10%",
+            "11\u201320%",
+            "21\u201330%",
+            "31\u201340%",
+            "41\u201350%"
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "interests/fitness_and_wellness/nutrition",
+              "label": "Nutrition"
+            },
+            {
+              "id": "interests/fitness_and_wellness/physical_fitness",
+              "label": "Physical fitness"
+            },
+            {
+              "id": "interests/food_and_drink/restaurants_fast_casual",
+              "label": "Restaurants (Fast casual)"
+            },
+            {
+              "id": "interests/food_and_drink/cooking_recipes",
+              "label": "Cooking (Recipes)"
+            }
+          ],
+          "custom_audiences": [
+            "Website visitors (30\u201390 days)",
+            "Video viewers and Meta engagers (90 days)",
+            "Customer Match / lapsed purchasers"
+          ],
+          "exclusions": [
+            "Recent 7-day purchasers"
+          ],
+          "cta": "ORDER_NOW",
+          "landing_page": "https://eatcleanbro.com/"
+        },
+        {
+          "name": "Best Sellers & Introductory Offer",
+          "age_range": [
+            "25\u201354"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Top 10%",
+            "11\u201320%",
+            "21\u201330%",
+            "31\u201340%",
+            "41\u201350%"
+          ],
+          "geo_targets": [
+            "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "interests/food_and_drink/restaurants_fast_casual",
+              "label": "Restaurants (Fast casual)"
+            },
+            {
+              "id": "interests/fitness_and_wellness/nutrition",
+              "label": "Nutrition"
+            },
+            {
+              "id": "interests/fitness_and_wellness/dieting",
+              "label": "Dieting"
+            },
+            {
+              "id": "interests/food_and_drink/cooking_recipes",
+              "label": "Cooking (Recipes)"
+            }
+          ],
+          "custom_audiences": [
+            "Website visitors (30\u201390 days)",
+            "Video viewers and Meta engagers (90 days)",
+            "Customer Match / lapsed purchasers"
+          ],
+          "exclusions": [
+            "Existing active customers (new-customer 30% acquisition)"
+          ],
+          "cta": "ORDER_NOW",
+          "landing_page": "https://eatcleanbro.com/collections/best-sellers"
+        }
+      ]
+    },
+    "google_search": {
+      "status": "skipped"
+    },
+    "google_youtube": {
+      "status": "skipped"
+    },
+    "google_demand_gen": {
+      "status": "skipped"
+    },
+    "linkedin": {
+      "status": "skipped",
+      "notes": "Recommendation only this flight."
+    },
+    "tiktok": {
+      "status": "skipped",
+      "notes": "Recommendation only this flight."
+    }
+  },
+  "copy": {
+    "slug": "eat-clean-bro",
+    "cta_label": "Order Now",
+    "landing_page_notes": [
+      "High-Protein Achievers: https://eatcleanbro.com/collections/high-protein",
+      "Time-Starved Professionals: https://eatcleanbro.com/collections/best-sellers",
+      "Active Health-Conscious Households: https://eatcleanbro.com/",
+      "Best Sellers & Introductory Offer: https://eatcleanbro.com/collections/best-sellers"
+    ],
+    "fixed": {
+      "status": "skipped",
+      "reason": "LinkedIn and TikTok are not on this flight.",
+      "variants": []
+    },
+    "mads": {
+      "ad_sets": [
+        {
+          "name": "High-Protein Achievers",
+          "audience": "High-Protein Achievers",
+          "unit_heading": "MAds | High-Protein Achievers",
+          "live_doc_tab": "MAds | High-Protein Achievers",
+          "landing_page": "https://eatcleanbro.com/collections/high-protein",
+          "headlines": [
+            {
+              "text": "Fuel Your Fall Training"
+            },
+            {
+              "text": "High Protein, Big Flavor"
+            },
+            {
+              "text": "40\u201362g Protein Hero Dishes"
+            },
+            {
+              "text": "Dinner Without Meal Prep"
+            },
+            {
+              "text": "Try Chicken Parm Tonight"
+            },
+            {
+              "text": "See Your Macros Clearly"
+            },
+            {
+              "text": "30% Off Your First Order"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Fresh, never-frozen meals"
+            },
+            {
+              "text": "Heat and eat in 2\u20134 minutes"
+            },
+            {
+              "text": "Explore high-protein favorites"
+            },
+            {
+              "text": "RD-certified nutrition details"
+            },
+            {
+              "text": "Bro-BQ flavor meets convenience"
+            },
+            {
+              "text": "Chef-prepared and cooked daily"
+            },
+            {
+              "text": "Order now and save 30%"
+            }
+          ],
+          "cta": "ORDER_NOW",
+          "primary_text": [
+            {
+              "text": "Your training calendar is full, but your meal prep does not have to be. Keep fresh, chef-prepared high-protein meals in your week and take 30% off your first order."
+            },
+            {
+              "text": "Get the flavor you crave after a long day, from Chicken Parm to Korean Beef. Fresh, never-frozen meals make it easier to stay ready for your next workout."
+            },
+            {
+              "text": "Want the numbers before you choose dinner? Explore RD-certified nutritional transparency and hero dishes with 40\u201362g protein, then order the meals that fit your goals."
+            },
+            {
+              "text": "Fall gets busy fast. Reach for fresh meals cooked daily and heat dinner in 2\u20134 minutes, so you can spend less time prepping and more time doing what moves you."
+            },
+            {
+              "text": "High protein can still taste like a meal you look forward to. Try Bro-BQ flavor with clear nutrition and an easy order that fits your packed training week."
+            },
+            {
+              "text": "You already put in the work at the gym. Give yourself an easier dinner with all-natural, chef-prepared meals made without artificial preservatives, chemicals or fillers."
+            },
+            {
+              "text": "Meet your new high-protein routine with meals built for real flavor and clear nutrition. Order now and enjoy 30% off as a new customer while your fall schedule fills up."
+            }
+          ]
+        },
+        {
+          "name": "Time-Starved Professionals",
+          "audience": "Time-Starved Professionals",
+          "unit_heading": "MAds | Time-Starved Professionals",
+          "live_doc_tab": "MAds | Time-Starved Professionals",
+          "landing_page": "https://eatcleanbro.com/collections/best-sellers",
+          "headlines": [
+            {
+              "text": "Take Back Your Evening"
+            },
+            {
+              "text": "Dinner After A Long Day"
+            },
+            {
+              "text": "Fresh Meals In Minutes"
+            },
+            {
+              "text": "Make Lunch Less Work"
+            },
+            {
+              "text": "Try The Best Sellers"
+            },
+            {
+              "text": "Skip The Takeout Debate"
+            },
+            {
+              "text": "Your First Order: 30% Off"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Heat in just 2\u20134 minutes"
+            },
+            {
+              "text": "Flavor for packed workdays"
+            },
+            {
+              "text": "Fresh meals, cooked daily"
+            },
+            {
+              "text": "Find your next easy lunch"
+            },
+            {
+              "text": "Chicken Parm or Korean Beef?"
+            },
+            {
+              "text": "Know the nutrition details"
+            },
+            {
+              "text": "Save 30% on your first order"
+            }
+          ],
+          "cta": "ORDER_NOW",
+          "primary_text": [
+            {
+              "text": "When meetings run late, dinner should not become another project. Choose fresh, chef-prepared best sellers that heat in 2\u20134 minutes and make the most of your evening."
+            },
+            {
+              "text": "Swap the same old takeout decision for something you will actually look forward to. Chicken Parm and Korean Beef bring bold flavor to a busy week without the cooking marathon."
+            },
+            {
+              "text": "Your lunch break is too short for guesswork. Browse RD-certified nutritional details, pick meals that work for you and keep your packed weekday moving with less fuss."
+            },
+            {
+              "text": "You can close the laptop and still eat well tonight. Fresh, never-frozen meals are cooked daily, so an easy dinner is ready to heat when your workday finally ends."
+            },
+            {
+              "text": "A packed fall calendar does not have to mean bland food. Bring Bro-BQ flavor to the table with chef-prepared meals that keep convenience refreshingly simple."
+            },
+            {
+              "text": "Your first order is a good time to rethink busy-week meals. Explore best sellers, take 30% off as a new customer and reclaim the minutes you usually spend deciding dinner."
+            },
+            {
+              "text": "Fresh meals stay in the fridge for up to 7 days, so you can plan for the week ahead. Once opened, enjoy within 48 hours; when it is time to eat, heat in 2\u20134 minutes."
+            }
+          ]
+        },
+        {
+          "name": "Active Health-Conscious Households",
+          "audience": "Active Health-Conscious Households",
+          "unit_heading": "MAds | Active Health-Conscious Households",
+          "live_doc_tab": "MAds | Active Health-Conscious Households",
+          "landing_page": "https://eatcleanbro.com/",
+          "headlines": [
+            {
+              "text": "Make Weeknights Easier"
+            },
+            {
+              "text": "Family Trays Serve Four"
+            },
+            {
+              "text": "Dinner For A Full Calendar"
+            },
+            {
+              "text": "Flavor Everyone Can Explore"
+            },
+            {
+              "text": "Under $10 Per Portion"
+            },
+            {
+              "text": "Fresh Meals, Clear Nutrition"
+            },
+            {
+              "text": "Take 30% Off Your First Order"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Family trays serve four"
+            },
+            {
+              "text": "Dinner without the long prep"
+            },
+            {
+              "text": "Heat meals in 2\u20134 minutes"
+            },
+            {
+              "text": "Explore flavorful choices"
+            },
+            {
+              "text": "RD-certified nutrition details"
+            },
+            {
+              "text": "Under $10 per tray portion"
+            },
+            {
+              "text": "Order now and save 30%"
+            }
+          ],
+          "cta": "ORDER_NOW",
+          "primary_text": [
+            {
+              "text": "When fall evenings fill with everyone else\u2019s plans, dinner can still come together. Explore fresh, chef-prepared meals and family trays that serve four, then get back to your night."
+            },
+            {
+              "text": "Give your household more to look forward to at dinner. Chicken Parm, Bro-BQ and Korean Beef bring big flavor to the table without turning a busy weeknight into kitchen duty."
+            },
+            {
+              "text": "Feeding four should feel doable on a packed night. Family trays serve four for under $10 per portion, making it easier to put dinner on the table and move on with the evening."
+            },
+            {
+              "text": "You want to know what is going on the table. Browse RD-certified nutritional details and choose fresh meals with the transparency to make dinner decisions feel easier."
+            },
+            {
+              "text": "The workday, the household calendar and dinner all want your attention. Fresh meals cooked daily heat in 2\u20134 minutes, giving your evening a little more room to breathe."
+            },
+            {
+              "text": "A new routine can start with a better first dinner. Order fresh, never-frozen chef-prepared meals and take 30% off your first order as a new customer."
+            },
+            {
+              "text": "Keep a few easy options in the fridge for the busiest nights. Fresh meals keep for up to 7 days unopened; once opened, enjoy within 48 hours and leave more time for life."
+            }
+          ]
+        },
+        {
+          "name": "Best Sellers & Introductory Offer",
+          "audience": "Best Sellers & Introductory Offer",
+          "unit_heading": "MAds | Best Sellers & Intro Offer",
+          "live_doc_tab": "MAds | Best Sellers & Intro Offer",
+          "landing_page": "https://eatcleanbro.com/collections/best-sellers",
+          "headlines": [
+            {
+              "text": "Start With The Best Sellers"
+            },
+            {
+              "text": "30% Off Your First Order"
+            },
+            {
+              "text": "Try Chicken Parm Tonight"
+            },
+            {
+              "text": "Fresh, Never-Frozen Meals"
+            },
+            {
+              "text": "Discover Bro-BQ Flavor"
+            },
+            {
+              "text": "6,000+ Five-Star Reviews"
+            },
+            {
+              "text": "Your First Easy Dinner"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Explore best-selling meals"
+            },
+            {
+              "text": "New customers save 30%"
+            },
+            {
+              "text": "Ready to heat in 2\u20134 minutes"
+            },
+            {
+              "text": "Chef-prepared, cooked daily"
+            },
+            {
+              "text": "Pick your next favorite flavor"
+            },
+            {
+              "text": "See clear nutrition details"
+            },
+            {
+              "text": "Order now for a busy week"
+            }
+          ],
+          "cta": "ORDER_NOW",
+          "primary_text": [
+            {
+              "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors and take 30% off your first order as a new customer. Your busy week deserves an easier meal."
+            },
+            {
+              "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+            },
+            {
+              "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+            },
+            {
+              "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+            },
+            {
+              "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers, find your next favorite meal and take 30% off as a new customer."
+            },
+            {
+              "text": "Put your first order to work for your fall calendar. Stock your fridge with fresh meals that keep for up to 7 days unopened, and enjoy them within 48 hours once opened."
+            },
+            {
+              "text": "Try the best sellers instead of planning another round of meal prep. Order now for chef-prepared flavor, 2\u20134 minute heating and 30% off your first order as a new customer."
+            }
+          ]
+        }
+      ],
+      "cta": "ORDER_NOW"
+    },
+    "gads": {
+      "search": {
+        "status": "skipped"
+      },
+      "dgen": {
+        "status": "skipped"
+      },
+      "pmax": {
+        "asset_groups": [
+          {
+            "name": "High-Protein Achievers",
+            "audience": "High-Protein Achievers",
+            "unit_heading": "GAds | PMax | High-Protein Achievers",
+            "live_doc_tab": "GAds | PMax | High-Protein Achievers",
+            "landing_page": "https://eatcleanbro.com/collections/high-protein",
+            "headlines": [
+              {
+                "text": "Fuel Your Training"
+              },
+              {
+                "text": "Protein First"
+              },
+              {
+                "text": "Eat Right"
+              },
+              {
+                "text": "Fresh Meal Fuel"
+              },
+              {
+                "text": "High-Protein Meals"
+              },
+              {
+                "text": "40\u201362g Protein Hero Dishes"
+              },
+              {
+                "text": "Flavor Meets Your Macros"
+              },
+              {
+                "text": "Skip The Meal Prep"
+              },
+              {
+                "text": "Fresh, Never Frozen"
+              },
+              {
+                "text": "Chicken Parm Awaits"
+              },
+              {
+                "text": "Try Korean Beef"
+              },
+              {
+                "text": "Bring On Bro-BQ"
+              },
+              {
+                "text": "Know Your Nutrition"
+              },
+              {
+                "text": "RD-Certified Nutrition"
+              },
+              {
+                "text": "Heat In 2\u20134 Minutes"
+              },
+              {
+                "text": "Made For Busy Training Days"
+              },
+              {
+                "text": "Chef-Prepared Favorites"
+              },
+              {
+                "text": "Take 30% Off Your First Order"
+              },
+              {
+                "text": "Find Your Protein Favorite"
+              },
+              {
+                "text": "Order Now"
+              }
+            ],
+            "long_headlines": [
+              {
+                "text": "Fuel Your Fall Training With Fresh, Chef-Prepared Meals and 30% Off Your First Order"
+              },
+              {
+                "text": "Reach Your Protein Goals With Flavor-First Meals That Heat in Just Two to Four Minutes"
+              },
+              {
+                "text": "From Chicken Parm to Korean Beef, Get the Protein and Flavor Your Week Deserves"
+              },
+              {
+                "text": "Make a Busy Training Week Easier With Fresh Meals and Clear Nutritional Details"
+              },
+              {
+                "text": "Get Forty to Sixty-Two Grams of Protein in Hero Dishes Without the Meal-Prep Marathon"
+              },
+              {
+                "text": "Enjoy Bro-BQ Flavor and Macro Transparency With Fresh Meals Ready When You Are"
+              },
+              {
+                "text": "Order Fresh, High-Protein Favorites and Take 30% Off As a New Customer Today"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Explore hero dishes with 40\u201362g protein and flavor worth looking forward to."
+              },
+              {
+                "text": "Fresh, never-frozen meals make a packed training week easier."
+              },
+              {
+                "text": "Choose Chicken Parm, Korean Beef or Bro-BQ for your next easy meal."
+              },
+              {
+                "text": "See RD-certified nutritional details before you pick your meals."
+              },
+              {
+                "text": "Heat a chef-prepared meal in 2\u20134 minutes after your workout."
+              },
+              {
+                "text": "Skip the meal-prep marathon without skipping a flavorful dinner."
+              },
+              {
+                "text": "Order now and take 30% off your first order as a new customer."
+              }
+            ]
+          },
+          {
+            "name": "Time-Starved Professionals",
+            "audience": "Time-Starved Professionals",
+            "unit_heading": "GAds | PMax | Time-Starved Professionals",
+            "live_doc_tab": "GAds | PMax | Time-Starved Professionals",
+            "landing_page": "https://eatcleanbro.com/collections/best-sellers",
+            "headlines": [
+              {
+                "text": "Reclaim Dinner"
+              },
+              {
+                "text": "Lunch, Solved"
+              },
+              {
+                "text": "Busy Day? Eat Well"
+              },
+              {
+                "text": "Fresh In Minutes"
+              },
+              {
+                "text": "Skip The Takeout Debate"
+              },
+              {
+                "text": "Dinner After Work, Easier"
+              },
+              {
+                "text": "Explore The Best Sellers"
+              },
+              {
+                "text": "Chicken Parm Tonight"
+              },
+              {
+                "text": "Try Korean Beef"
+              },
+              {
+                "text": "Make Time For Flavor"
+              },
+              {
+                "text": "Fresh Meals, Cooked Daily"
+              },
+              {
+                "text": "Heat In 2\u20134 Minutes"
+              },
+              {
+                "text": "No Meal-Prep Marathon"
+              },
+              {
+                "text": "Clear Nutrition Details"
+              },
+              {
+                "text": "Chef-Prepared Convenience"
+              },
+              {
+                "text": "Your Fall Calendar Is Full"
+              },
+              {
+                "text": "Easy Meals For Long Days"
+              },
+              {
+                "text": "30% Off Your First Order"
+              },
+              {
+                "text": "Flavor Beyond Takeout"
+              },
+              {
+                "text": "Order Now"
+              }
+            ],
+            "long_headlines": [
+              {
+                "text": "Trade the Weeknight Takeout Scramble for Fresh Chef-Prepared Meals Ready in Minutes"
+              },
+              {
+                "text": "Take Back Your Busy Fall Evenings With Flavorful Meals That Heat in Two to Four Minutes"
+              },
+              {
+                "text": "Make Lunch the Easiest Part of Your Day With Fresh Meals and Clear Nutrition"
+              },
+              {
+                "text": "Discover Chicken Parm and Korean Beef Without Adding Another Task to Your Calendar"
+              },
+              {
+                "text": "Fresh Meals Cooked Daily Help Keep Your Busy Week Moving Without More Meal Prep"
+              },
+              {
+                "text": "Order Best Sellers for Your Packed Schedule and Save 30% As a New Customer Today"
+              },
+              {
+                "text": "Keep Flavor on the Calendar Even When Your Workday Runs Longer Than Planned"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Make the most of a short lunch break with fresh, chef-prepared meals."
+              },
+              {
+                "text": "Heat dinner in 2\u20134 minutes when the workday runs long."
+              },
+              {
+                "text": "Swap the takeout debate for Chicken Parm or Korean Beef."
+              },
+              {
+                "text": "Browse best sellers and see RD-certified nutritional details."
+              },
+              {
+                "text": "Meals cooked daily bring big flavor to a packed calendar."
+              },
+              {
+                "text": "Keep fresh meals in the fridge for up to 7 days; enjoy within 48 hours once opened."
+              },
+              {
+                "text": "Take 30% off your first order as a new customer. Order now."
+              }
+            ]
+          },
+          {
+            "name": "Active Health-Conscious Households",
+            "audience": "Active Health-Conscious Households",
+            "unit_heading": "GAds | PMax | Active Health-Conscious Households",
+            "live_doc_tab": "GAds | PMax | Active Health-Conscious Households",
+            "landing_page": "https://eatcleanbro.com/",
+            "headlines": [
+              {
+                "text": "Dinner Made Easy"
+              },
+              {
+                "text": "Feed Four"
+              },
+              {
+                "text": "Fresh For Fall"
+              },
+              {
+                "text": "Family Trays"
+              },
+              {
+                "text": "Weeknight Flavor For Four"
+              },
+              {
+                "text": "Trays Serve Four"
+              },
+              {
+                "text": "Under $10 Per Portion"
+              },
+              {
+                "text": "Less Prep, More Evening"
+              },
+              {
+                "text": "Fresh Meals For Busy Nights"
+              },
+              {
+                "text": "Chicken Parm For Dinner"
+              },
+              {
+                "text": "Bring Home Bro-BQ"
+              },
+              {
+                "text": "Explore Korean Beef"
+              },
+              {
+                "text": "Heat In 2\u20134 Minutes"
+              },
+              {
+                "text": "Know What Is For Dinner"
+              },
+              {
+                "text": "Clear Nutrition Details"
+              },
+              {
+                "text": "Fresh, Never-Frozen Meals"
+              },
+              {
+                "text": "Chef-Prepared Choices"
+              },
+              {
+                "text": "Make Room For Your Night"
+              },
+              {
+                "text": "30% Off Your First Order"
+              },
+              {
+                "text": "Order Now"
+              }
+            ],
+            "long_headlines": [
+              {
+                "text": "Make Fall Weeknights Easier With Fresh Meals and Family Trays That Serve Four"
+              },
+              {
+                "text": "Bring Flavor to a Packed Family Calendar With Chef-Prepared Meals Ready in Minutes"
+              },
+              {
+                "text": "Discover Family Trays Under Ten Dollars Per Portion for an Easier Dinner Routine"
+              },
+              {
+                "text": "Give Your Household More Dinner Options With Chicken Parm, Bro-BQ and Korean Beef"
+              },
+              {
+                "text": "Skip the Dinner Debate With Fresh Meals Cooked Daily and Easy to Heat at Home"
+              },
+              {
+                "text": "Make Room for the Moments After Dinner With Fresh Meals for Your Busiest Nights"
+              },
+              {
+                "text": "Start a Fresh Weeknight Routine With Thirty Percent Off Your First Order This Fall"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Family trays serve four for under $10 per portion."
+              },
+              {
+                "text": "Make a packed fall weeknight easier with fresh, chef-prepared meals."
+              },
+              {
+                "text": "Choose Chicken Parm, Bro-BQ or Korean Beef for dinner."
+              },
+              {
+                "text": "Browse RD-certified nutritional details as you plan your household\u2019s meals."
+              },
+              {
+                "text": "Fresh meals cooked daily heat in just 2\u20134 minutes."
+              },
+              {
+                "text": "Spend less time on dinner prep and more time enjoying your evening."
+              },
+              {
+                "text": "New customers can take 30% off their first order. Order now."
+              }
+            ]
+          },
+          {
+            "name": "Best Sellers & Introductory Offer",
+            "audience": "Best Sellers & Introductory Offer",
+            "unit_heading": "GAds | PMax | Best Sellers & Intro Offer",
+            "live_doc_tab": "GAds | PMax | Best Sellers & Intro Offer",
+            "landing_page": "https://eatcleanbro.com/collections/best-sellers",
+            "headlines": [
+              {
+                "text": "Start Here"
+              },
+              {
+                "text": "Best Sellers"
+              },
+              {
+                "text": "Try Something Fresh"
+              },
+              {
+                "text": "Your First Easy Meal"
+              },
+              {
+                "text": "30% Off Your First Order"
+              },
+              {
+                "text": "Explore Best-Selling Meals"
+              },
+              {
+                "text": "Fresh, Never Frozen"
+              },
+              {
+                "text": "Chef-Prepared Favorites"
+              },
+              {
+                "text": "Chicken Parm Awaits"
+              },
+              {
+                "text": "Discover Bro-BQ"
+              },
+              {
+                "text": "Try Korean Beef"
+              },
+              {
+                "text": "Heat In 2\u20134 Minutes"
+              },
+              {
+                "text": "Flavor For Busy Days"
+              },
+              {
+                "text": "See The Nutrition"
+              },
+              {
+                "text": "Cooked Daily"
+              },
+              {
+                "text": "6,000+ Five-Star Reviews"
+              },
+              {
+                "text": "Make Your First Order Count"
+              },
+              {
+                "text": "Pick Your Next Favorite"
+              },
+              {
+                "text": "New Customer? Save 30%"
+              },
+              {
+                "text": "Order Now"
+              }
+            ],
+            "long_headlines": [
+              {
+                "text": "Explore Best-Selling Fresh Meals and Save Thirty Percent on Your First Order Today"
+              },
+              {
+                "text": "Try Chef-Prepared Favorites With the New-Customer Offer for Your Busy Fall Days"
+              },
+              {
+                "text": "From Chicken Parm to Korean Beef, Find Your Next Easy Meal Among the Best Sellers"
+              },
+              {
+                "text": "Make Your First Order Count With Flavorful Meals Ready in Two to Four Minutes"
+              },
+              {
+                "text": "Get Fresh, Never-Frozen Meals Cooked Daily and a New-Customer Deal Worth Trying"
+              },
+              {
+                "text": "See Why There Are Over Six Thousand Five-Star Reviews, Then Pick Your First Meal"
+              },
+              {
+                "text": "Order Best Sellers Today and Take Thirty Percent Off Your First Order As a New Customer"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Browse best sellers and take 30% off your first order as a new customer."
+              },
+              {
+                "text": "Try Chicken Parm, Bro-BQ or Korean Beef when your week gets busy."
+              },
+              {
+                "text": "Fresh, never-frozen meals are chef-prepared and cooked daily."
+              },
+              {
+                "text": "Heat your next flavorful meal in just 2\u20134 minutes."
+              },
+              {
+                "text": "Explore RD-certified nutritional details before your first order."
+              },
+              {
+                "text": "Discover the meals behind 6,000+ five-star reviews."
+              },
+              {
+                "text": "Find an easier fall meal among the best sellers. Order now."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "youtube": {
+      "status": "skipped"
+    },
+    "ab_schedule": [
+      {
+        "week": "Week 0",
+        "title": "Convenience Launch",
+        "what_changes": "Lead with busy-season time savings and 2\u20134 minute heating, tailored to each audience.",
+        "description": "Lead with busy-season time savings and 2\u20134 minute heating, tailored to each audience."
+      },
+      {
+        "week": "Week 2",
+        "title": "Flavor Test",
+        "what_changes": "Shift the lead message to Chicken Parm, Bro-BQ and Korean Beef; retain the same audience packages and landing pages.",
+        "description": "Shift the lead message to Chicken Parm, Bro-BQ and Korean Beef; retain the same audience packages and landing pages."
+      },
+      {
+        "week": "Week 4",
+        "title": "Introductory Offer Test",
+        "what_changes": "Lead with 30% off for new customers and compare against the convenience and flavor messages.",
+        "description": "Lead with 30% off for new customers and compare against the convenience and flavor messages."
+      }
+    ]
+  },
+  "search": {
+    "status": "ok",
+    "client_slug": "eat-clean-bro",
+    "flight_slug": "busy-season-2026",
+    "ad_groups": [],
+    "search_campaign": {
+      "status": "skipped",
+      "ad_groups": []
+    },
+    "universal": {
+      "negative_keywords": [
+        {
+          "text": "careers",
+          "match": "BROAD"
+        },
+        {
+          "text": "jobs",
+          "match": "BROAD"
+        },
+        {
+          "text": "employment",
+          "match": "BROAD"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD"
+        },
+        {
+          "text": "glassdoor",
+          "match": "BROAD"
+        },
+        {
+          "text": "indeed",
+          "match": "BROAD"
+        },
+        {
+          "text": "linkedin jobs",
+          "match": "BROAD"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD"
+        },
+        {
+          "text": "work for",
+          "match": "BROAD"
+        },
+        {
+          "text": "application",
+          "match": "BROAD"
+        },
+        {
+          "text": "interview questions",
+          "match": "BROAD"
+        },
+        {
+          "text": "employee login",
+          "match": "BROAD"
+        },
+        {
+          "text": "staff portal",
+          "match": "BROAD"
+        },
+        {
+          "text": "driver jobs",
+          "match": "BROAD"
+        },
+        {
+          "text": "delivery driver hiring",
+          "match": "BROAD"
+        },
+        {
+          "text": "prep cook job",
+          "match": "BROAD"
+        },
+        {
+          "text": "dishwasher job",
+          "match": "BROAD"
+        },
+        {
+          "text": "kitchen manager hiring",
+          "match": "BROAD"
+        },
+        {
+          "text": "customer service login",
+          "match": "BROAD"
+        },
+        {
+          "text": "account login",
+          "match": "BROAD"
+        },
+        {
+          "text": "portal login",
+          "match": "BROAD"
+        },
+        {
+          "text": "forgot password",
+          "match": "BROAD"
+        },
+        {
+          "text": "reset password",
+          "match": "BROAD"
+        },
+        {
+          "text": "cancel account",
+          "match": "BROAD"
+        },
+        {
+          "text": "cancellation policy",
+          "match": "BROAD"
+        },
+        {
+          "text": "how to cancel",
+          "match": "BROAD"
+        },
+        {
+          "text": "refund request",
+          "match": "BROAD"
+        },
+        {
+          "text": "customer service phone number",
+          "match": "BROAD"
+        },
+        {
+          "text": "corporate office phone",
+          "match": "BROAD"
+        },
+        {
+          "text": "headquarters phone",
+          "match": "BROAD"
+        },
+        {
+          "text": "headquarters address",
+          "match": "BROAD"
+        },
+        {
+          "text": "corporate address",
+          "match": "BROAD"
+        },
+        {
+          "text": "investor relations",
+          "match": "BROAD"
+        },
+        {
+          "text": "stock symbol",
+          "match": "BROAD"
+        },
+        {
+          "text": "ticker",
+          "match": "BROAD"
+        },
+        {
+          "text": "annual report",
+          "match": "BROAD"
+        },
+        {
+          "text": "sec filing",
+          "match": "BROAD"
+        },
+        {
+          "text": "franchise cost",
+          "match": "BROAD"
+        },
+        {
+          "text": "buy a franchise",
+          "match": "BROAD"
+        },
+        {
+          "text": "franchise opportunities",
+          "match": "BROAD"
+        },
+        {
+          "text": "wholesale inquiry",
+          "match": "BROAD"
+        },
+        {
+          "text": "supplier portal",
+          "match": "BROAD"
+        },
+        {
+          "text": "vendor application",
+          "match": "BROAD"
+        },
+        {
+          "text": "recipes",
+          "match": "BROAD"
+        },
+        {
+          "text": "recipe",
+          "match": "BROAD"
+        },
+        {
+          "text": "homemade recipe",
+          "match": "BROAD"
+        },
+        {
+          "text": "copycat recipe",
+          "match": "BROAD"
+        },
+        {
+          "text": "diy recipe",
+          "match": "BROAD"
+        },
+        {
+          "text": "cooking instructions",
+          "match": "BROAD"
+        },
+        {
+          "text": "how to make at home",
+          "match": "BROAD"
+        },
+        {
+          "text": "ingredients list pdf",
+          "match": "BROAD"
+        },
+        {
+          "text": "free",
+          "match": "BROAD"
+        },
+        {
+          "text": "free meals",
+          "match": "BROAD"
+        },
+        {
+          "text": "free food",
+          "match": "BROAD"
+        },
+        {
+          "text": "free sample",
+          "match": "BROAD"
+        },
+        {
+          "text": "voucher hack",
+          "match": "BROAD"
+        },
+        {
+          "text": "promo code generator",
+          "match": "BROAD"
+        },
+        {
+          "text": "coupon generator",
+          "match": "BROAD"
+        },
+        {
+          "text": "torrent",
+          "match": "BROAD"
+        },
+        {
+          "text": "warez",
+          "match": "BROAD"
+        },
+        {
+          "text": "pirate",
+          "match": "BROAD"
+        },
+        {
+          "text": "scam",
+          "match": "BROAD"
+        },
+        {
+          "text": "lawsuit",
+          "match": "BROAD"
+        },
+        {
+          "text": "class action",
+          "match": "BROAD"
+        },
+        {
+          "text": "complaints",
+          "match": "BROAD"
+        },
+        {
+          "text": "bbb rating",
+          "match": "BROAD"
+        },
+        {
+          "text": "better business bureau",
+          "match": "BROAD"
+        },
+        {
+          "text": "food poisoning",
+          "match": "BROAD"
+        },
+        {
+          "text": "illness",
+          "match": "BROAD"
+        },
+        {
+          "text": "sick",
+          "match": "BROAD"
+        },
+        {
+          "text": "salmonella",
+          "match": "BROAD"
+        },
+        {
+          "text": "e coli",
+          "match": "BROAD"
+        },
+        {
+          "text": "listeria",
+          "match": "BROAD"
+        },
+        {
+          "text": "fda recall",
+          "match": "BROAD"
+        },
+        {
+          "text": "food recall",
+          "match": "BROAD"
+        },
+        {
+          "text": "health inspection rating",
+          "match": "BROAD"
+        },
+        {
+          "text": "violation",
+          "match": "BROAD"
+        },
+        {
+          "text": "court",
+          "match": "BROAD"
+        },
+        {
+          "text": "attorney",
+          "match": "BROAD"
+        },
+        {
+          "text": "lawyer",
+          "match": "BROAD"
+        },
+        {
+          "text": "settlement",
+          "match": "BROAD"
+        },
+        {
+          "text": "bankruptcy",
+          "match": "BROAD"
+        },
+        {
+          "text": "going out of business",
+          "match": "BROAD"
+        },
+        {
+          "text": "closed down",
+          "match": "BROAD"
+        },
+        {
+          "text": "scandal",
+          "match": "BROAD"
+        },
+        {
+          "text": "fraud",
+          "match": "BROAD"
+        },
+        {
+          "text": "counterfeit",
+          "match": "BROAD"
+        },
+        {
+          "text": "dog food",
+          "match": "BROAD"
+        },
+        {
+          "text": "cat food",
+          "match": "BROAD"
+        },
+        {
+          "text": "pet food delivery",
+          "match": "BROAD"
+        },
+        {
+          "text": "raw meat supplier",
+          "match": "BROAD"
+        },
+        {
+          "text": "wholesale bulk beef",
+          "match": "BROAD"
+        },
+        {
+          "text": "catering equipment rental",
+          "match": "BROAD"
+        },
+        {
+          "text": "commercial kitchen rental",
+          "match": "BROAD"
+        },
+        {
+          "text": "food truck for sale",
+          "match": "BROAD"
+        },
+        {
+          "text": "used kitchen appliances",
+          "match": "BROAD"
+        },
+        {
+          "text": "restaurant grease disposal",
+          "match": "BROAD"
+        },
+        {
+          "text": "restaurant supply store",
+          "match": "BROAD"
+        },
+        {
+          "text": "dumpster rental",
+          "match": "BROAD"
+        }
+      ]
+    },
+    "pmax_negative_keywords": [
+      {
+        "text": "careers",
+        "match": "BROAD"
+      },
+      {
+        "text": "jobs",
+        "match": "BROAD"
+      },
+      {
+        "text": "employment",
+        "match": "BROAD"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD"
+      },
+      {
+        "text": "glassdoor",
+        "match": "BROAD"
+      },
+      {
+        "text": "indeed",
+        "match": "BROAD"
+      },
+      {
+        "text": "linkedin jobs",
+        "match": "BROAD"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD"
+      },
+      {
+        "text": "work for",
+        "match": "BROAD"
+      },
+      {
+        "text": "application",
+        "match": "BROAD"
+      },
+      {
+        "text": "interview questions",
+        "match": "BROAD"
+      },
+      {
+        "text": "employee login",
+        "match": "BROAD"
+      },
+      {
+        "text": "staff portal",
+        "match": "BROAD"
+      },
+      {
+        "text": "driver jobs",
+        "match": "BROAD"
+      },
+      {
+        "text": "delivery driver hiring",
+        "match": "BROAD"
+      },
+      {
+        "text": "prep cook job",
+        "match": "BROAD"
+      },
+      {
+        "text": "dishwasher job",
+        "match": "BROAD"
+      },
+      {
+        "text": "kitchen manager hiring",
+        "match": "BROAD"
+      },
+      {
+        "text": "customer service login",
+        "match": "BROAD"
+      },
+      {
+        "text": "account login",
+        "match": "BROAD"
+      },
+      {
+        "text": "portal login",
+        "match": "BROAD"
+      },
+      {
+        "text": "forgot password",
+        "match": "BROAD"
+      },
+      {
+        "text": "reset password",
+        "match": "BROAD"
+      },
+      {
+        "text": "cancel account",
+        "match": "BROAD"
+      },
+      {
+        "text": "cancellation policy",
+        "match": "BROAD"
+      },
+      {
+        "text": "how to cancel",
+        "match": "BROAD"
+      },
+      {
+        "text": "refund request",
+        "match": "BROAD"
+      },
+      {
+        "text": "customer service phone number",
+        "match": "BROAD"
+      },
+      {
+        "text": "corporate office phone",
+        "match": "BROAD"
+      },
+      {
+        "text": "headquarters phone",
+        "match": "BROAD"
+      },
+      {
+        "text": "headquarters address",
+        "match": "BROAD"
+      },
+      {
+        "text": "corporate address",
+        "match": "BROAD"
+      },
+      {
+        "text": "investor relations",
+        "match": "BROAD"
+      },
+      {
+        "text": "stock symbol",
+        "match": "BROAD"
+      },
+      {
+        "text": "ticker",
+        "match": "BROAD"
+      },
+      {
+        "text": "annual report",
+        "match": "BROAD"
+      },
+      {
+        "text": "sec filing",
+        "match": "BROAD"
+      },
+      {
+        "text": "franchise cost",
+        "match": "BROAD"
+      },
+      {
+        "text": "buy a franchise",
+        "match": "BROAD"
+      },
+      {
+        "text": "franchise opportunities",
+        "match": "BROAD"
+      },
+      {
+        "text": "wholesale inquiry",
+        "match": "BROAD"
+      },
+      {
+        "text": "supplier portal",
+        "match": "BROAD"
+      },
+      {
+        "text": "vendor application",
+        "match": "BROAD"
+      },
+      {
+        "text": "recipes",
+        "match": "BROAD"
+      },
+      {
+        "text": "recipe",
+        "match": "BROAD"
+      },
+      {
+        "text": "homemade recipe",
+        "match": "BROAD"
+      },
+      {
+        "text": "copycat recipe",
+        "match": "BROAD"
+      },
+      {
+        "text": "diy recipe",
+        "match": "BROAD"
+      },
+      {
+        "text": "cooking instructions",
+        "match": "BROAD"
+      },
+      {
+        "text": "how to make at home",
+        "match": "BROAD"
+      },
+      {
+        "text": "ingredients list pdf",
+        "match": "BROAD"
+      },
+      {
+        "text": "free",
+        "match": "BROAD"
+      },
+      {
+        "text": "free meals",
+        "match": "BROAD"
+      },
+      {
+        "text": "free food",
+        "match": "BROAD"
+      },
+      {
+        "text": "free sample",
+        "match": "BROAD"
+      },
+      {
+        "text": "voucher hack",
+        "match": "BROAD"
+      },
+      {
+        "text": "promo code generator",
+        "match": "BROAD"
+      },
+      {
+        "text": "coupon generator",
+        "match": "BROAD"
+      },
+      {
+        "text": "torrent",
+        "match": "BROAD"
+      },
+      {
+        "text": "warez",
+        "match": "BROAD"
+      },
+      {
+        "text": "pirate",
+        "match": "BROAD"
+      },
+      {
+        "text": "scam",
+        "match": "BROAD"
+      },
+      {
+        "text": "lawsuit",
+        "match": "BROAD"
+      },
+      {
+        "text": "class action",
+        "match": "BROAD"
+      },
+      {
+        "text": "complaints",
+        "match": "BROAD"
+      },
+      {
+        "text": "bbb rating",
+        "match": "BROAD"
+      },
+      {
+        "text": "better business bureau",
+        "match": "BROAD"
+      },
+      {
+        "text": "food poisoning",
+        "match": "BROAD"
+      },
+      {
+        "text": "illness",
+        "match": "BROAD"
+      },
+      {
+        "text": "sick",
+        "match": "BROAD"
+      },
+      {
+        "text": "salmonella",
+        "match": "BROAD"
+      },
+      {
+        "text": "e coli",
+        "match": "BROAD"
+      },
+      {
+        "text": "listeria",
+        "match": "BROAD"
+      },
+      {
+        "text": "fda recall",
+        "match": "BROAD"
+      },
+      {
+        "text": "food recall",
+        "match": "BROAD"
+      },
+      {
+        "text": "health inspection rating",
+        "match": "BROAD"
+      },
+      {
+        "text": "violation",
+        "match": "BROAD"
+      },
+      {
+        "text": "court",
+        "match": "BROAD"
+      },
+      {
+        "text": "attorney",
+        "match": "BROAD"
+      },
+      {
+        "text": "lawyer",
+        "match": "BROAD"
+      },
+      {
+        "text": "settlement",
+        "match": "BROAD"
+      },
+      {
+        "text": "bankruptcy",
+        "match": "BROAD"
+      },
+      {
+        "text": "going out of business",
+        "match": "BROAD"
+      },
+      {
+        "text": "closed down",
+        "match": "BROAD"
+      },
+      {
+        "text": "scandal",
+        "match": "BROAD"
+      },
+      {
+        "text": "fraud",
+        "match": "BROAD"
+      },
+      {
+        "text": "counterfeit",
+        "match": "BROAD"
+      },
+      {
+        "text": "dog food",
+        "match": "BROAD"
+      },
+      {
+        "text": "cat food",
+        "match": "BROAD"
+      },
+      {
+        "text": "pet food delivery",
+        "match": "BROAD"
+      },
+      {
+        "text": "raw meat supplier",
+        "match": "BROAD"
+      },
+      {
+        "text": "wholesale bulk beef",
+        "match": "BROAD"
+      },
+      {
+        "text": "catering equipment rental",
+        "match": "BROAD"
+      },
+      {
+        "text": "commercial kitchen rental",
+        "match": "BROAD"
+      },
+      {
+        "text": "food truck for sale",
+        "match": "BROAD"
+      },
+      {
+        "text": "used kitchen appliances",
+        "match": "BROAD"
+      },
+      {
+        "text": "restaurant grease disposal",
+        "match": "BROAD"
+      },
+      {
+        "text": "restaurant supply store",
+        "match": "BROAD"
+      },
+      {
+        "text": "dumpster rental",
+        "match": "BROAD"
+      }
+    ],
+    "pmax_asset_groups": [
+      {
+        "name": "High-Protein Achievers",
+        "audience": "High-Protein Achievers",
+        "audience_package": "High-Protein Achievers",
+        "theme": "High-Protein Achievers",
+        "doc_tab": "GAds | PMax | High-Protein Achievers",
+        "landing_page": "https://eatcleanbro.com/collections/high-protein",
+        "search_themes": [
+          "high protein meal delivery",
+          "high protein prepared meals",
+          "fresh high protein meals delivered",
+          "bodybuilder meal delivery",
+          "gym meal prep delivery",
+          "macro friendly meal delivery",
+          "high protein low carb meals delivered",
+          "40g protein meal delivery",
+          "bodybuilding meal prep service",
+          "fitness meal delivery service",
+          "pre cooked gym meals",
+          "high protein dinner delivery",
+          "muscle building meal delivery",
+          "macro counted meals delivered",
+          "ready to eat high protein meals",
+          "lean protein meal prep delivery",
+          "high protein lunch delivery",
+          "clean high protein meals",
+          "high protein meal delivery service",
+          "high protein fresh meals",
+          "fresh prepared gym meals",
+          "workout meal delivery",
+          "post workout meals delivered",
+          "clean bulking meal delivery",
+          "high protein chicken meal prep",
+          "steak and rice meal prep delivery",
+          "high protein clean meals delivered",
+          "weight training meal prep",
+          "athletic meal prep service",
+          "crossfit meal delivery",
+          "macro balanced meals delivered",
+          "ready made fitness meals",
+          "chef cooked high protein meals",
+          "healthy high protein food delivery",
+          "high protein heat and eat meals",
+          "fresh high protein food delivered",
+          "high protein ready meals",
+          "macro tracked meal prep",
+          "high protein diet delivery",
+          "clean eating high protein meals",
+          "gourmet high protein meals",
+          "high protein meal delivery eastern us",
+          "high protein meals delivered fresh",
+          "bodybuilding food delivery",
+          "high protein weekly meal delivery",
+          "fresh prepared protein meals",
+          "fitness food delivery service",
+          "high protein prepped meals",
+          "clean prepared fitness food",
+          "high protein meal prep subscription"
+        ],
+        "negative_keywords": [
+          {
+            "text": "careers",
+            "match": "BROAD"
+          },
+          {
+            "text": "jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "employment",
+            "match": "BROAD"
+          },
+          {
+            "text": "hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "salary",
+            "match": "BROAD"
+          },
+          {
+            "text": "glassdoor",
+            "match": "BROAD"
+          },
+          {
+            "text": "indeed",
+            "match": "BROAD"
+          },
+          {
+            "text": "linkedin jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "internship",
+            "match": "BROAD"
+          },
+          {
+            "text": "work for",
+            "match": "BROAD"
+          },
+          {
+            "text": "application",
+            "match": "BROAD"
+          },
+          {
+            "text": "interview questions",
+            "match": "BROAD"
+          },
+          {
+            "text": "employee login",
+            "match": "BROAD"
+          },
+          {
+            "text": "staff portal",
+            "match": "BROAD"
+          },
+          {
+            "text": "driver jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "delivery driver hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "prep cook job",
+            "match": "BROAD"
+          },
+          {
+            "text": "dishwasher job",
+            "match": "BROAD"
+          },
+          {
+            "text": "kitchen manager hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "customer service login",
+            "match": "BROAD"
+          },
+          {
+            "text": "account login",
+            "match": "BROAD"
+          },
+          {
+            "text": "portal login",
+            "match": "BROAD"
+          },
+          {
+            "text": "forgot password",
+            "match": "BROAD"
+          },
+          {
+            "text": "reset password",
+            "match": "BROAD"
+          },
+          {
+            "text": "cancel account",
+            "match": "BROAD"
+          },
+          {
+            "text": "cancellation policy",
+            "match": "BROAD"
+          },
+          {
+            "text": "how to cancel",
+            "match": "BROAD"
+          },
+          {
+            "text": "refund request",
+            "match": "BROAD"
+          },
+          {
+            "text": "customer service phone number",
+            "match": "BROAD"
+          },
+          {
+            "text": "corporate office phone",
+            "match": "BROAD"
+          },
+          {
+            "text": "headquarters phone",
+            "match": "BROAD"
+          },
+          {
+            "text": "headquarters address",
+            "match": "BROAD"
+          },
+          {
+            "text": "corporate address",
+            "match": "BROAD"
+          },
+          {
+            "text": "investor relations",
+            "match": "BROAD"
+          },
+          {
+            "text": "stock symbol",
+            "match": "BROAD"
+          },
+          {
+            "text": "ticker",
+            "match": "BROAD"
+          },
+          {
+            "text": "annual report",
+            "match": "BROAD"
+          },
+          {
+            "text": "sec filing",
+            "match": "BROAD"
+          },
+          {
+            "text": "franchise cost",
+            "match": "BROAD"
+          },
+          {
+            "text": "buy a franchise",
+            "match": "BROAD"
+          },
+          {
+            "text": "franchise opportunities",
+            "match": "BROAD"
+          },
+          {
+            "text": "wholesale inquiry",
+            "match": "BROAD"
+          },
+          {
+            "text": "supplier portal",
+            "match": "BROAD"
+          },
+          {
+            "text": "vendor application",
+            "match": "BROAD"
+          },
+          {
+            "text": "recipes",
+            "match": "BROAD"
+          },
+          {
+            "text": "recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "homemade recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "copycat recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "diy recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "cooking instructions",
+            "match": "BROAD"
+          },
+          {
+            "text": "how to make at home",
+            "match": "BROAD"
+          },
+          {
+            "text": "ingredients list pdf",
+            "match": "BROAD"
+          },
+          {
+            "text": "free",
+            "match": "BROAD"
+          },
+          {
+            "text": "free meals",
+            "match": "BROAD"
+          },
+          {
+            "text": "free food",
+            "match": "BROAD"
+          },
+          {
+            "text": "free sample",
+            "match": "BROAD"
+          },
+          {
+            "text": "voucher hack",
+            "match": "BROAD"
+          },
+          {
+            "text": "promo code generator",
+            "match": "BROAD"
+          },
+          {
+            "text": "coupon generator",
+            "match": "BROAD"
+          },
+          {
+            "text": "torrent",
+            "match": "BROAD"
+          },
+          {
+            "text": "warez",
+            "match": "BROAD"
+          },
+          {
+            "text": "pirate",
+            "match": "BROAD"
+          },
+          {
+            "text": "scam",
+            "match": "BROAD"
+          },
+          {
+            "text": "lawsuit",
+            "match": "BROAD"
+          },
+          {
+            "text": "class action",
+            "match": "BROAD"
+          },
+          {
+            "text": "complaints",
+            "match": "BROAD"
+          },
+          {
+            "text": "bbb rating",
+            "match": "BROAD"
+          },
+          {
+            "text": "better business bureau",
+            "match": "BROAD"
+          },
+          {
+            "text": "food poisoning",
+            "match": "BROAD"
+          },
+          {
+            "text": "illness",
+            "match": "BROAD"
+          },
+          {
+            "text": "sick",
+            "match": "BROAD"
+          },
+          {
+            "text": "salmonella",
+            "match": "BROAD"
+          },
+          {
+            "text": "e coli",
+            "match": "BROAD"
+          },
+          {
+            "text": "listeria",
+            "match": "BROAD"
+          },
+          {
+            "text": "fda recall",
+            "match": "BROAD"
+          },
+          {
+            "text": "food recall",
+            "match": "BROAD"
+          },
+          {
+            "text": "health inspection rating",
+            "match": "BROAD"
+          },
+          {
+            "text": "violation",
+            "match": "BROAD"
+          },
+          {
+            "text": "court",
+            "match": "BROAD"
+          },
+          {
+            "text": "attorney",
+            "match": "BROAD"
+          },
+          {
+            "text": "lawyer",
+            "match": "BROAD"
+          },
+          {
+            "text": "settlement",
+            "match": "BROAD"
+          },
+          {
+            "text": "bankruptcy",
+            "match": "BROAD"
+          },
+          {
+            "text": "going out of business",
+            "match": "BROAD"
+          },
+          {
+            "text": "closed down",
+            "match": "BROAD"
+          },
+          {
+            "text": "scandal",
+            "match": "BROAD"
+          },
+          {
+            "text": "fraud",
+            "match": "BROAD"
+          },
+          {
+            "text": "counterfeit",
+            "match": "BROAD"
+          },
+          {
+            "text": "dog food",
+            "match": "BROAD"
+          },
+          {
+            "text": "cat food",
+            "match": "BROAD"
+          },
+          {
+            "text": "pet food delivery",
+            "match": "BROAD"
+          },
+          {
+            "text": "raw meat supplier",
+            "match": "BROAD"
+          },
+          {
+            "text": "wholesale bulk beef",
+            "match": "BROAD"
+          },
+          {
+            "text": "catering equipment rental",
+            "match": "BROAD"
+          },
+          {
+            "text": "commercial kitchen rental",
+            "match": "BROAD"
+          },
+          {
+            "text": "food truck for sale",
+            "match": "BROAD"
+          },
+          {
+            "text": "used kitchen appliances",
+            "match": "BROAD"
+          },
+          {
+            "text": "restaurant grease disposal",
+            "match": "BROAD"
+          },
+          {
+            "text": "restaurant supply store",
+            "match": "BROAD"
+          },
+          {
+            "text": "dumpster rental",
+            "match": "BROAD"
+          }
+        ]
+      },
+      {
+        "name": "Time-Starved Professionals",
+        "audience": "Time-Starved Professionals",
+        "audience_package": "Time-Starved Professionals",
+        "theme": "Time-Starved Professionals",
+        "doc_tab": "GAds | PMax | Time-Starved Professionals",
+        "landing_page": "https://eatcleanbro.com/collections/best-sellers",
+        "search_themes": [
+          "healthy meal delivery for busy professionals",
+          "ready to eat healthy meals delivered",
+          "heat and eat clean meals",
+          "fresh prepared meals delivered to office",
+          "busy professional meal prep service",
+          "executive healthy meal delivery",
+          "chef prepared meals ready in 2 minutes",
+          "no cooking healthy meal delivery",
+          "fresh prepared dinners delivered",
+          "healthy corporate lunch delivery",
+          "weekly prepared meal delivery",
+          "fresh never frozen meal delivery",
+          "convenience meal prep delivery",
+          "clean prepared meals delivered weekly",
+          "nutritious ready meals for work",
+          "time saving healthy meal delivery",
+          "ready to heat gourmet meals",
+          "quick healthy dinners delivered",
+          "healthy heat and serve meals",
+          "pre made meals delivered fresh",
+          "work lunch meal prep delivery",
+          "healthy takeout alternative delivery",
+          "single serve healthy prepared meals",
+          "effortless healthy eating delivery",
+          "healthy meals delivered to home",
+          "skip the grocery store meal delivery",
+          "premium prepared meal delivery",
+          "fresh dinner delivery service",
+          "healthy meals ready in microwave",
+          "weekly clean meal delivery service",
+          "pre cooked healthy meals delivered",
+          "convenient clean food delivery",
+          "healthy meals delivered no cooking",
+          "chef made meals delivered fresh",
+          "nutritious prepared meals delivery",
+          "weekday meal delivery service",
+          "fresh healthy lunches delivered",
+          "ready to eat clean food delivery",
+          "healthy dinner prep delivered",
+          "microwave ready clean meals",
+          "fast healthy meals delivered",
+          "fresh meal delivery tri state",
+          "gourmet ready to eat meals delivered",
+          "clean eating prepared dinner delivery",
+          "premium ready meals delivery",
+          "fresh chef cooked meal service",
+          "healthy weekly food delivery",
+          "instant healthy meal delivery",
+          "fresh pre cooked meals for adults",
+          "reliable fresh meal delivery"
+        ],
+        "negative_keywords": [
+          {
+            "text": "careers",
+            "match": "BROAD"
+          },
+          {
+            "text": "jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "employment",
+            "match": "BROAD"
+          },
+          {
+            "text": "hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "salary",
+            "match": "BROAD"
+          },
+          {
+            "text": "glassdoor",
+            "match": "BROAD"
+          },
+          {
+            "text": "indeed",
+            "match": "BROAD"
+          },
+          {
+            "text": "linkedin jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "internship",
+            "match": "BROAD"
+          },
+          {
+            "text": "work for",
+            "match": "BROAD"
+          },
+          {
+            "text": "application",
+            "match": "BROAD"
+          },
+          {
+            "text": "interview questions",
+            "match": "BROAD"
+          },
+          {
+            "text": "employee login",
+            "match": "BROAD"
+          },
+          {
+            "text": "staff portal",
+            "match": "BROAD"
+          },
+          {
+            "text": "driver jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "delivery driver hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "prep cook job",
+            "match": "BROAD"
+          },
+          {
+            "text": "dishwasher job",
+            "match": "BROAD"
+          },
+          {
+            "text": "kitchen manager hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "customer service login",
+            "match": "BROAD"
+          },
+          {
+            "text": "account login",
+            "match": "BROAD"
+          },
+          {
+            "text": "portal login",
+            "match": "BROAD"
+          },
+          {
+            "text": "forgot password",
+            "match": "BROAD"
+          },
+          {
+            "text": "reset password",
+            "match": "BROAD"
+          },
+          {
+            "text": "cancel account",
+            "match": "BROAD"
+          },
+          {
+            "text": "cancellation policy",
+            "match": "BROAD"
+          },
+          {
+            "text": "how to cancel",
+            "match": "BROAD"
+          },
+          {
+            "text": "refund request",
+            "match": "BROAD"
+          },
+          {
+            "text": "customer service phone number",
+            "match": "BROAD"
+          },
+          {
+            "text": "corporate office phone",
+            "match": "BROAD"
+          },
+          {
+            "text": "headquarters phone",
+            "match": "BROAD"
+          },
+          {
+            "text": "headquarters address",
+            "match": "BROAD"
+          },
+          {
+            "text": "corporate address",
+            "match": "BROAD"
+          },
+          {
+            "text": "investor relations",
+            "match": "BROAD"
+          },
+          {
+            "text": "stock symbol",
+            "match": "BROAD"
+          },
+          {
+            "text": "ticker",
+            "match": "BROAD"
+          },
+          {
+            "text": "annual report",
+            "match": "BROAD"
+          },
+          {
+            "text": "sec filing",
+            "match": "BROAD"
+          },
+          {
+            "text": "franchise cost",
+            "match": "BROAD"
+          },
+          {
+            "text": "buy a franchise",
+            "match": "BROAD"
+          },
+          {
+            "text": "franchise opportunities",
+            "match": "BROAD"
+          },
+          {
+            "text": "wholesale inquiry",
+            "match": "BROAD"
+          },
+          {
+            "text": "supplier portal",
+            "match": "BROAD"
+          },
+          {
+            "text": "vendor application",
+            "match": "BROAD"
+          },
+          {
+            "text": "recipes",
+            "match": "BROAD"
+          },
+          {
+            "text": "recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "homemade recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "copycat recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "diy recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "cooking instructions",
+            "match": "BROAD"
+          },
+          {
+            "text": "how to make at home",
+            "match": "BROAD"
+          },
+          {
+            "text": "ingredients list pdf",
+            "match": "BROAD"
+          },
+          {
+            "text": "free",
+            "match": "BROAD"
+          },
+          {
+            "text": "free meals",
+            "match": "BROAD"
+          },
+          {
+            "text": "free food",
+            "match": "BROAD"
+          },
+          {
+            "text": "free sample",
+            "match": "BROAD"
+          },
+          {
+            "text": "voucher hack",
+            "match": "BROAD"
+          },
+          {
+            "text": "promo code generator",
+            "match": "BROAD"
+          },
+          {
+            "text": "coupon generator",
+            "match": "BROAD"
+          },
+          {
+            "text": "torrent",
+            "match": "BROAD"
+          },
+          {
+            "text": "warez",
+            "match": "BROAD"
+          },
+          {
+            "text": "pirate",
+            "match": "BROAD"
+          },
+          {
+            "text": "scam",
+            "match": "BROAD"
+          },
+          {
+            "text": "lawsuit",
+            "match": "BROAD"
+          },
+          {
+            "text": "class action",
+            "match": "BROAD"
+          },
+          {
+            "text": "complaints",
+            "match": "BROAD"
+          },
+          {
+            "text": "bbb rating",
+            "match": "BROAD"
+          },
+          {
+            "text": "better business bureau",
+            "match": "BROAD"
+          },
+          {
+            "text": "food poisoning",
+            "match": "BROAD"
+          },
+          {
+            "text": "illness",
+            "match": "BROAD"
+          },
+          {
+            "text": "sick",
+            "match": "BROAD"
+          },
+          {
+            "text": "salmonella",
+            "match": "BROAD"
+          },
+          {
+            "text": "e coli",
+            "match": "BROAD"
+          },
+          {
+            "text": "listeria",
+            "match": "BROAD"
+          },
+          {
+            "text": "fda recall",
+            "match": "BROAD"
+          },
+          {
+            "text": "food recall",
+            "match": "BROAD"
+          },
+          {
+            "text": "health inspection rating",
+            "match": "BROAD"
+          },
+          {
+            "text": "violation",
+            "match": "BROAD"
+          },
+          {
+            "text": "court",
+            "match": "BROAD"
+          },
+          {
+            "text": "attorney",
+            "match": "BROAD"
+          },
+          {
+            "text": "lawyer",
+            "match": "BROAD"
+          },
+          {
+            "text": "settlement",
+            "match": "BROAD"
+          },
+          {
+            "text": "bankruptcy",
+            "match": "BROAD"
+          },
+          {
+            "text": "going out of business",
+            "match": "BROAD"
+          },
+          {
+            "text": "closed down",
+            "match": "BROAD"
+          },
+          {
+            "text": "scandal",
+            "match": "BROAD"
+          },
+          {
+            "text": "fraud",
+            "match": "BROAD"
+          },
+          {
+            "text": "counterfeit",
+            "match": "BROAD"
+          },
+          {
+            "text": "dog food",
+            "match": "BROAD"
+          },
+          {
+            "text": "cat food",
+            "match": "BROAD"
+          },
+          {
+            "text": "pet food delivery",
+            "match": "BROAD"
+          },
+          {
+            "text": "raw meat supplier",
+            "match": "BROAD"
+          },
+          {
+            "text": "wholesale bulk beef",
+            "match": "BROAD"
+          },
+          {
+            "text": "catering equipment rental",
+            "match": "BROAD"
+          },
+          {
+            "text": "commercial kitchen rental",
+            "match": "BROAD"
+          },
+          {
+            "text": "food truck for sale",
+            "match": "BROAD"
+          },
+          {
+            "text": "used kitchen appliances",
+            "match": "BROAD"
+          },
+          {
+            "text": "restaurant grease disposal",
+            "match": "BROAD"
+          },
+          {
+            "text": "restaurant supply store",
+            "match": "BROAD"
+          },
+          {
+            "text": "dumpster rental",
+            "match": "BROAD"
+          }
+        ]
+      },
+      {
+        "name": "Active Health-Conscious Households",
+        "audience": "Active Health-Conscious Households",
+        "audience_package": "Active Health-Conscious Households",
+        "theme": "Active Health-Conscious Households",
+        "doc_tab": "GAds | PMax | Active Health-Conscious Households",
+        "landing_page": "https://eatcleanbro.com/",
+        "search_themes": [
+          "clean eating meal delivery",
+          "clean food delivery service",
+          "fresh healthy meals delivered to door",
+          "dietitian approved meal delivery",
+          "preservative free meal delivery",
+          "wholesome prepared meal delivery",
+          "all natural fresh meal prep",
+          "healthy family dinner delivery",
+          "clean eating weekly delivery",
+          "clean prepared meals for couples",
+          "real food meal delivery service",
+          "healthy prepared meals no junk",
+          "clean ingredient meal delivery",
+          "fresh nutritious meals delivered",
+          "healthy weekly meal boxes delivered",
+          "clean food prepared meals",
+          "dietitian designed meals delivered",
+          "healthy dinner delivery service",
+          "wholesome heat and eat meals",
+          "clean eating food service",
+          "fresh wholesome meals delivered",
+          "healthy lifestyle meal delivery",
+          "balanced nutrition meal delivery",
+          "clean prepared lunches and dinners",
+          "chef prepared healthy meals delivered",
+          "fresh whole food meal delivery",
+          "guilt free meal delivery service",
+          "healthy ready made dinner delivery",
+          "clean eating fresh meal service",
+          "healthy food boxes delivered fresh",
+          "nutritious dinner delivery",
+          "fresh natural meal delivery",
+          "clean eating meal prep service",
+          "quality ingredient meal delivery",
+          "fresh prepared clean eating food",
+          "wholesome pre cooked food delivery",
+          "dietitian recommended meal delivery",
+          "clean healthy meals ready to heat",
+          "fresh prepared healthy dinner",
+          "real food ready to eat meals",
+          "healthy eating made easy delivery",
+          "nutritious pre cooked meals",
+          "clean eating dinner delivery service",
+          "healthy meal service eastern us",
+          "fresh clean food delivered",
+          "wholesome ready meals delivered",
+          "clean eating delivery tri state",
+          "balanced prepared meals delivered",
+          "fresh healthy lifestyle meals",
+          "clean meal delivery service"
+        ],
+        "negative_keywords": [
+          {
+            "text": "careers",
+            "match": "BROAD"
+          },
+          {
+            "text": "jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "employment",
+            "match": "BROAD"
+          },
+          {
+            "text": "hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "salary",
+            "match": "BROAD"
+          },
+          {
+            "text": "glassdoor",
+            "match": "BROAD"
+          },
+          {
+            "text": "indeed",
+            "match": "BROAD"
+          },
+          {
+            "text": "linkedin jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "internship",
+            "match": "BROAD"
+          },
+          {
+            "text": "work for",
+            "match": "BROAD"
+          },
+          {
+            "text": "application",
+            "match": "BROAD"
+          },
+          {
+            "text": "interview questions",
+            "match": "BROAD"
+          },
+          {
+            "text": "employee login",
+            "match": "BROAD"
+          },
+          {
+            "text": "staff portal",
+            "match": "BROAD"
+          },
+          {
+            "text": "driver jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "delivery driver hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "prep cook job",
+            "match": "BROAD"
+          },
+          {
+            "text": "dishwasher job",
+            "match": "BROAD"
+          },
+          {
+            "text": "kitchen manager hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "customer service login",
+            "match": "BROAD"
+          },
+          {
+            "text": "account login",
+            "match": "BROAD"
+          },
+          {
+            "text": "portal login",
+            "match": "BROAD"
+          },
+          {
+            "text": "forgot password",
+            "match": "BROAD"
+          },
+          {
+            "text": "reset password",
+            "match": "BROAD"
+          },
+          {
+            "text": "cancel account",
+            "match": "BROAD"
+          },
+          {
+            "text": "cancellation policy",
+            "match": "BROAD"
+          },
+          {
+            "text": "how to cancel",
+            "match": "BROAD"
+          },
+          {
+            "text": "refund request",
+            "match": "BROAD"
+          },
+          {
+            "text": "customer service phone number",
+            "match": "BROAD"
+          },
+          {
+            "text": "corporate office phone",
+            "match": "BROAD"
+          },
+          {
+            "text": "headquarters phone",
+            "match": "BROAD"
+          },
+          {
+            "text": "headquarters address",
+            "match": "BROAD"
+          },
+          {
+            "text": "corporate address",
+            "match": "BROAD"
+          },
+          {
+            "text": "investor relations",
+            "match": "BROAD"
+          },
+          {
+            "text": "stock symbol",
+            "match": "BROAD"
+          },
+          {
+            "text": "ticker",
+            "match": "BROAD"
+          },
+          {
+            "text": "annual report",
+            "match": "BROAD"
+          },
+          {
+            "text": "sec filing",
+            "match": "BROAD"
+          },
+          {
+            "text": "franchise cost",
+            "match": "BROAD"
+          },
+          {
+            "text": "buy a franchise",
+            "match": "BROAD"
+          },
+          {
+            "text": "franchise opportunities",
+            "match": "BROAD"
+          },
+          {
+            "text": "wholesale inquiry",
+            "match": "BROAD"
+          },
+          {
+            "text": "supplier portal",
+            "match": "BROAD"
+          },
+          {
+            "text": "vendor application",
+            "match": "BROAD"
+          },
+          {
+            "text": "recipes",
+            "match": "BROAD"
+          },
+          {
+            "text": "recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "homemade recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "copycat recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "diy recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "cooking instructions",
+            "match": "BROAD"
+          },
+          {
+            "text": "how to make at home",
+            "match": "BROAD"
+          },
+          {
+            "text": "ingredients list pdf",
+            "match": "BROAD"
+          },
+          {
+            "text": "free",
+            "match": "BROAD"
+          },
+          {
+            "text": "free meals",
+            "match": "BROAD"
+          },
+          {
+            "text": "free food",
+            "match": "BROAD"
+          },
+          {
+            "text": "free sample",
+            "match": "BROAD"
+          },
+          {
+            "text": "voucher hack",
+            "match": "BROAD"
+          },
+          {
+            "text": "promo code generator",
+            "match": "BROAD"
+          },
+          {
+            "text": "coupon generator",
+            "match": "BROAD"
+          },
+          {
+            "text": "torrent",
+            "match": "BROAD"
+          },
+          {
+            "text": "warez",
+            "match": "BROAD"
+          },
+          {
+            "text": "pirate",
+            "match": "BROAD"
+          },
+          {
+            "text": "scam",
+            "match": "BROAD"
+          },
+          {
+            "text": "lawsuit",
+            "match": "BROAD"
+          },
+          {
+            "text": "class action",
+            "match": "BROAD"
+          },
+          {
+            "text": "complaints",
+            "match": "BROAD"
+          },
+          {
+            "text": "bbb rating",
+            "match": "BROAD"
+          },
+          {
+            "text": "better business bureau",
+            "match": "BROAD"
+          },
+          {
+            "text": "food poisoning",
+            "match": "BROAD"
+          },
+          {
+            "text": "illness",
+            "match": "BROAD"
+          },
+          {
+            "text": "sick",
+            "match": "BROAD"
+          },
+          {
+            "text": "salmonella",
+            "match": "BROAD"
+          },
+          {
+            "text": "e coli",
+            "match": "BROAD"
+          },
+          {
+            "text": "listeria",
+            "match": "BROAD"
+          },
+          {
+            "text": "fda recall",
+            "match": "BROAD"
+          },
+          {
+            "text": "food recall",
+            "match": "BROAD"
+          },
+          {
+            "text": "health inspection rating",
+            "match": "BROAD"
+          },
+          {
+            "text": "violation",
+            "match": "BROAD"
+          },
+          {
+            "text": "court",
+            "match": "BROAD"
+          },
+          {
+            "text": "attorney",
+            "match": "BROAD"
+          },
+          {
+            "text": "lawyer",
+            "match": "BROAD"
+          },
+          {
+            "text": "settlement",
+            "match": "BROAD"
+          },
+          {
+            "text": "bankruptcy",
+            "match": "BROAD"
+          },
+          {
+            "text": "going out of business",
+            "match": "BROAD"
+          },
+          {
+            "text": "closed down",
+            "match": "BROAD"
+          },
+          {
+            "text": "scandal",
+            "match": "BROAD"
+          },
+          {
+            "text": "fraud",
+            "match": "BROAD"
+          },
+          {
+            "text": "counterfeit",
+            "match": "BROAD"
+          },
+          {
+            "text": "dog food",
+            "match": "BROAD"
+          },
+          {
+            "text": "cat food",
+            "match": "BROAD"
+          },
+          {
+            "text": "pet food delivery",
+            "match": "BROAD"
+          },
+          {
+            "text": "raw meat supplier",
+            "match": "BROAD"
+          },
+          {
+            "text": "wholesale bulk beef",
+            "match": "BROAD"
+          },
+          {
+            "text": "catering equipment rental",
+            "match": "BROAD"
+          },
+          {
+            "text": "commercial kitchen rental",
+            "match": "BROAD"
+          },
+          {
+            "text": "food truck for sale",
+            "match": "BROAD"
+          },
+          {
+            "text": "used kitchen appliances",
+            "match": "BROAD"
+          },
+          {
+            "text": "restaurant grease disposal",
+            "match": "BROAD"
+          },
+          {
+            "text": "restaurant supply store",
+            "match": "BROAD"
+          },
+          {
+            "text": "dumpster rental",
+            "match": "BROAD"
+          }
+        ]
+      },
+      {
+        "name": "Best Sellers & Introductory Offer",
+        "audience": "Best Sellers & Introductory Offer",
+        "audience_package": "Best Sellers & Introductory Offer",
+        "theme": "Best Sellers & Introductory Offer",
+        "doc_tab": "GAds | PMax | Best Sellers & Introductory Offer",
+        "landing_page": "https://eatcleanbro.com/collections/best-sellers",
+        "search_themes": [
+          "eat clean bro meal delivery",
+          "eat clean bro discount code",
+          "eat clean bro new customer offer",
+          "eat clean bro 30 percent off",
+          "eat clean bro menu",
+          "eat clean bro promo",
+          "eat clean bro best sellers",
+          "eat clean bro reviews",
+          "eat clean bro order online",
+          "eat clean bro delivery area",
+          "eat clean bro new jersey delivery",
+          "eat clean bro nyc delivery",
+          "eat clean bro eastern us delivery",
+          "eat clean bro prepared meals",
+          "eat clean bro chicken parm",
+          "eat clean bro bro bq crack",
+          "fresh prepared meal delivery offer",
+          "meal prep delivery 30 off",
+          "new customer meal prep discount",
+          "first time meal delivery discount",
+          "best prepared meal delivery service",
+          "top rated meal delivery service",
+          "best fresh meal delivery service",
+          "affordable fresh meal delivery",
+          "chef prepared meal delivery deals",
+          "weekly meal prep delivery promo",
+          "fresh meal delivery coupon code",
+          "healthy meal prep delivery deal",
+          "best healthy food delivery service",
+          "fresh dinner delivery promo",
+          "fresh prepared food delivery service",
+          "meal prep service special offer",
+          "healthy meal delivery intro discount",
+          "best tasting meal prep delivery",
+          "fresh meals delivered discount",
+          "ready to eat meal delivery trial",
+          "fresh healthy food delivery offer",
+          "meal prep delivery sale",
+          "high protein meal delivery discount",
+          "clean eating meal delivery coupon",
+          "prepared meals delivery promotion",
+          "top fresh meal prep service",
+          "gourmet meal delivery new customer",
+          "order fresh meals online delivery",
+          "weekly food delivery discount",
+          "ready meals delivery promo code",
+          "healthy food delivery eastern states",
+          "order healthy meals delivered",
+          "best fresh dinner delivery",
+          "fresh meal prep intro offer"
+        ],
+        "negative_keywords": [
+          {
+            "text": "careers",
+            "match": "BROAD"
+          },
+          {
+            "text": "jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "employment",
+            "match": "BROAD"
+          },
+          {
+            "text": "hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "salary",
+            "match": "BROAD"
+          },
+          {
+            "text": "glassdoor",
+            "match": "BROAD"
+          },
+          {
+            "text": "indeed",
+            "match": "BROAD"
+          },
+          {
+            "text": "linkedin jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "internship",
+            "match": "BROAD"
+          },
+          {
+            "text": "work for",
+            "match": "BROAD"
+          },
+          {
+            "text": "application",
+            "match": "BROAD"
+          },
+          {
+            "text": "interview questions",
+            "match": "BROAD"
+          },
+          {
+            "text": "employee login",
+            "match": "BROAD"
+          },
+          {
+            "text": "staff portal",
+            "match": "BROAD"
+          },
+          {
+            "text": "driver jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "delivery driver hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "prep cook job",
+            "match": "BROAD"
+          },
+          {
+            "text": "dishwasher job",
+            "match": "BROAD"
+          },
+          {
+            "text": "kitchen manager hiring",
+            "match": "BROAD"
+          },
+          {
+            "text": "customer service login",
+            "match": "BROAD"
+          },
+          {
+            "text": "account login",
+            "match": "BROAD"
+          },
+          {
+            "text": "portal login",
+            "match": "BROAD"
+          },
+          {
+            "text": "forgot password",
+            "match": "BROAD"
+          },
+          {
+            "text": "reset password",
+            "match": "BROAD"
+          },
+          {
+            "text": "cancel account",
+            "match": "BROAD"
+          },
+          {
+            "text": "cancellation policy",
+            "match": "BROAD"
+          },
+          {
+            "text": "how to cancel",
+            "match": "BROAD"
+          },
+          {
+            "text": "refund request",
+            "match": "BROAD"
+          },
+          {
+            "text": "customer service phone number",
+            "match": "BROAD"
+          },
+          {
+            "text": "corporate office phone",
+            "match": "BROAD"
+          },
+          {
+            "text": "headquarters phone",
+            "match": "BROAD"
+          },
+          {
+            "text": "headquarters address",
+            "match": "BROAD"
+          },
+          {
+            "text": "corporate address",
+            "match": "BROAD"
+          },
+          {
+            "text": "investor relations",
+            "match": "BROAD"
+          },
+          {
+            "text": "stock symbol",
+            "match": "BROAD"
+          },
+          {
+            "text": "ticker",
+            "match": "BROAD"
+          },
+          {
+            "text": "annual report",
+            "match": "BROAD"
+          },
+          {
+            "text": "sec filing",
+            "match": "BROAD"
+          },
+          {
+            "text": "franchise cost",
+            "match": "BROAD"
+          },
+          {
+            "text": "buy a franchise",
+            "match": "BROAD"
+          },
+          {
+            "text": "franchise opportunities",
+            "match": "BROAD"
+          },
+          {
+            "text": "wholesale inquiry",
+            "match": "BROAD"
+          },
+          {
+            "text": "supplier portal",
+            "match": "BROAD"
+          },
+          {
+            "text": "vendor application",
+            "match": "BROAD"
+          },
+          {
+            "text": "recipes",
+            "match": "BROAD"
+          },
+          {
+            "text": "recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "homemade recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "copycat recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "diy recipe",
+            "match": "BROAD"
+          },
+          {
+            "text": "cooking instructions",
+            "match": "BROAD"
+          },
+          {
+            "text": "how to make at home",
+            "match": "BROAD"
+          },
+          {
+            "text": "ingredients list pdf",
+            "match": "BROAD"
+          },
+          {
+            "text": "free",
+            "match": "BROAD"
+          },
+          {
+            "text": "free meals",
+            "match": "BROAD"
+          },
+          {
+            "text": "free food",
+            "match": "BROAD"
+          },
+          {
+            "text": "free sample",
+            "match": "BROAD"
+          },
+          {
+            "text": "voucher hack",
+            "match": "BROAD"
+          },
+          {
+            "text": "promo code generator",
+            "match": "BROAD"
+          },
+          {
+            "text": "coupon generator",
+            "match": "BROAD"
+          },
+          {
+            "text": "torrent",
+            "match": "BROAD"
+          },
+          {
+            "text": "warez",
+            "match": "BROAD"
+          },
+          {
+            "text": "pirate",
+            "match": "BROAD"
+          },
+          {
+            "text": "scam",
+            "match": "BROAD"
+          },
+          {
+            "text": "lawsuit",
+            "match": "BROAD"
+          },
+          {
+            "text": "class action",
+            "match": "BROAD"
+          },
+          {
+            "text": "complaints",
+            "match": "BROAD"
+          },
+          {
+            "text": "bbb rating",
+            "match": "BROAD"
+          },
+          {
+            "text": "better business bureau",
+            "match": "BROAD"
+          },
+          {
+            "text": "food poisoning",
+            "match": "BROAD"
+          },
+          {
+            "text": "illness",
+            "match": "BROAD"
+          },
+          {
+            "text": "sick",
+            "match": "BROAD"
+          },
+          {
+            "text": "salmonella",
+            "match": "BROAD"
+          },
+          {
+            "text": "e coli",
+            "match": "BROAD"
+          },
+          {
+            "text": "listeria",
+            "match": "BROAD"
+          },
+          {
+            "text": "fda recall",
+            "match": "BROAD"
+          },
+          {
+            "text": "food recall",
+            "match": "BROAD"
+          },
+          {
+            "text": "health inspection rating",
+            "match": "BROAD"
+          },
+          {
+            "text": "violation",
+            "match": "BROAD"
+          },
+          {
+            "text": "court",
+            "match": "BROAD"
+          },
+          {
+            "text": "attorney",
+            "match": "BROAD"
+          },
+          {
+            "text": "lawyer",
+            "match": "BROAD"
+          },
+          {
+            "text": "settlement",
+            "match": "BROAD"
+          },
+          {
+            "text": "bankruptcy",
+            "match": "BROAD"
+          },
+          {
+            "text": "going out of business",
+            "match": "BROAD"
+          },
+          {
+            "text": "closed down",
+            "match": "BROAD"
+          },
+          {
+            "text": "scandal",
+            "match": "BROAD"
+          },
+          {
+            "text": "fraud",
+            "match": "BROAD"
+          },
+          {
+            "text": "counterfeit",
+            "match": "BROAD"
+          },
+          {
+            "text": "dog food",
+            "match": "BROAD"
+          },
+          {
+            "text": "cat food",
+            "match": "BROAD"
+          },
+          {
+            "text": "pet food delivery",
+            "match": "BROAD"
+          },
+          {
+            "text": "raw meat supplier",
+            "match": "BROAD"
+          },
+          {
+            "text": "wholesale bulk beef",
+            "match": "BROAD"
+          },
+          {
+            "text": "catering equipment rental",
+            "match": "BROAD"
+          },
+          {
+            "text": "commercial kitchen rental",
+            "match": "BROAD"
+          },
+          {
+            "text": "food truck for sale",
+            "match": "BROAD"
+          },
+          {
+            "text": "used kitchen appliances",
+            "match": "BROAD"
+          },
+          {
+            "text": "restaurant grease disposal",
+            "match": "BROAD"
+          },
+          {
+            "text": "restaurant supply store",
+            "match": "BROAD"
+          },
+          {
+            "text": "dumpster rental",
+            "match": "BROAD"
+          }
+        ]
+      }
+    ],
+    "assets": {
+      "callouts": [
+        "Fresh, Never Frozen",
+        "Chef-Crafted Meals",
+        "Heat & Eat in 2 Mins",
+        "Macros on Every Meal",
+        "30% Off First Order",
+        "Dietitian Certified",
+        "Delivered to Your Door",
+        "No Cooking or Cleanup"
+      ],
+      "structured_snippets": [
+        {
+          "header": "Types",
+          "values": [
+            "High Protein Meals",
+            "Low Calorie Meals",
+            "Chef Specialties",
+            "A La Carte Proteins",
+            "Breakfast & Treats",
+            "Clean Carbohydrates"
+          ]
+        },
+        {
+          "header": "Service catalog",
+          "values": [
+            "Fresh Meal Delivery",
+            "Weekly Meal Prep",
+            "Office Lunch Catering",
+            "Macro Balanced Menus",
+            "Ready-to-Heat Dinners"
+          ]
+        }
+      ],
+      "sitelinks": [
+        {
+          "link_text": "High-Protein Meals",
+          "description1": "Fuel training with fresh meals",
+          "description2": "Clear protein, carbs, and fat",
+          "url": "https://eatcleanbro.com/collections/high-protein"
+        },
+        {
+          "link_text": "Best-Selling Meals",
+          "description1": "Customer favorites, ready to heat",
+          "description2": "Chef-crafted with real flavor",
+          "url": "https://eatcleanbro.com/collections/best-sellers"
+        },
+        {
+          "link_text": "Save 30% First Order",
+          "description1": "Special new customer offer",
+          "description2": "Fresh meals delivered this week",
+          "url": "https://eatcleanbro.com/"
+        },
+        {
+          "link_text": "All Meals Menu",
+          "description1": "Browse the full chef-crafted menu",
+          "description2": "Heat and eat with zero cleanup",
+          "url": "https://eatcleanbro.com/collections/all-meals"
+        },
+        {
+          "link_text": "A La Carte Proteins",
+          "description1": "Grilled chicken, steak and salmon",
+          "description2": "Stock your fridge with clean fuel",
+          "url": "https://eatcleanbro.com/collections/proteins"
+        },
+        {
+          "link_text": "How Delivery Works",
+          "description1": "Fresh delivery across Eastern US",
+          "description2": "Delivered right to your doorstep",
+          "url": "https://eatcleanbro.com/"
+        }
+      ]
+    }
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Convenience Launch",
+      "what_changes": "Lead with busy-season time savings and 2\u20134 minute heating, tailored to each audience.",
+      "description": "Lead with busy-season time savings and 2\u20134 minute heating, tailored to each audience."
+    },
+    {
+      "week": "Week 2",
+      "title": "Flavor Test",
+      "what_changes": "Shift the lead message to Chicken Parm, Bro-BQ and Korean Beef; retain the same audience packages and landing pages.",
+      "description": "Shift the lead message to Chicken Parm, Bro-BQ and Korean Beef; retain the same audience packages and landing pages."
+    },
+    {
+      "week": "Week 4",
+      "title": "Introductory Offer Test",
+      "what_changes": "Lead with 30% off for new customers and compare against the convenience and flavor messages.",
+      "description": "Lead with 30% off for new customers and compare against the convenience and flavor messages."
+    }
+  ],
+  "research": {
+    "vertical": "Direct-to-Consumer Fresh Prepared Meal Delivery & Healthy Meal Prep",
+    "tone_of_voice": null,
+    "audience_packages": [
+      {
+        "package_name": "High-Protein Achievers",
+        "description": "Gym-goers, lifters, crossfitters, and macro counters needing 40g+ protein meals to fuel workouts and recovery without spending Sunday afternoons batch-cooking.",
+        "core_interests": [
+          "Physical fitness",
+          "Weight training",
+          "Bodybuilding",
+          "High-protein diet"
+        ],
+        "recommended_landing_page": "https://eatcleanbro.com/collections/high-protein"
+      },
+      {
+        "package_name": "Time-Starved Professionals",
+        "description": "Corporate executives, tech/finance professionals, and busy commuters working 50+ hours a week who default to unhealthy takeout or skip meals.",
+        "core_interests": [
+          "Productivity",
+          "Healthy habits",
+          "Quick healthy lunch",
+          "Work-life balance"
+        ],
+        "recommended_landing_page": "https://eatcleanbro.com/collections/best-sellers"
+      },
+      {
+        "package_name": "Active Health-Conscious Households",
+        "description": "Couples and parents managing busy schedules who want wholesome, preservative-free, dietitian-approved dinner options that satisfy both taste and nutrition.",
+        "core_interests": [
+          "Clean eating",
+          "Organic food",
+          "Family nutrition",
+          "Meal planning"
+        ],
+        "recommended_landing_page": "https://eatcleanbro.com/"
+      }
+    ]
+  },
+  "recommendations": {
+    "channels": [
+      {
+        "channel": "TikTok Ads",
+        "suggested_budget": "15%",
+        "rationale": "High appetite appeal and viral unboxing/taste-test format perform exceptionally well on TikTok. Short-form videos highlighting the 'Chicken Parm 62g Protein' macro reveal generate low CPCs and capture Millennial/Gen-Z meal preppers.",
+        "source": "research.json channel_recommendations",
+        "status": "recommendation_only"
+      },
+      {
+        "channel": "YouTube Demand Gen / Shorts",
+        "suggested_budget": "10%",
+        "rationale": "Appetite-driven video creative showcasing the fresh-never-frozen kitchen prep and founder Jamie Giovinazzo's story provides high brand affinity and converts well via Google view-through conversions.",
+        "source": "research.json channel_recommendations",
+        "status": "recommendation_only"
+      },
+      {
+        "channel": "LinkedIn Sponsored Content",
+        "suggested_budget": "5%",
+        "rationale": "Target corporate professionals and remote tech workers in high-income eastern metros (NYC, Boston, Philadelphia, DC, Atlanta) with lunch-hour productivity and healthy desk-dining angles.",
+        "source": "research.json channel_recommendations",
+        "status": "recommendation_only"
+      }
+    ],
+    "posted_to_slack": true
+  },
+  "qa": {
+    "passed": true,
+    "failures": [],
+    "warnings": [
+      "keywords.serp_notes has 0, expected several live SERP reviews"
+    ],
+    "notes": [
+      "Parent applied title-case to PMax long headlines (small words) and restored Bro-BQ casing.",
+      "search.assets.sitelinks[1].description1 trimmed 36\u219233 chars: 'Customer favorites, ready to heat'."
+    ]
+  },
+  "blockers": [
+    "geo_needs_confirmation: eastern-US state labels; zips/courier boundary pending",
+    "Keyword Planner unavailable (testing CID deactivated); no invented volumes",
+    "Creative pending from client"
+  ]
+}

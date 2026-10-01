@@ -1,0 +1,846 @@
+{
+  "client_description": "Reach two groups in Colorado and California, with services offered nationwide. Families Seeking Help: adults 50 and older watching a spouse, child, parent, or sibling struggle with alcohol, drugs, or abuse, who feel hopeless and need immediate professional intervention and/or sober transport to treatment. People Seeking Sober Support: adults who would receive a sober companion/peer afterward — not people hiring an intervention or booking transport for themselves. Transport ads speak to families arranging the ride; companion ads speak to the recipient. Both want a calm, compassionate person who has lived this, not a rehab call center. Exclude people seeking medical detox, licensed therapy-only, or anyone inspired by the shock-interventionist style the client rejected. Conversion is a conversation: get help today / speak with someone who understands.",
+  "client_description_table": {
+    "age_range": [
+      "50+ for family decision-makers (Families Seeking Help)",
+      "18–54 for people who would receive companion support (People Seeking Sober Support)"
+    ],
+    "gender": [
+      "All genders"
+    ],
+    "income": [],
+    "geo_targets": [
+      "Colorado",
+      "California",
+      "United States (nationwide travel)"
+    ],
+    "interests_behaviors": [
+      "Family members of someone struggling with alcohol, drugs, or abuse who need immediate professional intervention",
+      "Families arranging sober transport to treatment for a loved one",
+      "Family support and addiction education (Al-Anon-adjacent), not rehab slogans aimed at the person using",
+      "Adults leaving or entering treatment who want a sober companion/peer — not someone staging an intervention or booking transport for themselves"
+    ],
+    "exclusions": [
+      "People seeking medical detox or a licensed rehab/therapy facility only",
+      "Shock-confrontation celebrity intervention entertainment as a model"
+    ],
+    "notes": [
+      "Transport ads speak to families arranging the ride; companion ads speak to the recipient.",
+      "Families Seeking Help covers Intervention and Sober Transport (Meta, YouTube, and Search groups Families Seeking Help | Intervention and Families Seeking Help | Sober Transport).",
+      "People Seeking Sober Support is Sober Companion units only (Meta, YouTube, and Search group People Seeking Sober Support | Sober Companion).",
+      "Primary services: intervention, sober transport to treatment, and sober companion/peer support afterward.",
+      "Call to action: Get help today / Speak with someone who understands."
+    ]
+  },
+  "geo_needs_confirmation": true,
+  "special_ad_category": "NONE",
+  "cta": "CONTACT_US",
+  "audience_packages": [
+    {
+      "name": "Families Seeking Help",
+      "rationale": "Primary ICP: 50+ family of someone in active addiction. Use on Intervention and Sober Transport (Meta/YouTube/Search groups Families Seeking Help | Intervention and Families Seeking Help | Sober Transport). Transport ads speak to families arranging the ride. Include remarketing of site visitors, YouTube viewers, Page/IG engagers, and HubSpot email inside this package."
+    },
+    {
+      "name": "People Seeking Sober Support",
+      "rationale": "Mitchell 2026-09-28: People Seeking Sober Support = Sober Companion units only (recipient of companion/peer support). Do not use on Intervention or Sober Transport. Include pixel remarketing inside this package."
+    }
+  ],
+  "shared": {
+    "status": "ok",
+    "note": "Client Description is the parent Targeting/Audience tab only. In-platform buys sit under google / meta / youtube_content / linkedin. TikTok, Reddit, and Pinterest are skipped this flight.",
+    "audiences": [
+      {
+        "name": "Families Seeking Help",
+        "units": {
+          "meta": [
+            "Intervention",
+            "Sober Transport"
+          ],
+          "youtube": [
+            "Intervention",
+            "Sober Transport"
+          ],
+          "search_ad_groups": [
+            "Families Seeking Help | Intervention",
+            "Families Seeking Help | Sober Transport"
+          ]
+        },
+        "age_range": [
+          "50+"
+        ],
+        "gender": [
+          "All genders"
+        ],
+        "income": [],
+        "geo_targets": [
+          "Colorado",
+          "California",
+          "United States (nationwide travel)"
+        ],
+        "interests_behaviors": [
+          "Parents with adult children (18-26 years)",
+          "Relationship Status (Married)",
+          "Relationship Status (In a relationship)",
+          "Family",
+          "Parenting",
+          "Marriage",
+          "Fatherhood",
+          "Motherhood",
+          "Friendship",
+          "Family-Focused",
+          "Married",
+          "In a Relationship",
+          "Parents of Teens (13-17 years)"
+        ],
+        "custom_audiences": [
+          "Website visitors (pixel)",
+          "Video viewers (pixel)",
+          "Page and Instagram engagers (pixel)",
+          "YouTube viewers (Google Ads tag)",
+          "Customer Match / HubSpot email"
+        ],
+        "exclusions": [
+          "Excluded service area (list pending)",
+          "People seeking medical detox or licensed therapy-only",
+          "Shock-confrontation celebrity intervention entertainment as a model"
+        ]
+      },
+      {
+        "name": "People Seeking Sober Support",
+        "units": {
+          "meta": [
+            "Sober Companion"
+          ],
+          "youtube": [
+            "Sober Companion"
+          ],
+          "search_ad_groups": [
+            "People Seeking Sober Support | Sober Companion"
+          ]
+        },
+        "age_range": [
+          "18–54"
+        ],
+        "gender": [
+          "All genders"
+        ],
+        "income": [],
+        "geo_targets": [
+          "Colorado",
+          "California",
+          "United States (nationwide travel)"
+        ],
+        "interests_behaviors": [
+          "Relationship Status (Single)",
+          "Meditation",
+          "Physical fitness",
+          "Yoga",
+          "Single",
+          "Health & Fitness Buffs",
+          "Outdoor Enthusiasts"
+        ],
+        "custom_audiences": [
+          "Website visitors (pixel)",
+          "Video viewers (pixel)",
+          "Page and Instagram engagers (pixel)",
+          "YouTube viewers (Google Ads tag)",
+          "Customer Match / HubSpot email"
+        ],
+        "exclusions": [
+          "Excluded service area (list pending)",
+          "People seeking medical detox or licensed therapy-only",
+          "People hiring a family intervention for themselves"
+        ]
+      }
+    ]
+  },
+  "google": {
+    "status": "ok",
+    "campaign_types": {
+      "search": true,
+      "pmax": false,
+      "dgen": false,
+      "youtube": true
+    },
+    "search": {
+      "status": "ok",
+      "note": "Intervention and Sober Transport Search ad groups use Families Seeking Help (Families Seeking Help | Intervention; Families Seeking Help | Sober Transport). Sober Companion Search ad group uses People Seeking Sober Support only (People Seeking Sober Support | Sober Companion)."
+    },
+    "pmax": {
+      "status": "skipped",
+      "reason": "PMax is off this flight."
+    },
+    "dgen": {
+      "status": "skipped",
+      "reason": "Demand Gen is off this flight."
+    },
+    "youtube": {
+      "status": "ok",
+      "note": "YouTube is on. Families Seeking Help = Intervention and Sober Transport units. People Seeking Sober Support = Sober Companion units only. In-Google demo, affinity, in-market, and detailed demo from catalogs. Topics, placements, and video keywords are researched labels in youtube_content (no catalog IDs). Custom segments use Search History Seed and Browsing History Seed."
+    },
+    "audiences": [
+      {
+        "name": "Families Seeking Help",
+        "campaign_types": [
+          "search",
+          "youtube"
+        ],
+        "search_ad_groups": [
+          "Families Seeking Help | Intervention",
+          "Families Seeking Help | Sober Transport"
+        ],
+        "youtube_units": [
+          "Intervention",
+          "Sober Transport"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45–54"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55–64"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          }
+        ],
+        "parental_status": [
+          {
+            "id": "PARENT",
+            "label": "Parent"
+          }
+        ],
+        "income": [],
+        "geo_targets": [
+          "Colorado",
+          "California",
+          "United States (nationwide travel)"
+        ],
+        "custom_audiences": [
+          "Website remarketing (pixel / Google Ads tag)",
+          "YouTube video viewers (pixel / Google Ads tag)",
+          "Customer Match / HubSpot email"
+        ],
+        "search_history_seed": [
+          "family interventionist near me",
+          "professional interventionist",
+          "hire interventionist",
+          "certified interventionist",
+          "alcohol interventionist",
+          "drug interventionist",
+          "addiction interventionist",
+          "family intervention services",
+          "professional family intervention",
+          "interventionist Colorado",
+          "interventionist California",
+          "how to do an intervention for a loved one",
+          "signs a loved one needs treatment",
+          "family intervention for adult child",
+          "spouse alcohol addiction help",
+          "Al-Anon help for families",
+          "hire an interventionist for family",
+          "love based intervention",
+          "invitational intervention vs confrontation",
+          "NCIP interventionist",
+          "traveling interventionist nationwide",
+          "interventionist who comes to your home",
+          "family addiction intervention cost",
+          "what to expect at a family intervention",
+          "how to get a loved one into rehab",
+          "loved one refuses treatment",
+          "family intervention for drugs",
+          "family intervention for alcoholism",
+          "help for parents of addicted adult child",
+          "help for spouses of alcoholics",
+          "sibling struggling with addiction",
+          "professional interventionist vs rehab call center",
+          "same day interventionist",
+          "crisis intervention for family addiction",
+          "placement in treatment with interventionist",
+          "how to talk to a loved one about rehab",
+          "intervention for opioid addiction family",
+          "family interventionist who travels",
+          "after rehab support for families",
+          "codependency family addiction help",
+          "family support after intervention",
+          "adult child addiction intervention",
+          "parents of addicts support",
+          "how to stage a family intervention",
+          "intervention specialist for families",
+          "Colorado family interventionist",
+          "California family interventionist",
+          "nationwide traveling interventionist",
+          "Nar-Anon family support",
+          "help for families of alcoholics",
+          "loved one in denial about addiction",
+          "family meeting about rehab",
+          "hire sober transport for loved one",
+          "family sober transport to rehab",
+          "arrange sober transport for adult child",
+          "sober transport for family member",
+          "loved one transport to treatment",
+          "book sober transport for family",
+          "family arrange ride to rehab",
+          "interventionist sober transport",
+          "safe transport loved one to treatment",
+          "nationwide sober transport for family",
+          "Colorado family sober transport",
+          "California family sober transport"
+        ],
+        "browsing_history_seed": [
+          "https://adrunkwhisperer.com/",
+          "https://adrunkwhisperer.com/our-approach",
+          "https://theorca.com/services/intervention/addiction/",
+          "https://toddzalkinsinterventions.com/",
+          "https://toddzalkinsinterventions.com/about-us/",
+          "https://professionalinterventions.com/",
+          "https://family-intervention.com/",
+          "https://family-intervention.com/services/drug-addiction-intervention/",
+          "https://clearpathintervention.com/",
+          "https://hopeinterventions.com/colorado-intervention-recovery-services/",
+          "https://www.thewellbeingcorp.com/copy-of-home-1",
+          "https://www.arise-network.com/expert/tyler-fahey/",
+          "https://al-anon.org/",
+          "https://www.nar-anon.org/",
+          "https://drugfree.org/",
+          "https://www.hazeldenbettyford.org/family",
+          "https://www.addictionresource.net/interventionists/",
+          "https://www.addictioncenter.com/treatment/intervention/",
+          "https://americanaddictioncenters.org/intervention",
+          "https://recovery.com/interventionist/",
+          "https://www.samhsa.gov/find-help",
+          "https://www.niaaa.nih.gov/",
+          "https://www.recovery.org/",
+          "https://www.linkedin.com/company/theorcarecovery",
+          "https://theorca.com/"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "affinity/lifestyles_hobbies/family-focused",
+            "label": "Family-Focused"
+          },
+          {
+            "id": "detailed_demographics/marital_status/married",
+            "label": "Married"
+          },
+          {
+            "id": "detailed_demographics/marital_status/in_a_relationship",
+            "label": "In a Relationship"
+          },
+          {
+            "id": "detailed_demographics/parental_status/parents_of_teens_13-17_years",
+            "label": "Parents of Teens (13-17 years)"
+          }
+        ],
+        "exclusions": [
+          "Excluded service area (list pending)",
+          "People seeking medical detox or licensed therapy-only",
+          "Shock-confrontation celebrity intervention entertainment as a model"
+        ],
+        "suggestions_not_in_catalog": [
+          "Family addiction intervention and family-arranged sober transport have no Google in-market row — used Family-Focused + Married + In a Relationship + Parents of Teens (13-17 years). Search keywords and YouTube video keywords carry the Intervention and Sober Transport buys.",
+          "Cover ICP is typically 50+; closest Google age bands are 45–54, 55–64, and 65+.",
+          "Google detailed demo has no Parents of adult children row; Meta Parents with adult children (18-26 years) is the closest parent overlay. Parental status Parent is observation, not a hard AND that would drop spouses/siblings who are not parents.",
+          "Did not buy Insurance (Health) or Health & Fitness Buffs as a stand-in for substance-use family help.",
+          "Do not attach this package to Sober Companion Search/YouTube/Meta units."
+        ]
+      },
+      {
+        "name": "People Seeking Sober Support",
+        "campaign_types": [
+          "search",
+          "youtube"
+        ],
+        "search_ad_groups": [
+          "People Seeking Sober Support | Sober Companion"
+        ],
+        "youtube_units": [
+          "Sober Companion"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_18_24",
+            "label": "18–24"
+          },
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25–34"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35–44"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45–54"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          }
+        ],
+        "parental_status": [],
+        "income": [],
+        "geo_targets": [
+          "Colorado",
+          "California",
+          "United States (nationwide travel)"
+        ],
+        "custom_audiences": [
+          "Website remarketing (pixel / Google Ads tag)",
+          "YouTube video viewers (pixel / Google Ads tag)",
+          "Customer Match / HubSpot email"
+        ],
+        "search_history_seed": [
+          "sober companion after rehab",
+          "sober companion services",
+          "sober peer coach",
+          "recovery companion after treatment",
+          "hire a sober companion",
+          "sober coach after rehab",
+          "recovery coach after treatment",
+          "peer support after rehab",
+          "24 hour sober companion",
+          "live in sober companion",
+          "recovery coaching after treatment",
+          "sober peer support",
+          "aftercare companion",
+          "step down support after rehab",
+          "sober companion for travel",
+          "outpatient sober companion",
+          "sober accountability coach",
+          "recovery mentor after treatment",
+          "CCAR recovery coach",
+          "hire recovery coach",
+          "sober companion Colorado",
+          "sober companion California",
+          "traveling sober companion",
+          "post rehab support",
+          "after treatment coaching",
+          "stay sober after rehab",
+          "relapse prevention companion",
+          "1:1 recovery coach",
+          "concierge recovery coach",
+          "treatment discharge support",
+          "executive sober companion",
+          "discreet recovery coach",
+          "sober support after detox",
+          "companion to 12 step meetings",
+          "book sober companion",
+          "recovery companion services",
+          "peer recovery support services",
+          "transitional support after rehab",
+          "sober companion near me",
+          "hire sober companion after treatment",
+          "recovery companion 24/7",
+          "peer recovery companion",
+          "sober companion after detox",
+          "one on one sober companion",
+          "sober companion for first week home",
+          "recovery peer support specialist",
+          "aftercare sober companion",
+          "sober companion nationwide",
+          "daily sober companion",
+          "weekend sober companion",
+          "sober companion for meetings",
+          "recovery companion Colorado",
+          "recovery companion California"
+        ],
+        "browsing_history_seed": [
+          "https://deannewcomb.com/",
+          "https://noblementors.com/sober-coaching/",
+          "https://conciergerecoverycoach.com/",
+          "https://www.linkedin.com/company/the-recovery-guides",
+          "https://recovery.com/recovery-coach/the-wellbeing-corp/",
+          "https://www.thewellbeingcorp.com/copy-of-home-1",
+          "https://recoverycoachnancy.com/",
+          "https://www.mariahdaviscoachingandrecovery.com/",
+          "https://www.linkedin.com/company/new-foundations-recovery-llc",
+          "https://recovery.com/ohio/recovery-coaching/",
+          "https://www.ccar.us/",
+          "https://www.ccar.us/recovery-coaching/",
+          "https://www.samhsa.gov/find-help",
+          "https://www.samhsa.gov/find-help/national-helpline",
+          "https://findtreatment.gov/",
+          "https://www.niaaa.nih.gov/",
+          "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help",
+          "https://www.recovery.org/",
+          "https://www.recovery.org/aftercare/",
+          "https://drugfree.org/",
+          "https://drugfree.org/article/treatment-what-to-expect/",
+          "https://www.aa.org/",
+          "https://www.na.org/",
+          "https://www.smartrecovery.org/",
+          "https://facesandvoicesofrecovery.org/",
+          "https://www.hazeldenbettyford.org/"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "detailed_demographics/marital_status/single",
+            "label": "Single"
+          },
+          {
+            "id": "affinity/sports_fitness/health_fitness_buffs",
+            "label": "Health & Fitness Buffs"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/outdoor_enthusiasts",
+            "label": "Outdoor Enthusiasts"
+          }
+        ],
+        "exclusions": [
+          "Excluded service area (list pending)",
+          "People seeking medical detox or licensed therapy-only",
+          "People hiring a family intervention for themselves"
+        ],
+        "suggestions_not_in_catalog": [
+          "Sober companion has no Google in-market row — used Single + Health & Fitness Buffs + Outdoor Enthusiasts. Search keywords and YouTube video keywords carry the companion buy.",
+          "Did not buy Family-Focused, Married, Parents of Teens, Insurance (Health), vacation travel affinities, or Bus & Rail Travel as a stand-in for companion travel.",
+          "Age bands 18–24 through 45–54 match the person in or leaving treatment, not the 50+ family buyer.",
+          "Do not attach this package to Intervention or Sober Transport Search/YouTube/Meta units."
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "status": "ok",
+    "special_ad_category": "NONE",
+    "cta": "CONTACT_US",
+    "audiences": [
+      {
+        "name": "Families Seeking Help",
+        "units": [
+          "Intervention",
+          "Sober Transport"
+        ],
+        "age_range": [
+          {
+            "min": 50,
+            "max": 65,
+            "label": "50–65+"
+          }
+        ],
+        "gender": [
+          {
+            "id": 0,
+            "label": "All"
+          }
+        ],
+        "income": [],
+        "geo_targets": [
+          "Colorado",
+          "California",
+          "United States (nationwide travel)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "demographics/parents/parents_with_adult_children_18-26_years",
+            "label": "Parents with adult children (18-26 years)"
+          },
+          {
+            "id": "demographics/relationship/relationship_status_married",
+            "label": "Relationship Status (Married)"
+          },
+          {
+            "id": "demographics/relationship/relationship_status_in_a_relationship",
+            "label": "Relationship Status (In a relationship)"
+          },
+          {
+            "id": "interests/family_and_relationships/family",
+            "label": "Family"
+          },
+          {
+            "id": "interests/family_and_relationships/parenting",
+            "label": "Parenting"
+          },
+          {
+            "id": "interests/family_and_relationships/marriage",
+            "label": "Marriage"
+          },
+          {
+            "id": "interests/family_and_relationships/fatherhood",
+            "label": "Fatherhood"
+          },
+          {
+            "id": "interests/family_and_relationships/motherhood",
+            "label": "Motherhood"
+          },
+          {
+            "id": "interests/family_and_relationships/friendship",
+            "label": "Friendship"
+          }
+        ],
+        "custom_audiences": [
+          "Website visitors (pixel)",
+          "Video viewers (pixel)",
+          "Page and Instagram engagers (pixel)",
+          "Customer Match / HubSpot email"
+        ],
+        "exclusions": [
+          "Excluded service area (list pending)",
+          "People seeking medical detox or licensed therapy-only",
+          "Shock-confrontation celebrity intervention entertainment as a model"
+        ],
+        "suggestions_not_in_catalog": [
+          "Al-Anon, family addiction education, intervention, and family-arranged sober transport are not Meta catalog interest names — used Parents with adult children (18-26 years) + Married / In a relationship + Family / Parenting / Marriage / Fatherhood / Motherhood / Friendship.",
+          "Did not buy Alcoholic beverages, Healthcare interest, Industries (Healthcare), or toddler/preschool parent demographics (wrong ICP).",
+          "Did not use All Parents (too broad vs 50+ family of an adult loved one).",
+          "Do not run this package on Sober Companion ad sets."
+        ]
+      },
+      {
+        "name": "People Seeking Sober Support",
+        "units": [
+          "Sober Companion"
+        ],
+        "age_range": [
+          {
+            "min": 18,
+            "max": 54,
+            "label": "18–54"
+          }
+        ],
+        "gender": [
+          {
+            "id": 0,
+            "label": "All"
+          }
+        ],
+        "income": [],
+        "geo_targets": [
+          "Colorado",
+          "California",
+          "United States (nationwide travel)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "demographics/relationship/relationship_status_single",
+            "label": "Relationship Status (Single)"
+          },
+          {
+            "id": "interests/fitness_and_wellness/meditation",
+            "label": "Meditation"
+          },
+          {
+            "id": "interests/fitness_and_wellness/physical_fitness",
+            "label": "Physical fitness"
+          },
+          {
+            "id": "interests/fitness_and_wellness/yoga",
+            "label": "Yoga"
+          }
+        ],
+        "custom_audiences": [
+          "Website visitors (pixel)",
+          "Video viewers (pixel)",
+          "Page and Instagram engagers (pixel)",
+          "Customer Match / HubSpot email"
+        ],
+        "exclusions": [
+          "Excluded service area (list pending)",
+          "People seeking medical detox or licensed therapy-only",
+          "People hiring a family intervention for themselves"
+        ],
+        "suggestions_not_in_catalog": [
+          "Sober companion and recovery coaching are not Meta catalog interest names — used Single + Meditation + Physical fitness + Yoga as closest wellness overlays, not a health-condition stack.",
+          "Did not buy Alcoholic beverages, Healthcare interest, Industries (Healthcare), Frequent travelers, or family/parenting interests (wrong ICP for companion recipients).",
+          "Do not run this package on Intervention or Sober Transport ad sets."
+        ]
+      }
+    ]
+  },
+  "youtube_content": {
+    "status": "ok",
+    "nothing_else_found": false,
+    "flag": "",
+    "source": "research.non_catalog_targeting_clues youtube; CX successful long sobriety-interview videos; https://www.loveprevailsllc.com/blog-posts-sitemap.xml",
+    "topics": [
+      {
+        "label": "Recovery education",
+        "source": "research.non_catalog_targeting_clues youtube",
+        "packages": [
+          "Families Seeking Help",
+          "People Seeking Sober Support"
+        ]
+      },
+      {
+        "label": "Family support",
+        "source": "research.non_catalog_targeting_clues youtube",
+        "packages": [
+          "Families Seeking Help"
+        ]
+      },
+      {
+        "label": "Long-form interview and testimony",
+        "source": "research.non_catalog_targeting_clues youtube; CX successful long sobriety-interview videos",
+        "packages": [
+          "Families Seeking Help",
+          "People Seeking Sober Support"
+        ]
+      }
+    ],
+    "placements": [
+      {
+        "label": "Recovery education",
+        "source": "research.non_catalog_targeting_clues youtube",
+        "packages": [
+          "Families Seeking Help",
+          "People Seeking Sober Support"
+        ]
+      },
+      {
+        "label": "Family support",
+        "source": "research.non_catalog_targeting_clues youtube",
+        "packages": [
+          "Families Seeking Help"
+        ]
+      },
+      {
+        "label": "Long-form interview and testimony",
+        "source": "research.non_catalog_targeting_clues youtube; CX successful long sobriety-interview videos",
+        "packages": [
+          "Families Seeking Help",
+          "People Seeking Sober Support"
+        ]
+      }
+    ],
+    "video_keywords": [
+      {
+        "label": "how to do an intervention",
+        "source": "research.non_catalog_targeting_clues youtube",
+        "packages": [
+          "Families Seeking Help"
+        ]
+      },
+      {
+        "label": "signs a loved one needs treatment",
+        "source": "research.non_catalog_targeting_clues youtube",
+        "packages": [
+          "Families Seeking Help"
+        ]
+      },
+      {
+        "label": "Al-Anon",
+        "source": "research.non_catalog_targeting_clues youtube",
+        "packages": [
+          "Families Seeking Help"
+        ]
+      },
+      {
+        "label": "family and addiction",
+        "source": "research.non_catalog_targeting_clues youtube",
+        "packages": [
+          "Families Seeking Help"
+        ]
+      },
+      {
+        "label": "sober transport to rehab",
+        "source": "research.non_catalog_targeting_clues youtube",
+        "packages": [
+          "Families Seeking Help"
+        ]
+      },
+      {
+        "label": "family sober transport",
+        "source": "research.non_catalog_targeting_clues youtube; Mitchell 2026-09-28 transport speaks to families",
+        "packages": [
+          "Families Seeking Help"
+        ]
+      },
+      {
+        "label": "after rehab support",
+        "source": "research.non_catalog_targeting_clues youtube",
+        "packages": [
+          "People Seeking Sober Support"
+        ]
+      },
+      {
+        "label": "sober companion after rehab",
+        "source": "research.non_catalog_targeting_clues youtube",
+        "packages": [
+          "People Seeking Sober Support"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "label": "Shock intervention entertainment",
+        "source": "research.non_catalog_targeting_clues youtube"
+      },
+      {
+        "label": "Celebrity-rehab gossip",
+        "source": "research.non_catalog_targeting_clues youtube"
+      },
+      {
+        "label": "Dr. Cali Estes",
+        "source": "research.non_catalog_targeting_clues youtube; packet exclusions_notes"
+      }
+    ],
+    "audiences": [
+      {
+        "name": "Families Seeking Help",
+        "units": [
+          "Intervention",
+          "Sober Transport"
+        ],
+        "video_keywords": [
+          "how to do an intervention",
+          "signs a loved one needs treatment",
+          "Al-Anon",
+          "family and addiction",
+          "sober transport to rehab",
+          "family sober transport"
+        ]
+      },
+      {
+        "name": "People Seeking Sober Support",
+        "units": [
+          "Sober Companion"
+        ],
+        "video_keywords": [
+          "after rehab support",
+          "sober companion after rehab"
+        ]
+      }
+    ]
+  },
+  "linkedin": {
+    "status": "skipped",
+    "reason": "Cover Platforms checkboxes are not exposed by the Docs API (labels list every option). Mitchell 2026-09-28 confirmed LinkedIn is unchecked. Recommend only until checked on the cover plan."
+  },
+  "lsa": {
+    "status": "skipped",
+    "reason": "LSA is not on this Brief."
+  },
+  "tiktok": {
+    "status": "skipped",
+    "reason": "Mitchell 2026-09-28: skip TikTok this flight (recommend only until added to the cover plan)."
+  },
+  "reddit": {
+    "status": "skipped",
+    "reason": "Mitchell 2026-09-28: skip Reddit this flight (recommend only until added to the cover plan)."
+  },
+  "pinterest": {
+    "status": "skipped",
+    "reason": "Mitchell 2026-09-28: skip Pinterest this flight (recommend only until added to the cover plan)."
+  }
+}

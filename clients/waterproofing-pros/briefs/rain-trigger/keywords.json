@@ -1,0 +1,1824 @@
+{
+  "status": "ok",
+  "client_slug": "waterproofing-pros",
+  "flight_slug": "rain-trigger",
+  "audience": "Reactive Storm-Triggered Homeowners",
+  "keyword_planner": {
+    "status": "ok",
+    "reason": "",
+    "customer_id_used": "3077854578",
+    "host_customer_id": "3077854578",
+    "login_customer_id": "5671434588",
+    "client_customer_id": "1173238911",
+    "asked_mitchell_for_client_id": false,
+    "method": "KeywordPlanIdeaService.GenerateKeywordIdeas",
+    "geo_target": "geoTargetConstants/21176 (New Jersey)",
+    "language": "languageConstants/1000",
+    "network": "GOOGLE_SEARCH",
+    "url_seed": "https://thewaterproofingpros.com/",
+    "ideas_returned": 1390,
+    "notes": "Planner host 3077854578 under MCC 5671434588. Client CID 1173238911 was a read-only Search keyword_view for the last 30 days and was not the Planner customer. No campaigns, ads, budgets, bids, or serving negatives were created or edited. Volumes and CPC bands are Keyword Planner New Jersey averages."
+  },
+  "client_search_read": {
+    "customer_id": "1173238911",
+    "window": "LAST_30_DAYS",
+    "channel": "SEARCH",
+    "top_keywords_by_impressions": [
+      {
+        "text": "Basement Waterproofing",
+        "match": "PHRASE",
+        "impressions": 433,
+        "clicks": 15
+      },
+      {
+        "text": "water in my basement",
+        "match": "PHRASE",
+        "impressions": 386,
+        "clicks": 13
+      },
+      {
+        "text": "basement waterproofing specialist",
+        "match": "PHRASE",
+        "impressions": 375,
+        "clicks": 39
+      },
+      {
+        "text": "basement wall waterproofing",
+        "match": "PHRASE",
+        "impressions": 232,
+        "clicks": 12
+      },
+      {
+        "text": "basement waterproofing solutions",
+        "match": "PHRASE",
+        "impressions": 164,
+        "clicks": 6
+      },
+      {
+        "text": "sump pump service",
+        "match": "PHRASE",
+        "impressions": 149,
+        "clicks": 8
+      },
+      {
+        "text": "crawlspace encapsulation",
+        "match": "PHRASE",
+        "impressions": 129,
+        "clicks": 7
+      },
+      {
+        "text": "waterproofing basement companies near me",
+        "match": "PHRASE",
+        "impressions": 36,
+        "clicks": 3
+      },
+      {
+        "text": "Basement leak repair",
+        "match": "PHRASE",
+        "impressions": 17,
+        "clicks": 0
+      },
+      {
+        "text": "Flooded basement",
+        "match": "PHRASE",
+        "impressions": 1,
+        "clicks": 0
+      }
+    ],
+    "notes": "Read-only. Egress-window keywords on the live Search campaign were left out of rain themes. Live phrases without a Planner idea string were covered by the closest Planner themes."
+  },
+  "seeds": [
+    {
+      "query": "basement waterproofing after heavy rain",
+      "source": "research"
+    },
+    {
+      "query": "basement leaking during heavy rain",
+      "source": "research"
+    },
+    {
+      "query": "sump pump failure during rain storm",
+      "source": "research"
+    },
+    {
+      "query": "flooded basement waterproofing company",
+      "source": "research"
+    },
+    {
+      "query": "crawl space water after storm",
+      "source": "research"
+    },
+    {
+      "query": "basement french drain installation",
+      "source": "site"
+    },
+    {
+      "query": "foundation crack leak repair",
+      "source": "research"
+    },
+    {
+      "query": "wet basement repair contractors near me",
+      "source": "research"
+    },
+    {
+      "query": "backup sump pump installation",
+      "source": "research"
+    },
+    {
+      "query": "basement waterproofing Wall NJ",
+      "source": "cx"
+    },
+    {
+      "query": "water in basement when it rains",
+      "source": "research"
+    },
+    {
+      "query": "basement waterproofing cost NJ",
+      "source": "site"
+    },
+    {
+      "query": "battery backup sump pump installation near me",
+      "source": "research"
+    }
+  ],
+  "serp_notes": [
+    {
+      "query": "basement leaking during heavy rain",
+      "source_url": "https://www.basementsystems.com/company/news-and-events/22380-help-my-basement-leaks-when-it-rains.html",
+      "paa": [
+        "What causes water in the basement after heavy rain",
+        "How to stop water leaking into a basement"
+      ],
+      "related": [
+        "water coming up through the basement floor",
+        "crack in a basement wall",
+        "basement waterproofing system",
+        "drainage pipe and sump pump",
+        "free basement waterproofing estimate"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "Help! My Basement Leaks When It Rains | Basement Systems",
+        "How to Hire a Basement Waterproofing Contractor | Angi"
+      ],
+      "intent": "mixed"
+    },
+    {
+      "query": "sump pump failure during rain storm",
+      "source_url": "https://bostonrestorationgroup.com/sump-pump-failed-during-heavy-rain-what-to-do-now/",
+      "paa": [],
+      "related": [
+        "power outage during the storm",
+        "float switch",
+        "battery backup",
+        "backup pump"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "Sump Pump Failed in Heavy Rain: What to Do | BRG",
+        "Sump Pump Installation & Service"
+      ],
+      "intent": "mixed",
+      "note": "Results skew to restoration and plumbing emergency pages. The client offer is a free inspection and backup sump installation, not water extraction."
+    },
+    {
+      "query": "crawl space water after storm",
+      "source_url": "https://www.palmbld.com/blog/standing-water-crawl-space",
+      "paa": [],
+      "related": [
+        "standing water",
+        "interior drainage",
+        "sump pump",
+        "encapsulation after the space is dry",
+        "vapor barrier"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "Standing Water in Crawl Space? Do This First",
+        "Crawl Space Encapsulation vs. Waterproofing"
+      ],
+      "intent": "mixed"
+    },
+    {
+      "query": "wet basement repair contractors Wall NJ",
+      "source_url": "https://thewaterproofingpros.com/",
+      "paa": [
+        "How much does basement water damage repair cost in Wall Township"
+      ],
+      "related": [
+        "interior French drains",
+        "sump pumps",
+        "foundation crack repair",
+        "free inspection"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "The Waterproofing Pros",
+        "Basement Waterproofing In Wall, NJ | RDC",
+        "Quality 1st Basement Systems Wall NJ",
+        "Healthy Way Waterproofing Wall Township"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "basement waterproofing cost NJ french drain installation",
+      "source_url": "https://www.a-1basements.com/2026/09/14/interior-french-drains-in-nj-installation-cost-and-protection/",
+      "paa": [
+        "How much does an interior French drain cost in New Jersey"
+      ],
+      "related": [
+        "interior French drain",
+        "sump pump",
+        "battery backup",
+        "exterior excavation drainage"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "Interior French Drains in NJ | A-1 Basement Waterproofing",
+        "2026 NJ Basement Waterproofing Cost Guide | Healthy Way"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "basement waterproofing near me Monmouth County NJ",
+      "source_url": "https://www.premierbasementwaterproofingnj.com/",
+      "paa": [],
+      "related": [
+        "French drain installation",
+        "free inspection",
+        "locally owned",
+        "Monmouth County"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "Premier Basement Waterproofing Freehold NJ",
+        "Quality 1st Monmouth County",
+        "Scaldino Monmouth County",
+        "Down Under Waterproofing Robbinsville"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "water in basement when it rains waterproofing company",
+      "source_url": "https://www.duwaterproofing.com/basement-waterproofing",
+      "paa": [
+        "How do I know if my basement needs waterproofing"
+      ],
+      "related": [
+        "wall seepage",
+        "floor leaks",
+        "hydrostatic pressure",
+        "heavy rain",
+        "interior drainage",
+        "sump pump"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "Basement Waterproofing NJ & PA | Down Under",
+        "How to Address Water in Basement After Heavy Rain | Erie Home"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "battery backup sump pump installation near me",
+      "source_url": "https://sumppumpgurus.com/backup-sump-pump-solutions/battery-backup-sump-pump-installation/",
+      "paa": [],
+      "related": [
+        "battery backup",
+        "power fails",
+        "heavy rain",
+        "primary pump",
+        "free estimate"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "Battery Backup Sump Pump Installation | Sump Pump Gurus (NJ and Eastern PA)"
+      ],
+      "intent": "commercial"
+    }
+  ],
+  "ad_groups": [],
+  "search_campaign": {
+    "status": "skipped",
+    "notes": "Google Search is off for this flight. PMax only.",
+    "ad_groups": []
+  },
+  "pmax_asset_group": {
+    "name": "Reactive Storm-Triggered Homeowners | Rain",
+    "audience": "Reactive Storm-Triggered Homeowners",
+    "theme": "Rain"
+  },
+  "pmax_search_themes": [
+    "basement waterproofing",
+    "basement waterproofing contractor",
+    "basement waterproofing near me",
+    "basement waterproofing companies",
+    "basement waterproofing services",
+    "basement waterproofing cost",
+    "basement sealing and waterproofing",
+    "basement waterproofing systems",
+    "basement waterproofing experts",
+    "local basement waterproofing",
+    "dry basement companies near me",
+    "foundation waterproofing near me",
+    "foundation waterproofing",
+    "foundation waterproofing services",
+    "foundation waterproofing cost",
+    "foundation wall waterproofing",
+    "waterproofing companies near me",
+    "waterproofing services",
+    "waterproofing service near me",
+    "flooded basement waterproofing",
+    "crawl space encapsulation",
+    "crawlspace encapsulation",
+    "crawl space encapsulation contractors",
+    "crawl space encapsulation service",
+    "crawl space repair",
+    "crawl space waterproofing",
+    "crawl space repair companies",
+    "basement and crawl space waterproofing",
+    "sump pump installation",
+    "sump pump battery backup",
+    "backup sump pump",
+    "backup sump pump system",
+    "replace sump pump",
+    "submersible sump pump installation",
+    "sump pump for french drain",
+    "foundation crack repair",
+    "foundation crack repair near me",
+    "leaky foundation repair",
+    "fix leaking foundation",
+    "french drain system installation",
+    "french drain basement",
+    "interior french drain",
+    "interior french drain system",
+    "french drain installation in basement",
+    "french drain for basement flooding",
+    "basement drainage system",
+    "interior basement drainage system",
+    "basement drainage companies",
+    "interior drainage system",
+    "wet basement repair",
+    "wet basement contractors near me",
+    "wet basement waterproofing",
+    "wet basement repair companies near me",
+    "leaky basement repair",
+    "fix basement leak"
+  ],
+  "pmax_search_theme_metrics": [
+    {
+      "text": "basement waterproofing",
+      "avg_monthly_searches": 590,
+      "competition": "LOW",
+      "low_top_of_page_bid": 4.27,
+      "high_top_of_page_bid": 23.19,
+      "source": "planner"
+    },
+    {
+      "text": "basement waterproofing contractor",
+      "avg_monthly_searches": 210,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "basement waterproofing near me",
+      "avg_monthly_searches": 170,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 25.95,
+      "high_top_of_page_bid": 105.05,
+      "source": "planner"
+    },
+    {
+      "text": "basement waterproofing companies",
+      "avg_monthly_searches": 90,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "basement waterproofing services",
+      "avg_monthly_searches": 50,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "basement waterproofing cost",
+      "avg_monthly_searches": 30,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 4.07,
+      "high_top_of_page_bid": 14.63,
+      "source": "planner"
+    },
+    {
+      "text": "basement sealing and waterproofing",
+      "avg_monthly_searches": 590,
+      "competition": "LOW",
+      "low_top_of_page_bid": 4.27,
+      "high_top_of_page_bid": 23.19,
+      "source": "planner"
+    },
+    {
+      "text": "basement waterproofing systems",
+      "avg_monthly_searches": 40,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "basement waterproofing experts",
+      "avg_monthly_searches": 20,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "local basement waterproofing",
+      "avg_monthly_searches": 10,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "dry basement companies near me",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "foundation waterproofing near me",
+      "avg_monthly_searches": 170,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 25.95,
+      "high_top_of_page_bid": 105.05,
+      "source": "planner"
+    },
+    {
+      "text": "foundation waterproofing",
+      "avg_monthly_searches": 140,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 4.89,
+      "high_top_of_page_bid": 55.0,
+      "source": "planner"
+    },
+    {
+      "text": "foundation waterproofing services",
+      "avg_monthly_searches": 50,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "foundation waterproofing cost",
+      "avg_monthly_searches": 30,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 4.07,
+      "high_top_of_page_bid": 14.63,
+      "source": "planner"
+    },
+    {
+      "text": "foundation wall waterproofing",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "waterproofing companies near me",
+      "avg_monthly_searches": 140,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 7.88,
+      "high_top_of_page_bid": 40.67,
+      "source": "planner"
+    },
+    {
+      "text": "waterproofing services",
+      "avg_monthly_searches": 170,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "waterproofing service near me",
+      "avg_monthly_searches": 30,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "flooded basement waterproofing",
+      "avg_monthly_searches": 10,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "crawl space encapsulation",
+      "avg_monthly_searches": 1000,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 3.55,
+      "high_top_of_page_bid": 29.64,
+      "source": "planner"
+    },
+    {
+      "text": "crawlspace encapsulation",
+      "avg_monthly_searches": 140,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 8.84,
+      "high_top_of_page_bid": 40.18,
+      "source": "planner"
+    },
+    {
+      "text": "crawl space encapsulation contractors",
+      "avg_monthly_searches": 260,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "crawl space encapsulation service",
+      "avg_monthly_searches": 40,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "crawl space repair",
+      "avg_monthly_searches": 210,
+      "competition": "LOW",
+      "low_top_of_page_bid": 4.28,
+      "high_top_of_page_bid": 40.97,
+      "source": "planner"
+    },
+    {
+      "text": "crawl space waterproofing",
+      "avg_monthly_searches": 50,
+      "competition": "LOW",
+      "low_top_of_page_bid": 10.62,
+      "high_top_of_page_bid": 37.5,
+      "source": "planner"
+    },
+    {
+      "text": "crawl space repair companies",
+      "avg_monthly_searches": 20,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "basement and crawl space waterproofing",
+      "avg_monthly_searches": 50,
+      "competition": "LOW",
+      "low_top_of_page_bid": 10.62,
+      "high_top_of_page_bid": 37.5,
+      "source": "planner"
+    },
+    {
+      "text": "sump pump installation",
+      "avg_monthly_searches": 590,
+      "competition": "LOW",
+      "low_top_of_page_bid": 5.7,
+      "high_top_of_page_bid": 25.32,
+      "source": "planner"
+    },
+    {
+      "text": "sump pump battery backup",
+      "avg_monthly_searches": 140,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.24,
+      "high_top_of_page_bid": 2.79,
+      "source": "planner"
+    },
+    {
+      "text": "backup sump pump",
+      "avg_monthly_searches": 20,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.31,
+      "high_top_of_page_bid": 9.34,
+      "source": "planner"
+    },
+    {
+      "text": "backup sump pump system",
+      "avg_monthly_searches": 20,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.4,
+      "high_top_of_page_bid": 7.29,
+      "source": "planner"
+    },
+    {
+      "text": "replace sump pump",
+      "avg_monthly_searches": 50,
+      "competition": "LOW",
+      "low_top_of_page_bid": 0.3,
+      "high_top_of_page_bid": 36.68,
+      "source": "planner"
+    },
+    {
+      "text": "submersible sump pump installation",
+      "avg_monthly_searches": 30,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "sump pump for french drain",
+      "avg_monthly_searches": 70,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 3.49,
+      "high_top_of_page_bid": 6.3,
+      "source": "planner"
+    },
+    {
+      "text": "foundation crack repair",
+      "avg_monthly_searches": 590,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 9.48,
+      "high_top_of_page_bid": 55.0,
+      "source": "planner"
+    },
+    {
+      "text": "foundation crack repair near me",
+      "avg_monthly_searches": 170,
+      "competition": "LOW",
+      "low_top_of_page_bid": 4.9,
+      "high_top_of_page_bid": 38.06,
+      "source": "planner"
+    },
+    {
+      "text": "leaky foundation repair",
+      "avg_monthly_searches": 70,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 19.15,
+      "high_top_of_page_bid": 72.96,
+      "source": "planner"
+    },
+    {
+      "text": "fix leaking foundation",
+      "avg_monthly_searches": 70,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 19.15,
+      "high_top_of_page_bid": 72.96,
+      "source": "planner"
+    },
+    {
+      "text": "french drain system installation",
+      "avg_monthly_searches": 320,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "french drain basement",
+      "avg_monthly_searches": 20,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "interior french drain",
+      "avg_monthly_searches": 10,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "interior french drain system",
+      "avg_monthly_searches": 10,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "french drain installation in basement",
+      "avg_monthly_searches": 10,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "french drain for basement flooding",
+      "avg_monthly_searches": 10,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "basement drainage system",
+      "avg_monthly_searches": 20,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "interior basement drainage system",
+      "avg_monthly_searches": 10,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "basement drainage companies",
+      "avg_monthly_searches": 10,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "interior drainage system",
+      "avg_monthly_searches": 10,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "wet basement repair",
+      "avg_monthly_searches": 10,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "wet basement contractors near me",
+      "avg_monthly_searches": 10,
+      "competition": "LOW",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "wet basement waterproofing",
+      "avg_monthly_searches": 10,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "wet basement repair companies near me",
+      "avg_monthly_searches": 10,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "source": "planner"
+    },
+    {
+      "text": "leaky basement repair",
+      "avg_monthly_searches": 30,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 8.0,
+      "high_top_of_page_bid": 28.21,
+      "source": "planner"
+    },
+    {
+      "text": "fix basement leak",
+      "avg_monthly_searches": 30,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": 8.0,
+      "high_top_of_page_bid": 28.21,
+      "source": "planner"
+    }
+  ],
+  "universal": {
+    "negative_keywords": [
+      {
+        "text": "diy",
+        "match": "BROAD",
+        "reason": "DIY product or self-install"
+      },
+      {
+        "text": "how to",
+        "match": "BROAD",
+        "reason": "informational, not a hire query"
+      },
+      {
+        "text": "tutorial",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "careers",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "employment",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "glassdoor",
+        "match": "BROAD",
+        "reason": "employment research"
+      },
+      {
+        "text": "indeed",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "resume",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "classes",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "training",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "certification",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "school",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "license exam",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "wholesale",
+        "match": "BROAD",
+        "reason": "trade buyer"
+      },
+      {
+        "text": "home depot",
+        "match": "BROAD",
+        "reason": "retail materials"
+      },
+      {
+        "text": "lowes",
+        "match": "BROAD",
+        "reason": "retail materials"
+      },
+      {
+        "text": "menards",
+        "match": "BROAD",
+        "reason": "retail materials"
+      },
+      {
+        "text": "ace hardware",
+        "match": "BROAD",
+        "reason": "retail materials"
+      },
+      {
+        "text": "amazon",
+        "match": "BROAD",
+        "reason": "retail"
+      },
+      {
+        "text": "ebay",
+        "match": "BROAD",
+        "reason": "retail"
+      },
+      {
+        "text": "walmart",
+        "match": "BROAD",
+        "reason": "retail"
+      },
+      {
+        "text": "tool rental",
+        "match": "BROAD",
+        "reason": "rental, not a homeowner hire"
+      },
+      {
+        "text": "equipment rental",
+        "match": "BROAD",
+        "reason": "rental"
+      },
+      {
+        "text": "sunbelt rentals",
+        "match": "BROAD",
+        "reason": "rental"
+      },
+      {
+        "text": "united rentals",
+        "match": "BROAD",
+        "reason": "rental"
+      },
+      {
+        "text": "used sump pump",
+        "match": "BROAD",
+        "reason": "used equipment shopper"
+      },
+      {
+        "text": "drylok",
+        "match": "BROAD",
+        "reason": "DIY paint-on sealer"
+      },
+      {
+        "text": "flex seal",
+        "match": "BROAD",
+        "reason": "DIY product"
+      },
+      {
+        "text": "hydraulic cement",
+        "match": "BROAD",
+        "reason": "DIY patch product"
+      },
+      {
+        "text": "waterproof paint",
+        "match": "BROAD",
+        "reason": "DIY coating"
+      },
+      {
+        "text": "mold removal",
+        "match": "BROAD",
+        "reason": "off-offer remediation"
+      },
+      {
+        "text": "mold remediation",
+        "match": "BROAD",
+        "reason": "off-offer; disease-adjacent"
+      },
+      {
+        "text": "black mold",
+        "match": "BROAD",
+        "reason": "disease-adjacent, off claim"
+      },
+      {
+        "text": "asbestos removal",
+        "match": "BROAD",
+        "reason": "unrelated abatement"
+      },
+      {
+        "text": "lead paint",
+        "match": "BROAD",
+        "reason": "unrelated abatement"
+      },
+      {
+        "text": "roofing contractor",
+        "match": "BROAD",
+        "reason": "unrelated trade"
+      },
+      {
+        "text": "roof leak",
+        "match": "BROAD",
+        "reason": "unrelated trade"
+      },
+      {
+        "text": "gutter cleaning",
+        "match": "BROAD",
+        "reason": "unrelated maintenance"
+      },
+      {
+        "text": "window replacement",
+        "match": "BROAD",
+        "reason": "unrelated trade"
+      },
+      {
+        "text": "plumbing supplies",
+        "match": "BROAD",
+        "reason": "retail"
+      },
+      {
+        "text": "well pump",
+        "match": "BROAD",
+        "reason": "unrelated water system"
+      },
+      {
+        "text": "sewer line",
+        "match": "BROAD",
+        "reason": "unrelated trade"
+      },
+      {
+        "text": "septic tank",
+        "match": "BROAD",
+        "reason": "unrelated trade"
+      },
+      {
+        "text": "swimming pool",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "pool pump",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "boat bilge",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "marine pump",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "aquarium pump",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "car wash",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "car detailing",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "apartment",
+        "match": "BROAD",
+        "reason": "renter, off ICP"
+      },
+      {
+        "text": "for rent",
+        "match": "BROAD",
+        "reason": "renter"
+      },
+      {
+        "text": "tenant",
+        "match": "BROAD",
+        "reason": "renter"
+      },
+      {
+        "text": "landlord",
+        "match": "BROAD",
+        "reason": "commercial/rental owner"
+      },
+      {
+        "text": "commercial building",
+        "match": "BROAD",
+        "reason": "off ICP"
+      },
+      {
+        "text": "high rise",
+        "match": "BROAD",
+        "reason": "off ICP"
+      },
+      {
+        "text": "warehouse waterproofing",
+        "match": "BROAD",
+        "reason": "off ICP"
+      },
+      {
+        "text": "water damage restoration",
+        "match": "BROAD",
+        "reason": "extraction, not this offer"
+      },
+      {
+        "text": "flood cleanup",
+        "match": "BROAD",
+        "reason": "restoration, not this offer"
+      },
+      {
+        "text": "water extraction",
+        "match": "BROAD",
+        "reason": "restoration, not this offer"
+      },
+      {
+        "text": "servpro",
+        "match": "BROAD",
+        "reason": "restoration brand, not this service"
+      },
+      {
+        "text": "fire damage",
+        "match": "BROAD",
+        "reason": "unrelated restoration"
+      },
+      {
+        "text": "smoke damage",
+        "match": "BROAD",
+        "reason": "unrelated restoration"
+      },
+      {
+        "text": "carpet cleaning",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "dumpster rental",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "junk removal",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "pest control",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "termite",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "exterminator",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "dehumidifier for sale",
+        "match": "BROAD",
+        "reason": "product shopper"
+      },
+      {
+        "text": "vapor barrier roll",
+        "match": "BROAD",
+        "reason": "DIY material"
+      },
+      {
+        "text": "perforated pipe",
+        "match": "BROAD",
+        "reason": "DIY material"
+      },
+      {
+        "text": "pvc fittings",
+        "match": "BROAD",
+        "reason": "DIY material"
+      },
+      {
+        "text": "excavator rental",
+        "match": "BROAD",
+        "reason": "equipment rental"
+      },
+      {
+        "text": "backhoe rental",
+        "match": "BROAD",
+        "reason": "equipment rental"
+      },
+      {
+        "text": "mini excavator",
+        "match": "BROAD",
+        "reason": "equipment rental"
+      },
+      {
+        "text": "lawsuit",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "scam",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "youtube",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "reddit",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "forum",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "free download",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "coupon code",
+        "match": "BROAD",
+        "reason": "promo hunter"
+      },
+      {
+        "text": "0 financing",
+        "match": "BROAD",
+        "reason": "banned claim query"
+      },
+      {
+        "text": "lifetime warranty",
+        "match": "BROAD",
+        "reason": "banned claim query"
+      },
+      {
+        "text": "same day service",
+        "match": "BROAD",
+        "reason": "banned claim query"
+      },
+      {
+        "text": "24 hour",
+        "match": "BROAD",
+        "reason": "banned claim query"
+      },
+      {
+        "text": "years in business",
+        "match": "BROAD",
+        "reason": "banned claim query"
+      },
+      {
+        "text": "franchise opportunity",
+        "match": "BROAD",
+        "reason": "B2B"
+      },
+      {
+        "text": "business for sale",
+        "match": "BROAD",
+        "reason": "B2B"
+      },
+      {
+        "text": "investor relations",
+        "match": "BROAD",
+        "reason": "B2B"
+      },
+      {
+        "text": "basement ideas",
+        "match": "BROAD",
+        "reason": "design inspiration, not repair"
+      },
+      {
+        "text": "basement finishing",
+        "match": "BROAD",
+        "reason": "remodel, not this rain offer"
+      },
+      {
+        "text": "egress window",
+        "match": "BROAD",
+        "reason": "not this flight offer"
+      },
+      {
+        "text": "interior designer",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "real estate",
+        "match": "BROAD",
+        "reason": "unrelated"
+      }
+    ]
+  },
+  "pmax_negative_keywords": [
+    {
+      "text": "diy",
+      "match": "BROAD",
+      "reason": "DIY product or self-install"
+    },
+    {
+      "text": "how to",
+      "match": "BROAD",
+      "reason": "informational, not a hire query"
+    },
+    {
+      "text": "tutorial",
+      "match": "BROAD",
+      "reason": "informational"
+    },
+    {
+      "text": "jobs",
+      "match": "BROAD",
+      "reason": "employment"
+    },
+    {
+      "text": "careers",
+      "match": "BROAD",
+      "reason": "employment"
+    },
+    {
+      "text": "hiring",
+      "match": "BROAD",
+      "reason": "employment"
+    },
+    {
+      "text": "salary",
+      "match": "BROAD",
+      "reason": "employment"
+    },
+    {
+      "text": "employment",
+      "match": "BROAD",
+      "reason": "employment"
+    },
+    {
+      "text": "glassdoor",
+      "match": "BROAD",
+      "reason": "employment research"
+    },
+    {
+      "text": "indeed",
+      "match": "BROAD",
+      "reason": "employment"
+    },
+    {
+      "text": "resume",
+      "match": "BROAD",
+      "reason": "employment"
+    },
+    {
+      "text": "internship",
+      "match": "BROAD",
+      "reason": "employment"
+    },
+    {
+      "text": "classes",
+      "match": "BROAD",
+      "reason": "education"
+    },
+    {
+      "text": "training",
+      "match": "BROAD",
+      "reason": "education"
+    },
+    {
+      "text": "certification",
+      "match": "BROAD",
+      "reason": "education"
+    },
+    {
+      "text": "school",
+      "match": "BROAD",
+      "reason": "education"
+    },
+    {
+      "text": "license exam",
+      "match": "BROAD",
+      "reason": "education"
+    },
+    {
+      "text": "wholesale",
+      "match": "BROAD",
+      "reason": "trade buyer"
+    },
+    {
+      "text": "home depot",
+      "match": "BROAD",
+      "reason": "retail materials"
+    },
+    {
+      "text": "lowes",
+      "match": "BROAD",
+      "reason": "retail materials"
+    },
+    {
+      "text": "menards",
+      "match": "BROAD",
+      "reason": "retail materials"
+    },
+    {
+      "text": "ace hardware",
+      "match": "BROAD",
+      "reason": "retail materials"
+    },
+    {
+      "text": "amazon",
+      "match": "BROAD",
+      "reason": "retail"
+    },
+    {
+      "text": "ebay",
+      "match": "BROAD",
+      "reason": "retail"
+    },
+    {
+      "text": "walmart",
+      "match": "BROAD",
+      "reason": "retail"
+    },
+    {
+      "text": "tool rental",
+      "match": "BROAD",
+      "reason": "rental, not a homeowner hire"
+    },
+    {
+      "text": "equipment rental",
+      "match": "BROAD",
+      "reason": "rental"
+    },
+    {
+      "text": "sunbelt rentals",
+      "match": "BROAD",
+      "reason": "rental"
+    },
+    {
+      "text": "united rentals",
+      "match": "BROAD",
+      "reason": "rental"
+    },
+    {
+      "text": "used sump pump",
+      "match": "BROAD",
+      "reason": "used equipment shopper"
+    },
+    {
+      "text": "drylok",
+      "match": "BROAD",
+      "reason": "DIY paint-on sealer"
+    },
+    {
+      "text": "flex seal",
+      "match": "BROAD",
+      "reason": "DIY product"
+    },
+    {
+      "text": "hydraulic cement",
+      "match": "BROAD",
+      "reason": "DIY patch product"
+    },
+    {
+      "text": "waterproof paint",
+      "match": "BROAD",
+      "reason": "DIY coating"
+    },
+    {
+      "text": "mold removal",
+      "match": "BROAD",
+      "reason": "off-offer remediation"
+    },
+    {
+      "text": "mold remediation",
+      "match": "BROAD",
+      "reason": "off-offer; disease-adjacent"
+    },
+    {
+      "text": "black mold",
+      "match": "BROAD",
+      "reason": "disease-adjacent, off claim"
+    },
+    {
+      "text": "asbestos removal",
+      "match": "BROAD",
+      "reason": "unrelated abatement"
+    },
+    {
+      "text": "lead paint",
+      "match": "BROAD",
+      "reason": "unrelated abatement"
+    },
+    {
+      "text": "roofing contractor",
+      "match": "BROAD",
+      "reason": "unrelated trade"
+    },
+    {
+      "text": "roof leak",
+      "match": "BROAD",
+      "reason": "unrelated trade"
+    },
+    {
+      "text": "gutter cleaning",
+      "match": "BROAD",
+      "reason": "unrelated maintenance"
+    },
+    {
+      "text": "window replacement",
+      "match": "BROAD",
+      "reason": "unrelated trade"
+    },
+    {
+      "text": "plumbing supplies",
+      "match": "BROAD",
+      "reason": "retail"
+    },
+    {
+      "text": "well pump",
+      "match": "BROAD",
+      "reason": "unrelated water system"
+    },
+    {
+      "text": "sewer line",
+      "match": "BROAD",
+      "reason": "unrelated trade"
+    },
+    {
+      "text": "septic tank",
+      "match": "BROAD",
+      "reason": "unrelated trade"
+    },
+    {
+      "text": "swimming pool",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "pool pump",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "boat bilge",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "marine pump",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "aquarium pump",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "car wash",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "car detailing",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "apartment",
+      "match": "BROAD",
+      "reason": "renter, off ICP"
+    },
+    {
+      "text": "for rent",
+      "match": "BROAD",
+      "reason": "renter"
+    },
+    {
+      "text": "tenant",
+      "match": "BROAD",
+      "reason": "renter"
+    },
+    {
+      "text": "landlord",
+      "match": "BROAD",
+      "reason": "commercial/rental owner"
+    },
+    {
+      "text": "commercial building",
+      "match": "BROAD",
+      "reason": "off ICP"
+    },
+    {
+      "text": "high rise",
+      "match": "BROAD",
+      "reason": "off ICP"
+    },
+    {
+      "text": "warehouse waterproofing",
+      "match": "BROAD",
+      "reason": "off ICP"
+    },
+    {
+      "text": "water damage restoration",
+      "match": "BROAD",
+      "reason": "extraction, not this offer"
+    },
+    {
+      "text": "flood cleanup",
+      "match": "BROAD",
+      "reason": "restoration, not this offer"
+    },
+    {
+      "text": "water extraction",
+      "match": "BROAD",
+      "reason": "restoration, not this offer"
+    },
+    {
+      "text": "servpro",
+      "match": "BROAD",
+      "reason": "restoration brand, not this service"
+    },
+    {
+      "text": "fire damage",
+      "match": "BROAD",
+      "reason": "unrelated restoration"
+    },
+    {
+      "text": "smoke damage",
+      "match": "BROAD",
+      "reason": "unrelated restoration"
+    },
+    {
+      "text": "carpet cleaning",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "dumpster rental",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "junk removal",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "pest control",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "termite",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "exterminator",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "dehumidifier for sale",
+      "match": "BROAD",
+      "reason": "product shopper"
+    },
+    {
+      "text": "vapor barrier roll",
+      "match": "BROAD",
+      "reason": "DIY material"
+    },
+    {
+      "text": "perforated pipe",
+      "match": "BROAD",
+      "reason": "DIY material"
+    },
+    {
+      "text": "pvc fittings",
+      "match": "BROAD",
+      "reason": "DIY material"
+    },
+    {
+      "text": "excavator rental",
+      "match": "BROAD",
+      "reason": "equipment rental"
+    },
+    {
+      "text": "backhoe rental",
+      "match": "BROAD",
+      "reason": "equipment rental"
+    },
+    {
+      "text": "mini excavator",
+      "match": "BROAD",
+      "reason": "equipment rental"
+    },
+    {
+      "text": "lawsuit",
+      "match": "BROAD",
+      "reason": "non-buyer"
+    },
+    {
+      "text": "scam",
+      "match": "BROAD",
+      "reason": "non-buyer"
+    },
+    {
+      "text": "youtube",
+      "match": "BROAD",
+      "reason": "non-buyer"
+    },
+    {
+      "text": "reddit",
+      "match": "BROAD",
+      "reason": "non-buyer"
+    },
+    {
+      "text": "forum",
+      "match": "BROAD",
+      "reason": "non-buyer"
+    },
+    {
+      "text": "free download",
+      "match": "BROAD",
+      "reason": "non-buyer"
+    },
+    {
+      "text": "coupon code",
+      "match": "BROAD",
+      "reason": "promo hunter"
+    },
+    {
+      "text": "0 financing",
+      "match": "BROAD",
+      "reason": "banned claim query"
+    },
+    {
+      "text": "lifetime warranty",
+      "match": "BROAD",
+      "reason": "banned claim query"
+    },
+    {
+      "text": "same day service",
+      "match": "BROAD",
+      "reason": "banned claim query"
+    },
+    {
+      "text": "24 hour",
+      "match": "BROAD",
+      "reason": "banned claim query"
+    },
+    {
+      "text": "years in business",
+      "match": "BROAD",
+      "reason": "banned claim query"
+    },
+    {
+      "text": "franchise opportunity",
+      "match": "BROAD",
+      "reason": "B2B"
+    },
+    {
+      "text": "business for sale",
+      "match": "BROAD",
+      "reason": "B2B"
+    },
+    {
+      "text": "investor relations",
+      "match": "BROAD",
+      "reason": "B2B"
+    },
+    {
+      "text": "basement ideas",
+      "match": "BROAD",
+      "reason": "design inspiration, not repair"
+    },
+    {
+      "text": "basement finishing",
+      "match": "BROAD",
+      "reason": "remodel, not this rain offer"
+    },
+    {
+      "text": "egress window",
+      "match": "BROAD",
+      "reason": "not this flight offer"
+    },
+    {
+      "text": "interior designer",
+      "match": "BROAD",
+      "reason": "unrelated"
+    },
+    {
+      "text": "real estate",
+      "match": "BROAD",
+      "reason": "unrelated"
+    }
+  ],
+  "claims_kept_out_of_themes": [
+    "warranty terms",
+    "0% financing",
+    "same-day",
+    "24/7",
+    "years-in-business",
+    "mold-disease"
+  ]
+}

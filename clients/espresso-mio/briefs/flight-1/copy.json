@@ -1,0 +1,1327 @@
+{
+  "slug": "espresso-mio",
+  "cta_label": "Contact Us",
+  "audience_package": "Independent Cafe Operators & Founders; Commercial & Facility Coffee Managers; ABM \u2014 California Cold Co",
+  "landing_page_notes": "LinkedIn fixed uses the cafe Your Business page as the shared Fixed Ad Copy URL (office story still points operators to Contact Us). Search service groups use /maintenance/ and /emergency-service/ only. PMax uses cafe and office Your Business pages. Demand Gen ABM uses the cafe page until a dedicated California Cold Co LP exists. Meta retargeting uses cafe, office, and cafe (ABM). Hotel page is supporting, not a conversion URL. Jotform is the strongest form if a vertical page needs a conversion assist. Geo labels only; no invented zips or streets.",
+  "fixed": {
+    "status": "ok",
+    "platform": "linkedin",
+    "landing_page": "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/",
+    "variants": [
+      {
+        "audience": "Independent Cafe Operators & Founders",
+        "creative_image": "Espresso Mio Paid Media Creative Concept Request \u2014 cafe bar / technician consult",
+        "headline": "Size the machine before you buy",
+        "description": "Complimentary cafe equipment consults. Contact us.",
+        "ad_copy": "Opening or upgrading a cafe? Most founders overbuy a multi-group they will not fill, or underbuy a machine that dies at brunch. Espresso Mio is a family-owned commercial espresso partner\u201450+ years, factory-trained on Thermoplan and other commercial systems\u2014who matches equipment to volume, power, and water. Then we stay for install, preventative care, emergency dispatch, wholesale coffee, and barista training. Contact us to plan the bar.",
+        "creative_text": "Right machine. Fewer expensive mistakes."
+      },
+      {
+        "audience": "Independent Cafe Operators & Founders",
+        "creative_image": "Espresso Mio Paid Media Creative Concept Request \u2014 one-stop lifecycle",
+        "headline": "One partner for the whole bar",
+        "description": "Equipment, service, beans, and training. Contact us.",
+        "ad_copy": "A dealer, a random tech, and a separate bean vendor means nobody owns the outcome. Espresso Mio is the accountable lifecycle partner for commercial espresso sales, installation, scheduled maintenance, 24/7 emergency dispatch with a 12+ vehicle fleet, wholesale coffee, and staff training. Operators hire us to keep the line moving\u2014not to chase three invoices. Contact us.",
+        "creative_text": "Sales. Service. Supply. One name."
+      },
+      {
+        "audience": "Commercial & Facility Coffee Managers",
+        "creative_image": "Espresso Mio Paid Media Creative Concept Request \u2014 office bean-to-cup",
+        "headline": "Cafe quality without breakroom labor",
+        "description": "Turnkey workplace espresso programs. Contact us.",
+        "ad_copy": "Workplace coffee is a culture perk and a client impression, not a hobbyist gadget. Espresso Mio outfits offices, hotels, and venues with premium bean-to-cup systems and handles water filtration, preventative maintenance, and supply so facilities teams are not in barista mode. Complimentary consults on volume, sites, and lease versus purchase. Contact us.",
+        "creative_text": "One-touch drinks. Hands-off upkeep."
+      },
+      {
+        "audience": "Commercial & Facility Coffee Managers",
+        "creative_image": "Espresso Mio Paid Media Creative Concept Request \u2014 facilities reliability",
+        "headline": "Stop chasing three coffee vendors",
+        "description": "One vendor for machines, care, and beans.",
+        "ad_copy": "When the pantry machine dies, morale and meeting hospitality drop with it. Espresso Mio gives facilities one accountable partner: commercial equipment, 24/7 emergency dispatch, scheduled preventative care, and coffee products. 50+ years of family technician heritage\u2014not a national OCS brochure with no van on the road. Contact us to build a workplace program.",
+        "creative_text": "Uptime is the amenity."
+      },
+      {
+        "audience": "ABM \u2014 California Cold Co",
+        "creative_image": "Espresso Mio Paid Media Creative Concept Request \u2014 California Cold Co custom",
+        "headline": "Built for California Cold Co",
+        "description": "Dedicated account support. Contact us.",
+        "ad_copy": "California Cold Co is not a generic cafe lead. A two-location NJ craft brand (Manalapan and Brick city labels) needs commercial espresso that keeps pace with tickets, plus preventative care and 24/7 dispatch when a bar goes down. Espresso Mio writes a dedicated account plan for owners, operators, and lead baristas\u2014not a resized mass ad. Contact us.",
+        "creative_text": "Custom account. Regional techs."
+      },
+      {
+        "audience": "ABM \u2014 California Cold Co",
+        "creative_image": "Espresso Mio Paid Media Creative Concept Request \u2014 scale / buying committee",
+        "headline": "Scale the bars, not the risk",
+        "description": "Volume consult for a growing craft brand.",
+        "ad_copy": "As California Cold Co grows, boiler size and milk throughput become revenue decisions. Espresso Mio matches commercial espresso to projected tickets, then backs it with genuine parts on the van, scheduled service, and emergency coverage. Fifty-plus years of family-owned master technicians. Factory-trained Thermoplan support without exclusive-national-dealer claims. Contact us to map the next upgrade.",
+        "creative_text": "Throughput first. Then service."
+      }
+    ]
+  },
+  "mads": {
+    "cta": "CONTACT_US",
+    "ad_sets": [
+      {
+        "name": "Independent Cafe Operators & Founders",
+        "audience": "Independent Cafe Operators & Founders",
+        "unit_heading": "MAds \u2014 Independent Cafe Operators & Founders",
+        "landing_page": "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/",
+        "cta": "CONTACT_US",
+        "primary_text": [
+          {
+            "text": "You already looked at commercial espresso help. When the machine goes down, every minute costs tickets and frustrated regulars. Espresso Mio dispatches 24/7 with a 12+ vehicle fleet. Contact us to finish the conversation."
+          },
+          {
+            "text": "Still comparing vendors? Stop juggling a dealer, a random tech, and a bean supplier. Espresso Mio is one lifecycle partner for sales, install, preventative care, wholesale coffee, and barista training. Contact us."
+          },
+          {
+            "text": "You visited our cafe pages for a reason. Pair the right multi-group or superautomatic with scheduled service so the line keeps moving and shots stay consistent. Contact Espresso Mio to plan the bar."
+          },
+          {
+            "text": "Cafe owners come back to technicians who grew up on commercial espresso. Espresso Mio brings 50+ years of family-owned master technician heritage and factory expertise on Thermoplan, WMF, Schaerer, and Jura."
+          },
+          {
+            "text": "If you were sizing a new cafe machine, do not overbuy a three-group you will not fill. Espresso Mio matches equipment to projected volume, power, and water. Contact us for a complimentary consult."
+          },
+          {
+            "text": "You saw our maintenance story. Preventative calibration and water care beat a Saturday crash. We schedule service, stock genuine parts on the van, and train staff on daily workflows. Contact us to book a plan."
+          },
+          {
+            "text": "Ready to convert that research into a partner? Over 160 million cups pour each year on equipment we support. Contact Espresso Mio and tell us whether you need gear, service, or emergency coverage."
+          }
+        ],
+        "headlines": [
+          {
+            "text": "Finish Your Cafe Consult"
+          },
+          {
+            "text": "One Partner For The Bar"
+          },
+          {
+            "text": "Keep The Cafe Line Moving"
+          },
+          {
+            "text": "50+ Years Of Cafe Techs"
+          },
+          {
+            "text": "Match The Machine To Volume"
+          },
+          {
+            "text": "You Looked At Maintenance"
+          },
+          {
+            "text": "Contact Us To Get Started"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "24/7 dispatch, stocked vans"
+          },
+          {
+            "text": "Sales, install, service, beans"
+          },
+          {
+            "text": "Consistent shots, fewer stops"
+          },
+          {
+            "text": "Family-owned master technicians"
+          },
+          {
+            "text": "Consult before you overbuy"
+          },
+          {
+            "text": "Scheduled service, genuine parts"
+          },
+          {
+            "text": "Talk with Espresso Mio today"
+          }
+        ]
+      },
+      {
+        "name": "Commercial & Facility Coffee Managers",
+        "audience": "Commercial & Facility Coffee Managers",
+        "unit_heading": "MAds \u2014 Commercial & Facility Coffee Managers",
+        "landing_page": "https://espressomio.co/office-corporate-coffee-services-nj-ny-pa-ct-ma/",
+        "cta": "CONTACT_US",
+        "primary_text": [
+          {
+            "text": "You were reviewing workplace coffee programs. A downed breakroom machine means a kitchen line and a morale dip. Espresso Mio provides 24/7 emergency dispatch and a 12+ vehicle fleet. Contact us to reopen the conversation."
+          },
+          {
+            "text": "Still shopping vendors? One partner for bean-to-cup systems, installation, water filtration, preventative maintenance, and coffee supply. Facilities should not chase three contractors. Contact Espresso Mio today."
+          },
+          {
+            "text": "You saw cafe-quality office drinks. Give employees lattes and cappuccinos at the touch of a button without adding breakroom labor. We outfit the machine and handle the upkeep. Contact us to elevate workplace coffee."
+          },
+          {
+            "text": "Workplace espresso has to work every morning. Espresso Mio brings 50+ years of family-owned technician heritage and factory expertise on Thermoplan, WMF, Schaerer, and Jura. Contact us for a facility-ready program."
+          },
+          {
+            "text": "If you were comparing lease versus purchase, we consult on volume, locations, and guest traffic so you do not overspec a lobby unit or underserve a busy floor. Contact us for an equipment recommendation."
+          },
+          {
+            "text": "You looked at hands-off upkeep. Scheduled preventative care, genuine parts on the van, and one-touch drinks keep HR out of barista mode. Contact Espresso Mio to set the service cadence."
+          },
+          {
+            "text": "Come back and start the program. We support equipment that pours over 160 million cups a year, with flexible purchase, lease, and bundled service. Contact us to continue your corporate coffee review."
+          }
+        ],
+        "headlines": [
+          {
+            "text": "Resume Your Coffee Review"
+          },
+          {
+            "text": "One Vendor, Full Coffee Stack"
+          },
+          {
+            "text": "Cafe Quality In The Breakroom"
+          },
+          {
+            "text": "Trusted Facility Technicians"
+          },
+          {
+            "text": "Right-Size The Coffee Program"
+          },
+          {
+            "text": "Hands-Off Breakroom Service"
+          },
+          {
+            "text": "Contact Us For Office Coffee"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "24/7 repair for workplace units"
+          },
+          {
+            "text": "Machines, beans, and maintenance"
+          },
+          {
+            "text": "One-touch lattes employees love"
+          },
+          {
+            "text": "Family-owned commercial techs"
+          },
+          {
+            "text": "Consult on lease or purchase"
+          },
+          {
+            "text": "We handle the upkeep for you"
+          },
+          {
+            "text": "Start a corporate coffee plan"
+          }
+        ]
+      },
+      {
+        "name": "ABM \u2014 California Cold Co",
+        "audience": "ABM \u2014 California Cold Co",
+        "unit_heading": "MAds \u2014 ABM \u2014 California Cold Co",
+        "landing_page": "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/",
+        "cta": "CONTACT_US",
+        "primary_text": [
+          {
+            "text": "California Cold Co already saw our cafe work. A two-location craft brand cannot lose espresso mid-rush. Espresso Mio dispatches 24/7 with a 12+ vehicle fleet. Contact us for dedicated account support."
+          },
+          {
+            "text": "This is not a mass cafe ad. California Cold Co should not juggle a dealer, a random tech, and a bean vendor as you grow. One lifecycle partner for sales, install, preventative care, wholesale coffee, and training."
+          },
+          {
+            "text": "High-throughput specialty bars need machines that keep pace with tickets. Espresso Mio outfits growing brands with commercial espresso sized for busy service. Contact us to plan California Cold Co equipment."
+          },
+          {
+            "text": "Growing coffee brands come back to technicians who grew up on commercial espresso. 50+ years of family-owned master technician heritage and factory expertise on Thermoplan, WMF, Schaerer, and Jura. Contact us."
+          },
+          {
+            "text": "Do not guess boiler size as California Cold Co expands. We match commercial espresso to projected tickets, power, and water so you do not overbuy or bottleneck the bar. Contact us for a volume consult."
+          },
+          {
+            "text": "You reviewed service coverage. Scheduled preventative care plus genuine parts on the van keeps busy bars from failing during rush. Contact Espresso Mio to build a California Cold Co service plan."
+          },
+          {
+            "text": "Finish the account conversation. Over 160 million cups pour each year on equipment we support. Contact us about Manalapan and Brick city coverage\u2014no street pin until you confirm the address."
+          }
+        ],
+        "headlines": [
+          {
+            "text": "California Cold Co Support"
+          },
+          {
+            "text": "One Partner As You Scale"
+          },
+          {
+            "text": "High-Volume Cafe Espresso"
+          },
+          {
+            "text": "50+ Years Of Master Techs"
+          },
+          {
+            "text": "Match Machines To Tickets"
+          },
+          {
+            "text": "Keep Multi-Location Bars Up"
+          },
+          {
+            "text": "Contact Us For Brand Help"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Dedicated account, not a blast"
+          },
+          {
+            "text": "Sales, install, service, beans"
+          },
+          {
+            "text": "Throughput espresso, less downtime"
+          },
+          {
+            "text": "Family-owned master technicians"
+          },
+          {
+            "text": "Consult before you bottleneck"
+          },
+          {
+            "text": "Scheduled service, genuine parts"
+          },
+          {
+            "text": "Talk with Espresso Mio today"
+          }
+        ]
+      }
+    ]
+  },
+  "gads": {
+    "landing_page": "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/",
+    "search": {
+      "ad_groups": [
+        {
+          "name": "Independent Cafe Operators & Founders | Cafe Preventative Maintenance",
+          "audience": "Independent Cafe Operators & Founders",
+          "theme": "Cafe Preventative Maintenance",
+          "unit_heading": "Search \u2014 Cafe Preventative Maintenance",
+          "landing_page": "https://espressomio.co/maintenance/",
+          "headlines": [
+            {
+              "text": "Cafe Machine Maintenance"
+            },
+            {
+              "text": "Scheduled Espresso Service"
+            },
+            {
+              "text": "Stop Saturday Rush Failures"
+            },
+            {
+              "text": "Genuine Parts On The Van"
+            },
+            {
+              "text": "Protect Cafe Bar Uptime"
+            },
+            {
+              "text": "Boiler And Group Head Care"
+            },
+            {
+              "text": "Maintenance Beats Breakdowns"
+            },
+            {
+              "text": "Cafe Service Plans That Fit"
+            },
+            {
+              "text": "Keep Shots Consistent"
+            },
+            {
+              "text": "50-Year Technician Heritage"
+            },
+            {
+              "text": "Water Quality And Calibration"
+            },
+            {
+              "text": "Train Staff On Daily Care"
+            },
+            {
+              "text": "Espresso Mio Maintenance"
+            },
+            {
+              "text": "Avoid Costly Machine Failures"
+            },
+            {
+              "text": "Commercial Espresso Tune-Ups"
+            },
+            {
+              "text": "Contact Us For Service Plans"
+            },
+            {
+              "text": "Peak-Condition Cafe Equipment"
+            },
+            {
+              "text": "Scheduled Preventative Care"
+            },
+            {
+              "text": "Keep The Line Pouring"
+            },
+            {
+              "text": "Master Techs For Cafe PMs"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Scheduled cafe maintenance keeps boilers from failing during Saturday rush. Contact us."
+            },
+            {
+              "text": "Service plans, genuine parts on the van, and staff workflow training from one partner."
+            },
+            {
+              "text": "Buy peak-condition uptime, not another emergency. Calibration and water care on a cadence."
+            },
+            {
+              "text": "50+ years of family-owned techs. Factory expertise on Thermoplan, WMF, Schaerer, and Jura."
+            },
+            {
+              "text": "A maintenance plan is cheaper than a Saturday crash. Talk with us about cafe care."
+            },
+            {
+              "text": "We service espresso you already run and machines we help you specify. Contact us."
+            }
+          ]
+        },
+        {
+          "name": "Independent Cafe Operators & Founders | Cafe Emergency Repair",
+          "audience": "Independent Cafe Operators & Founders",
+          "theme": "Cafe Emergency Repair",
+          "unit_heading": "Search \u2014 Cafe Emergency Repair",
+          "landing_page": "https://espressomio.co/emergency-service/",
+          "headlines": [
+            {
+              "text": "Cafe Espresso Emergency"
+            },
+            {
+              "text": "24/7 Bar-Down Dispatch"
+            },
+            {
+              "text": "Espresso Machine Rescue"
+            },
+            {
+              "text": "Restore Rush-Hour Pouring"
+            },
+            {
+              "text": "Stocked Repair Vehicle Fleet"
+            },
+            {
+              "text": "Commercial Espresso Repair"
+            },
+            {
+              "text": "Don't Lose Ticket Revenue"
+            },
+            {
+              "text": "After-Hours Cafe Repair"
+            },
+            {
+              "text": "Call For Emergency Help"
+            },
+            {
+              "text": "Genuine Parts On Dispatch"
+            },
+            {
+              "text": "Espresso Mio Emergency"
+            },
+            {
+              "text": "Get The Bar Pouring"
+            },
+            {
+              "text": "Rapid Cafe Tech Dispatch"
+            },
+            {
+              "text": "Contact Us When Bars Fail"
+            },
+            {
+              "text": "Restaurant Espresso Rescue"
+            },
+            {
+              "text": "Factory-Trained Repair Techs"
+            },
+            {
+              "text": "Mid-Rush Machine Failure"
+            },
+            {
+              "text": "12+ Vehicle Service Fleet"
+            },
+            {
+              "text": "Keep Regulars From Walking"
+            },
+            {
+              "text": "Emergency Cafe Machine Help"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Bar down costs tickets. We dispatch 24/7 with a 12+ vehicle fleet. Contact us."
+            },
+            {
+              "text": "Stocked vans carry genuine parts for Thermoplan, WMF, Schaerer, and Jura."
+            },
+            {
+              "text": "Skip parts-only shops. Family techs aim for same-day or next-business-day service."
+            },
+            {
+              "text": "Call (732) 426-3535 when the espresso machine fails. No minute-level ETAs."
+            },
+            {
+              "text": "Emergency commercial repair for cafes across our regional service area. Contact us."
+            },
+            {
+              "text": "Get the line moving again with factory-trained espresso techs. Contact us now."
+            }
+          ]
+        },
+        {
+          "name": "Commercial & Facility Coffee Managers | Facility Preventative Maintenance",
+          "audience": "Commercial & Facility Coffee Managers",
+          "theme": "Facility Preventative Maintenance",
+          "unit_heading": "Search \u2014 Facility Preventative Maintenance",
+          "landing_page": "https://espressomio.co/maintenance/",
+          "headlines": [
+            {
+              "text": "Office Coffee Maintenance"
+            },
+            {
+              "text": "Workplace Machine Tune-Ups"
+            },
+            {
+              "text": "Hands-Off Breakroom Service"
+            },
+            {
+              "text": "Facility Coffee Service Plans"
+            },
+            {
+              "text": "Prevent Office Machine Fails"
+            },
+            {
+              "text": "Hotel Espresso Maintenance"
+            },
+            {
+              "text": "Calibration For Office Units"
+            },
+            {
+              "text": "Water Care For Workplace"
+            },
+            {
+              "text": "Fewer Breakroom Emergencies"
+            },
+            {
+              "text": "50-Year Facility Technicians"
+            },
+            {
+              "text": "Genuine Parts For Offices"
+            },
+            {
+              "text": "Scheduled Corporate Service"
+            },
+            {
+              "text": "Espresso Mio Office Care"
+            },
+            {
+              "text": "Keep Lobby Coffee Working"
+            },
+            {
+              "text": "Venue Machine Preventative"
+            },
+            {
+              "text": "Contact Us For Office Plans"
+            },
+            {
+              "text": "One Vendor For Upkeep"
+            },
+            {
+              "text": "Bean-To-Cup Service Plans"
+            },
+            {
+              "text": "Facilities Stay Out Of Repair"
+            },
+            {
+              "text": "Peak-Condition Office Coffee"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Scheduled care keeps office and hotel machines from becoming a facilities ticket."
+            },
+            {
+              "text": "Hands-off breakroom upkeep: calibration, water quality, genuine parts. Contact us."
+            },
+            {
+              "text": "One vendor for bean-to-cup service so HR is not babysitting a leaker. Contact us."
+            },
+            {
+              "text": "50+ years of family-owned techs on Thermoplan, WMF, Schaerer, and Jura offices."
+            },
+            {
+              "text": "Fewer emergencies, longer machine life. Ask us for a workplace service cadence."
+            },
+            {
+              "text": "Offices, hotels, and venues get planned service\u2014not wait-until-it-dies coverage."
+            }
+          ]
+        },
+        {
+          "name": "Commercial & Facility Coffee Managers | Facility Emergency Repair",
+          "audience": "Commercial & Facility Coffee Managers",
+          "theme": "Facility Emergency Repair",
+          "unit_heading": "Search \u2014 Facility Emergency Repair",
+          "landing_page": "https://espressomio.co/emergency-service/",
+          "headlines": [
+            {
+              "text": "Office Machine Emergency"
+            },
+            {
+              "text": "24/7 Workplace Coffee Fix"
+            },
+            {
+              "text": "Breakroom Machine Down"
+            },
+            {
+              "text": "Hotel Espresso Emergency"
+            },
+            {
+              "text": "Restore Workplace Coffee"
+            },
+            {
+              "text": "Facility Espresso Rescue"
+            },
+            {
+              "text": "Stocked Vans For Offices"
+            },
+            {
+              "text": "Don't Lose Meeting Coffee"
+            },
+            {
+              "text": "Corporate Coffee Repair"
+            },
+            {
+              "text": "Venue Machine Emergency"
+            },
+            {
+              "text": "Call For 24/7 Dispatch"
+            },
+            {
+              "text": "Espresso Mio Office Repair"
+            },
+            {
+              "text": "Keep Employees Pouring"
+            },
+            {
+              "text": "Rapid Facility Tech Help"
+            },
+            {
+              "text": "Contact Us For Office Help"
+            },
+            {
+              "text": "After-Hours Office Repair"
+            },
+            {
+              "text": "Hospitality Coffee Rescue"
+            },
+            {
+              "text": "Protect Morale When Down"
+            },
+            {
+              "text": "Workplace Coffee Restored"
+            },
+            {
+              "text": "Guest-Facing Machine Rescue"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Breakroom down? 24/7 dispatch with a 12+ vehicle fleet for offices. Contact us."
+            },
+            {
+              "text": "Protect morale when workplace espresso fails. Stocked vans, genuine parts."
+            },
+            {
+              "text": "Facilities should not babysit a dead machine. Factory techs restore pouring."
+            },
+            {
+              "text": "We prioritize workplace coffee emergencies with no fixed arrival-time promise."
+            },
+            {
+              "text": "Hotels, offices, and venues get 24/7 commercial coffee rescue. Contact us."
+            },
+            {
+              "text": "Call (732) 426-3535 when the lobby or pantry machine stops pouring."
+            }
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "text": "Cafe Machine Maintenance"
+        },
+        {
+          "text": "Scheduled Espresso Service"
+        },
+        {
+          "text": "Stop Saturday Rush Failures"
+        },
+        {
+          "text": "Genuine Parts On The Van"
+        },
+        {
+          "text": "Protect Cafe Bar Uptime"
+        },
+        {
+          "text": "Boiler And Group Head Care"
+        },
+        {
+          "text": "Maintenance Beats Breakdowns"
+        },
+        {
+          "text": "Cafe Service Plans That Fit"
+        },
+        {
+          "text": "Keep Shots Consistent"
+        },
+        {
+          "text": "50-Year Technician Heritage"
+        },
+        {
+          "text": "Water Quality And Calibration"
+        },
+        {
+          "text": "Train Staff On Daily Care"
+        },
+        {
+          "text": "Espresso Mio Maintenance"
+        },
+        {
+          "text": "Avoid Costly Machine Failures"
+        },
+        {
+          "text": "Commercial Espresso Tune-Ups"
+        },
+        {
+          "text": "Contact Us For Service Plans"
+        },
+        {
+          "text": "Peak-Condition Cafe Equipment"
+        },
+        {
+          "text": "Scheduled Preventative Care"
+        },
+        {
+          "text": "Keep The Line Pouring"
+        },
+        {
+          "text": "Master Techs For Cafe PMs"
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "Scheduled cafe maintenance keeps boilers from failing during Saturday rush. Contact us."
+        },
+        {
+          "text": "Service plans, genuine parts on the van, and staff workflow training from one partner."
+        },
+        {
+          "text": "Buy peak-condition uptime, not another emergency. Calibration and water care on a cadence."
+        },
+        {
+          "text": "50+ years of family-owned techs. Factory expertise on Thermoplan, WMF, Schaerer, and Jura."
+        },
+        {
+          "text": "A maintenance plan is cheaper than a Saturday crash. Talk with us about cafe care."
+        },
+        {
+          "text": "We service espresso you already run and machines we help you specify. Contact us."
+        }
+      ]
+    },
+    "pmax": {
+      "asset_groups": [
+        {
+          "name": "Independent Cafe Operators & Founders",
+          "audience": "Independent Cafe Operators & Founders",
+          "unit_heading": "PMax \u2014 Independent Cafe Operators & Founders",
+          "landing_page": "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/",
+          "headlines": [
+            {
+              "text": "Cafe Espresso Equipment"
+            },
+            {
+              "text": "Match Machines To Volume"
+            },
+            {
+              "text": "One Partner For The Bar"
+            },
+            {
+              "text": "50+ Years Of Cafe Techs"
+            },
+            {
+              "text": "Superautomatic Cafe Systems"
+            },
+            {
+              "text": "Multi-Group Espresso Sales"
+            },
+            {
+              "text": "Wholesale Coffee For Cafes"
+            },
+            {
+              "text": "Barista Workflow Training"
+            },
+            {
+              "text": "Install And Water Setup"
+            },
+            {
+              "text": "Consult Before You Overbuy"
+            },
+            {
+              "text": "Espresso Mio Cafe Partner"
+            },
+            {
+              "text": "Traditional Plus Bean-To-Cup"
+            },
+            {
+              "text": "Factory-Trained Thermoplan"
+            },
+            {
+              "text": "Lifecycle Cafe Equipment"
+            },
+            {
+              "text": "Contact Us To Plan The Bar"
+            },
+            {
+              "text": "Opening A Cafe? Talk First"
+            },
+            {
+              "text": "Equipment Beans And Service"
+            },
+            {
+              "text": "Keep The Espresso Bar Open"
+            },
+            {
+              "text": "Commercial Coffee Advisement"
+            },
+            {
+              "text": "Family-Owned Master Techs"
+            }
+          ],
+          "long_headlines": [
+            {
+              "text": "Match the Espresso Machine to Projected Volume Before You Overbuy or Bottleneck the Bar"
+            },
+            {
+              "text": "One Accountable Partner for Equipment, Install, Preventative Care, Beans, and Training"
+            },
+            {
+              "text": "Keep the Cafe Line Moving With the Right Multi-Group or Superautomatic Plus Scheduled Care"
+            },
+            {
+              "text": "Fifty-Plus Years of Family-Owned Master Technicians, Not a Generic Appliance Repair Broker"
+            },
+            {
+              "text": "Factory-Trained Thermoplan Sales and Service With Genuine Parts and Diagnostic Support"
+            },
+            {
+              "text": "Opening or Upgrading a Cafe? Start With a Complimentary Consult on Power and Water"
+            },
+            {
+              "text": "Build a Complete Bar Program: Commercial Espresso, Wholesale Coffee, and Barista Workflows"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "We outfit cafes with commercial espresso, then stay for service and supply. Contact us."
+            },
+            {
+              "text": "Do not guess boiler size. We match traditional and bean-to-cup units to volume."
+            },
+            {
+              "text": "One partner instead of a dealer, a random tech, and a separate bean vendor."
+            },
+            {
+              "text": "50+ years of family-owned techs. Expertise on Thermoplan, WMF, Schaerer, Jura."
+            },
+            {
+              "text": "Install, water filtration, preventative care, emergency dispatch, and training."
+            },
+            {
+              "text": "Complimentary equipment consults for new and growing cafes. Contact us to plan."
+            },
+            {
+              "text": "Buy a la carte or bundle machines, coffee, and maintenance. Contact us today."
+            }
+          ]
+        },
+        {
+          "name": "Commercial & Facility Coffee Managers",
+          "audience": "Commercial & Facility Coffee Managers",
+          "unit_heading": "PMax \u2014 Commercial & Facility Coffee Managers",
+          "landing_page": "https://espressomio.co/office-corporate-coffee-services-nj-ny-pa-ct-ma/",
+          "headlines": [
+            {
+              "text": "Office Bean-To-Cup Systems"
+            },
+            {
+              "text": "Corporate Coffee Service"
+            },
+            {
+              "text": "Workplace Espresso Programs"
+            },
+            {
+              "text": "Cafe Quality In The Breakroom"
+            },
+            {
+              "text": "One Vendor For Office Coffee"
+            },
+            {
+              "text": "Hands-Off Breakroom Upkeep"
+            },
+            {
+              "text": "Lease Or Buy Office Machines"
+            },
+            {
+              "text": "Elevate Client Meeting Coffee"
+            },
+            {
+              "text": "Hotel And Venue Coffee Pros"
+            },
+            {
+              "text": "Thermoplan And Jura Experts"
+            },
+            {
+              "text": "Premium Office Espresso"
+            },
+            {
+              "text": "Contact Us For Office Coffee"
+            },
+            {
+              "text": "Espresso Mio Workplace Coffee"
+            },
+            {
+              "text": "50-Year Commercial Heritage"
+            },
+            {
+              "text": "Turnkey Office Coffee Plans"
+            },
+            {
+              "text": "Culture Perk Employees Feel"
+            },
+            {
+              "text": "Facilities Coffee, Not Labor"
+            },
+            {
+              "text": "Complimentary Coffee Consult"
+            },
+            {
+              "text": "Bundle Machines Beans Service"
+            },
+            {
+              "text": "Guest-Ready Lobby Espresso"
+            }
+          ],
+          "long_headlines": [
+            {
+              "text": "Give Employees Cafe-Quality Drinks at the Touch of a Button Without Adding Breakroom Labor"
+            },
+            {
+              "text": "One Vendor for Bean-to-Cup Systems, Water Filtration, Preventative Care, and Coffee Supply"
+            },
+            {
+              "text": "Workplace Coffee Is Culture, Morale, and a Client Impression, Not a Hobbyist Gadget"
+            },
+            {
+              "text": "Fifty-Plus Years of Family Technicians Sized for Offices, Hotels, Resorts, and Busy Venues"
+            },
+            {
+              "text": "Lease, Purchase, or Bundle Equipment With Coffee and Service So Facilities Stay Hands-Off"
+            },
+            {
+              "text": "Complimentary Consults on Volume, Locations, and Traffic Before You Overspec a Lobby Unit"
+            },
+            {
+              "text": "Factory-Trained Support for Thermoplan, Schaerer, and Jura Workplace Espresso Programs"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Turnkey office coffee: equipment, install, upkeep, and supply under one roof."
+            },
+            {
+              "text": "Cafe-quality lattes on a one-touch system, with zero barista labor. Contact us."
+            },
+            {
+              "text": "We consult on sites, volume, and lease versus purchase so the program fits."
+            },
+            {
+              "text": "50+ years of family-owned techs. Expertise on Thermoplan, WMF, Schaerer, Jura."
+            },
+            {
+              "text": "Elevate meeting rooms and lobbies without a new breakroom chore list. Contact us."
+            },
+            {
+              "text": "Flexible purchase, lease, or bundled equipment-plus-coffee plans. Contact us."
+            },
+            {
+              "text": "Hotels and offices get guest-ready espresso with scheduled care. Contact us."
+            }
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "text": "Cafe Espresso Equipment"
+        },
+        {
+          "text": "Match Machines To Volume"
+        },
+        {
+          "text": "One Partner For The Bar"
+        },
+        {
+          "text": "50+ Years Of Cafe Techs"
+        },
+        {
+          "text": "Superautomatic Cafe Systems"
+        },
+        {
+          "text": "Multi-Group Espresso Sales"
+        },
+        {
+          "text": "Wholesale Coffee For Cafes"
+        },
+        {
+          "text": "Barista Workflow Training"
+        },
+        {
+          "text": "Install And Water Setup"
+        },
+        {
+          "text": "Consult Before You Overbuy"
+        },
+        {
+          "text": "Espresso Mio Cafe Partner"
+        },
+        {
+          "text": "Traditional Plus Bean-To-Cup"
+        },
+        {
+          "text": "Factory-Trained Thermoplan"
+        },
+        {
+          "text": "Lifecycle Cafe Equipment"
+        },
+        {
+          "text": "Contact Us To Plan The Bar"
+        },
+        {
+          "text": "Opening A Cafe? Talk First"
+        },
+        {
+          "text": "Equipment Beans And Service"
+        },
+        {
+          "text": "Keep The Espresso Bar Open"
+        },
+        {
+          "text": "Commercial Coffee Advisement"
+        },
+        {
+          "text": "Family-Owned Master Techs"
+        }
+      ],
+      "long_headlines": [
+        {
+          "text": "Match the Espresso Machine to Projected Volume Before You Overbuy or Bottleneck the Bar"
+        },
+        {
+          "text": "One Accountable Partner for Equipment, Install, Preventative Care, Beans, and Training"
+        },
+        {
+          "text": "Keep the Cafe Line Moving With the Right Multi-Group or Superautomatic Plus Scheduled Care"
+        },
+        {
+          "text": "Fifty-Plus Years of Family-Owned Master Technicians, Not a Generic Appliance Repair Broker"
+        },
+        {
+          "text": "Factory-Trained Thermoplan Sales and Service With Genuine Parts and Diagnostic Support"
+        },
+        {
+          "text": "Opening or Upgrading a Cafe? Start With a Complimentary Consult on Power and Water"
+        },
+        {
+          "text": "Build a Complete Bar Program: Commercial Espresso, Wholesale Coffee, and Barista Workflows"
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "We outfit cafes with commercial espresso, then stay for service and supply. Contact us."
+        },
+        {
+          "text": "Do not guess boiler size. We match traditional and bean-to-cup units to volume."
+        },
+        {
+          "text": "One partner instead of a dealer, a random tech, and a separate bean vendor."
+        },
+        {
+          "text": "50+ years of family-owned techs. Expertise on Thermoplan, WMF, Schaerer, Jura."
+        },
+        {
+          "text": "Install, water filtration, preventative care, emergency dispatch, and training."
+        },
+        {
+          "text": "Complimentary equipment consults for new and growing cafes. Contact us to plan."
+        },
+        {
+          "text": "Buy a la carte or bundle machines, coffee, and maintenance. Contact us today."
+        }
+      ]
+    },
+    "dgen": {
+      "asset_groups": [
+        {
+          "name": "ABM \u2014 California Cold Co",
+          "audience": "ABM \u2014 California Cold Co",
+          "unit_heading": "DGen \u2014 ABM \u2014 California Cold Co",
+          "landing_page": "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/",
+          "headlines": [
+            {
+              "text": "California Cold Co Partner"
+            },
+            {
+              "text": "High-Volume Cafe Espresso"
+            },
+            {
+              "text": "Scale Your Espresso Bars"
+            },
+            {
+              "text": "Two-Location Account Care"
+            },
+            {
+              "text": "Match Machines To Tickets"
+            },
+            {
+              "text": "Keep Both Bars Pouring"
+            },
+            {
+              "text": "Manalapan And Brick Techs"
+            },
+            {
+              "text": "Dedicated Brand Account Help"
+            },
+            {
+              "text": "Throughput Espresso Systems"
+            },
+            {
+              "text": "One Partner As You Grow"
+            },
+            {
+              "text": "Factory-Trained Volume Techs"
+            },
+            {
+              "text": "Contact Us For Brand Support"
+            },
+            {
+              "text": "Espresso Mio For Your Brand"
+            },
+            {
+              "text": "Owner Ops And Bar Support"
+            },
+            {
+              "text": "Preventative Plus Emergency"
+            },
+            {
+              "text": "Genuine Parts On Every Van"
+            },
+            {
+              "text": "50+ Years Of Master Techs"
+            },
+            {
+              "text": "Custom Account, Not A Blast"
+            },
+            {
+              "text": "NJ Craft Coffee Specialists"
+            },
+            {
+              "text": "Plan The Next Bar Upgrade"
+            }
+          ],
+          "long_headlines": [
+            {
+              "text": "California Cold Co Deserves a Dedicated Espresso Partner, Not a Resized Generic Cafe Blast"
+            },
+            {
+              "text": "Keep Manalapan and Brick Bars Pouring With Preventative Care Plus 24/7 Emergency Dispatch"
+            },
+            {
+              "text": "Match Commercial Espresso to Ticket Volume Before the Next Location Creates a Bottleneck"
+            },
+            {
+              "text": "One Lifecycle Partner for Owners, Operators, and Lead Baristas As the Brand Adds Capacity"
+            },
+            {
+              "text": "Fifty-Plus Years of Family-Owned Master Technicians With Factory-Trained Thermoplan Care"
+            },
+            {
+              "text": "Sales, Install, Genuine Parts, Scheduled Service, and Coffee Supply Under One Roof"
+            },
+            {
+              "text": "Tell Us What California Cold Co Needs Next: Equipment, Service, or Emergency Cover"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "California Cold Co: custom espresso support for a two-location NJ craft brand. Contact us."
+            },
+            {
+              "text": "High-throughput bars need machines, preventative care, and 24/7 dispatch. Contact us."
+            },
+            {
+              "text": "Do not guess boiler size as you grow. We match machines to tickets and water."
+            },
+            {
+              "text": "50+ years of family-owned techs on Thermoplan, WMF, Schaerer, and multi-groups."
+            },
+            {
+              "text": "Built for owners, GMs, and lead baristas\u2014not a mass cafe ad. Contact us."
+            },
+            {
+              "text": "Manalapan and Brick city labels only. Regional techs, dedicated account plan."
+            },
+            {
+              "text": "One partner for install, preventative care, repair, and coffee supply. Contact us."
+            }
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "text": "California Cold Co Partner"
+        },
+        {
+          "text": "High-Volume Cafe Espresso"
+        },
+        {
+          "text": "Scale Your Espresso Bars"
+        },
+        {
+          "text": "Two-Location Account Care"
+        },
+        {
+          "text": "Match Machines To Tickets"
+        },
+        {
+          "text": "Keep Both Bars Pouring"
+        },
+        {
+          "text": "Manalapan And Brick Techs"
+        },
+        {
+          "text": "Dedicated Brand Account Help"
+        },
+        {
+          "text": "Throughput Espresso Systems"
+        },
+        {
+          "text": "One Partner As You Grow"
+        },
+        {
+          "text": "Factory-Trained Volume Techs"
+        },
+        {
+          "text": "Contact Us For Brand Support"
+        },
+        {
+          "text": "Espresso Mio For Your Brand"
+        },
+        {
+          "text": "Owner Ops And Bar Support"
+        },
+        {
+          "text": "Preventative Plus Emergency"
+        },
+        {
+          "text": "Genuine Parts On Every Van"
+        },
+        {
+          "text": "50+ Years Of Master Techs"
+        },
+        {
+          "text": "Custom Account, Not A Blast"
+        },
+        {
+          "text": "NJ Craft Coffee Specialists"
+        },
+        {
+          "text": "Plan The Next Bar Upgrade"
+        }
+      ],
+      "long_headlines": [
+        {
+          "text": "California Cold Co Deserves a Dedicated Espresso Partner, Not a Resized Generic Cafe Blast"
+        },
+        {
+          "text": "Keep Manalapan and Brick Bars Pouring With Preventative Care Plus 24/7 Emergency Dispatch"
+        },
+        {
+          "text": "Match Commercial Espresso to Ticket Volume Before the Next Location Creates a Bottleneck"
+        },
+        {
+          "text": "One Lifecycle Partner for Owners, Operators, and Lead Baristas As the Brand Adds Capacity"
+        },
+        {
+          "text": "Fifty-Plus Years of Family-Owned Master Technicians With Factory-Trained Thermoplan Care"
+        },
+        {
+          "text": "Sales, Install, Genuine Parts, Scheduled Service, and Coffee Supply Under One Roof"
+        },
+        {
+          "text": "Tell Us What California Cold Co Needs Next: Equipment, Service, or Emergency Cover"
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "California Cold Co: custom espresso support for a two-location NJ craft brand. Contact us."
+        },
+        {
+          "text": "High-throughput bars need machines, preventative care, and 24/7 dispatch. Contact us."
+        },
+        {
+          "text": "Do not guess boiler size as you grow. We match machines to tickets and water."
+        },
+        {
+          "text": "50+ years of family-owned techs on Thermoplan, WMF, Schaerer, and multi-groups."
+        },
+        {
+          "text": "Built for owners, GMs, and lead baristas\u2014not a mass cafe ad. Contact us."
+        },
+        {
+          "text": "Manalapan and Brick city labels only. Regional techs, dedicated account plan."
+        },
+        {
+          "text": "One partner for install, preventative care, repair, and coffee supply. Contact us."
+        }
+      ],
+      "landing_page": "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/"
+    }
+  },
+  "youtube": {
+    "status": "skipped",
+    "reason": "YouTube is off this flight."
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Service Intent And Lifecycle Partner",
+      "description": "Launch LinkedIn top-funnel on right-machine consult plus single-vendor lifecycle. Launch Search on cafe/facility preventative versus emergency only (maintenance and emergency LPs). Launch PMax on broad Your Business cafe and office pages. Launch Demand Gen as California Cold Co 1:1. Launch Meta as retargeting on those same packages. CONTACT_US CTA."
+    },
+    {
+      "week": "Week 2",
+      "title": "Workplace Amenity Versus Revenue Protection",
+      "description": "On LinkedIn and PMax office units, compare culture-perk copy against hands-off facilities upkeep. On Search, compare preventative peak-condition copy against emergency revenue-protection. Hold ABM Demand Gen on dedicated-account versus volume-matching. Hold live site LPs and CONTACT_US."
+    },
+    {
+      "week": "Week 4",
+      "title": "Master Technician Proof",
+      "description": "Test 50-year family technician heritage, 160 million cups supported, and factory-trained Thermoplan/WMF/Schaerer/Jura proof against Week 0 winners. Do not add arrival-time guarantees, exclusive OEM claims, or invented geo."
+    }
+  ]
+}

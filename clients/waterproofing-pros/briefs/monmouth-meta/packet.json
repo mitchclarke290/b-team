@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "slug": "waterproofing-pros",
+  "client_name": "The Waterproofing Pros",
+  "campaign_goal": "Inspection bookings via phone call; Awareness; Followers",
+  "website_urls": [
+    "https://thewaterproofingpros.com/"
+  ],
+  "platforms": [
+    "meta"
+  ],
+  "budget_range": {
+    "currency": "USD",
+    "period": "monthly",
+    "min": 500,
+    "max": 500,
+    "label": "$500/month"
+  },
+  "strategy_due_date": "",
+  "estimated_flight": {
+    "start": "",
+    "end": ""
+  },
+  "cx_notes": "CX Doc 1yd8Hd5biOvKgUhRoIZBrhbNdcMEgxM2cRx7QvJB7Otg. Prior waterproofing-centric agency (one-offs, not proactive, no reporting). Want local agency; educational social gap. Goal: brand/image via video; 50 leads/week (CX — not Brief budget). Currently lots of new-construction / during-build leads; want emergency/reactive waterproofing. ~6 LSAs/week. Competitors: Groundworks, Basement Systems (Quality First), Blue Umbrella. Differentiating: boutique/personalized vs huge companies; same-day flooded-basement assessment; lifetime warranty pending Buffy numbers; 0% financing / ~5-minute approval. Revenue ~$300k/mo 2026, $500k Mar–May. LSA inspections close 80–100% then 30–40% to job. AOV waterproofing ~$10k; digouts/walkouts $80–120k. Buy cycle ~1 week scheduled, ~3 days reactive. CRM Builder Prime. Spring peak Mar–May; quiet Nov–Feb. ICP: homeowners any age with flooding/moisture/bowing walls; realtors as referral/content; contractors who do not waterproof. Location CX: Monmouth and Ocean Counties; can service all of NJ. Referrals + LSA + van wraps. Tone: educational, calm, reassuring, approachable, human. Social: FB/IG/LI/TikTok/etc.; March 2025 videos worked. PPC historically not working; LSA ~$3k/mo — Brief this flight is $500 Meta.",
+  "am_notes": "Cover: Meta only. $500/month. CTA Call Us Now. LP https://thewaterproofingpros.com/. Notes: Monmouth County and 18+ — family, contracting, basement, foundation, golf simulation — use keywords from the Google ads. Mitchell 2026-09-16: this flight is a **boosted** Meta campaign — no ad copy; boost the top 2 social posts every 2 weeks. Cover asks RETARGETING? Audience Targeting Details cell empty.",
+  "geo": "Included service area (list pending): Monmouth County, New Jersey. CX also lists Ocean County; site lists all NJ and Eastern PA — labels only until Mitchell confirms.",
+  "geo_needs_confirmation": true,
+  "campaign_brief_url": "https://docs.google.com/document/d/1rn9h17Yg4kvGIptawKLSlbfwXBunGhNl53up2WBghj4/edit",
+  "google_ads_customer_id": "1173238911",
+  "meta_ad_account_id": "660415213082390",
+  "google_campaign_types": {
+    "search": false,
+    "pmax": false,
+    "dgen": false,
+    "youtube": false
+  },
+  "offer": "",
+  "call_to_action": "Call Us Now",
+  "creative_assets_url": "Video 1–5 and Graphic Assets (Size References on Campaign Brief cover; Drive URL not extracted)",
+  "lead_follow_up": {
+    "retargeting_ad": true,
+    "email_automation": false,
+    "sms_automation": false
+  },
+  "landing_pages": [
+    "https://thewaterproofingpros.com/"
+  ],
+  "delivery": {
+    "type": "boosted_posts",
+    "cadence": "top 2 organic social posts every 2 weeks",
+    "copy": "none"
+  },
+  "exclusions_notes": "Do not build Google/LSA/TikTok sections this flight. Do not write Meta ad copy — boosts use organic post captions. Do not invent zips. Do not claim lifetime warranty or 0% financing until confirmed. Do not promise same-day service unless research sources it on-site or CX is accepted as claim-ok.",
+  "special_ad_category": "NONE"
+}

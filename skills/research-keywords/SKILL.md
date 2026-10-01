@@ -1,11 +1,11 @@
 ---
 name: research-keywords
-description: SERP- and Keyword Planner-backed keyword research for Search and PMax. Feeds build-search; does not write RSA copy or mutate Ads.
+description: SERP- and Keyword Planner-backed keyword research for Search and PMax. Feeds build-search; does not write RSA copy or mutate live delivery.
 ---
 
 # Research keywords
 
-Read `intake/<slug>.json` and `briefs/<slug>/research.json`. Write only `briefs/<slug>/keywords.json`.
+Read packet (or `intake/<slug>.json`), `research.json`, and `BRIEF_MEMORY.md` (under `clients/<client-slug>/briefs/<flight-slug>/` or `briefs/<slug>/`). Consult `clients/<client-slug>/CLIENT_MEMORY.md` as well. Write only `keywords.json` in the active brief directory.
 
 Skip (write `"status": "skipped"` and stop) if the packet has neither `google_search` nor `google_pmax`.
 
@@ -23,9 +23,12 @@ Use up to **25 minutes**. Spend it on live SERPs and Planner, not on inventing a
    - Ads that actually appear (advertiser + headline language), if visible
    - Which queries look commercial (`near me`, cost, install, book) vs informational (`how`, `what is`)
 3. **Keyword selection.** Build per `research.audience_packages` theme (same `{audience} | {theme}` naming search will use). Prefer terms that showed up in SERPs or Planner, not synonyms you invented. Commercial intent first. Drop DIY, jobs, wholesale, and other off-ICP queries into negatives.
-4. **Google Keyword Planner (if possible).** Read-only. Never create a Keyword Plan, campaign, or mutate an ad account.
+4. **Google Keyword Planner (if possible).** Research-tool writes are allowed (Keyword Plan create/update, ideas, forecasts, historical metrics). Never create or mutate anything that can *run live* or spend.
    - If a Google Ads MCP tool can generate keyword ideas / historical metrics, use it with the seeds + client site URL.
-   - Pass `customer_id` / MCC only if Mitchell or the packet provided them. Do **not** guess client account IDs. A test MCC is allowed only as a Planner lookup host, never as “this client’s account.”
+   - **Planner host:** Use Google Ads customer ID `3077854578` (`307-785-4578`) as the Keyword Planner / research-tool environment (`customer_id`). Login MCC `5671434588` (`567-143-4588`) as `login_customer_id` / `GOOGLE_ADS_LOGIN_CUSTOMER_ID`.
+   - **Client account ID:** The parent asks Mitchell for a client CID *only on the initial brief request* if it is missing. Specialists do not re-ask mid-flight. If a client CID is on the packet, record it as `keyword_planner.client_customer_id` and use it for client-specific *reads*; otherwise keep `3077854578` as the Planner host. Do not guess a client CID. Do not treat the Planner host as “this client’s account.”
+   - **No live delivery writes:** Planner/research mutate is OK. Never create or edit campaigns, ad groups, ads, assets, live budgets/bids, or apply negatives to a serving account. If a tool is ambiguous, treat it as live and skip it.
+   - Do **not** invent or scrape some other client account ID.
    - Record monthly searches, competition, and CPC band when the API returns them.
    - If Planner is missing, unauthorized, or errors: set `keyword_planner.status` to `unavailable` with the reason, and finish from SERPs. Do not fake volumes.
 
@@ -35,7 +38,7 @@ Use up to **25 minutes**. Spend it on live SERPs and Planner, not on inventing a
 - Pick catalog targeting IDs.
 - Use Broad match on **positive** keywords (PHRASE or EXACT only).
 - Invent search volume or CPC.
-- Call Google Ads write APIs.
+- Call Google Ads write APIs that change live delivery (campaigns, ads, budgets, bids, serving negatives). Planner/research-tool writes are allowed.
 
 ## Counts (when Search is on)
 
@@ -45,9 +48,9 @@ For **each** Search theme / ad group you recommend:
 - Mix of `PHRASE` and `EXACT` only
 - No duplicate text inside the group
 - At least **30** negative stems for that group (`BROAD` OK on simple negatives)
-- Plus **100** universal negatives (account-level)
+- Plus **100** universal negatives (account-level; required on the live `GAds - Universal Keywords` tab — never leave that tab empty)
 
-PMax on the Brief: at least **50** search themes (no match type), ≤ 80 chars.
+PMax on the Brief: at least **50** search themes (no match type), ≤ 80 chars. **Never questions** (no `?`, no who/what/when/where/why/how/is/are PAA-style interrogatives). Record People Also Ask in `serp_notes.paa` only. Also output **100** PMax/account negative keywords (`universal.negative_keywords` and `pmax_negative_keywords` — same list is fine when Search is off).
 
 ## Output shape
 
@@ -57,7 +60,9 @@ PMax on the Brief: at least **50** search themes (no match type), ≤ 80 chars.
   "keyword_planner": {
     "status": "ok|unavailable",
     "reason": "",
-    "customer_id_used": null
+    "customer_id_used": "3077854578",
+    "client_customer_id": null,
+    "asked_mitchell_for_client_id": false
   },
   "seeds": [{ "query": "", "source": "research|site|cx" }],
   "serp_notes": [

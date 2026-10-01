@@ -1,0 +1,343 @@
+{
+  "status": "ok",
+  "currency": "USD",
+  "period": "monthly",
+  "audience_packages": [
+    "Families Seeking Help",
+    "People Seeking Sober Support"
+  ],
+  "spend_source": {
+    "packet_field": "budget_range",
+    "min": 1000,
+    "max": 1000,
+    "confirmed_monthly": 1000,
+    "label": "Campaign Brief $1,000 / month",
+    "note": "Brief number only. Ignore CX internal year-goal / ~$42k/month pitch. No budget_range_expansion. Mitchell 2026-09-28: this-flight platforms Meta, Google Search, YouTube only. LinkedIn cover checkbox confirmed unchecked 2026-09-28 — no LinkedIn spend."
+  },
+  "benchmark": {
+    "file": "benchmarks/cpc-cvr.json",
+    "file_status": "filled",
+    "vertical": "personal_services",
+    "vertical_source": "research.json vertical_benchmark_mapping",
+    "meta_row": "meta_leads/personal_services/2025",
+    "google_search_row": "google_search/personal_services/2026",
+    "meta_cpc": 2.08,
+    "meta_cvr": 0.0651,
+    "google_search_cpc": 7.17,
+    "google_search_cvr": 0.1234,
+    "keywords_planner": "unavailable — keywords.json SERP-only; no invented Planner CPC",
+    "missing_platform_rows": [
+      "google_youtube"
+    ],
+    "proxy_note": "No youtube row in cpc-cvr.json. YouTube CPC/CVR uses google_search/personal_services/2026 as the only filled Google analog (directional; YouTube often bills CPV/CPM). Meta uses meta_leads/personal_services/2025. No invented CPC/CVR. LinkedIn has no spend this flight."
+  },
+  "formulas": {
+    "tier_spend": "Single-number rule (packet min=max=$1000): Good=0.80*1000=$800; Better=1.00*1000=$1000; Best=1.25*1000=$1250. Launch = Better.",
+    "clicks": "clicks = spend / cpc",
+    "conversions": "conversions = clicks * cvr",
+    "estimated_cpc": "tier spend / sum(unrounded line clicks)"
+  },
+  "allocation": {
+    "confirmed_tier": "Better",
+    "platforms": {
+      "google_search": 0.4,
+      "meta": 0.35,
+      "google_youtube": 0.25
+    },
+    "icp_within_search_meta_youtube": {
+      "Families Seeking Help": 0.85,
+      "People Seeking Sober Support": 0.15
+    },
+    "prior_icp_split": {
+      "Families Seeking Help": 0.7,
+      "People Seeking Sober Support": 0.3,
+      "note": "Old 70/30 treated Sober Support as transport + companion. Mitchell 2026-09-28 moved Sober Transport onto Families. Transport was ~half of the old 30% support bucket (~15pp), so Families 70%+15%=85% and Sober Support 15% (companion only)."
+    },
+    "tier_line_share": {
+      "google_search_families": 0.34,
+      "google_search_sober_support": 0.06,
+      "meta_families": 0.2975,
+      "meta_sober_support": 0.0525,
+      "youtube_families": 0.2125,
+      "youtube_sober_support": 0.0375
+    },
+    "mix_rationale": "This-flight platforms only (packet + Mitchell 2026-09-28): Meta, Google Search, YouTube. LinkedIn skipped (cover checkbox unchecked 2026-09-28). No TikTok/Reddit/Pinterest spend lines. Search 40% matches research.json channel_recommendations (~40–50% of $1,000 if Search is on) for high-intent interventionist queries. Former LinkedIn 5% is rolled into Meta (35%) so Meta + YouTube (25%) remain the social/video concentration from spend_concentration_note. Mitchell 2026-09-28: Families Seeking Help = Intervention + Sober Transport; People Seeking Sober Support = Sober Companion only. Families weighted 85/15 vs the old 70/30 because transport left the support bucket (~15pp moved)."
+  },
+  "tiers": [
+    {
+      "name": "Good",
+      "suggested_ad_spend": 800,
+      "estimated_cpc": 3.86,
+      "estimated_clicks": 207.14,
+      "estimated_conversions": 17.71,
+      "benchmark_ref": "meta_leads/personal_services/2025; google_search/personal_services/2026",
+      "lines": [
+        {
+          "platform": "Google Search",
+          "audience_package": "Families Seeking Help",
+          "service_focus": "intervention + sober transport (family-facing Search groups)",
+          "allocation_pct": 0.34,
+          "suggested_ad_spend": 272,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 37.94,
+          "estimated_conversions": 4.68,
+          "formula": "spend = $800.00 × 34% = $272.00; clicks = $272.00 / $7.17 = 37.94; conversions = 37.94 × 0.1234 = 4.68"
+        },
+        {
+          "platform": "Google Search",
+          "audience_package": "People Seeking Sober Support",
+          "service_focus": "sober companion only (not intervention, not transport)",
+          "allocation_pct": 0.06,
+          "suggested_ad_spend": 48,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 6.69,
+          "estimated_conversions": 0.83,
+          "formula": "spend = $800.00 × 6% = $48.00; clicks = $48.00 / $7.17 = 6.69; conversions = 6.69 × 0.1234 = 0.83"
+        },
+        {
+          "platform": "Meta",
+          "audience_package": "Families Seeking Help",
+          "service_focus": "intervention + sober transport family ads",
+          "allocation_pct": 0.2975,
+          "suggested_ad_spend": 238,
+          "cpc": 2.08,
+          "cvr": 0.0651,
+          "benchmark_ref": "meta_leads/personal_services/2025",
+          "estimated_clicks": 114.42,
+          "estimated_conversions": 7.45,
+          "formula": "spend = $800.00 × 29.75% = $238.00; clicks = $238.00 / $2.08 = 114.42; conversions = 114.42 × 0.0651 = 7.45"
+        },
+        {
+          "platform": "Meta",
+          "audience_package": "People Seeking Sober Support",
+          "service_focus": "sober companion only (not intervention, not transport)",
+          "allocation_pct": 0.0525,
+          "suggested_ad_spend": 42,
+          "cpc": 2.08,
+          "cvr": 0.0651,
+          "benchmark_ref": "meta_leads/personal_services/2025",
+          "estimated_clicks": 20.19,
+          "estimated_conversions": 1.31,
+          "formula": "spend = $800.00 × 5.25% = $42.00; clicks = $42.00 / $2.08 = 20.19; conversions = 20.19 × 0.0651 = 1.31"
+        },
+        {
+          "platform": "YouTube",
+          "audience_package": "Families Seeking Help",
+          "service_focus": "intervention + sober transport family video",
+          "allocation_pct": 0.2125,
+          "suggested_ad_spend": 170,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 23.71,
+          "estimated_conversions": 2.93,
+          "formula": "spend = $800.00 × 21.25% = $170.00; clicks = $170.00 / $7.17 = 23.71; conversions = 23.71 × 0.1234 = 2.93; no google_youtube row — google_search/personal_services/2026 directional proxy (YouTube often bills CPV/CPM)"
+        },
+        {
+          "platform": "YouTube",
+          "audience_package": "People Seeking Sober Support",
+          "service_focus": "sober companion only (not intervention, not transport)",
+          "allocation_pct": 0.0375,
+          "suggested_ad_spend": 30,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 4.18,
+          "estimated_conversions": 0.52,
+          "formula": "spend = $800.00 × 3.75% = $30.00; clicks = $30.00 / $7.17 = 4.18; conversions = 4.18 × 0.1234 = 0.52; no google_youtube row — google_search/personal_services/2026 directional proxy (YouTube often bills CPV/CPM)"
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "suggested_ad_spend": 1000,
+      "estimated_cpc": 3.86,
+      "estimated_clicks": 258.92,
+      "estimated_conversions": 22.14,
+      "benchmark_ref": "meta_leads/personal_services/2025; google_search/personal_services/2026",
+      "lines": [
+        {
+          "platform": "Google Search",
+          "audience_package": "Families Seeking Help",
+          "service_focus": "intervention + sober transport (family-facing Search groups)",
+          "allocation_pct": 0.34,
+          "suggested_ad_spend": 340,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 47.42,
+          "estimated_conversions": 5.85,
+          "formula": "spend = $1,000.00 × 34% = $340.00; clicks = $340.00 / $7.17 = 47.42; conversions = 47.42 × 0.1234 = 5.85"
+        },
+        {
+          "platform": "Google Search",
+          "audience_package": "People Seeking Sober Support",
+          "service_focus": "sober companion only (not intervention, not transport)",
+          "allocation_pct": 0.06,
+          "suggested_ad_spend": 60,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 8.37,
+          "estimated_conversions": 1.03,
+          "formula": "spend = $1,000.00 × 6% = $60.00; clicks = $60.00 / $7.17 = 8.37; conversions = 8.37 × 0.1234 = 1.03"
+        },
+        {
+          "platform": "Meta",
+          "audience_package": "Families Seeking Help",
+          "service_focus": "intervention + sober transport family ads",
+          "allocation_pct": 0.2975,
+          "suggested_ad_spend": 297.5,
+          "cpc": 2.08,
+          "cvr": 0.0651,
+          "benchmark_ref": "meta_leads/personal_services/2025",
+          "estimated_clicks": 143.03,
+          "estimated_conversions": 9.31,
+          "formula": "spend = $1,000.00 × 29.75% = $297.50; clicks = $297.50 / $2.08 = 143.03; conversions = 143.03 × 0.0651 = 9.31"
+        },
+        {
+          "platform": "Meta",
+          "audience_package": "People Seeking Sober Support",
+          "service_focus": "sober companion only (not intervention, not transport)",
+          "allocation_pct": 0.0525,
+          "suggested_ad_spend": 52.5,
+          "cpc": 2.08,
+          "cvr": 0.0651,
+          "benchmark_ref": "meta_leads/personal_services/2025",
+          "estimated_clicks": 25.24,
+          "estimated_conversions": 1.64,
+          "formula": "spend = $1,000.00 × 5.25% = $52.50; clicks = $52.50 / $2.08 = 25.24; conversions = 25.24 × 0.0651 = 1.64"
+        },
+        {
+          "platform": "YouTube",
+          "audience_package": "Families Seeking Help",
+          "service_focus": "intervention + sober transport family video",
+          "allocation_pct": 0.2125,
+          "suggested_ad_spend": 212.5,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 29.64,
+          "estimated_conversions": 3.66,
+          "formula": "spend = $1,000.00 × 21.25% = $212.50; clicks = $212.50 / $7.17 = 29.64; conversions = 29.64 × 0.1234 = 3.66; no google_youtube row — google_search/personal_services/2026 directional proxy (YouTube often bills CPV/CPM)"
+        },
+        {
+          "platform": "YouTube",
+          "audience_package": "People Seeking Sober Support",
+          "service_focus": "sober companion only (not intervention, not transport)",
+          "allocation_pct": 0.0375,
+          "suggested_ad_spend": 37.5,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 5.23,
+          "estimated_conversions": 0.65,
+          "formula": "spend = $1,000.00 × 3.75% = $37.50; clicks = $37.50 / $7.17 = 5.23; conversions = 5.23 × 0.1234 = 0.65; no google_youtube row — google_search/personal_services/2026 directional proxy (YouTube often bills CPV/CPM)"
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "suggested_ad_spend": 1250,
+      "estimated_cpc": 3.86,
+      "estimated_clicks": 323.66,
+      "estimated_conversions": 27.68,
+      "benchmark_ref": "meta_leads/personal_services/2025; google_search/personal_services/2026",
+      "lines": [
+        {
+          "platform": "Google Search",
+          "audience_package": "Families Seeking Help",
+          "service_focus": "intervention + sober transport (family-facing Search groups)",
+          "allocation_pct": 0.34,
+          "suggested_ad_spend": 425,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 59.27,
+          "estimated_conversions": 7.31,
+          "formula": "spend = $1,250.00 × 34% = $425.00; clicks = $425.00 / $7.17 = 59.27; conversions = 59.27 × 0.1234 = 7.31"
+        },
+        {
+          "platform": "Google Search",
+          "audience_package": "People Seeking Sober Support",
+          "service_focus": "sober companion only (not intervention, not transport)",
+          "allocation_pct": 0.06,
+          "suggested_ad_spend": 75,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 10.46,
+          "estimated_conversions": 1.29,
+          "formula": "spend = $1,250.00 × 6% = $75.00; clicks = $75.00 / $7.17 = 10.46; conversions = 10.46 × 0.1234 = 1.29"
+        },
+        {
+          "platform": "Meta",
+          "audience_package": "Families Seeking Help",
+          "service_focus": "intervention + sober transport family ads",
+          "allocation_pct": 0.2975,
+          "suggested_ad_spend": 371.875,
+          "cpc": 2.08,
+          "cvr": 0.0651,
+          "benchmark_ref": "meta_leads/personal_services/2025",
+          "estimated_clicks": 178.79,
+          "estimated_conversions": 11.64,
+          "formula": "spend = $1,250.00 × 29.75% = $371.875; clicks = $371.875 / $2.08 = 178.79; conversions = 178.79 × 0.0651 = 11.64"
+        },
+        {
+          "platform": "Meta",
+          "audience_package": "People Seeking Sober Support",
+          "service_focus": "sober companion only (not intervention, not transport)",
+          "allocation_pct": 0.0525,
+          "suggested_ad_spend": 65.625,
+          "cpc": 2.08,
+          "cvr": 0.0651,
+          "benchmark_ref": "meta_leads/personal_services/2025",
+          "estimated_clicks": 31.55,
+          "estimated_conversions": 2.05,
+          "formula": "spend = $1,250.00 × 5.25% = $65.625; clicks = $65.625 / $2.08 = 31.55; conversions = 31.55 × 0.0651 = 2.05"
+        },
+        {
+          "platform": "YouTube",
+          "audience_package": "Families Seeking Help",
+          "service_focus": "intervention + sober transport family video",
+          "allocation_pct": 0.2125,
+          "suggested_ad_spend": 265.625,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 37.05,
+          "estimated_conversions": 4.57,
+          "formula": "spend = $1,250.00 × 21.25% = $265.625; clicks = $265.625 / $7.17 = 37.05; conversions = 37.05 × 0.1234 = 4.57; no google_youtube row — google_search/personal_services/2026 directional proxy (YouTube often bills CPV/CPM)"
+        },
+        {
+          "platform": "YouTube",
+          "audience_package": "People Seeking Sober Support",
+          "service_focus": "sober companion only (not intervention, not transport)",
+          "allocation_pct": 0.0375,
+          "suggested_ad_spend": 46.875,
+          "cpc": 7.17,
+          "cvr": 0.1234,
+          "benchmark_ref": "google_search/personal_services/2026",
+          "estimated_clicks": 6.54,
+          "estimated_conversions": 0.81,
+          "formula": "spend = $1,250.00 × 3.75% = $46.875; clicks = $46.875 / $7.17 = 6.54; conversions = 6.54 × 0.1234 = 0.81; no google_youtube row — google_search/personal_services/2026 directional proxy (YouTube often bills CPV/CPM)"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Spend source is Campaign Brief budget_range $1,000/month (packet min=max). CX year-goal / ~$42k/month internal math was not used. No budget_range_expansion.",
+    "Packet is a single number, so Good/Better/Best use the single-number rule: 80% ($800), 100% ($1,000 launch), 125% ($1,250). Note that 125% is not approved unless Mitchell raises the cap.",
+    "Built platforms this flight: Meta, Google Search, YouTube. LinkedIn is skipped (Mitchell confirmed cover checkbox unchecked 2026-09-28). No TikTok, Reddit, or Pinterest spend lines (recommend-only until added to the cover plan).",
+    "Planning split held across tiers: Search 40% / Meta 35% / YouTube 25%. Search share follows research.json (~40–50% of $1,000 if Search is on). Former LinkedIn 5% rolled into Meta. Meta + YouTube remain the social/video concentration.",
+    "Mitchell 2026-09-28 ICP services: Families Seeking Help = Intervention + Sober Transport; People Seeking Sober Support = Sober Companion only. Families 85% / Sober Support 15% of Search/Meta/YouTube (heavier than old 70/30 because transport left the support bucket; transport treated as ~half of the old 30%). Launch Better Families media = $850; Sober Support = $150. Remarketing (site visitors / YouTube viewers / HubSpot engagers) sits inside each named package, not extra spend lines.",
+    "Vertical from research.json: personal_services. Meta cites meta_leads/personal_services/2025 (CPC $2.08, CVR 0.0651). Google Search and YouTube cite google_search/personal_services/2026 (CPC $7.17, CVR 0.1234). YouTube has no catalog row — Search median is the directional analog, not an invented CPC. keywords.json Planner was unavailable; SERP-only.",
+    "Policy (research, not Doc special-ad-category): Google U.S. addiction-services / LegitScript before Search/YouTube spend; Meta addiction-treatment + written permission before Meta spend. Do not treat this table as certification-cleared to launch.",
+    "Do not compare Meta lead CVR and Google Search CVR as equivalent lead quality. Estimates are directional medians, not forecasts. Implied Meta analog CPL ≈ 2.08/0.0651 ≈ $31.95; implied Google Search analog CPL ≈ 7.17/0.1234 ≈ $58.10.",
+    "Formulas live in JSON only (no Math section on brief.md or the live Doc Budget Breakdown): clicks = spend / cpc; conversions = clicks × cvr; estimated_cpc = tier spend / sum(unrounded line clicks) ≈ $3.86 blended."
+  ]
+}

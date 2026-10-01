@@ -1,0 +1,103 @@
+{
+  "vertical": "home improvement / residential solar + roofing",
+  "benchmark_vertical": "home_home_improvement",
+  "offer": "High-efficiency solar for New Jersey homeowners with $0 out-of-pocket when approved, paired with a free roof replacement (50-year warranty when approved), roof reimbursement for roofs under 10 years, or a home-improvement credit up to $12,000. Warranties: 25-year system + roof; energy production guarantee; lifetime rate lock.",
+  "icp": "New Jersey homeowners (not renters), age 25+, often male per CX, middle to lower-middle income, credit 650+ to qualify, motivated by roof replacement cost and electric-bill savings.",
+  "geo_from_site": "New Jersey statewide messaging ('NJ homeowners', 'local municipalities and utility companies'). Physical: 1818 Shore Blvd, Point Pleasant, NJ 08742. Phone 732-475-1123.",
+  "geo_needs_confirmation": true,
+  "geo_proposed": "New Jersey; include Atlantic City Electric + PSE&G (minus no-solar pockets); exclude JCP&L. Confirm towns/zips with Mitchell/Tinh before launch.",
+  "tone": {
+    "adjectives": ["friendly", "casual", "local", "plain-spoken", "savings-led", "warranty-forward", "homeowner-direct"],
+    "example_phrases": [
+      "Start Saving With Solar",
+      "Replace your roof at no cost and get a 50-year warranty, with $0 out of pocket, when approved.",
+      "Our deep local market knowledge is unmatched."
+    ],
+    "sources": [
+      "https://mysimplysolar.com/",
+      "https://mysimplysolar.com/simply-solar-programs/",
+      "CX notes (friendly & casual); no brand guide"
+    ]
+  },
+  "proof_points": [
+    "25-year warranty covering system and roof (site + FAQ)",
+    "Roof replacement at $0 out of pocket when approved, 50-year roof warranty (programs page)",
+    "Roof reimbursement if roof replaced in past 10 years (programs page)",
+    "Home improvement credit up to $12,000 when approved (homepage)",
+    "Energy Production Guarantee — annual check if output short (homepage)",
+    "Rate Protection Guarantee — rate locked for system life (homepage)",
+    "Site cites 190,000+ NJ homeowners switched to solar (why-solar page; industry stat, not Simply Solar installs)",
+    "Expected NJ 20-year savings $43,300–$58,700 for a typical 5 kWh system (ElectricRate, cited on why-solar)"
+  ],
+  "competitors": [
+    {"name": "EMT Solar", "source": "CX notes"},
+    {"name": "Sunny Mac (install partner / lead buyer)", "source": "CX notes"}
+  ],
+  "claims_ok": [
+    "Free roof replacement with solar when approved",
+    "$0 out of pocket when approved",
+    "NJ homeowners / Point Pleasant, NJ",
+    "25-year warranty on system and roof",
+    "Schedule a free consultation"
+  ],
+  "claims_avoid": [
+    "No increase in monthly household spend (AM flagged as unconfirmed)",
+    "Credit-score 650 requirement in ad copy",
+    "Guaranteed 4x ROAS",
+    "Free electricity with no bill (FAQ: $3–$5 utility connection fee remains)",
+    "190,000 as Simply Solar's own customer count"
+  ],
+  "client_description": "Simply Solar (AHT Ventures) helps homeowners go solar at $0 out of pocket when approved, often with a free roof replacement or reimbursement. Leads are sold through to Sunny Mac. Primary offer for this flight: free roof + solar.",
+  "audience_targeting_details": "Homeowners, age 25+, no renters. High-intent roof + solar. Credit 650+ is a sales qualifier, not an ad targeting lever. Geo zip list pending from Tinh — use labels only until then.",
+  "audience_packages": [
+    {
+      "name": "Homeowners",
+      "rationale": "Offer is homeowner-only (no renters). $600/day supports one ICP; splitting would starve Search and DGen."
+    }
+  ],
+  "landing_pages": [
+    {
+      "url": "https://mysimplysolar.com/booking-page/",
+      "angle": "Free consultation / quote form (name, email, phone, Schedule Now)",
+      "form_quality": "strong",
+      "use_now": true,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://mysimplysolar.com/simply-solar-programs/",
+      "angle": "Free roof / reimbursement / home-improvement credit — offer education",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://mysimplysolar.com/",
+      "angle": "Brand + three program modules",
+      "form_quality": "weak",
+      "use_now": false,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://mysimplysolar.com/why-solar/",
+      "angle": "Savings / inflation / NJ incentives",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://mysimplysolar.com/faq/",
+      "angle": "Roof + warranty objections",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://mysimplysolar.com/contact/",
+      "angle": "Call 732-475-1123 / generic contact form",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false
+    }
+  ],
+  "cpc_lp_recommendation": "At $600/day use booking-page as the conversion URL and programs as the offer sitelink. Suggest one dedicated CPC LP (free-roof headline, Calendly + click-to-call, 9am–9pm SMS expectation, NJ homeowner qualifier, no credit-score in copy) if booking-page CVR lags the $30–40 CPL goal."
+}

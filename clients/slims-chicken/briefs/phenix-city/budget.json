@@ -1,0 +1,123 @@
+{
+  "status": "ok",
+  "currency": "USD",
+  "period": "monthly",
+  "platform": "tiktok",
+  "audience_package": "Families",
+  "spend_source": {
+    "packet_field": "budget_range",
+    "min": 3200,
+    "max": 3200,
+    "confirmed_monthly": 3200,
+    "label": "$3200/month",
+    "note": "Campaign Brief number only. Ignore CX 1% of sales / ~$280k monthly revenue as a media budget."
+  },
+  "benchmark": {
+    "file": "benchmarks/cpc-cvr.json",
+    "file_status": "filled",
+    "tiktok_row": "missing",
+    "closest_row": "meta_leads/restaurants_food/2025",
+    "proxy_used": true,
+    "cpc": 0.74,
+    "cvr": 0.1825,
+    "note": "No tiktok/* row in cpc-cvr.json. Closest restaurants_food row for this TikTok-only flight is meta_leads/restaurants_food/2025 (paid-social analog). google_search/restaurants_food/2026 was not used. CPC/CVR are catalog medians, not invented Planner numbers."
+  },
+  "formulas": {
+    "tier_spend": "Single-number rule (min=max=$3200): Good=0.80*3200; Better=1.00*3200; Best=1.25*3200. Launch = Better only.",
+    "clicks": "clicks = spend / cpc",
+    "conversions": "conversions = clicks * cvr",
+    "estimated_cpc": "blended CPC across requested platforms; this flight is 100% TikTok so estimated_cpc = line CPC"
+  },
+  "allocation": {
+    "confirmed_tier": "Better",
+    "confirmed_monthly_usd": 3200,
+    "campaign_daily_cap_usd": 106.67,
+    "campaign_daily_cap_formula": "3200/30",
+    "mix": {
+      "tiktok": 1.0
+    },
+    "mix_rationale": "Brief platforms are TikTok only. 100% of Brief spend on one Families package (research: $3,200/mo cannot fund a clean AL vs GA split). Meta / GBP / Search stay recommendations, not budget lines."
+  },
+  "tiers": [
+    {
+      "name": "Good",
+      "suggested_ad_spend": 2560,
+      "estimated_cpc": 0.74,
+      "estimated_clicks": 3459.5,
+      "estimated_conversions": 631.4,
+      "benchmark_ref": "meta_leads/restaurants_food/2025",
+      "tier_note": "Skill single-number 80% of Brief $3,200. Lower-spend option. Not the launch cap.",
+      "lines": [
+        {
+          "platform": "tiktok",
+          "audience_package": "Families",
+          "ad_group": "TAds | Video | Families",
+          "spend": 2560,
+          "spend_share": 1.0,
+          "cpc": 0.74,
+          "cvr": 0.1825,
+          "clicks": 3459.5,
+          "conversions": 631.4,
+          "formula": "spend=0.80*3200=2560; clicks=2560/0.74; conversions=clicks*0.1825",
+          "benchmark_ref": "meta_leads/restaurants_food/2025"
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "suggested_ad_spend": 3200,
+      "estimated_cpc": 0.74,
+      "estimated_clicks": 4324.3,
+      "estimated_conversions": 789.2,
+      "benchmark_ref": "meta_leads/restaurants_food/2025",
+      "tier_note": "Brief-confirmed $3,200/month. Use this tier for launch. Daily cap ~$106.67 (3200/30).",
+      "lines": [
+        {
+          "platform": "tiktok",
+          "audience_package": "Families",
+          "ad_group": "TAds | Video | Families",
+          "spend": 3200,
+          "spend_share": 1.0,
+          "cpc": 0.74,
+          "cvr": 0.1825,
+          "clicks": 4324.3,
+          "conversions": 789.2,
+          "formula": "spend=1.00*3200=3200; clicks=3200/0.74; conversions=clicks*0.1825",
+          "benchmark_ref": "meta_leads/restaurants_food/2025"
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "suggested_ad_spend": 4000,
+      "estimated_cpc": 0.74,
+      "estimated_clicks": 5405.4,
+      "estimated_conversions": 986.5,
+      "benchmark_ref": "meta_leads/restaurants_food/2025",
+      "tier_note": "Skill single-number 125% of $3,200. Not approved. Do not spend $4,000 unless Mitchell raises the monthly cap.",
+      "lines": [
+        {
+          "platform": "tiktok",
+          "audience_package": "Families",
+          "ad_group": "TAds | Video | Families",
+          "spend": 4000,
+          "spend_share": 1.0,
+          "cpc": 0.74,
+          "cvr": 0.1825,
+          "clicks": 5405.4,
+          "conversions": 986.5,
+          "formula": "spend=1.25*3200=4000; clicks=4000/0.74; conversions=clicks*0.1825; unauthorized unless budget is raised",
+          "benchmark_ref": "meta_leads/restaurants_food/2025"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Packet min=max=$3,200 monthly, so Good=$2,560 / Better=$3,200 / Best=$4,000 (80% / 100% / 125% single-number assumption). Launch uses Better only.",
+    "100% TikTok / Families (TAds | Video | Families). Do not allocate Brief dollars to Meta, GBP, or Search in this table.",
+    "CPC $0.74 and CVR 0.1825 from meta_leads/restaurants_food/2025 (WordStream 2025 Restaurants & Food Meta leads median). No TikTok row in benchmarks/cpc-cvr.json; this is the closest restaurants_food catalog row, used as a directional paid-social proxy — not a Planner CPC.",
+    "Conversion math is click-to-lead catalog CVR, not store visits or ~$19 AOV guest counts. Treat conversions as directional, not forecasted dine-in tickets.",
+    "Do not print a Math section in brief.md or on the live Doc Budget Breakdown tab.",
+    "No keywords.json this flight (Search/PMax off); nothing to rebuild CPC from Planner."
+  ]
+}

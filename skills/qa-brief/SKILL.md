@@ -5,12 +5,13 @@ description: Reject over-limit copy, off-catalog Meta/Google targeting, missing 
 
 # QA brief
 
-Read all `briefs/<slug>/*.json` plus catalogs. Write `briefs/<slug>/qa.json`. Prefer running `scripts/validate_brief.py <slug>` and merging any extra judgment (tone vs research, snippet header/value mismatch).
+Read all brief JSON artifacts plus `BRIEF_MEMORY.md` under `clients/<client-slug>/briefs/<flight-slug>/` (or `briefs/<slug>/`), the client memory, and catalogs. Write `qa.json` in the active brief directory. Prefer running `scripts/validate_brief.py <target>` and merging any extra judgment (tone vs research, snippet header/value mismatch).
 
 ## Fail (must respawn the owning specialist)
 
-- Any text over `catalogs/character-limits.json` **brief_paste_rules** (Meta primary 120–200; headlines/descriptions <35; Google headlines <31; long headlines 75–90 **title case** on DGen/PMax/YouTube; descriptions <91).
-- Count misses: 20 Meta primaries / headlines / descriptions; 20 Google headlines + 20 descriptions; 20 long headlines when DGen/PMax/YouTube is on; ≥50 search-history seeds; ≥25 browsing URLs; 40 keywords per Search ad group; 50 PMax themes when PMax is on; 100 universal negatives; 30 negatives per Search ad group.
+- Any text over `catalogs/character-limits.json` **brief_paste_rules** (Meta primary 120–300 chars, complete energetic sentences, avoid choppy fragments; headlines/descriptions <35; Google headlines <31; long headlines 75–90 **title case** on DGen/PMax/YouTube; descriptions <91; TikTok Fixed `ad_copy` one line ≤100; LinkedIn headline ≤70 and intro ≤150). Also enforce `catalogs/platforms/` preferences for listed platforms.
+- Missing `BRIEF_MEMORY.md`, or a brief-memory file without Read-Only Campaign Brief Cover-Tab Findings, Research & Strategy Findings, and Copy-Angle Findings sections.
+- Count misses: exactly 7 Meta primaries / headlines / descriptions; exactly 20 Google headlines; exactly 6 Search descriptions; exactly 7 descriptions plus 7 long headlines when DGen/PMax/YouTube is on; ≥50 search-history seeds; ≥25 browsing URLs; 40 keywords per Search ad group; 50 PMax themes when PMax is on (**no questions**); **100 PMax campaign negatives** when PMax is on; 100 account-level (universal) negatives when Search or PMax is on; 30 negatives per Search ad group; when Search (or PMax) is on: ≥4 callouts, ≥4 sitelinks, ≥1 structured snippet (empty `GAds - Assets & Extensions` / `GAds - Universal Keywords` is a fail).
 - Search/PMax on the packet but `keywords.json` missing or `status` not `ok`.
 - Duplicate keyword text inside a Search ad group.
 - Meta/Google targeting `id` not in the relevant catalog, unless that catalog is pending (then the field must be marked pending, not filled with invented IDs).
@@ -23,6 +24,9 @@ Read all `briefs/<slug>/*.json` plus catalogs. Write `briefs/<slug>/qa.json`. Pr
 - Browsing History Seed includes any URL on the client website domain.
 - Invented search volume / CPC when Keyword Planner was unavailable.
 - Audience / ad set / ad group missing a research package name.
+- Empty `targeting.client_description`, missing `client_description_table`, or a Client Description table that contains platform-specific targeting (seeds, pixels, lookalikes, catalog/in-market/affinity language). Parent tab rows are Age Range, Gender, Income, Geo-Targets, Interests & Behaviors, Exclusions, Notes only. Overflow belongs in Notes. **Reject internal-process Notes** (cover/CX didn’t specify, treat as, do not buy until, catalog mapping) — Doc cells are client-facing.
+- The same exclusion or geo line duplicated across Geo-Targets and Exclusions (e.g. excluded service area in both).
+- Custom audiences written as if no pixel exists. Always assume a pixel; do not invent IDs.
 - YouTube skipped when the packet lists `google_youtube`.
 
 ## Pass with warnings

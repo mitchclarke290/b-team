@@ -1,0 +1,572 @@
+{
+  "client_slug": "espresso-mio",
+  "flight_slug": "flight-1",
+  "researched_at": "2026-09-11",
+  "vertical": "commercial_coffee_equipment_services",
+  "vertical_plain_language": "Commercial espresso/coffee equipment sales, preventative maintenance, emergency repair, wholesale coffee, and barista/staff training (office coffee / OCS adjacent).",
+  "vertical_benchmark_mapping": "industrial_commercial",
+  "offer": "One-stop or a la carte commercial espresso and coffee equipment sales (traditional multi-group and superautomatic bean-to-cup, especially Thermoplan), installation/water filtration, scheduled preventative maintenance, 24/7 emergency repair with stocked vans, wholesale coffee/syrups/supplies, barista and staff training, plus an ROI/calculator consult path for new cafes.",
+  "icp": "1) Independent cafe founders, cafe/bakery/restaurant operators who buy or service commercial espresso equipment. 2) Commercial and facility coffee buyers — office/workplace managers, facilities, hotel/resort F&B — who want bean-to-cup programs with maintenance and one vendor. 3) Named 1:1 ABM: California Cold Co (two-location NJ craft coffee operator) unless a later CX list names a stronger account.",
+  "geo_from_site": "HQ listed as 17 Sweetmans Lane Ste 11B, Manalapan, NJ 07726. Phone +1 (732) 426-3535. Site repeatedly claims NJ statewide plus NY, PA, CT, MA for office/hotel programs; emergency copy often says New Jersey; our-services lists NJ complete, NY metro, CT statewide, eastern PA. Footer: NY tri-state, 50 years. Installation/rebuilds emphasize NJ. Packet also lists Maine, Chicago, and Washington, DC — not evidenced as live service-area copy on the pages crawled.",
+  "geo_needs_confirmation": true,
+  "competitive_radius": {
+    "label": "Regional multi-state service: same-day van radius from NJ HQ across the Northeast corridor (NJ/NY/PA/CT/MA), plus packet satellite markets (Maine, Chicago, DC) treated as expansion/confirmation — not a single metro.",
+    "rationale": "Commercial espresso techs compete on same-day stocked-van response, not storefront walk-in. Espresso Mio’s own pages sell statewide NJ plus Northeast office/hotel coverage; comparable independents publish 2–6 state footprints. National OCS/foodservice brands sit above that radius.",
+    "source": "https://espressomio.co/our-services/; https://espressomio.co/office-corporate-coffee-services-nj-ny-pa-ct-ma/; https://www.espressoplus.com/about-us/new-england-coffee-and-espresso-service/; https://beanandbrewtech.com/"
+  },
+  "tone": {
+    "adjectives": [
+      "Authoritative",
+      "Operator-focused",
+      "Reliable",
+      "Responsive",
+      "Consultative",
+      "Family-rooted",
+      "Craftsmanship-driven",
+      "Energetic"
+    ],
+    "example_phrases": [
+      "We don’t just aim to serve our customers—we aim to redefine what service means in the coffee industry.",
+      "Every minute without coffee is lost revenue and frustrated customers.",
+      "Elevate your workplace — one cup at a time.",
+      "Great food deserves great coffee. Let’s build both.",
+      "Because in hospitality, every cup matters.",
+      "We treat every customer as a true partner—not a transaction or a monthly quota."
+    ],
+    "sources": [
+      "https://espressomio.co/",
+      "https://espressomio.co/about-us/",
+      "https://espressomio.co/emergency-service/",
+      "https://espressomio.co/office-corporate-coffee-services-nj-ny-pa-ct-ma/",
+      "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/",
+      "https://espressomio.co/hotel-resort-coffee-service-nj-ny-pa-ct-ma/",
+      "https://espressomio.co/frequently-asked-questions/"
+    ]
+  },
+  "proof_points": [
+    "50+ years / two generations; father described as an early master technician (About Us).",
+    "Vinnie Lisi named CEO / 2nd-generation principal (About Us).",
+    "About Us counters: 100+ pounds of coffee sold monthly; 160,000,000+ cups poured per year; 12+ vehicles in fleet; 50+ years experience.",
+    "24/7 support and same-day / next-day dispatch language (About, FAQ, Emergency).",
+    "Authorized / factory-trained Thermoplan dealer language; models named Black&White3/4/CTS/Compact/neo (Thermoplan buy page).",
+    "Brands serviced on-site: Thermoplan, WMF, Schaerer, Jura plus FAQ list (La Marzocco, Sanremo, Nuova Simonelli, Wega, and more).",
+    "Homepage/sitemap logos: Thermoplan, Groupe SEB, Yotel, Tim Hortons, Paris Baguette, Dunkin (proof logos — treat as existing relationships, not ABM targets unless CX confirms).",
+    "Press page cites CEO Weekly, New Theory, Authority Magazine, KIVO Daily, New York Weekly, NJ Digest.",
+    "CX notes: started Dunkin maintenance; equipment sales ~May 2024; building technician/owner software and data."
+  ],
+  "site_crawl": {
+    "homepage": "https://espressomio.co/",
+    "nav_groups": [
+      "Your Business: office, hotel/resort, cafe/restaurant",
+      "Espresso Machines: superautomatic, traditional, grinders",
+      "Coffee: espresso coffee, Danesi/Gavina/Gioia brands",
+      "Our Services: calculator, maintenance, store, emergency, restoration, press, installation, blog",
+      "Contact: FAQ, about, contact, Jotform partnership"
+    ],
+    "pages_fetched": [
+      "https://espressomio.co/",
+      "https://espressomio.co/sitemap.xml",
+      "https://espressomio.co/page-sitemap.xml",
+      "https://espressomio.co/about-us/",
+      "https://espressomio.co/contact/",
+      "https://espressomio.co/office-corporate-coffee-services-nj-ny-pa-ct-ma/",
+      "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/",
+      "https://espressomio.co/hotel-resort-coffee-service-nj-ny-pa-ct-ma/",
+      "https://espressomio.co/maintenance/",
+      "https://espressomio.co/emergency-service/",
+      "https://espressomio.co/installation/",
+      "https://espressomio.co/restoration-rebuilds/",
+      "https://espressomio.co/our-services/",
+      "https://espressomio.co/frequently-asked-questions/",
+      "https://espressomio.co/press/",
+      "https://espressomio.co/calculator/",
+      "https://espressomio.co/where-to-buy-thermoplan-coffee-machines-new-jersey/",
+      "https://espressomio.co/coffee-machine-repair-new-jersey/",
+      "https://espressomio.co/commercial-espresso-machines-new-jersey/",
+      "https://espressomio.co/thermoplan-machine-repair/",
+      "https://espressomio.co/product-category/superautomatic-espresso-machines/",
+      "https://form.jotform.com/242747011745152"
+    ],
+    "sitemap_pages_not_used_as_primary_lps": [
+      "https://espressomio.co/blog/",
+      "https://espressomio.co/store/",
+      "https://espressomio.co/services/",
+      "https://espressomio.co/privacy-policy/",
+      "https://espressomio.co/terms-of-service/",
+      "cart/checkout/account/wishlist URLs"
+    ],
+    "form_notes": "Strong lead capture is the Jotform New Customer Registration (business contact, address, type of business, request type: Service / Coffee Sales / Equipment Sales / Events / SCA Classes). Your Business pages mainly CTA to /contact. Emergency page asks to call or fill a form and links Get Emergency Help to /contact. Maintenance uses #contact. Calculator page extract was footer-only (JS). No California Cold Co or other account-named landing page exists."
+  },
+  "competitors": [
+    {
+      "name": "Cafe Techs NJ",
+      "region": "New Jersey",
+      "size": "smaller",
+      "size_proxy": "Single regional shop; ~15 years cafe design/install/service; no published multi-state fleet.",
+      "focus": "Cafe bar design, water filtration, equipment procurement, install, training, full cafe build-out coordination.",
+      "source": "https://cafetechsnj.com/"
+    },
+    {
+      "name": "BARO Equipment",
+      "region": "New Jersey",
+      "size": "smaller",
+      "size_proxy": "Coffee/espresso is one commercial appliance line among broader NJ equipment repair, not a dedicated espresso dealer fleet.",
+      "focus": "Commercial coffee/espresso/grinder repair and scheduled maintenance for cafes and break rooms.",
+      "source": "https://www.baroservicenewjersey.com/commercial-coffee-machine/"
+    },
+    {
+      "name": "Leyden Street Coffee Co.",
+      "region": "Massachusetts and Rhode Island",
+      "size": "smaller",
+      "size_proxy": "Limited hours (M–F 7am–3pm); does not service superautomatics, Breville, or Jura; mix of home E61 and commercial traditional.",
+      "focus": "On-site and in-house repair/PM, sales/install of traditional espresso, brewers, filtration.",
+      "source": "https://www.leydenstreetcoffee.com/service"
+    },
+    {
+      "name": "De Luca Espresso Repair LLC",
+      "region": "Chicago / Illinois (packet satellite)",
+      "size": "smaller",
+      "size_proxy": "Workshop + YouTube education; published hourly/diagnostic rates; home and commercial mix vs 12-van regional dealer.",
+      "focus": "Repair, PM, vintage restoration; commercial downtime emphasis.",
+      "source": "https://www.delucaespressorepair.com/"
+    },
+    {
+      "name": "ArcSpresso",
+      "region": "Chicago, IL (packet satellite)",
+      "size": "smaller",
+      "size_proxy": "Site claims 5 years experience; packaged OCS tiers from $149/mo; Chicago-only specialist vs multi-state EM.",
+      "focus": "Office coffee programs, machine sales, repair; workplace amenity / flat monthly pricing.",
+      "source": "https://arcspresso.co/"
+    },
+    {
+      "name": "Bean and Brew Technologies",
+      "region": "NJ, NY, CT, PA",
+      "size": "same",
+      "size_proxy": "Family-owned commercial dealer covering the same four-state core; authorized La Marzocco; sales + emergency/PM + training — closest offer overlap.",
+      "focus": "La Marzocco and commercial equipment sales, install, warranty, emergency repair, financing.",
+      "source": "https://beanandbrewtech.com/"
+    },
+    {
+      "name": "Espresso Plus",
+      "region": "MA, CT, ME, NH, RI, VT",
+      "size": "same",
+      "size_proxy": "30+ years; six-state New England city list (overlaps packet Maine/MA/CT). Regional specialist, not national public company.",
+      "focus": "Commercial coffee/espresso equipment service for shops, restaurants, hotels, offices.",
+      "source": "https://www.espressoplus.com/about-us/new-england-coffee-and-espresso-service/"
+    },
+    {
+      "name": "Espresso Gurus",
+      "region": "Maryland HQ; published NJ and Washington, DC service pages",
+      "size": "same",
+      "size_proxy": "Stocked technician vans and multi-state dispatch from Baltimore; one HQ vs EM’s 12+ van / Thermoplan dealer claim — similar independent scale.",
+      "focus": "Commercial espresso and drip repair/PM; large brand list; first-call parts stocking.",
+      "source": "https://espressogurus.com/commercial-coffee-and-espresso-machine-repair-services-new-jersey/; https://espressogurus.com/commercial-coffee-and-espresso-machine-repair-services-washington-dc/"
+    },
+    {
+      "name": "Capital Espresso Services LLC",
+      "region": "Washington, DC metro (packet satellite)",
+      "size": "same",
+      "size_proxy": "25+ years; claims Starbucks/McDonald’s/Dunkin plus hundreds of cafes; comprehensive parts; same-day emphasis — peer independent, not national distributor.",
+      "focus": "Emergency repair, PM, estimates, install for high-volume bars.",
+      "source": "https://capitalespressoservices.com/about/"
+    },
+    {
+      "name": "Lighthouse Coffee Services",
+      "region": "Boston and surrounding Massachusetts",
+      "size": "same",
+      "size_proxy": "Boutique regional OCS with superautomatics, free-placement/rental/purchase — similar local-program scale to EM office offer, not national.",
+      "focus": "Office coffee delivery, bean-to-cup placement, cold brew, breakroom supplies.",
+      "source": "https://lighthousecoffeeservices.com/"
+    },
+    {
+      "name": "Mati Coffee",
+      "region": "Chicago, IL (packet satellite)",
+      "size": "same",
+      "size_proxy": "Retail + professional machine sales and on-site commercial repair (not a national route company).",
+      "focus": "Commercial espresso service/repair and equipment retail.",
+      "source": "https://www.maticoffee.com/pages/commercial-repair"
+    },
+    {
+      "name": "Corporate Essentials",
+      "region": "NYC / New Jersey (Manhattan, Brooklyn, NJ)",
+      "size": "bigger",
+      "size_proxy": "Full pantry, catering, dining, snacks, water, and OCS equipment catalog beyond espresso tech; 973-area commercial OCS brand.",
+      "focus": "Office coffee as culture/productivity perk; brewer/espresso/single-cup programs.",
+      "source": "https://www.drinkcoffee.com/; https://www.drinkcoffee.com/services/office-coffee-service/"
+    },
+    {
+      "name": "Canteen",
+      "region": "United States (national; family of companies)",
+      "size": "bigger",
+      "size_proxy": "Operating since 1929; national/regional coffee, markets, dining, vending; Fortune 500 through small accounts.",
+      "focus": "Office coffee, tea, water, snacks, break-room programs.",
+      "source": "https://www.canteen.com/about-us/; https://www.canteen.com/coffee-and-refreshments/"
+    },
+    {
+      "name": "Farmer Brothers",
+      "region": "United States (public foodservice coffee; ~80 locations cited)",
+      "size": "bigger",
+      "size_proxy": "Nasdaq:FARM; Wikipedia: ~1,000 employees, ~$500.9M FY2023 revenue, ~80 locations (2024 investor presentation).",
+      "focus": "National coffee/tea/foodservice distribution and equipment.",
+      "source": "https://en.wikipedia.org/wiki/Farmer_Brothers"
+    }
+  ],
+  "competitor_search_notes": [
+    "gothamcoffeetech.com did not resolve (ENOTFOUND). Gotham Coffee Roasters is a cafe/roaster, not a tech shop.",
+    "Prior name 'Commonwealth Espresso Service' did not appear in live MA SERPs; used Espresso Plus and Leyden instead.",
+    "TwoDogs Espresso Services is Washington state — outside this industry radius; excluded.",
+    "Chris' Coffee (Latham, NY) is a larger e-commerce/import/roast operation (~40 employees, 64k sq ft) but not the same on-site commercial service model; not ranked as a like-for-like competitor.",
+    "NJ Espresso Mechanics (njespresso.com) extract was barista academy, not a sized service fleet."
+  ],
+  "ad_library_searches": [
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=Espresso%20Mio&search_type=keyword_unordered",
+      "query": "Espresso Mio (advertiser/keyword, US, all ads)",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "web_fetch/curl 403; page title Ad Library only. Search UI not readable without browser login."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=office%20coffee%20service&search_type=keyword_unordered",
+      "query": "office coffee service",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "403 on fetch."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=Bean%20and%20Brew%20Technologies&search_type=keyword_unordered",
+      "query": "Bean and Brew Technologies",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "Same 403 pattern as brand query."
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library",
+      "query": "library home (no usable search results in fetch)",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "Home extract only: searchable collection of ads. Search URL /ad-library/search?accountOwner=Espresso%20Mio Cloudflare 403."
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?keyword=office%20coffee&countries=US",
+      "query": "office coffee (US)",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "Cloudflare 403."
+    },
+    {
+      "library": "tiktok",
+      "url": "https://library.tiktok.com/ads/",
+      "query": "library home + ?region=US&q=Espresso%20Mio and keyword=espresso%20machine",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "HTTP 200 but no readable ad cards via fetch/readability."
+    },
+    {
+      "library": "pinterest",
+      "url": "https://ads.pinterest.com/ads-repository/",
+      "query": "repository home (no search field results without UI)",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "Fetch returned 'Pinterest Ads' chrome only."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&q=Espresso%20Mio",
+      "query": "Espresso Mio, region=US",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "JS app; extract is sign-in chrome only. Also queried Bean and Brew (Last 30 days) — same empty chrome."
+    }
+  ],
+  "successful_ad_examples": [
+    {
+      "advertiser": "Espresso Mio (own site, not an ad-library creative)",
+      "platform": "website",
+      "what_worked": "Emergency hook ties downtime to lost revenue; lists stocked vans, NJ coverage, Thermoplan/WMF/Schaerer/Jura. Maintenance sells calibration/peace of mind. FAQ sells advisor consult + ROI calculator vs price-match.",
+      "source": "https://espressomio.co/emergency-service/; https://espressomio.co/maintenance/; https://espressomio.co/frequently-asked-questions/"
+    },
+    {
+      "advertiser": "ArcSpresso",
+      "platform": "website",
+      "what_worked": "Workplace amenity + single monthly program (equipment, beans, maintenance). Clear ICP by headcount. Not an official ad-library hit.",
+      "source": "https://arcspresso.co/"
+    },
+    {
+      "advertiser": "Lighthouse Coffee Services",
+      "platform": "website",
+      "what_worked": "Office perk / free or discounted bean-to-cup placement; culture and guest-etiquette framing.",
+      "source": "https://lighthousecoffeeservices.com/"
+    },
+    {
+      "advertiser": "Corporate Essentials",
+      "platform": "website",
+      "what_worked": "Office coffee as productivity and culture; stay-in-building vs leaving for coffee.",
+      "source": "https://www.drinkcoffee.com/services/office-coffee-service/"
+    },
+    {
+      "advertiser": "Capital Espresso Services LLC",
+      "platform": "website",
+      "what_worked": "High-volume 'bar down' empathy; same-day parts; PM as emergency prevention.",
+      "source": "https://capitalespressoservices.com/about/"
+    }
+  ],
+  "industry_copy_angles": [
+    {
+      "angle": "Business Advisement / right-machine consult",
+      "why_it_works": "Founders over- or under-buy. EM FAQ offers free consults on volume, budget, and drink capability; ROI calculator and startup budget ranges. SCA Coffee Business Education exists because operators need business + equipment skill, not just barista skill.",
+      "application_notes": "Primary for Independent Cafe Operators & Founders on LinkedIn and Search (equipment / new cafe). Do not write ads here.",
+      "source": "https://espressomio.co/frequently-asked-questions/; https://espressomio.co/calculator/; https://sca.coffee/; https://sca.coffee/education",
+      "durable": true
+    },
+    {
+      "angle": "Preventative maintenance / peak condition",
+      "why_it_works": "EM maintenance and our-services sell calibration, water-quality, fewer emergencies, longer life. BARO and Leyden sell the same PM-vs-breakdown pattern.",
+      "application_notes": "Search maintenance ad groups; retargeting after equipment pages.",
+      "source": "https://espressomio.co/maintenance/; https://espressomio.co/our-services/; https://www.baroservicenewjersey.com/commercial-coffee-machine/; https://www.leydenstreetcoffee.com/service",
+      "durable": true
+    },
+    {
+      "angle": "Emergency / revenue protection",
+      "why_it_works": "EM: every minute down is lost revenue. Capital Espresso and De Luca sell first-visit / bar-down urgency. Matches Search emergency + call CTA.",
+      "application_notes": "Emergency LP + phone. Do not invent minute-level ETAs.",
+      "source": "https://espressomio.co/emergency-service/; https://capitalespressoservices.com/about/; https://www.delucaespressorepair.com/",
+      "durable": true
+    },
+    {
+      "angle": "Workplace amenity / culture perk",
+      "why_it_works": "EM office page: coffee as culture, morale, client impression, complimentary consult. Corporate Essentials and Canteen/ArcSpresso sell the same perk/productivity story.",
+      "application_notes": "Commercial & Facility Coffee Managers; LinkedIn top-funnel; office LP.",
+      "source": "https://espressomio.co/office-corporate-coffee-services-nj-ny-pa-ct-ma/; https://www.drinkcoffee.com/services/office-coffee-service/; https://www.canteen.com/coffee-and-refreshments/; https://arcspresso.co/",
+      "durable": true
+    },
+    {
+      "angle": "Single-vendor lifecycle / one accountable partner",
+      "why_it_works": "CX and FAQ: not a price-match broker; equipment they sell + vans + beans + training. Cafe/hotel pages bundle install, filtration, PM, supply. Competitors split sales vs repair vs OCS.",
+      "application_notes": "Broad Search + LinkedIn; contrast vs national OCS or parts-only techs.",
+      "source": "https://espressomio.co/frequently-asked-questions/; https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/; CX notes",
+      "durable": true
+    },
+    {
+      "angle": "Master technician / Thermoplan authority",
+      "why_it_works": "About + Thermoplan pages: 50-year family tech roots, genuine parts, ThermoplanConnect diagnostics. Differentiates vs generic appliance repair.",
+      "application_notes": "Proof, not exclusive-national-dealer claims.",
+      "source": "https://espressomio.co/about-us/; https://espressomio.co/where-to-buy-thermoplan-coffee-machines-new-jersey/; https://espressomio.co/thermoplan-machine-repair/",
+      "durable": true
+    },
+    {
+      "angle": "Hospitality guest experience (hotel/resort)",
+      "why_it_works": "Hotel page: lobby/restaurant/banquet/in-room; downtime hits breakfast and events. Secondary to the two main packages unless hotel spend is split later.",
+      "application_notes": "Use hotel LP for facility package hospitality slice; not a fourth audience at $1–2k/mo.",
+      "source": "https://espressomio.co/hotel-resort-coffee-service-nj-ny-pa-ct-ma/",
+      "durable": false
+    }
+  ],
+  "claims_ok": [
+    "50+ years / two-generation family commercial coffee equipment experience (About Us).",
+    "12+ vehicles in fleet (About Us counter).",
+    "24/7 support language and same-day-if-before-9am / next-business-day service aim (FAQ) — phrase as stated, not guaranteed minutes.",
+    "Authorized / factory-trained Thermoplan sales and service in NJ (Thermoplan and our-services pages).",
+    "Service brands named on site: Thermoplan, WMF, Schaerer, Jura, plus FAQ traditional brands.",
+    "Regional copy: NJ, NY, PA, CT, MA on office/hotel pages; NY tri-state in footer.",
+    "Complimentary / free consultations (office page, FAQ).",
+    "Flexible purchase, lease, or bundled equipment+coffee+maintenance (office/hotel pages).",
+    "Jotform request types include Service, Coffee Sales, Equipment Sales, Events, SCA Classes."
+  ],
+  "claims_avoid": [
+    "Do not guarantee arrival in a fixed number of minutes.",
+    "Do not claim exclusive national Thermoplan or OEM distributorship.",
+    "Do not promise free lifetime repairs or unbacked warranties.",
+    "Do not invent Maine / Chicago / DC coverage as site-proven until confirmed (packet-only today).",
+    "Do not treat homepage chain logos as current ABM prospect accounts without CX confirmation.",
+    "Do not invent California Cold Co street addresses for targeting; city labels only until Mitchell confirms.",
+    "Do not invent software product names or live data-platform claims beyond CX 'developing software'."
+  ],
+  "client_description": "Espresso Mio is a Manalapan, NJ family commercial coffee partner (50+ years, second generation) that sells and services traditional and superautomatic espresso equipment — especially Thermoplan — and backs it with preventative maintenance, emergency van dispatch, wholesale coffee, and staff training for cafes, restaurants, offices, and hotels across the Northeast.",
+  "audience_targeting_details": "Build three named packages only. Geo: packet labels (Tri-State NY/NJ/CT plus PA, Massachusetts, Maine, Chicago, Washington DC) with geo_needs_confirmation; do not invent zips. LinkedIn = researched job titles/industries below (no catalog IDs). Google Search = service only (preventative maintenance + emergency repair ad groups). Google PMax = broad vertical / Your Business. Demand Gen = ABM California Cold Co only. Meta = retargeting only. Cross-platform retargeting allowed. No client website in Browsing History Seed.",
+  "audience_packages": [
+    {
+      "name": "Independent Cafe Operators & Founders",
+      "rationale": "AM Audience 1 + cafe/restaurant LP + FAQ startup consult. Enough distinct Search intent (machines, maintenance, emergency) at this budget."
+    },
+    {
+      "name": "Commercial & Facility Coffee Managers",
+      "rationale": "AM Audience 2 + office and hotel LPs. Facilities/HR/F&B buy bean-to-cup as amenity with bundled service — different message than cafe founders."
+    },
+    {
+      "name": "ABM — California Cold Co",
+      "rationale": "Mitchell first 1:1. Public brand is a two-location NJ craft coffee operator (Manalapan and Brick city labels). CX notes and homepage logos do not name a stronger first account: Dunkin/Yotel/Tim Hortons/Paris Baguette read as existing proof/national procurement, worse 1:1 fit at $1–2k. Keep CCC unless a later CX list names a better independent multi-unit operator."
+    }
+  ],
+  "abm_research": {
+    "account": "California Cold Co",
+    "why_keep_as_first_1_to_1": "Only named flight ABM account. Public site positions craft coffee with two NJ locations. No stronger named prospect on CX/AM notes. National logos on EM homepage are proof, not a better first 1:1.",
+    "public_geo_labels_only": [
+      "Manalapan, NJ",
+      "Brick, NJ"
+    ],
+    "street_address": "not used — do not invent; public locations page exists but brief holds street pending. Targeting uses minimum radius around brand / city labels only.",
+    "public_source": "https://www.californiacoldco.com/ and https://www.californiacoldco.com/locations/",
+    "best_practice_1_to_1": [
+      "ITSMA Strategic ABM (one-to-one): treat the account as its own market; custom program with sales collaboration — not a resized generic cafe ad (https://en.wikipedia.org/wiki/Account-based_marketing).",
+      "Custom creative and a dedicated LP that names the account / their situation. Current Your Business, maintenance, and emergency URLs are generic vertical pages — flag dedicated ABM LP.",
+      "Buying committee for a two-location cafe group: owner/founder (economic), GM/ops (champion), lead barista or cafe manager (user/technical). Engage more than one role on LinkedIn + DGen.",
+      "Google Ads radius targeting minimum is 1 km; small radii can starve delivery (https://support.google.com/google-ads/answer/1722043). For 1:1 with address pending, use a practical minimum around city labels (commonly 15–25 miles / enough to cover both published cities and HQ staff), not a 1 km pin.",
+      "Demand Gen is the built ABM delivery surface this flight (Mitchell 2026-09-11). LinkedIn can support the same account as top-funnel; Search should not become the ABM home."
+    ],
+    "dedicated_abm_lp": {
+      "exists": false,
+      "flag": "Current pages are generic. Recommend a dedicated CPC/ABM LP (account-named, buying-committee CTA, service-area without inventing a street). Until then, cafe LP + Jotform is a weak substitute."
+    }
+  },
+  "channel_recommendations": [
+    {
+      "channel": "YouTube (not built this flight)",
+      "suggested_budget": "$200–$400/mo only if monthly budget expands above $2,000",
+      "rationale": "Thermoplan/install/training is demo-heavy; DGen already covers ABM video-adjacent inventory. Add YouTube only as extra, not a fourth paid surface at $1–2k.",
+      "source": "https://espressomio.co/where-to-buy-thermoplan-coffee-machines-new-jersey/; packet google_campaign_types.youtube=false"
+    },
+    {
+      "channel": "Yelp Ads / Google Business Profile call emphasis (not a built Brief platform)",
+      "suggested_budget": "$150–$300/mo from emergency Search if call volume is the goal",
+      "rationale": "Emergency repair is local and call-led. Official LSA category list fetched (home, legal, health, auto, etc.) does not name commercial espresso — do not assume LSA eligibility.",
+      "source": "https://business.google.com/us/ad-solutions/local-service-ads/; https://espressomio.co/emergency-service/"
+    }
+  ],
+  "built_platforms_this_flight": [
+    "linkedin (top-funnel)",
+    "google_search (service only: preventative maintenance + emergency)",
+    "google_pmax (broad vertical / Your Business)",
+    "google_dgen (ABM only)",
+    "meta (retargeting only)",
+    "retargeting on all built platforms"
+  ],
+  "non_catalog_targeting_clues": [
+    {
+      "platform": "linkedin",
+      "labels": [
+        "Job titles (researched from AM notes + site ICPs): Cafe Owner, Coffee Shop Owner, Restaurant Owner, Restaurant Manager, General Manager, Director of Operations, Food and Beverage Director, Food and Beverage Manager, Executive Chef (secondary), Facilities Manager, Facility Director, Office Manager, Workplace Experience Manager, Office Services Manager, Hospitality Manager, Hotel General Manager",
+        "Seniority: Owner, Partner, CXO, Director, Manager",
+        "Industries: Food and Beverages, Restaurants, Hospitality, Food Production, Facilities Services, Real Estate (corporate campuses, use lightly)",
+        "Company size: 1–50 for cafe founders; 50–500+ for office/hotel programs",
+        "ABM: company match California Cold Co + geo city labels Manalapan/Brick NJ — no street pin"
+      ],
+      "source": "AM notes; https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/; https://espressomio.co/office-corporate-coffee-services-nj-ny-pa-ct-ma/; https://espressomio.co/hotel-resort-coffee-service-nj-ny-pa-ct-ma/; https://www.californiacoldco.com/locations/",
+      "nothing_else_found": false
+    },
+    {
+      "platform": "google_dgen",
+      "labels": [
+        "ABM only: California Cold Co company / custom-segment style targeting plus city-level geo",
+        "Do not expand DGen to broad cafe/office prospecting this flight"
+      ],
+      "source": "BRIEF_MEMORY.md Mitchell override 2026-09-11; packet google_campaign_types.dgen=true",
+      "nothing_else_found": false
+    },
+    {
+      "platform": "youtube_topics_placements",
+      "labels": [],
+      "source": "YouTube not on Brief this flight",
+      "nothing_else_found": true
+    }
+  ],
+  "landing_pages": [
+    {
+      "url": "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/",
+      "angle": "Your Business — cafe/restaurant equipment, program design, wholesale, install/PM",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "notes": "Primary LP for Independent Cafe Operators & Founders (advisement/equipment). On-page CTA is Contact button → /contact."
+    },
+    {
+      "url": "https://espressomio.co/office-corporate-coffee-services-nj-ny-pa-ct-ma/",
+      "angle": "Your Business — office/corporate coffee / workplace amenity",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "notes": "Primary LP for Commercial & Facility Coffee Managers (office). Complimentary consult copy; Contact path."
+    },
+    {
+      "url": "https://espressomio.co/hotel-resort-coffee-service-nj-ny-pa-ct-ma/",
+      "angle": "Your Business — hotel/resort hospitality coffee",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "notes": "Use for hospitality slice of facility package, not a fourth audience."
+    },
+    {
+      "url": "https://espressomio.co/maintenance/",
+      "angle": "Scheduled commercial espresso maintenance",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "notes": "Primary maintenance LP. Schedule CTA is #contact."
+    },
+    {
+      "url": "https://espressomio.co/emergency-service/",
+      "angle": "Emergency commercial repair / downtime",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "notes": "Primary emergency LP. Mentions form + Get Emergency Help → /contact. Phone is the strong CTA."
+    },
+    {
+      "url": "https://form.jotform.com/242747011745152",
+      "angle": "New customer / partnership registration (service, coffee, equipment)",
+      "form_quality": "strong",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "notes": "Best on-site form. Footer Partnership Agreement. Prefer as conversion dest when a vertical page form is weak."
+    },
+    {
+      "url": "https://espressomio.co/contact/",
+      "angle": "Contact / phone / HQ",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "notes": "Shared destination for many CTAs. Cloudflare blocked raw HTML form inspection; page lists phone and Manalapan HQ."
+    },
+    {
+      "url": "https://espressomio.co/installation/",
+      "angle": "Install / workflow (supporting sitelink)",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://espressomio.co/calculator/",
+      "angle": "Cafe startup ROI (supporting)",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "notes": "Useful sitelink for advisement; JS-heavy."
+    },
+    {
+      "url": "https://espressomio.co/",
+      "angle": "Homepage brand",
+      "form_quality": "weak",
+      "use_now": false,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "",
+      "angle": "Dedicated ABM — California Cold Co",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": true,
+      "notes": "No account-named LP. Do not invent street. Until built, cafe LP + Jotform is a generic fallback only."
+    }
+  ],
+  "gaps": [
+    "Official ad libraries (Meta, LinkedIn search, TikTok cards, Pinterest repository, Google Ads Transparency US) did not return readable creatives via fetch — logged empty with queries. No invented library ads.",
+    "Packet geo Maine/Chicago/DC not corroborated as site service-area copy.",
+    "No browser tool available this run to type library search fields.",
+    "Contact page form fields not fully inspectable (Cloudflare on curl)."
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "slug": "eat-clean-bro",
+  "cta_label": "Order Now",
+  "audience_package": "Parents & Family Meal Planners",
+  "landing_page_notes": "One primary LP per named unit. MAds \u2014 Parents & Family Meal Planners and PMax \u2014 Parents & Family Meal Planners both use the dedicated Back-to-School 30% off page. Family Meals collection is supporting, not the conversion URL. Do not send this flight to the homepage.",
+  "fixed": {
+    "status": "skipped",
+    "reason": "LinkedIn and TikTok are not on this flight.",
+    "variants": []
+  },
+  "mads": {
+    "cta": "ORDER_NOW",
+    "ad_sets": [
+      {
+        "name": "Parents & Family Meal Planners",
+        "audience": "Parents & Family Meal Planners",
+        "unit_heading": "MAds \u2014 Parents & Family Meal Planners",
+        "landing_page": "https://eatcleanbro.com/pages/backtoschool",
+        "cta": "ORDER_NOW",
+        "primary_text": [
+          {
+            "text": "School nights just got a whole lot easier for busy parents. Eat Clean Bro delivers fresh, chef-prepared family dinners straight to your door so you can skip grocery shopping, cooking, and dishes. Just heat in 2 to 4 minutes and dinner is served. New customers save 30% on eligible meals at checkout!"
+          },
+          {
+            "text": "Between homework, soccer practice, and busy workdays, dinner shouldn't feel like a second job. Stock your fridge with fresh, never-frozen family meals that heat in just 2 to 4 minutes. Enjoy chef-crafted, dietitian-approved dinners with zero kitchen cleanup, plus 30% off your first order today."
+          },
+          {
+            "text": "Say goodbye to the 5 PM dinner panic this school year! Eat Clean Bro delivers chef-crafted family meal trays that heat and serve in minutes. Every meal is dietitian-approved, cooked fresh daily, and delivered in refrigerated vans. New customers get 30% off eligible meals when you order today!"
+          },
+          {
+            "text": "Reclaim your school-night evenings with wholesome dinners the entire family will love. Our oven-ready family trays serve four for under $10 per portion, making healthy weeknight dinners fast, easy, and affordable. Order today to get 30% off eligible meals on your first Eat Clean Bro delivery!"
+          },
+          {
+            "text": "When you eat right, you feel right\u2014and school nights run so much smoother. Eat Clean Bro takes care of mealtime with fresh, chef-prepared entrees that are ready to heat in 2 to 4 minutes. No chopping, no pans to scrub, and no artificial preservatives. Get 30% off eligible meals at checkout!"
+          },
+          {
+            "text": "Reset your family's routine for the new school year with delicious, stress-free weeknight dinners. Eat Clean Bro meals stay fresh in your fridge for up to 7 days, so healthy meals are ready whenever practice runs late. Start the season right with 30% off eligible meals on your first order!"
+          },
+          {
+            "text": "Ditch the expensive takeout and drive-thru scramble on busy school nights. Eat Clean Bro delivers restaurant-quality, dietitian-approved meals cooked fresh daily and never frozen. Heat in 2 to 4 minutes for a wholesome family dinner. New customers save 30% on eligible back-to-school orders!"
+          },
+          {
+            "text": "Take the stress out of back-to-school dinners with fresh meals prepared daily by professional chefs. Every recipe is dietitian-approved and made with zero artificial preservatives. Just heat, plate, and enjoy with your kids. New customers save 30% on eligible meal orders at checkout today!"
+          },
+          {
+            "text": "Make school nights simple from the first bell to bedtime. Our chef-crafted family trays serve four and heat in minutes, giving you more quality time with the kids and zero pots to scrub. Take advantage of our Back-to-School special and enjoy 30% off eligible meals on your first order!"
+          },
+          {
+            "text": "Over 6,000 five-star reviews prove that parents love Eat Clean Bro for weeknight dinner relief. Enjoy fresh, never-frozen meals delivered right to your doorstep in refrigerated vans. Ready to heat in 2 to 4 minutes with zero cleanup. New customers get 30% off eligible meals at checkout!"
+          },
+          {
+            "text": "Sunday meal prep without spending hours in the kitchen? You got it, bro! Stock the fridge with fresh, chef-prepared dinners that heat in just 2 to 4 minutes all week long. Keep school-night chaos to a minimum and save 30% on eligible meals as a new customer during our Back-to-School sale!"
+          },
+          {
+            "text": "Give your family wholesome, home-cooked flavor without the weeknight hassle. Eat Clean Bro meals are cooked fresh daily by expert chefs using clean ingredients with zero fillers or preservatives. Ready in 2 to 4 minutes. First-time customers get 30% off eligible meals during Back to School!"
+          },
+          {
+            "text": "After a long school day and after-school activities, dinner is ready in under 4 minutes. Eat Clean Bro brings fresh, dietitian-approved meals straight to your door across NJ, NY, and PA. Skip the dishes and enjoy real food fast, with 30% off eligible first orders during our Back-to-School sale!"
+          },
+          {
+            "text": "Feeding hungry kids after school doesn't have to mean greasy fast food or endless cooking. Eat Clean Bro delivers fresh, chef-prepared meals packed with wholesome ingredients that heat in 2 to 4 minutes. Save time and money this season with 30% off eligible meals for first-time customers!"
+          },
+          {
+            "text": "Tired of asking what's for dinner on busy school nights? Eat Clean Bro has you covered with fresh, never-frozen meals that heat in minutes. Enjoy complete peace of mind with dietitian-approved recipes the whole family will devour. New customers take 30% off eligible meals at checkout today!"
+          },
+          {
+            "text": "Make weeknight dinners effortless with Eat Clean Bro family trays. Each oven-ready tray feeds four for under $10 a portion, delivering wholesome chef-prepared food without the cooking or cleanup. Kick off the school year with 30% off eligible meals on your very first order!"
+          },
+          {
+            "text": "Skip the grocery aisles and the messy kitchen cleanup this school year. Eat Clean Bro delivers fresh, chef-crafted meals directly to your door in refrigerated vans. Just heat for 2 to 4 minutes and serve a balanced dinner. New customers save 30% on eligible meals at checkout!"
+          },
+          {
+            "text": "School routines are hectic enough without having to cook dinner from scratch every single night. Eat Clean Bro delivers fresh, dietitian-certified meals that stay fresh in your fridge for up to 7 days. Heat in minutes and enjoy 30% off eligible meals on your first order!"
+          },
+          {
+            "text": "Dinner after soccer practice is solved! Eat Clean Bro delivers delicious, never-frozen family meals that heat in 2 to 4 minutes with zero pots or pans to wash. Wholesome ingredients, dietitian-approved recipes, and 30% off eligible meals for new customers at checkout."
+          },
+          {
+            "text": "Back-to-school season is here, and weeknights just got simpler. Treat your family to fresh, chef-prepared meals delivered cold to your doorstep and ready in minutes. Clean ingredients, zero preservatives, and no cleanup. New customers get 30% off eligible orders today!"
+          }
+        ],
+        "headlines": [
+          {
+            "text": "30% Off Back to School"
+          },
+          {
+            "text": "School Night Dinners, Done"
+          },
+          {
+            "text": "Feed the Family for Less"
+          },
+          {
+            "text": "Ready to Heat in 2\u20134 Mins"
+          },
+          {
+            "text": "New Customer 30% Off"
+          },
+          {
+            "text": "Skip the School Night Rush"
+          },
+          {
+            "text": "Family Meals, No Cleanup"
+          },
+          {
+            "text": "Chef-Prepared Family Meals"
+          },
+          {
+            "text": "Fresh, Never Frozen Dinners"
+          },
+          {
+            "text": "Reset Your School Routine"
+          },
+          {
+            "text": "Heat and Eat Weeknights"
+          },
+          {
+            "text": "Family Trays Under $10"
+          },
+          {
+            "text": "Back-to-School Meal Prep"
+          },
+          {
+            "text": "Dinner After Practice, Easy"
+          },
+          {
+            "text": "Wholesome Dinners Kids Love"
+          },
+          {
+            "text": "Order 30% Off This Season"
+          },
+          {
+            "text": "Fridge Stocked for School"
+          },
+          {
+            "text": "No Grocery, No Dishes"
+          },
+          {
+            "text": "Parents, Dinner Is Handled"
+          },
+          {
+            "text": "Eat Clean Bro Family Meals"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "30% off for new customers"
+          },
+          {
+            "text": "Ready in 2\u20134 minutes"
+          },
+          {
+            "text": "Fresh, never frozen meals"
+          },
+          {
+            "text": "Family trays serve four"
+          },
+          {
+            "text": "Under $10 per portion"
+          },
+          {
+            "text": "Zero pots and no cleanup"
+          },
+          {
+            "text": "Chef-prepared weeknights"
+          },
+          {
+            "text": "School routine, simplified"
+          },
+          {
+            "text": "Heat, plate, and enjoy"
+          },
+          {
+            "text": "Applied at checkout"
+          },
+          {
+            "text": "Tri-state van delivery"
+          },
+          {
+            "text": "6,000+ five-star reviews"
+          },
+          {
+            "text": "Dietitian-approved meals"
+          },
+          {
+            "text": "Skip grocery and cooking"
+          },
+          {
+            "text": "Back-to-school dinner reset"
+          },
+          {
+            "text": "Wholesome kids' favorites"
+          },
+          {
+            "text": "Order your first box today"
+          },
+          {
+            "text": "Zero fake ingredients"
+          },
+          {
+            "text": "Sunday fridge restock"
+          },
+          {
+            "text": "Parents, we got dinner"
+          }
+        ]
+      }
+    ]
+  },
+  "gads": {
+    "landing_page": "https://eatcleanbro.com/pages/backtoschool",
+    "pmax": {
+      "name": "Parents & Family Meal Planners",
+      "audience": "Parents & Family Meal Planners",
+      "unit_heading": "PMax \u2014 Parents & Family Meal Planners",
+      "landing_page": "https://eatcleanbro.com/pages/backtoschool",
+      "headlines": [
+        {
+          "text": "30% Off Back to School"
+        },
+        {
+          "text": "School Night Dinners Done"
+        },
+        {
+          "text": "New Customer 30% Off"
+        },
+        {
+          "text": "Ready to Heat Family Meals"
+        },
+        {
+          "text": "Family Trays Under $10"
+        },
+        {
+          "text": "Fresh, Never Frozen"
+        },
+        {
+          "text": "Heat and Eat Weeknights"
+        },
+        {
+          "text": "Feed Your Family for Less"
+        },
+        {
+          "text": "Chef-Prepared Family Meals"
+        },
+        {
+          "text": "Skip School Night Cooking"
+        },
+        {
+          "text": "Back-to-School Meal Prep"
+        },
+        {
+          "text": "Dinner Ready in Minutes"
+        },
+        {
+          "text": "Family Meals, No Cleanup"
+        },
+        {
+          "text": "Reset Your School Nights"
+        },
+        {
+          "text": "Eat Clean Bro 30% Off"
+        },
+        {
+          "text": "Oven-Ready Family Trays"
+        },
+        {
+          "text": "Parents, Dinner Is Easy"
+        },
+        {
+          "text": "Wholesome Kids' Dinners"
+        },
+        {
+          "text": "Order Family Meals Today"
+        },
+        {
+          "text": "School Routine Dinner Help"
+        }
+      ],
+      "long_headlines": [
+        {
+          "text": "Save Time This Back-to-School Season With Healthy, Ready-to-Heat Family Dinners."
+        },
+        {
+          "text": "New Customers Get 30% Off Eligible Meals for a Smoother School-Year Dinner Routine."
+        },
+        {
+          "text": "Skip Grocery, Cooking, and Dishes. Heat Chef-Prepared Family Meals in Minutes."
+        },
+        {
+          "text": "After School and Practice, Dinner Is Ready to Heat With Zero Kitchen Cleanup."
+        },
+        {
+          "text": "Fresh, Never Frozen Meals Cooked Daily for Parents Resetting the School Routine."
+        },
+        {
+          "text": "Family Trays Serve Four for Under $10 a Portion. 30% Off for New Customers."
+        },
+        {
+          "text": "Stock the Fridge on Sunday. Heat Wholesome Weeknight Dinners in Two to Four Minutes."
+        },
+        {
+          "text": "Eat Clean Bro Delivers Chef-Prepared Family Dinners So School Nights Stay Calm."
+        },
+        {
+          "text": "30% Off Your First Order of Eligible Meals. Applied at Checkout for New Customers."
+        },
+        {
+          "text": "Wholesome, Home-Style Dinners Kids Will Eat, Without the After-School Dinner Scramble."
+        },
+        {
+          "text": "Chef-Prepared Breakfasts, Lunches, and Family Dinners for the Back-to-School Reset."
+        },
+        {
+          "text": "Over 6,000 Five-Star Reviews. Fresh Meals, Refrigerated Delivery, No Weeknight Cooking."
+        },
+        {
+          "text": "Dietitian-Approved Recipes With No Preservatives. Heat, Plate, and Feed the Family."
+        },
+        {
+          "text": "Parents, Take Back School Nights With Chef-Prepared Trays That Heat in Minutes."
+        },
+        {
+          "text": "Local Refrigerated Delivery Across New Jersey, New York, and Pennsylvania Plus Shipping."
+        },
+        {
+          "text": "Feed Your Family for Less This Season With 30% Off Eligible Meals for New Customers."
+        },
+        {
+          "text": "No Pots, No Pans, No Leftover Chaos. School-Night Dinners from Eat Clean Bro."
+        },
+        {
+          "text": "Back-To-School Meal Prep Without Sunday Cooking. Order Fresh, Never-Frozen Family Meals."
+        },
+        {
+          "text": "Heat and Eat Family Dinners That Keep Weeknights Simple from First Bell to Bedtime."
+        },
+        {
+          "text": "Order Now and Start the School Year With 30% Off Eligible Eat Clean Bro Meals."
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "New customers get 30% off eligible meals. Heat chef-prepared family dinners in minutes."
+        },
+        {
+          "text": "Back-to-school dinners without grocery, cooking, or dishes. Fresh, never frozen meals."
+        },
+        {
+          "text": "Family trays serve four for under $10 a portion. 30% off eligible first orders."
+        },
+        {
+          "text": "After school and practice, dinner is ready to heat in 2\u20134 minutes. Order now."
+        },
+        {
+          "text": "Parents: reset school nights with chef-prepared family meals. 30% off new customers."
+        },
+        {
+          "text": "Skip the 5 p.m. scramble. Wholesome family meals, ready to heat. Applied at checkout."
+        },
+        {
+          "text": "Fresh meals cooked daily. No artificial preservatives. 30% off eligible first orders."
+        },
+        {
+          "text": "Stock the fridge for the school week. Heat and eat. 30% off your first eligible order."
+        },
+        {
+          "text": "Dietitian-approved recipes kids will eat. Family meal delivery for the school-year reset."
+        },
+        {
+          "text": "Over 6,000 five-star reviews. Chef-prepared, never frozen. 30% off for new customers."
+        },
+        {
+          "text": "No pots, no pans, no leftover chaos. School-night dinners from Eat Clean Bro."
+        },
+        {
+          "text": "Eligible meals only at checkout. Not for steak, salmon, a la carte, or subscriptions."
+        },
+        {
+          "text": "Ready-to-heat breakfasts, lunches, and family dinners. 30% off for first-time customers."
+        },
+        {
+          "text": "Local refrigerated delivery plus regional shipping. Order family meals for back to school."
+        },
+        {
+          "text": "Feed your family for less this season. Wholesome meals without the weeknight hassle."
+        },
+        {
+          "text": "Sunday restock, weekday ease. Fresh Eat Clean Bro meals for parents and kids."
+        },
+        {
+          "text": "Heat, plate, and eat. Chef-prepared family dinners for busy school nights. Order today."
+        },
+        {
+          "text": "Back-to-school meal prep without Sunday cooking. 30% off eligible meals for new customers."
+        },
+        {
+          "text": "When you eat right, you feel right. Fresh family meals, ready in minutes. Order now."
+        },
+        {
+          "text": "Start the school year simple. Eat Clean Bro: 30% off eligible meals for new customers."
+        }
+      ]
+    }
+  },
+  "youtube": {
+    "status": "skipped",
+    "reason": "YouTube is not on this flight."
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "30% off + school-night ease",
+      "description": "Launch Meta Sales and PMax on the Back-to-School LP. Lead with new-customer 30% off eligible meals, ready-to-heat weeknights, and parent/family meal planning. Exclude fitness/macro and generic busy-professional creative. Watch add-to-cart vs checkout on the offer page."
+    },
+    {
+      "week": "Week 2",
+      "title": "Family trays + after-practice dinners",
+      "description": "If CTR is strong but CVR is weak, rotate family-tray (serves 4, under $10/portion) and after-school/practice heat-and-eat lines. Keep the 30% new-customer offer and eligible-meal disclaimer in at least one description. Same landing page."
+    },
+    {
+      "week": "Week 4",
+      "title": "Proof + Sunday fridge restock",
+      "description": "If discount fatigue shows, lead with never-frozen, dietitian-approved, 6,000+ reviews, and Sunday fridge restock creative. Keep 30% off in headlines. Do not expand into gym/macro or office-lunch messaging. Recheck offer end date before 2026-10-03."
+    }
+  ]
+}

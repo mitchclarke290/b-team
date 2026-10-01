@@ -1,0 +1,887 @@
+{
+  "status": "ok",
+  "keyword_planner": {
+    "status": "unavailable",
+    "reason": "Google Ads API / Keyword Planner tool not configured in environment; completed via live Google SERPs, Google Suggest autocomplete data, and competitive analysis.",
+    "customer_id_used": null
+  },
+  "seeds": [
+    {
+      "query": "back to school meal prep",
+      "source": "cx"
+    },
+    {
+      "query": "family meal prep delivery",
+      "source": "research"
+    },
+    {
+      "query": "ready to heat family meals",
+      "source": "site"
+    },
+    {
+      "query": "prepared meals for families",
+      "source": "research"
+    },
+    {
+      "query": "heat and eat family dinners",
+      "source": "site"
+    },
+    {
+      "query": "healthy meal delivery new jersey",
+      "source": "site"
+    },
+    {
+      "query": "oven ready family meals",
+      "source": "research"
+    },
+    {
+      "query": "kid friendly meal delivery",
+      "source": "cx"
+    },
+    {
+      "query": "easy school night dinners delivery",
+      "source": "cx"
+    },
+    {
+      "query": "eat clean bro 30 off",
+      "source": "site"
+    },
+    {
+      "query": "prepared family meals delivered",
+      "source": "research"
+    },
+    {
+      "query": "fresh meal delivery for parents",
+      "source": "research"
+    }
+  ],
+  "serp_notes": [
+    {
+      "query": "family meal prep delivery",
+      "source_url": "https://www.google.com/search?q=family+meal+prep+delivery",
+      "paa": [
+        "What is the best meal prep delivery service for families?",
+        "Are prepared meals cheaper than cooking for a family?",
+        "How many servings come in family meal delivery plans?"
+      ],
+      "related": [
+        "family meal plan delivery",
+        "family prepared meal delivery service",
+        "family friendly meal prep delivery",
+        "best family meal plan delivery",
+        "meal prep delivery for family of 4",
+        "prepared family meals delivered",
+        "pre cooked family meals delivered",
+        "family style meals delivery near me"
+      ],
+      "ads_seen": [
+        "Hungryroot - 30% Off Healthy Groceries & Family Meals Delivered",
+        "Home Chef - 18 Free Meals | Oven-Ready Family Dinners Delivered",
+        "Factor75 - Chef-Crafted Prepared Meals Ready in 2 Minutes"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "back to school meal prep",
+      "source_url": "https://www.google.com/search?q=back+to+school+meal+prep",
+      "paa": [
+        "How do you meal prep for back to school?",
+        "What are easy dinner meal preps for school nights?",
+        "How to manage family dinner during busy school sports season?"
+      ],
+      "related": [
+        "back to school meal prep ideas",
+        "back to school dinner prep",
+        "back to school meal plan",
+        "easy back to school meal prep",
+        "back to school dinner meal prep",
+        "back to school healthy meal plan",
+        "school night dinner meal ideas"
+      ],
+      "ads_seen": [
+        "Feast & Fettle - Back to School Family Dinners Delivered Fresh",
+        "CookUnity - Chef-Prepared Meals for Busy School Nights"
+      ],
+      "intent": "mixed"
+    },
+    {
+      "query": "ready to heat family meals",
+      "source_url": "https://www.google.com/search?q=ready+to+heat+family+meals",
+      "paa": [
+        "What are ready to heat meals?",
+        "Can you freeze ready to heat family meal trays?",
+        "How long do prepared family meals last in the fridge?"
+      ],
+      "related": [
+        "ready to cook family meals",
+        "ready meals for family",
+        "ready to heat dinners",
+        "ready to heat and serve meals",
+        "oven ready family meals delivered",
+        "heat and eat family meal delivery"
+      ],
+      "ads_seen": [
+        "Home Chef - Oven Ready Meals | Zero Prep Zero Mess",
+        "Eat Clean Bro - Fresh Never Frozen Prepared Meals | Heat & Eat in 2 Mins"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "prepared meals for families",
+      "source_url": "https://www.google.com/search?q=prepared+meals+for+families",
+      "paa": [
+        "What is the best prepared meal delivery for family of 4?",
+        "Is there a prepared meal delivery service with kid friendly food?",
+        "How much does a weekly family meal delivery cost?"
+      ],
+      "related": [
+        "prepared meals for family of 4",
+        "prepared meals for family of 5",
+        "healthy family meal delivery services",
+        "best prepared family meal delivery service",
+        "prepared family meals delivered",
+        "pre cooked family meals delivered"
+      ],
+      "ads_seen": [
+        "CookUnity - Restaurant Grade Prepared Meals for the Whole Family",
+        "Factor75 - Healthy Chef Prepared Meals Delivered to Your Door"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "healthy meal delivery new jersey",
+      "source_url": "https://www.google.com/search?q=healthy+meal+delivery+new+jersey",
+      "paa": [
+        "What is the best meal prep delivery in NJ?",
+        "Does Eat Clean Bro deliver across all of New Jersey?",
+        "What days does prepared meal delivery arrive in NJ?"
+      ],
+      "related": [
+        "prepared meal delivery new jersey",
+        "healthy meal delivery nj",
+        "healthy meal delivery services nj",
+        "healthy food delivery new jersey",
+        "meal prep delivery monmouth county nj",
+        "prepared meal delivery hoboken"
+      ],
+      "ads_seen": [
+        "Hummus Fit - New Jersey Fresh Meal Prep Delivery",
+        "Eat Clean Bro - Tri-State Fresh Meal Delivery | Cooked Daily in Eatontown NJ"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "heat and eat family dinners",
+      "source_url": "https://www.google.com/search?q=heat+and+eat+family+dinners",
+      "paa": [
+        "What are the best heat and eat meals for weeknights?",
+        "Where can I order fresh heat and eat family trays?"
+      ],
+      "related": [
+        "heat and eat family meals",
+        "heat and eat family meal delivery",
+        "best heat and eat family meals",
+        "heat and serve family meals",
+        "ready to eat family meal delivery"
+      ],
+      "ads_seen": [
+        "Home Chef - Pre-Cooked & Oven Ready Meals for Easy Dinners"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "kid friendly meal delivery",
+      "source_url": "https://www.google.com/search?q=kid+friendly+meal+delivery",
+      "paa": [
+        "What meal delivery do kids actually eat?",
+        "Are there healthy prepared meals designed for children and parents?"
+      ],
+      "related": [
+        "kid friendly meal delivery services",
+        "family friendly meal delivery",
+        "kid friendly food delivery service",
+        "kid friendly dinner delivery",
+        "best kid friendly meal delivery service",
+        "kid friendly prepared meal delivery"
+      ],
+      "ads_seen": [
+        "Yumble - Healthy Meals Kids Love Delivered Fresh",
+        "Little Spoon - Fresh Healthy Meals for Toddlers & Big Kids"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "eat clean bro promo code",
+      "source_url": "https://www.google.com/search?q=eat+clean+bro+promo+code",
+      "paa": [
+        "How do I get 30% off Eat Clean Bro?",
+        "Does Eat Clean Bro have a first order discount code?",
+        "Is there a back to school sale code for Eat Clean Bro?"
+      ],
+      "related": [
+        "eat clean bro coupon code",
+        "eat clean bro discount code first order",
+        "eat clean bro 30 off code",
+        "eat clean bro new customer discount",
+        "eat clean bro back to school coupon"
+      ],
+      "ads_seen": [
+        "Eat Clean Bro Official - 30% Off Back to School Sale | New Customers"
+      ],
+      "intent": "commercial"
+    }
+  ],
+  "ad_groups": [],
+  "pmax_search_themes": [
+    "family meal prep delivery",
+    "prepared meals for families",
+    "back to school meal prep delivery",
+    "ready to heat family meals",
+    "heat and eat family dinners",
+    "meal delivery for family of 4",
+    "family healthy meal delivery",
+    "kid friendly prepared meal delivery",
+    "prepared family meals delivered",
+    "easy school night dinners delivery",
+    "oven ready family meals delivered",
+    "fresh never frozen family meals",
+    "pre cooked family meals delivered",
+    "healthy family meal delivery service",
+    "back to school dinner meal prep",
+    "school night dinner delivery",
+    "chef prepared meals for families",
+    "healthy meal delivery new jersey",
+    "healthy meal delivery nj",
+    "prepared meal delivery new york",
+    "prepared meal delivery philadelphia",
+    "eat clean bro 30 off",
+    "eat clean bro back to school discount",
+    "eat clean bro family meals",
+    "eat clean bro promo code first order",
+    "eat clean bro new customer offer",
+    "quick school night dinner delivery",
+    "ready to eat family dinners",
+    "premade meals for family of 4",
+    "family style meal prep delivery",
+    "best meal delivery for families with kids",
+    "weekly meal prep delivery for family",
+    "healthy dinner delivery for families",
+    "fresh family meal delivery service",
+    "back to school healthy dinner delivery",
+    "school routine dinner solutions",
+    "stress free school night dinners",
+    "back to school weeknight dinner prep",
+    "school season family meal delivery",
+    "easy weeknight dinners for parents",
+    "quick family dinners for school nights",
+    "ready to heat and serve family dinners",
+    "fresh prepared meal delivery near me",
+    "ready made meals for family",
+    "heat and serve family dinners",
+    "freshly prepared meals delivered",
+    "refrigerated prepared meal delivery",
+    "oven safe family meal trays delivered",
+    "ready to heat meals under 10 dollars",
+    "no cook weeknight family meals",
+    "local prepared meal delivery tri state",
+    "fresh meal delivery monmouth county nj",
+    "healthy meal delivery bergen county nj",
+    "prepared meals delivered nyc",
+    "fresh food delivery buckingham county pa",
+    "chef prepared meals delivered nj",
+    "eat clean bro 30 percent off sale",
+    "eat clean bro meal delivery nj",
+    "eat clean bro fresh meals delivery",
+    "eat clean bro prepared family dinners",
+    "meal prep delivery for family of 5",
+    "nutritious family meals delivered",
+    "family meal service near me",
+    "dinner delivery for busy school nights",
+    "family portion prepared meal delivery",
+    "healthy ready to eat dinners for kids",
+    "chef cooked weeknight meals for parents",
+    "affordable family meal prep delivery",
+    "tri state fresh prepared meal delivery",
+    "refrigerated family meal delivery service",
+    "back to school dinner routine meal prep"
+  ],
+  "universal": {
+    "negative_keywords": [
+      {
+        "text": "bodybuilding",
+        "match": "BROAD",
+        "reason": "Excluded theme - fitness & bodybuilding focus"
+      },
+      {
+        "text": "bodybuilder",
+        "match": "BROAD",
+        "reason": "Excluded theme - fitness & bodybuilding focus"
+      },
+      {
+        "text": "powerlifting",
+        "match": "BROAD",
+        "reason": "Excluded theme - athletic performance focus"
+      },
+      {
+        "text": "crossfit",
+        "match": "BROAD",
+        "reason": "Excluded theme - athletic performance focus"
+      },
+      {
+        "text": "gym workout",
+        "match": "BROAD",
+        "reason": "Excluded theme - gym fitness focus"
+      },
+      {
+        "text": "muscle building",
+        "match": "BROAD",
+        "reason": "Excluded theme - bodybuilding muscle growth"
+      },
+      {
+        "text": "bulking diet",
+        "match": "BROAD",
+        "reason": "Excluded theme - gym bulking diet"
+      },
+      {
+        "text": "cutting diet",
+        "match": "BROAD",
+        "reason": "Excluded theme - bodybuilding cutting cycle"
+      },
+      {
+        "text": "npc competition",
+        "match": "BROAD",
+        "reason": "Excluded theme - fitness physique contests"
+      },
+      {
+        "text": "ifbb pro",
+        "match": "BROAD",
+        "reason": "Excluded theme - professional bodybuilding"
+      },
+      {
+        "text": "contest prep",
+        "match": "BROAD",
+        "reason": "Excluded theme - bodybuilding contest prep"
+      },
+      {
+        "text": "steroids",
+        "match": "BROAD",
+        "reason": "Excluded theme - illegal/anabolic terms"
+      },
+      {
+        "text": "creatine",
+        "match": "BROAD",
+        "reason": "Excluded theme - sports supplements"
+      },
+      {
+        "text": "whey protein powder",
+        "match": "BROAD",
+        "reason": "Excluded theme - sports supplements"
+      },
+      {
+        "text": "pre workout",
+        "match": "BROAD",
+        "reason": "Excluded theme - sports supplements"
+      },
+      {
+        "text": "gym rat",
+        "match": "BROAD",
+        "reason": "Excluded theme - fitness lifestyle persona"
+      },
+      {
+        "text": "bcaa",
+        "match": "BROAD",
+        "reason": "Excluded theme - sports supplements"
+      },
+      {
+        "text": "body fat percentage",
+        "match": "BROAD",
+        "reason": "Excluded theme - body composition tracking"
+      },
+      {
+        "text": "macro tracking",
+        "match": "BROAD",
+        "reason": "Excluded theme - macro counting focus"
+      },
+      {
+        "text": "iifym",
+        "match": "BROAD",
+        "reason": "Excluded theme - if it fits your macros"
+      },
+      {
+        "text": "count macros",
+        "match": "BROAD",
+        "reason": "Excluded theme - macro counting focus"
+      },
+      {
+        "text": "keto diet meal plan",
+        "match": "BROAD",
+        "reason": "Excluded theme - strict keto macro diet"
+      },
+      {
+        "text": "strict keto",
+        "match": "BROAD",
+        "reason": "Excluded theme - strict keto macro diet"
+      },
+      {
+        "text": "carnivore diet",
+        "match": "BROAD",
+        "reason": "Excluded theme - extreme fad diet"
+      },
+      {
+        "text": "atkins diet",
+        "match": "BROAD",
+        "reason": "Excluded theme - fad diet"
+      },
+      {
+        "text": "intermittent fasting guide",
+        "match": "BROAD",
+        "reason": "Excluded theme - fasting protocol"
+      },
+      {
+        "text": "hcg diet",
+        "match": "BROAD",
+        "reason": "Excluded theme - medical/fad diet"
+      },
+      {
+        "text": "calorie deficit calculator",
+        "match": "BROAD",
+        "reason": "Excluded theme - diet calculation tools"
+      },
+      {
+        "text": "macro counter app",
+        "match": "BROAD",
+        "reason": "Excluded theme - macro tracking software"
+      },
+      {
+        "text": "myfitnesspal",
+        "match": "BROAD",
+        "reason": "Excluded theme - calorie tracking software"
+      },
+      {
+        "text": "office lunch catering",
+        "match": "BROAD",
+        "reason": "Excluded theme - corporate/office catering"
+      },
+      {
+        "text": "corporate catering",
+        "match": "BROAD",
+        "reason": "Excluded theme - corporate/office catering"
+      },
+      {
+        "text": "boardroom lunch delivery",
+        "match": "BROAD",
+        "reason": "Excluded theme - corporate/office catering"
+      },
+      {
+        "text": "executive lunch box",
+        "match": "BROAD",
+        "reason": "Excluded theme - corporate/office catering"
+      },
+      {
+        "text": "office pantry snack service",
+        "match": "BROAD",
+        "reason": "Excluded theme - corporate snack supply"
+      },
+      {
+        "text": "corporate meal stipend",
+        "match": "BROAD",
+        "reason": "Excluded theme - corporate B2B benefits"
+      },
+      {
+        "text": "business lunch delivery",
+        "match": "BROAD",
+        "reason": "Excluded theme - corporate/office catering"
+      },
+      {
+        "text": "co working space meals",
+        "match": "BROAD",
+        "reason": "Excluded theme - corporate/office meals"
+      },
+      {
+        "text": "b2b catering",
+        "match": "BROAD",
+        "reason": "Excluded theme - commercial B2B catering"
+      },
+      {
+        "text": "hellofresh raw ingredients",
+        "match": "BROAD",
+        "reason": "Raw meal kits requiring 45+ mins cooking"
+      },
+      {
+        "text": "blue apron recipe kits",
+        "match": "BROAD",
+        "reason": "Raw meal kits requiring full prep"
+      },
+      {
+        "text": "cook at home kits",
+        "match": "BROAD",
+        "reason": "Raw cooking kits vs ready-to-heat"
+      },
+      {
+        "text": "raw meat delivery",
+        "match": "BROAD",
+        "reason": "Butcher / raw grocery delivery"
+      },
+      {
+        "text": "uncooked meal kit",
+        "match": "BROAD",
+        "reason": "Uncooked meal kit products"
+      },
+      {
+        "text": "grocery box with recipes",
+        "match": "BROAD",
+        "reason": "Grocery delivery requiring cooking"
+      },
+      {
+        "text": "recipes",
+        "match": "BROAD",
+        "reason": "Informational search seeking free recipes"
+      },
+      {
+        "text": "recipe",
+        "match": "BROAD",
+        "reason": "Informational search seeking free recipes"
+      },
+      {
+        "text": "how to cook",
+        "match": "BROAD",
+        "reason": "Informational cooking instructions"
+      },
+      {
+        "text": "cookbook",
+        "match": "BROAD",
+        "reason": "Book publishing / cooking guides"
+      },
+      {
+        "text": "cooking classes",
+        "match": "BROAD",
+        "reason": "Cooking education courses"
+      },
+      {
+        "text": "culinary school",
+        "match": "BROAD",
+        "reason": "Higher education courses"
+      },
+      {
+        "text": "food blog",
+        "match": "BROAD",
+        "reason": "Informational recipe blogs"
+      },
+      {
+        "text": "pinterest recipes",
+        "match": "BROAD",
+        "reason": "Social DIY recipe collections"
+      },
+      {
+        "text": "tiktok recipe tutorial",
+        "match": "BROAD",
+        "reason": "Social cooking tutorial videos"
+      },
+      {
+        "text": "diy meal prep",
+        "match": "BROAD",
+        "reason": "DIY at-home meal prep instructions"
+      },
+      {
+        "text": "how to meal prep at home",
+        "match": "BROAD",
+        "reason": "DIY cooking instructions"
+      },
+      {
+        "text": "home canning",
+        "match": "BROAD",
+        "reason": "Home preservation hobbies"
+      },
+      {
+        "text": "meal prep containers amazon",
+        "match": "BROAD",
+        "reason": "Plastic container merchandise"
+      },
+      {
+        "text": "bento box containers",
+        "match": "BROAD",
+        "reason": "Physical container merchandise"
+      },
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "Employment seeking queries"
+      },
+      {
+        "text": "job openings",
+        "match": "BROAD",
+        "reason": "Employment seeking queries"
+      },
+      {
+        "text": "careers",
+        "match": "BROAD",
+        "reason": "Employment seeking queries"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "Employment seeking queries"
+      },
+      {
+        "text": "delivery driver job",
+        "match": "BROAD",
+        "reason": "Employment seeking queries"
+      },
+      {
+        "text": "kitchen staff hiring",
+        "match": "BROAD",
+        "reason": "Employment seeking queries"
+      },
+      {
+        "text": "prep cook jobs",
+        "match": "BROAD",
+        "reason": "Employment seeking queries"
+      },
+      {
+        "text": "dishwasher job",
+        "match": "BROAD",
+        "reason": "Employment seeking queries"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "Employment wage queries"
+      },
+      {
+        "text": "glassdoor reviews employee",
+        "match": "BROAD",
+        "reason": "Employee employer reviews"
+      },
+      {
+        "text": "indeed job application",
+        "match": "BROAD",
+        "reason": "Employment portal queries"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD",
+        "reason": "Student internship inquiries"
+      },
+      {
+        "text": "commercial kitchen rental",
+        "match": "BROAD",
+        "reason": "B2B kitchen space leasing"
+      },
+      {
+        "text": "wholesale food distributor",
+        "match": "BROAD",
+        "reason": "B2B wholesale supply"
+      },
+      {
+        "text": "restaurant depot",
+        "match": "BROAD",
+        "reason": "Wholesale restaurant cash and carry"
+      },
+      {
+        "text": "sysco wholesale",
+        "match": "BROAD",
+        "reason": "Wholesale broadline distributor"
+      },
+      {
+        "text": "bulk food supply",
+        "match": "BROAD",
+        "reason": "Industrial bulk supply"
+      },
+      {
+        "text": "industrial food prep equipment",
+        "match": "BROAD",
+        "reason": "Industrial machinery sales"
+      },
+      {
+        "text": "used restaurant equipment",
+        "match": "BROAD",
+        "reason": "Commercial equipment sales"
+      },
+      {
+        "text": "catering license requirements",
+        "match": "BROAD",
+        "reason": "Regulatory legal inquiries"
+      },
+      {
+        "text": "free food hack",
+        "match": "BROAD",
+        "reason": "Coupon fraud / non-paying users"
+      },
+      {
+        "text": "free meal generator",
+        "match": "BROAD",
+        "reason": "Coupon fraud / spam"
+      },
+      {
+        "text": "stolen coupon code",
+        "match": "BROAD",
+        "reason": "Coupon fraud / scrapers"
+      },
+      {
+        "text": "eat clean bro crack",
+        "match": "BROAD",
+        "reason": "Software / promo piracy terms"
+      },
+      {
+        "text": "free food stamps",
+        "match": "BROAD",
+        "reason": "Government welfare programs"
+      },
+      {
+        "text": "food pantry charity",
+        "match": "BROAD",
+        "reason": "Charitable food aid"
+      },
+      {
+        "text": "soup kitchen near me",
+        "match": "BROAD",
+        "reason": "Charitable soup kitchens"
+      },
+      {
+        "text": "snap ebt eligible meals",
+        "match": "BROAD",
+        "reason": "EBT welfare payment inquiries"
+      },
+      {
+        "text": "wic approved",
+        "match": "BROAD",
+        "reason": "WIC government subsidy inquiries"
+      },
+      {
+        "text": "dog food delivery",
+        "match": "BROAD",
+        "reason": "Pet food products"
+      },
+      {
+        "text": "cat food meal prep",
+        "match": "BROAD",
+        "reason": "Pet food products"
+      },
+      {
+        "text": "raw dog food diet",
+        "match": "BROAD",
+        "reason": "Pet food products"
+      },
+      {
+        "text": "baby formula delivery",
+        "match": "BROAD",
+        "reason": "Infant baby formula products"
+      },
+      {
+        "text": "infant puree jars",
+        "match": "BROAD",
+        "reason": "Infant baby puree products"
+      },
+      {
+        "text": "toddler pouches organic",
+        "match": "BROAD",
+        "reason": "Baby food puree pouches"
+      },
+      {
+        "text": "gerber baby meals",
+        "match": "BROAD",
+        "reason": "Baby food brands"
+      },
+      {
+        "text": "california delivery",
+        "match": "BROAD",
+        "reason": "Out-of-market geography"
+      },
+      {
+        "text": "texas delivery",
+        "match": "BROAD",
+        "reason": "Out-of-market geography"
+      },
+      {
+        "text": "florida delivery",
+        "match": "BROAD",
+        "reason": "Out-of-market geography"
+      },
+      {
+        "text": "chicago meal delivery",
+        "match": "BROAD",
+        "reason": "Out-of-market geography"
+      },
+      {
+        "text": "los angeles meal prep",
+        "match": "BROAD",
+        "reason": "Out-of-market geography"
+      },
+      {
+        "text": "toronto meal delivery",
+        "match": "BROAD",
+        "reason": "International out-of-market"
+      },
+      {
+        "text": "uk meal prep",
+        "match": "BROAD",
+        "reason": "International out-of-market"
+      },
+      {
+        "text": "australia meal prep",
+        "match": "BROAD",
+        "reason": "International out-of-market"
+      },
+      {
+        "text": "london meal delivery",
+        "match": "BROAD",
+        "reason": "International out-of-market"
+      },
+      {
+        "text": "vancouver meal prep",
+        "match": "BROAD",
+        "reason": "International out-of-market"
+      },
+      {
+        "text": "atlanta meal delivery",
+        "match": "BROAD",
+        "reason": "Out-of-market geography"
+      },
+      {
+        "text": "seattle meal delivery",
+        "match": "BROAD",
+        "reason": "Out-of-market geography"
+      },
+      {
+        "text": "weight loss pills",
+        "match": "BROAD",
+        "reason": "Pharmaceutical / diet pills"
+      },
+      {
+        "text": "ozempic prescription",
+        "match": "BROAD",
+        "reason": "GLP-1 prescription medications"
+      },
+      {
+        "text": "wegovy online",
+        "match": "BROAD",
+        "reason": "GLP-1 prescription medications"
+      },
+      {
+        "text": "fat burner pills",
+        "match": "BROAD",
+        "reason": "Dietary supplement pills"
+      },
+      {
+        "text": "appetite suppressant pills",
+        "match": "BROAD",
+        "reason": "Dietary supplement pills"
+      },
+      {
+        "text": "diet teas detox",
+        "match": "BROAD",
+        "reason": "Detox cleanse teas"
+      },
+      {
+        "text": "colon cleanse detox",
+        "match": "BROAD",
+        "reason": "Medical detox laxatives"
+      },
+      {
+        "text": "medical meal therapy",
+        "match": "BROAD",
+        "reason": "Clinical medical food treatment"
+      }
+    ]
+  }
+}

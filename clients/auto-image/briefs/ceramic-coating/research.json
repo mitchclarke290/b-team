@@ -1,0 +1,133 @@
+{
+  "crawled_at": "2026-08-28",
+  "vertical": "automotive appearance protection / ceramic coating",
+  "benchmark_vertical": "automotive",
+  "offer": "Professional ceramic-coating service and a free quote; no price, discount, warranty term, or package duration was verified for this flight.",
+  "icp": "Local owners who want durable paint protection and an enhanced gloss on a vehicle they care about; the packet directs a 28+ age floor, four-shop 15-mile service radii, form-led quote capture, and first-party retargeting before cold prospecting.",
+  "geo_from_site": "Auto Image lists Brick Township (10 Chambers Bridge Rd, 08723), East Brunswick (437 NJ-18, 08816), Sea Girt (519 Washington Blvd, 08750), Tinton Falls (101 Stavbro Ln Suite A, 07724), and Egg Harbor City (831 W White Horse Pike, 08215). The ceramic-coating page explicitly names Brick Township and East Brunswick. The campaign packet limits paid geo to 15-mile radii around the first four locations; Egg Harbor is not in scope. Sources: https://www.autoimage.com/location/ ; https://www.autoimage.com/ceramic-coating/",
+  "geo_needs_confirmation": false,
+  "tone": {
+    "adjectives": ["premium", "protective", "confident", "craft-focused", "enthusiast-minded", "friendly", "professional"],
+    "example_phrases": ["Ultimate Ceramic Coating Protection", "Superior shine and durability for long-lasting car paint protection", "Whether you want unmatched protection or a deep, mirror-like shine"],
+    "voice_direction": "Lead with the visible result and practical protection, then substantiate with expert application and premium-grade materials. The brand speaks to drivers' pride in their vehicle without sounding technical for technicality's sake. Avoid bargain, fear, or guaranteed-lifetime language.",
+    "sources": ["https://www.autoimage.com/ceramic-coating/", "https://www.autoimage.com/about-us/", "https://www.autoimage.com/"]
+  },
+  "proof_points": [
+    "Auto Image says it has served New Jersey automotive customers since 1987 / for over 35 years. Sources: https://www.autoimage.com/ ; https://www.autoimage.com/about-us/",
+    "The company operates locations in Brick Township, East Brunswick, Sea Girt, Tinton Falls, and Egg Harbor City. Source: https://www.autoimage.com/location/",
+    "The ceramic-coating service page says its team uses premium-grade coatings and professionally applies a durable, hydrophobic layer intended to shield paint from dirt, UV rays, and environmental damage. Source: https://www.autoimage.com/ceramic-coating/",
+    "The site presents adjacent vehicle-protection services including paint protection film and window tinting, supporting a vehicle-protection specialist positioning. Sources: https://www.autoimage.com/paint-protection-film/ ; https://www.autoimage.com/window-tint/",
+    "The gallery includes a Ceramic Coating category, so owned completed-work imagery is available for creative review. Source: https://www.autoimage.com/gallery/"
+  ],
+  "competitors": [
+    {
+      "name": "Elbow Grease Detailing",
+      "market": "Tinton Falls / Monmouth County",
+      "source": "https://www.elbowgreasenj.com/ceramic-coatings",
+      "notes": "Offers ceramic coating, PPF, paint correction, and window tinting from Tinton Falls; publicly describes 1-, 4-, and 8-year coating packages and quote/booking CTAs."
+    },
+    {
+      "name": "Daylan's Detailing",
+      "market": "Sea Girt / Monmouth County",
+      "source": "https://daylansmobiledetailing.com/ceramic-coating-sea-girt/",
+      "notes": "Competes on Sea Girt ceramic-coating searches with package-led pages, add-ons, and Book Today CTAs."
+    },
+    {
+      "name": "NJ Car Shine",
+      "market": "East Brunswick and surrounding New Jersey",
+      "source": "https://www.njcarshine.com/",
+      "notes": "Mobile competitor advertising premium auto detailing, paint correction, ceramic coating, and interior care for East Brunswick."
+    },
+    {
+      "name": "Tino's Suds Mobile Detailing",
+      "market": "Brick Township / Tinton Falls / Monmouth and Ocean counties",
+      "source": "https://www.tinossuds.com/",
+      "notes": "Mobile-detailing competitor positioning ceramic coating and paint correction across the campaign's Monmouth/Ocean overlap."
+    }
+  ],
+  "successful_ad_examples": [
+    {
+      "advertiser": "Detail Pro Auto Care",
+      "platform": "Google Search",
+      "what_worked": "The published case study separated ceramic coating, detailing, PPF, and wheel-service intent into distinct Search campaigns and landing-page paths; it also measured calls and booked appointments, rather than clicks alone. This supports a ceramic-only high-intent Search structure and form/call quality feedback loop for Auto Image.",
+      "source": "https://phousemedia.com/blog/detail-pro-auto-care-google-ads-case-study/"
+    },
+    {
+      "advertiser": "Local auto-detailing shop (Baltimore case study)",
+      "platform": "Google Ads and Meta/Instagram",
+      "what_worked": "The case used a 15-mile service radius, high-intent service queries, lead/call capture, retargeting, and before-and-after coating/PPF video. These are directly applicable execution patterns, not performance guarantees.",
+      "source": "https://meetzizi.com/case-studies/auto-detailing-shop-marketing-results/"
+    },
+    {
+      "advertiser": "Touch and Admire Detailing",
+      "platform": "Meta",
+      "what_worked": "The luxury-detailing case emphasizes short-form Reels/UGC-style proof and a local lead funnel for ceramic coatings and paint correction. Use owned job footage and clear quote capture rather than generic stock imagery.",
+      "source": "https://evo-seo.com/touch-and-admire-detailing-meta-ads-case-study/"
+    }
+  ],
+  "claims_ok": [
+    "Professional ceramic coating in Brick Township and East Brunswick, NJ (ceramic-coating page); campaign may also route to the other packet-listed shop radii once location selection is confirmed in the form flow.",
+    "Paint-protection benefits stated by the client: hydrophobic layer; protection from dirt, UV rays, and environmental damage; less frequent waxing / lower upkeep; deep or mirror-like shine. Source: https://www.autoimage.com/ceramic-coating/",
+    "Auto Image has operated since 1987 / has over 35 years of expertise. Sources: https://www.autoimage.com/ ; https://www.autoimage.com/about-us/",
+    "Get a Free Quote is the verified site and packet CTA. Source: https://www.autoimage.com/contact-us/"
+  ],
+  "claims_avoid": [
+    "Guaranteed lifetime protection, scratch-proof paint, a specific coating life, a warranty, package price, or a discount: none was verified on the ceramic-coating page for this flight.",
+    "Claiming coating prevents all damage or replaces proper washing/maintenance; the site describes protection and easier upkeep, not total immunity.",
+    "\"Best\" ceramic coating as an objective or comparative claim; the page uses this marketing phrase, but it is not independently substantiated.",
+    "Egg Harbor City geo in this campaign; it is listed on-site but excluded from the packet's four location radii."
+  ],
+  "client_description": "Auto Image is a New Jersey automotive customization and protection provider established in 1987. For this flight, it is promoting professional ceramic coating and free-quote lead capture around its Brick Township, East Brunswick, Sea Girt, and Tinton Falls locations; the service position is durable paint protection plus a deep, glossy finish.",
+  "audience_targeting_details": "Prioritize warm audiences from site visitors, social engagers, and video viewers, then lookalikes from actual leads/customers if lists are viable. Prospect locally within the packet's 15-mile radii around Brick, East Brunswick, Sea Girt, and Tinton Falls, with an age floor of 28+. The buyer signal is vehicle-protection intent: ceramic coating, paint correction, PPF, and premium detailing. Exclude loose proxy interests and people outside the specified radii. Forms are the preferred primary conversion, with offline walk-in/form outcomes returned through GoHighLevel and Adentro where available.",
+  "audience_packages": [
+    {
+      "name": "Warm Vehicle-Protection Audiences",
+      "rationale": "Packet directs site visitors, social engagers, video viewers, and actual-lead/customer lookalikes first; at $50–$100/day across Meta and Search, this is the highest-priority Meta layer."
+    },
+    {
+      "name": "Local Paint-Protection Intenders",
+      "rationale": "Ceramic coating is a considered local service; Google Search captures explicit quote/near-me demand within the four packet-listed location radii. Use the same strategic label for Meta cold prospecting, but do not infer catalog interests here."
+    }
+  ],
+  "channel_recommendations": [],
+  "non_catalog_targeting_clues": [
+    {
+      "platform": "google_search",
+      "labels": ["ceramic coating", "car ceramic coating", "ceramic coating near me", "paint protection", "paint correction", "paint protection film", "auto detailing", "free quote"],
+      "source": "Packet AM notes; https://www.autoimage.com/ceramic-coating/ ; https://www.autoimage.com/paint-protection-film/ ; https://www.autoimage.com/auto-detailing/",
+      "nothing_else_found": false
+    },
+    {
+      "platform": "meta",
+      "labels": ["site visitors", "Facebook/Instagram engagers", "video viewers", "actual leads/customers", "lookalikes from actual leads/customers", "local car owners age 28+"],
+      "source": "Packet AM notes and CX notes",
+      "nothing_else_found": false
+    }
+  ],
+  "landing_pages": [
+    {
+      "url": "https://www.autoimage.com/ceramic-coating/",
+      "angle": "Primary ceramic-coating service page: durable paint protection, hydrophobic surface, UV/environmental protection, and gloss.",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true,
+      "note": "Use as the immediate Search and Meta destination because it is service-specific and includes a location-selection contact module, but it has broad navigation and no clearly surfaced package price, warranty, process, or concise form-first quote experience in the crawl. A dedicated mobile CPC page should keep the service proof, location selector, owned before/after work, and a short quote form above the fold."
+    },
+    {
+      "url": "https://www.autoimage.com/contact-us/",
+      "angle": "General free-quote and location contact fallback.",
+      "form_quality": "weak",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "The page supports scheduling, quote requests, and questions across the four campaign locations, but it is generic and should be a fallback rather than a paid ceramic-coating destination."
+    },
+    {
+      "url": "https://www.autoimage.com/gallery/",
+      "angle": "Owned-work proof / retargeting support, not a lead destination.",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "The gallery navigation includes Ceramic Coating and can inform creative selection; it is not a focused form-conversion page."
+    }
+  ]
+}

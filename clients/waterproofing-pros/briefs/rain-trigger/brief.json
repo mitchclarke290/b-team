@@ -1,0 +1,3281 @@
+{
+  "$schema": "template/output-schema.json",
+  "slug": "waterproofing-pros",
+  "flight_slug": "rain-trigger",
+  "cover": {
+    "client_name": "The Waterproofing Pros",
+    "campaign_goal": "Inspections booked",
+    "ad_budget": "Include as part of their current budgets. Google script-controlled total $164.38/day (Search $75.75 + evergreen PMax $88.63). LSA $378/day is outside that pool. Meta is the live sum of active campaign daily budgets at trigger time.",
+    "strategy_due_date": "",
+    "estimated_flight": {
+      "start": "2026-09-25",
+      "end": "",
+      "note": "Ads should be launched Monday-Thursday for quality assurance."
+    },
+    "platforms": {
+      "meta": true,
+      "google_ads": {
+        "enabled": true,
+        "search": false,
+        "pmax": true,
+        "dgen": false,
+        "youtube": false
+      },
+      "linkedin": false,
+      "tiktok": false,
+      "reddit": false,
+      "pinterest": false,
+      "lsa": false
+    },
+    "new_ad_accounts": "no",
+    "whatconverts": "other",
+    "whatconverts_other": "Not specified on the Campaign Brief.",
+    "audience_targeting_details": "Homeowners experiencing heavy rain in NJ (cover). Age 35–65+. All genders. Income: capacity for a professional system (Monmouth median household income about $121k in the 2026-09-16 research; no catalog ID here). Geo while on: 5-mile circles on wet-town centroids only. Interests in plain language: homeowners, home improvement, property maintenance. Exclusions: renters and commercial. One audience package. Google Presence. Meta without Advantage+ audience expansion.",
+    "offer_or_promo": "",
+    "call_to_action": "Contact us now",
+    "creative_assets_url": "https://youtube.com/shorts/uxQJJCX1ZxU?feature=share\nhttps://youtube.com/shorts/SMu9bfsRkJw?feature=share",
+    "lead_follow_up": {
+      "retargeting_ad": false,
+      "email_automation": false,
+      "sms_automation": false
+    },
+    "notes_or_requests": "Build Google PMax and Meta website leads only. No Search, Demand Gen, YouTube, LinkedIn, TikTok, Reddit, or Pinterest sections. Rain campaign names the scripts look for: Google 'Rain | PMax' and Meta 'Rain | Website Leads'. Each needs its own unshared budget, built paused. Do not claim warranty terms, 0% financing, or same-day inspection until confirmed."
+  },
+  "budget": {
+    "status": "ok",
+    "client_slug": "waterproofing-pros",
+    "flight_slug": "rain-trigger",
+    "budget_source": "Campaign Brief packet.budget_range",
+    "currency": "USD",
+    "period": "daily",
+    "vertical": "home_home_improvement",
+    "built_platforms": [
+      "google_pmax",
+      "meta"
+    ],
+    "not_built": [
+      "google_search",
+      "google_dgen",
+      "youtube",
+      "google_lsa"
+    ],
+    "single_number_tier_rule": "packet budget_range min = max = 164.38 per day, so Good = 80%, Better = 100%, Best = 125%. Cents use half-up.",
+    "google_script_pool": {
+      "daily": 164.38,
+      "components": [
+        {
+          "campaign": "The Waterproofing Pros",
+          "campaign_id": "22443512049",
+          "type": "Search",
+          "daily": 75.75,
+          "role": "paused into Rain | PMax when rain mode starts; not a built section"
+        },
+        {
+          "campaign": "Basement Waterproofing Service",
+          "campaign_id": "22038128058",
+          "type": "PMax",
+          "daily": 88.63,
+          "role": "paused into Rain | PMax when rain mode starts"
+        }
+      ],
+      "formula": "75.75 + 88.63 = 164.38",
+      "source": "Live Google Ads read 2026-09-30, customer 1173238911, login MCC 5671434588. Recorded in packet.budget_range and BRIEF_MEMORY.md."
+    },
+    "benchmarks_used": [
+      {
+        "benchmark_ref": "google_search/home_home_improvement/2026",
+        "platform": "google_pmax",
+        "cpc": 8.33,
+        "cvr": 0.0805,
+        "source": "benchmarks/cpc-cvr.json",
+        "note": "No PMax row exists. Planning CPC and CVR for Rain | PMax use this Google search Home & Home Improvement median. keywords.json has Planner top-of-page bid bands and a click/impression Search read with no cost, so those were not turned into a CPC."
+      },
+      {
+        "benchmark_ref": "meta_leads/home_home_improvement/2025",
+        "platform": "meta",
+        "cpc": 2.23,
+        "cvr": 0.0522,
+        "source": "benchmarks/cpc-cvr.json",
+        "note": "Rates only. Meta daily dollars were not read."
+      }
+    ],
+    "external_or_excluded_budgets": [
+      {
+        "platform": "google_lsa",
+        "campaign_id": "23045604477",
+        "daily_spend": 378.0,
+        "status": "outside_this_flight",
+        "notes": "LSA $378/day stays separate. It is not in the $164.38 script-controlled Google total and is not a built section."
+      }
+    ],
+    "meta_gap": {
+      "status": "unread",
+      "ad_account_id": "660415213082390",
+      "reason": "No Meta token. The daily total of ACTIVE Meta campaigns was not read on 2026-09-30.",
+      "planning_figure_in_packet_or_research": null,
+      "rule": "At trigger time, Rain | Website Leads takes the live sum of ACTIVE Meta campaign daily budgets. This file does not invent that dollar amount."
+    },
+    "tiers": [
+      {
+        "name": "Good",
+        "description": "80% of the $164.38/day script-controlled Google total",
+        "multiplier": 0.8,
+        "suggested_ad_spend": 131.5,
+        "estimated_cpc": 8.33,
+        "estimated_clicks": 15.8,
+        "estimated_conversions": 1.3,
+        "benchmark_ref": "google_search/home_home_improvement/2026",
+        "blend_note": "estimated_cpc is the Google line only. Meta spend was not read, so it is not in the blend.",
+        "lines": [
+          {
+            "platform": "google_pmax",
+            "campaign_type": "Performance Max",
+            "campaign_name": "Rain | PMax",
+            "audience_package": "Reactive Storm-Triggered Homeowners",
+            "daily_spend": 131.5,
+            "spend": 131.5,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 15.8,
+            "conversions": 1.3,
+            "benchmark_ref": "google_search/home_home_improvement/2026",
+            "formula": "daily_spend = round_half_up(164.38 * 0.80) = 131.50; clicks = 131.50 / 8.33 = 15.7863 → 15.8; conversions = 15.7863 * 0.0805 = 1.2708 → 1.3"
+          },
+          {
+            "platform": "meta",
+            "campaign_type": "Website leads",
+            "campaign_name": "Rain | Website Leads",
+            "audience_package": "Reactive Storm-Triggered Homeowners",
+            "status": "unread",
+            "daily_spend": null,
+            "spend": null,
+            "clicks": null,
+            "conversions": null,
+            "cpc": 2.23,
+            "cvr": 0.0522,
+            "benchmark_ref": "meta_leads/home_home_improvement/2025",
+            "formula": "clicks = live_active_meta_daily_total * 0.80 / 2.23; conversions = clicks * 0.0522. live_active_meta_daily_total was not read (no Meta token). No packet or research Meta planning dollar was available."
+          }
+        ]
+      },
+      {
+        "name": "Better",
+        "description": "Campaign Brief script-controlled Google total, $164.38/day",
+        "multiplier": 1.0,
+        "suggested_ad_spend": 164.38,
+        "estimated_cpc": 8.33,
+        "estimated_clicks": 19.7,
+        "estimated_conversions": 1.6,
+        "benchmark_ref": "google_search/home_home_improvement/2026",
+        "blend_note": "estimated_cpc is the Google line only. Meta spend was not read, so it is not in the blend.",
+        "lines": [
+          {
+            "platform": "google_pmax",
+            "campaign_type": "Performance Max",
+            "campaign_name": "Rain | PMax",
+            "audience_package": "Reactive Storm-Triggered Homeowners",
+            "daily_spend": 164.38,
+            "spend": 164.38,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 19.7,
+            "conversions": 1.6,
+            "benchmark_ref": "google_search/home_home_improvement/2026",
+            "formula": "daily_spend = 164.38 * 1.00 = 164.38; clicks = 164.38 / 8.33 = 19.7335 → 19.7; conversions = 19.7335 * 0.0805 = 1.5885 → 1.6"
+          },
+          {
+            "platform": "meta",
+            "campaign_type": "Website leads",
+            "campaign_name": "Rain | Website Leads",
+            "audience_package": "Reactive Storm-Triggered Homeowners",
+            "status": "unread",
+            "daily_spend": null,
+            "spend": null,
+            "clicks": null,
+            "conversions": null,
+            "cpc": 2.23,
+            "cvr": 0.0522,
+            "benchmark_ref": "meta_leads/home_home_improvement/2025",
+            "formula": "clicks = live_active_meta_daily_total * 1.00 / 2.23; conversions = clicks * 0.0522. live_active_meta_daily_total was not read (no Meta token). No packet or research Meta planning dollar was available."
+          }
+        ]
+      },
+      {
+        "name": "Best",
+        "description": "125% of the $164.38/day script-controlled Google total",
+        "multiplier": 1.25,
+        "suggested_ad_spend": 205.48,
+        "estimated_cpc": 8.33,
+        "estimated_clicks": 24.7,
+        "estimated_conversions": 2.0,
+        "benchmark_ref": "google_search/home_home_improvement/2026",
+        "blend_note": "estimated_cpc is the Google line only. Meta spend was not read, so it is not in the blend.",
+        "lines": [
+          {
+            "platform": "google_pmax",
+            "campaign_type": "Performance Max",
+            "campaign_name": "Rain | PMax",
+            "audience_package": "Reactive Storm-Triggered Homeowners",
+            "daily_spend": 205.48,
+            "spend": 205.48,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 24.7,
+            "conversions": 2.0,
+            "benchmark_ref": "google_search/home_home_improvement/2026",
+            "formula": "daily_spend = round_half_up(164.38 * 1.25) = round_half_up(205.475) = 205.48; clicks = 205.48 / 8.33 = 24.6675 → 24.7; conversions = 24.6675 * 0.0805 = 1.9857 → 2.0"
+          },
+          {
+            "platform": "meta",
+            "campaign_type": "Website leads",
+            "campaign_name": "Rain | Website Leads",
+            "audience_package": "Reactive Storm-Triggered Homeowners",
+            "status": "unread",
+            "daily_spend": null,
+            "spend": null,
+            "clicks": null,
+            "conversions": null,
+            "cpc": 2.23,
+            "cvr": 0.0522,
+            "benchmark_ref": "meta_leads/home_home_improvement/2025",
+            "formula": "clicks = live_active_meta_daily_total * 1.25 / 2.23; conversions = clicks * 0.0522. live_active_meta_daily_total was not read (no Meta token). No packet or research Meta planning dollar was available."
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Spend source is the Campaign Brief daily figure $164.38, the script-controlled Google total (Search $75.75 + existing PMax $88.63). This flight is a reallocation, not new Google spend.",
+      "Built platforms are Google PMax (Rain | PMax) and Meta website leads (Rain | Website Leads). Search, Demand Gen, YouTube, and LSA are not budget lines.",
+      "LSA $378/day is excluded. Account spend can rise on rain days because LSA keeps running.",
+      "Google planning rates are google_search/home_home_improvement/2026: CPC 8.33, CVR 0.0805. There is no PMax benchmark row.",
+      "Meta planning rates are meta_leads/home_home_improvement/2025: CPC 2.23, CVR 0.0522. Meta daily total was not read. Packet and research.json give no Meta planning dollar, so Meta spend, clicks, and conversions are null.",
+      "Tier table clicks and conversions are the Google PMax line only. estimated_cpc is not a Google-plus-Meta blend because Meta dollars are unknown.",
+      "Single-number rule: Good $131.50/day, Better $164.38/day, Best $205.48/day. A 30-day view of those Google totals is $3,945.00, $4,931.40, and $6,164.40.",
+      "keywords.json Planner bids are top-of-page bands, not a CPC. The last-30-day Search read has impressions and clicks and no cost. Neither replaced the benchmark CPC."
+    ]
+  },
+  "targeting": {
+    "client_slug": "waterproofing-pros",
+    "flight_slug": "rain-trigger",
+    "status": "ok",
+    "special_ad_category": "NONE",
+    "geo_needs_confirmation": false,
+    "client_description": "Homeowners ages 35–65+ who own a single-family home with a basement or crawl space within 30 miles of 5007 Industrial Road, Wall Township, NJ 07727. Reach them only in municipalities where the chance of rain over the next 24 hours is above 40%. They can fund a professional waterproofing, sump, or foundation repair and act when rain brings seepage, a musty smell, or a sump that runs more than usual. Renters, apartment tenants, commercial property managers, and homes still under construction are out.",
+    "client_description_table": {
+      "age_range": [
+        "35–65+"
+      ],
+      "gender": [
+        "All"
+      ],
+      "income": [
+        "Homeowners who can fund a professional waterproofing, sump, or foundation repair"
+      ],
+      "geo_targets": [
+        "5-mile circles on municipalities within 30 miles of 5007 Industrial Road, Wall Township, NJ 07727, only while that town's next-24-hour chance of rain is above 40%."
+      ],
+      "interests_behaviors": [
+        "Single-family homeowners with basement seepage, a sump that runs more than usual, crawl-space moisture, or a foundation leak during heavy rain"
+      ],
+      "exclusions": [
+        "Renters, apartment tenants, and commercial property managers",
+        "Homes still under construction",
+        "Staten Island"
+      ],
+      "notes": [
+        "Free, no-pressure in-home basement and crawl space inspection",
+        "Contact us now"
+      ]
+    },
+    "audience_packages": [
+      {
+        "name": "Reactive Storm-Triggered Homeowners",
+        "rationale": "One ICP. The flight turns on only for municipalities whose next-24-hour rain chance is above 40% and spends that platform's existing daily budget."
+      }
+    ],
+    "shared": {
+      "status": "ok",
+      "audiences": [
+        {
+          "name": "Reactive Storm-Triggered Homeowners",
+          "age_range": [
+            "35–65+"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Homeowners who can fund a professional waterproofing, sump, or foundation repair"
+          ],
+          "geo_targets": [
+            "5-mile circles on municipalities within 30 miles of 5007 Industrial Road, Wall Township, NJ 07727, only while that town's next-24-hour chance of rain is above 40%."
+          ],
+          "interests_behaviors": [
+            "Home and garden (Home improvement)",
+            "Home and garden (DIY)",
+            "Family",
+            "Relationship Status (Married)"
+          ],
+          "custom_audiences": [
+            "Website visitors, past 60 days",
+            "Video viewers, past 90 days",
+            "Facebook Page and Instagram engagers, past 90 days"
+          ],
+          "exclusions": [
+            "Renters, apartment tenants, and commercial property managers",
+            "Homes still under construction",
+            "Staten Island"
+          ]
+        }
+      ]
+    },
+    "meta": {
+      "status": "ok",
+      "special_ad_category": "NONE",
+      "campaign_name": "Rain | Website Leads",
+      "campaign_objective": "OUTCOME_LEADS",
+      "cta": "CONTACT_US",
+      "audiences": [
+        {
+          "name": "Reactive Storm-Triggered Homeowners",
+          "age_range": [
+            {
+              "min": 35,
+              "max": 65,
+              "label": "35–65+"
+            }
+          ],
+          "gender": [
+            {
+              "id": 0,
+              "label": "All"
+            }
+          ],
+          "income": [
+            "Homeowners who can fund a professional waterproofing, sump, or foundation repair"
+          ],
+          "geo_targets": [
+            "5-mile circles on municipalities within 30 miles of 5007 Industrial Road, Wall Township, NJ 07727, only while that town's next-24-hour chance of rain is above 40%."
+          ],
+          "interests_behaviors": [
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_home_improvement",
+              "label": "Home and garden (Home improvement)"
+            },
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_diy",
+              "label": "Home and garden (DIY)"
+            },
+            {
+              "id": "interests/family_and_relationships/family",
+              "label": "Family"
+            },
+            {
+              "id": "demographics/relationship/relationship_status_married",
+              "label": "Relationship Status (Married)"
+            }
+          ],
+          "custom_audiences": [
+            {
+              "label": "Website visitors, past 60 days"
+            },
+            {
+              "label": "Video viewers, past 90 days"
+            },
+            {
+              "label": "Facebook Page and Instagram engagers, past 90 days"
+            }
+          ],
+          "exclusions": [
+            "Renters, apartment tenants, and commercial property managers",
+            "Homes still under construction",
+            "Staten Island"
+          ],
+          "advantage_audience": false
+        }
+      ]
+    },
+    "google": {
+      "status": "ok",
+      "campaign_types": {
+        "search": false,
+        "pmax": true,
+        "dgen": false,
+        "youtube": false
+      },
+      "search": {
+        "status": "skipped",
+        "reason": "Google Search is off for this flight."
+      },
+      "pmax": {
+        "status": "ok",
+        "campaign_name": "Rain | PMax"
+      },
+      "dgen": {
+        "status": "skipped",
+        "reason": "Demand Gen is off for this flight."
+      },
+      "youtube": {
+        "status": "skipped",
+        "reason": "YouTube is off for this flight."
+      },
+      "audiences": [
+        {
+          "name": "Reactive Storm-Triggered Homeowners",
+          "campaign_types": [
+            "pmax"
+          ],
+          "age_range": [
+            {
+              "id": "AGE_RANGE_35_44",
+              "label": "35–44"
+            },
+            {
+              "id": "AGE_RANGE_45_54",
+              "label": "45–54"
+            },
+            {
+              "id": "AGE_RANGE_55_64",
+              "label": "55–64"
+            },
+            {
+              "id": "AGE_RANGE_65_UP",
+              "label": "65+"
+            }
+          ],
+          "gender": [
+            {
+              "id": "MALE",
+              "label": "Male"
+            },
+            {
+              "id": "FEMALE",
+              "label": "Female"
+            },
+            {
+              "id": "UNDETERMINED",
+              "label": "Undetermined"
+            }
+          ],
+          "income": [
+            {
+              "id": "INCOME_RANGE_90_UP",
+              "label": "Top 10%"
+            },
+            {
+              "id": "INCOME_RANGE_80_90",
+              "label": "11–20%"
+            },
+            {
+              "id": "INCOME_RANGE_70_80",
+              "label": "21–30%"
+            },
+            {
+              "id": "INCOME_RANGE_60_70",
+              "label": "31–40%"
+            },
+            {
+              "id": "INCOME_RANGE_50_60",
+              "label": "41–50%"
+            }
+          ],
+          "geo_targets": [
+            "Presence: people in or regularly in the included locations. 5-mile circles on municipalities within 30 miles of 5007 Industrial Road, Wall Township, NJ 07727, only while that town's next-24-hour chance of rain is above 40%."
+          ],
+          "interests_behaviors": [
+            {
+              "id": "detailed_demographics/homeownership_status/homeowners",
+              "label": "Homeowners"
+            },
+            {
+              "id": "detailed_demographics/marital_status/married",
+              "label": "Married"
+            },
+            {
+              "id": "in_market/home_garden/home_improvement_plumbing",
+              "label": "Home Improvement (Plumbing)"
+            },
+            {
+              "id": "affinity/home_garden/do-it-yourselfers",
+              "label": "Do-It-Yourselfers"
+            },
+            {
+              "id": "affinity/lifestyles_hobbies/family-focused",
+              "label": "Family-Focused"
+            }
+          ],
+          "search_history_seed": [
+            "basement waterproofing",
+            "basement waterproofing contractor",
+            "basement waterproofing near me",
+            "basement waterproofing companies",
+            "basement waterproofing services",
+            "basement waterproofing cost",
+            "basement sealing and waterproofing",
+            "basement waterproofing systems",
+            "basement waterproofing experts",
+            "local basement waterproofing",
+            "dry basement companies near me",
+            "foundation waterproofing near me",
+            "foundation waterproofing",
+            "foundation waterproofing services",
+            "foundation waterproofing cost",
+            "foundation wall waterproofing",
+            "waterproofing companies near me",
+            "waterproofing services",
+            "waterproofing service near me",
+            "flooded basement waterproofing",
+            "crawl space encapsulation",
+            "crawlspace encapsulation",
+            "crawl space encapsulation contractors",
+            "crawl space encapsulation service",
+            "crawl space repair",
+            "crawl space waterproofing",
+            "crawl space repair companies",
+            "basement and crawl space waterproofing",
+            "sump pump installation",
+            "sump pump battery backup",
+            "backup sump pump",
+            "backup sump pump system",
+            "replace sump pump",
+            "submersible sump pump installation",
+            "sump pump for french drain",
+            "foundation crack repair",
+            "foundation crack repair near me",
+            "leaky foundation repair",
+            "fix leaking foundation",
+            "french drain system installation",
+            "french drain basement",
+            "interior french drain",
+            "interior french drain system",
+            "french drain installation in basement",
+            "french drain for basement flooding",
+            "basement drainage system",
+            "interior basement drainage system",
+            "basement drainage companies",
+            "interior drainage system",
+            "wet basement repair",
+            "wet basement contractors near me",
+            "wet basement waterproofing",
+            "wet basement repair companies near me",
+            "leaky basement repair",
+            "fix basement leak",
+            "basement waterproofing after heavy rain",
+            "basement leaking during heavy rain",
+            "sump pump failure during rain storm",
+            "flooded basement waterproofing company",
+            "crawl space water after storm",
+            "basement french drain installation",
+            "foundation crack leak repair",
+            "wet basement repair contractors near me",
+            "backup sump pump installation",
+            "basement waterproofing Wall NJ",
+            "water in basement when it rains",
+            "basement waterproofing cost NJ",
+            "battery backup sump pump installation near me",
+            "blue umbrella waterproofing",
+            "groundworks basement waterproofing",
+            "quality 1st basement systems",
+            "rdc waterproofing monmouth",
+            "down under waterproofing",
+            "basements love us",
+            "premier basement waterproofing",
+            "a-1 basement solutions",
+            "guru waterproofing toms river",
+            "scaldino basement solutions",
+            "jersey shore crawl space",
+            "healthy way waterproofing",
+            "crawl space solutions manasquan",
+            "meridian foundation repair toms river",
+            "basement systems waterproofing"
+          ],
+          "browsing_history_seed": [
+            "https://basementwaterproofingspecialists.com/",
+            "https://drybasementhub.com/listing/crawl-space-solutions-manasquan/",
+            "https://drybasementhub.com/listing/meridian-foundation-repair-waterproofing-toms-river/",
+            "https://guruwaterproofing.com/about-us",
+            "https://rdcwaterproofing.com/basement-waterproofing-monmouth-county-nj/",
+            "https://www.basementsloveus.com/",
+            "https://www.blueumbrellawaterproofing.com/",
+            "https://www.duwaterproofing.com/about/",
+            "https://www.duwaterproofing.com/basement-waterproofing-foundation-repair-toms-river-nj",
+            "https://www.duwaterproofing.com/basement-waterproofing",
+            "https://www.groundworks.com/",
+            "https://www.homeadvisor.com/rated.NewJerseyAffordableHome.30514778.html",
+            "https://www.homeadvisor.com/rated.healthywaywaterproofingmoldremediationllc.156423212.html",
+            "https://www.quality1stbasementsystems.com/service-area/ocean-county.html",
+            "https://www.scaldinobasementsolutions.com/",
+            "https://www.basementsystems.com/company/news-and-events/22380-help-my-basement-leaks-when-it-rains.html",
+            "https://bostonrestorationgroup.com/sump-pump-failed-during-heavy-rain-what-to-do-now/",
+            "https://www.palmbld.com/blog/standing-water-crawl-space",
+            "https://www.a-1basements.com/2026/09/14/interior-french-drains-in-nj-installation-cost-and-protection/",
+            "https://www.premierbasementwaterproofingnj.com/",
+            "https://sumppumpgurus.com/backup-sump-pump-solutions/battery-backup-sump-pump-installation/",
+            "https://www.ndsu.edu/agriculture/extension/publications/electric-backup-sump-pumps-houses",
+            "https://nj1015.com/new-jersey-power-outages-after-storm/",
+            "https://www.google.com/maps/search/basement+waterproofing+near+Wall+Township,+NJ",
+            "https://dwcreative.com/2026/03/06/what-1600-homeowners-told-us-about-choosing-contractors/"
+          ],
+          "custom_audiences": [
+            {
+              "label": "Website visitors, past 60 days"
+            },
+            {
+              "label": "YouTube viewers of the rain videos, past 90 days"
+            }
+          ],
+          "exclusions": [
+            "Renters, apartment tenants, and commercial property managers",
+            "Homes still under construction",
+            "Staten Island"
+          ]
+        }
+      ]
+    },
+    "youtube_content": {
+      "status": "skipped",
+      "topics": [],
+      "placements": [],
+      "video_keywords": [],
+      "nothing_else_found": false,
+      "flag": "YouTube is not on this flight."
+    },
+    "linkedin": {
+      "status": "skipped",
+      "reason": "LinkedIn is off for this flight."
+    },
+    "lsa": {
+      "status": "skipped",
+      "reason": "LSA is not a built section on this flight."
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TikTok is off for this flight."
+    }
+  },
+  "copy": {
+    "client_slug": "waterproofing-pros",
+    "flight_slug": "rain-trigger",
+    "cta_label": "Contact us now",
+    "fixed": {
+      "status": "skipped",
+      "reason": "LinkedIn and TikTok are not on this flight.",
+      "variants": []
+    },
+    "mads": {
+      "ad_sets": [
+        {
+          "name": "MAds | Leads | Storm Homeowners",
+          "audience": "Reactive Storm-Triggered Homeowners",
+          "unit_heading": "MAds | Leads | Storm Homeowners",
+          "live_doc_tab": "MAds | Leads | Storm Homeowners",
+          "campaign_type": "website_leads",
+          "landing_page": "https://thewaterproofingpros.com/",
+          "cta": "CONTACT_US",
+          "primary_text": [
+            {
+              "text": "Rain is coming. Is your house safe? Check the basement now, then call The Waterproofing Pros for a free, no-pressure inspection before water finds a way in. Contact us now."
+            },
+            {
+              "text": "Rain is here. Is your house safe? If the sump is running or the walls look damp, check now and call us. We come by so you stay dry. Contact us now."
+            },
+            {
+              "text": "The storm is close enough to matter tonight. Walk downstairs, look at the sump and the walls, and call The Waterproofing Pros if anything is off. The inspection is free and there is no pressure to buy. Contact us now."
+            },
+            {
+              "text": "Do not wait for a puddle on the floor. Rain on the way is the moment to check the house and call a crew that comes to you. The Waterproofing Pros are family-owned in Wall, with 5.0 stars from 200+ reviews. Contact us now."
+            },
+            {
+              "text": "Rain is on the forecast, and the question is simple: is the house safe? Check the finished rooms, the storage, and the mechanicals below grade, then call us before the rain arrives. Contact us now."
+            },
+            {
+              "text": "If rain is already hitting the roof, check the basement before you settle in for the night. A sump that will not quit, or a damp line on the wall, is a reason to call now. Contact us now."
+            },
+            {
+              "text": "Rain is coming, so this is the time to ask about drainage that moves water away from the foundation. We are the only waterproofing company in New Jersey that installs the FloodBuster Pro draintile. Check now and call us. Contact us now."
+            }
+          ],
+          "headlines": [
+            {
+              "text": "Rain Is Coming. Check Now"
+            },
+            {
+              "text": "Rain Is Here. Is It Safe?"
+            },
+            {
+              "text": "Check Now and Call Us"
+            },
+            {
+              "text": "Is Your House Safe?"
+            },
+            {
+              "text": "We Come By, You Stay Dry"
+            },
+            {
+              "text": "Storm's Close. Call Us"
+            },
+            {
+              "text": "Free Check Before the Rain"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Rain's coming. Check the house."
+            },
+            {
+              "text": "Rain is here. Call us now."
+            },
+            {
+              "text": "Is your house safe tonight?"
+            },
+            {
+              "text": "We come by. You stay dry."
+            },
+            {
+              "text": "Free inspection. Call now."
+            },
+            {
+              "text": "5.0 stars. Family-owned."
+            },
+            {
+              "text": "Ask about FloodBuster Pro."
+            }
+          ]
+        }
+      ]
+    },
+    "gads": {
+      "search": {
+        "status": "skipped",
+        "reason": "Google Search is off for this flight."
+      },
+      "dgen": {
+        "status": "skipped",
+        "reason": "Demand Gen is off for this flight."
+      },
+      "youtube": {
+        "status": "skipped",
+        "reason": "YouTube is off for this flight."
+      },
+      "pmax": {
+        "status": "ok",
+        "asset_groups": [
+          {
+            "name": "GAds | PMax | Storm Homeowners",
+            "audience": "Reactive Storm-Triggered Homeowners",
+            "unit_heading": "GAds | PMax | Storm Homeowners",
+            "live_doc_tab": "GAds | PMax | Storm Homeowners",
+            "landing_page": "https://thewaterproofingpros.com/",
+            "long_headlines": [
+              {
+                "text": "Rain Is Coming. Is Your House Safe? Check Now and Call Us Before It Hits Tonight"
+              },
+              {
+                "text": "Rain Is Here. Check the Basement Now and Call the Waterproofing Pros Tonight"
+              },
+              {
+                "text": "The Storm Is Close. Is Your House Safe? Check Now, Then Call for a Free Look"
+              },
+              {
+                "text": "Rain Is on the Way. We Come by and You Stay Dry. Check the House and Call Us"
+              },
+              {
+                "text": "Do Not Wait for a Puddle. Rain Is Coming, So Check Now and Call a Wall Crew"
+              },
+              {
+                "text": "Rain Is Here. Family-Owned in Wall With 5.0 Stars and Ready When You Call Us"
+              },
+              {
+                "text": "Rain Is Coming. Ask About Interior Drainage Before Water Reaches the Foundation"
+              }
+            ],
+            "headlines": [
+              {
+                "text": "Rain Is Coming"
+              },
+              {
+                "text": "Rain Is Here"
+              },
+              {
+                "text": "Is Your House Safe?"
+              },
+              {
+                "text": "Check Now and Call Us"
+              },
+              {
+                "text": "Check the House Tonight"
+              },
+              {
+                "text": "Storm Is Close. Call Us"
+              },
+              {
+                "text": "We Come By, You Stay Dry"
+              },
+              {
+                "text": "Don't Wait on the Puddle"
+              },
+              {
+                "text": "Free Inspection"
+              },
+              {
+                "text": "No-Pressure Check"
+              },
+              {
+                "text": "Family-Owned in Wall"
+              },
+              {
+                "text": "5.0 From 200+ Reviews"
+              },
+              {
+                "text": "Call Before the Rain"
+              },
+              {
+                "text": "Look Downstairs Now"
+              },
+              {
+                "text": "Sump Running in the Rain?"
+              },
+              {
+                "text": "Protect the Basement"
+              },
+              {
+                "text": "FloodBuster Pro System"
+              },
+              {
+                "text": "Interior Drainage Help"
+              },
+              {
+                "text": "Finished Rooms at Risk"
+              },
+              {
+                "text": "Contact Us Now"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Rain is coming. Is your house safe? Check now and call us for a free inspection."
+              },
+              {
+                "text": "Rain is here. If the sump is running or the walls look damp, check now and contact us."
+              },
+              {
+                "text": "We come by, you stay dry. Call The Waterproofing Pros before this rain tests the house."
+              },
+              {
+                "text": "Do not wait for a puddle. A free, no-pressure inspection is the check while rain is close."
+              },
+              {
+                "text": "Family-owned in Wall, with 5.0 stars from 200+ reviews. Rain is close. Check now and call."
+              },
+              {
+                "text": "Finished rooms and mechanicals sit below grade. If rain is coming, check them and call us."
+              },
+              {
+                "text": "Rain on the way is the time to ask about the draintile only our crew installs in NJ."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YouTube is off for this flight."
+    },
+    "tiktok": {
+      "status": "skipped"
+    },
+    "linkedin": {
+      "status": "skipped"
+    },
+    "ab_schedule": [
+      {
+        "week": "Week 0",
+        "title": "Rain is coming versus rain is here",
+        "description": "Lead every line with the storm. Test rain-is-coming against rain-is-here, and keep the house-safety check plus Contact us now in both."
+      },
+      {
+        "week": "Week 2",
+        "title": "House-safe check versus we come by",
+        "description": "Keep the stronger rain timing and test “is your house safe, check now” against the creative line “we come by, you stay dry.”"
+      },
+      {
+        "week": "Week 4",
+        "title": "Local proof versus drainage ask",
+        "description": "Keep the winning rain line and rotate the family-owned 5.0-star proof against the interior-drainage ask."
+      }
+    ]
+  },
+  "search": {
+    "status": "ok",
+    "client_slug": "waterproofing-pros",
+    "flight_slug": "rain-trigger",
+    "search_rsa": {
+      "status": "skipped",
+      "reason": "Google Search is off for this flight. PMax only."
+    },
+    "ad_groups": [],
+    "universal": {
+      "negative_keywords": [
+        {
+          "text": "diy",
+          "match": "BROAD",
+          "reason": "DIY product or self-install"
+        },
+        {
+          "text": "how to",
+          "match": "BROAD",
+          "reason": "informational, not a hire query"
+        },
+        {
+          "text": "tutorial",
+          "match": "BROAD",
+          "reason": "informational"
+        },
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "employment"
+        },
+        {
+          "text": "careers",
+          "match": "BROAD",
+          "reason": "employment"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "employment"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "employment"
+        },
+        {
+          "text": "employment",
+          "match": "BROAD",
+          "reason": "employment"
+        },
+        {
+          "text": "glassdoor",
+          "match": "BROAD",
+          "reason": "employment research"
+        },
+        {
+          "text": "indeed",
+          "match": "BROAD",
+          "reason": "employment"
+        },
+        {
+          "text": "resume",
+          "match": "BROAD",
+          "reason": "employment"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD",
+          "reason": "employment"
+        },
+        {
+          "text": "classes",
+          "match": "BROAD",
+          "reason": "education"
+        },
+        {
+          "text": "training",
+          "match": "BROAD",
+          "reason": "education"
+        },
+        {
+          "text": "certification",
+          "match": "BROAD",
+          "reason": "education"
+        },
+        {
+          "text": "school",
+          "match": "BROAD",
+          "reason": "education"
+        },
+        {
+          "text": "license exam",
+          "match": "BROAD",
+          "reason": "education"
+        },
+        {
+          "text": "wholesale",
+          "match": "BROAD",
+          "reason": "trade buyer"
+        },
+        {
+          "text": "home depot",
+          "match": "BROAD",
+          "reason": "retail materials"
+        },
+        {
+          "text": "lowes",
+          "match": "BROAD",
+          "reason": "retail materials"
+        },
+        {
+          "text": "menards",
+          "match": "BROAD",
+          "reason": "retail materials"
+        },
+        {
+          "text": "ace hardware",
+          "match": "BROAD",
+          "reason": "retail materials"
+        },
+        {
+          "text": "amazon",
+          "match": "BROAD",
+          "reason": "retail"
+        },
+        {
+          "text": "ebay",
+          "match": "BROAD",
+          "reason": "retail"
+        },
+        {
+          "text": "walmart",
+          "match": "BROAD",
+          "reason": "retail"
+        },
+        {
+          "text": "tool rental",
+          "match": "BROAD",
+          "reason": "rental, not a homeowner hire"
+        },
+        {
+          "text": "equipment rental",
+          "match": "BROAD",
+          "reason": "rental"
+        },
+        {
+          "text": "sunbelt rentals",
+          "match": "BROAD",
+          "reason": "rental"
+        },
+        {
+          "text": "united rentals",
+          "match": "BROAD",
+          "reason": "rental"
+        },
+        {
+          "text": "used sump pump",
+          "match": "BROAD",
+          "reason": "used equipment shopper"
+        },
+        {
+          "text": "drylok",
+          "match": "BROAD",
+          "reason": "DIY paint-on sealer"
+        },
+        {
+          "text": "flex seal",
+          "match": "BROAD",
+          "reason": "DIY product"
+        },
+        {
+          "text": "hydraulic cement",
+          "match": "BROAD",
+          "reason": "DIY patch product"
+        },
+        {
+          "text": "waterproof paint",
+          "match": "BROAD",
+          "reason": "DIY coating"
+        },
+        {
+          "text": "mold removal",
+          "match": "BROAD",
+          "reason": "off-offer remediation"
+        },
+        {
+          "text": "mold remediation",
+          "match": "BROAD",
+          "reason": "off-offer; disease-adjacent"
+        },
+        {
+          "text": "black mold",
+          "match": "BROAD",
+          "reason": "disease-adjacent, off claim"
+        },
+        {
+          "text": "asbestos removal",
+          "match": "BROAD",
+          "reason": "unrelated abatement"
+        },
+        {
+          "text": "lead paint",
+          "match": "BROAD",
+          "reason": "unrelated abatement"
+        },
+        {
+          "text": "roofing contractor",
+          "match": "BROAD",
+          "reason": "unrelated trade"
+        },
+        {
+          "text": "roof leak",
+          "match": "BROAD",
+          "reason": "unrelated trade"
+        },
+        {
+          "text": "gutter cleaning",
+          "match": "BROAD",
+          "reason": "unrelated maintenance"
+        },
+        {
+          "text": "window replacement",
+          "match": "BROAD",
+          "reason": "unrelated trade"
+        },
+        {
+          "text": "plumbing supplies",
+          "match": "BROAD",
+          "reason": "retail"
+        },
+        {
+          "text": "well pump",
+          "match": "BROAD",
+          "reason": "unrelated water system"
+        },
+        {
+          "text": "sewer line",
+          "match": "BROAD",
+          "reason": "unrelated trade"
+        },
+        {
+          "text": "septic tank",
+          "match": "BROAD",
+          "reason": "unrelated trade"
+        },
+        {
+          "text": "swimming pool",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "pool pump",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "boat bilge",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "marine pump",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "aquarium pump",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "car wash",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "car detailing",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "apartment",
+          "match": "BROAD",
+          "reason": "renter, off ICP"
+        },
+        {
+          "text": "for rent",
+          "match": "BROAD",
+          "reason": "renter"
+        },
+        {
+          "text": "tenant",
+          "match": "BROAD",
+          "reason": "renter"
+        },
+        {
+          "text": "landlord",
+          "match": "BROAD",
+          "reason": "commercial/rental owner"
+        },
+        {
+          "text": "commercial building",
+          "match": "BROAD",
+          "reason": "off ICP"
+        },
+        {
+          "text": "high rise",
+          "match": "BROAD",
+          "reason": "off ICP"
+        },
+        {
+          "text": "warehouse waterproofing",
+          "match": "BROAD",
+          "reason": "off ICP"
+        },
+        {
+          "text": "water damage restoration",
+          "match": "BROAD",
+          "reason": "extraction, not this offer"
+        },
+        {
+          "text": "flood cleanup",
+          "match": "BROAD",
+          "reason": "restoration, not this offer"
+        },
+        {
+          "text": "water extraction",
+          "match": "BROAD",
+          "reason": "restoration, not this offer"
+        },
+        {
+          "text": "servpro",
+          "match": "BROAD",
+          "reason": "restoration brand, not this service"
+        },
+        {
+          "text": "fire damage",
+          "match": "BROAD",
+          "reason": "unrelated restoration"
+        },
+        {
+          "text": "smoke damage",
+          "match": "BROAD",
+          "reason": "unrelated restoration"
+        },
+        {
+          "text": "carpet cleaning",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "dumpster rental",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "junk removal",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "pest control",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "termite",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "exterminator",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "dehumidifier for sale",
+          "match": "BROAD",
+          "reason": "product shopper"
+        },
+        {
+          "text": "vapor barrier roll",
+          "match": "BROAD",
+          "reason": "DIY material"
+        },
+        {
+          "text": "perforated pipe",
+          "match": "BROAD",
+          "reason": "DIY material"
+        },
+        {
+          "text": "pvc fittings",
+          "match": "BROAD",
+          "reason": "DIY material"
+        },
+        {
+          "text": "excavator rental",
+          "match": "BROAD",
+          "reason": "equipment rental"
+        },
+        {
+          "text": "backhoe rental",
+          "match": "BROAD",
+          "reason": "equipment rental"
+        },
+        {
+          "text": "mini excavator",
+          "match": "BROAD",
+          "reason": "equipment rental"
+        },
+        {
+          "text": "lawsuit",
+          "match": "BROAD",
+          "reason": "non-buyer"
+        },
+        {
+          "text": "scam",
+          "match": "BROAD",
+          "reason": "non-buyer"
+        },
+        {
+          "text": "youtube",
+          "match": "BROAD",
+          "reason": "non-buyer"
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD",
+          "reason": "non-buyer"
+        },
+        {
+          "text": "forum",
+          "match": "BROAD",
+          "reason": "non-buyer"
+        },
+        {
+          "text": "free download",
+          "match": "BROAD",
+          "reason": "non-buyer"
+        },
+        {
+          "text": "coupon code",
+          "match": "BROAD",
+          "reason": "promo hunter"
+        },
+        {
+          "text": "0 financing",
+          "match": "BROAD",
+          "reason": "banned claim query"
+        },
+        {
+          "text": "lifetime warranty",
+          "match": "BROAD",
+          "reason": "banned claim query"
+        },
+        {
+          "text": "same day service",
+          "match": "BROAD",
+          "reason": "banned claim query"
+        },
+        {
+          "text": "24 hour",
+          "match": "BROAD",
+          "reason": "banned claim query"
+        },
+        {
+          "text": "years in business",
+          "match": "BROAD",
+          "reason": "banned claim query"
+        },
+        {
+          "text": "franchise opportunity",
+          "match": "BROAD",
+          "reason": "B2B"
+        },
+        {
+          "text": "business for sale",
+          "match": "BROAD",
+          "reason": "B2B"
+        },
+        {
+          "text": "investor relations",
+          "match": "BROAD",
+          "reason": "B2B"
+        },
+        {
+          "text": "basement ideas",
+          "match": "BROAD",
+          "reason": "design inspiration, not repair"
+        },
+        {
+          "text": "basement finishing",
+          "match": "BROAD",
+          "reason": "remodel, not this rain offer"
+        },
+        {
+          "text": "egress window",
+          "match": "BROAD",
+          "reason": "not this flight offer"
+        },
+        {
+          "text": "interior designer",
+          "match": "BROAD",
+          "reason": "unrelated"
+        },
+        {
+          "text": "real estate",
+          "match": "BROAD",
+          "reason": "unrelated"
+        }
+      ]
+    },
+    "pmax_negative_keywords": [
+      {
+        "text": "diy",
+        "match": "BROAD",
+        "reason": "DIY product or self-install"
+      },
+      {
+        "text": "how to",
+        "match": "BROAD",
+        "reason": "informational, not a hire query"
+      },
+      {
+        "text": "tutorial",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "careers",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "employment",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "glassdoor",
+        "match": "BROAD",
+        "reason": "employment research"
+      },
+      {
+        "text": "indeed",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "resume",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "classes",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "training",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "certification",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "school",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "license exam",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "wholesale",
+        "match": "BROAD",
+        "reason": "trade buyer"
+      },
+      {
+        "text": "home depot",
+        "match": "BROAD",
+        "reason": "retail materials"
+      },
+      {
+        "text": "lowes",
+        "match": "BROAD",
+        "reason": "retail materials"
+      },
+      {
+        "text": "menards",
+        "match": "BROAD",
+        "reason": "retail materials"
+      },
+      {
+        "text": "ace hardware",
+        "match": "BROAD",
+        "reason": "retail materials"
+      },
+      {
+        "text": "amazon",
+        "match": "BROAD",
+        "reason": "retail"
+      },
+      {
+        "text": "ebay",
+        "match": "BROAD",
+        "reason": "retail"
+      },
+      {
+        "text": "walmart",
+        "match": "BROAD",
+        "reason": "retail"
+      },
+      {
+        "text": "tool rental",
+        "match": "BROAD",
+        "reason": "rental, not a homeowner hire"
+      },
+      {
+        "text": "equipment rental",
+        "match": "BROAD",
+        "reason": "rental"
+      },
+      {
+        "text": "sunbelt rentals",
+        "match": "BROAD",
+        "reason": "rental"
+      },
+      {
+        "text": "united rentals",
+        "match": "BROAD",
+        "reason": "rental"
+      },
+      {
+        "text": "used sump pump",
+        "match": "BROAD",
+        "reason": "used equipment shopper"
+      },
+      {
+        "text": "drylok",
+        "match": "BROAD",
+        "reason": "DIY paint-on sealer"
+      },
+      {
+        "text": "flex seal",
+        "match": "BROAD",
+        "reason": "DIY product"
+      },
+      {
+        "text": "hydraulic cement",
+        "match": "BROAD",
+        "reason": "DIY patch product"
+      },
+      {
+        "text": "waterproof paint",
+        "match": "BROAD",
+        "reason": "DIY coating"
+      },
+      {
+        "text": "mold removal",
+        "match": "BROAD",
+        "reason": "off-offer remediation"
+      },
+      {
+        "text": "mold remediation",
+        "match": "BROAD",
+        "reason": "off-offer; disease-adjacent"
+      },
+      {
+        "text": "black mold",
+        "match": "BROAD",
+        "reason": "disease-adjacent, off claim"
+      },
+      {
+        "text": "asbestos removal",
+        "match": "BROAD",
+        "reason": "unrelated abatement"
+      },
+      {
+        "text": "lead paint",
+        "match": "BROAD",
+        "reason": "unrelated abatement"
+      },
+      {
+        "text": "roofing contractor",
+        "match": "BROAD",
+        "reason": "unrelated trade"
+      },
+      {
+        "text": "roof leak",
+        "match": "BROAD",
+        "reason": "unrelated trade"
+      },
+      {
+        "text": "gutter cleaning",
+        "match": "BROAD",
+        "reason": "unrelated maintenance"
+      },
+      {
+        "text": "window replacement",
+        "match": "BROAD",
+        "reason": "unrelated trade"
+      },
+      {
+        "text": "plumbing supplies",
+        "match": "BROAD",
+        "reason": "retail"
+      },
+      {
+        "text": "well pump",
+        "match": "BROAD",
+        "reason": "unrelated water system"
+      },
+      {
+        "text": "sewer line",
+        "match": "BROAD",
+        "reason": "unrelated trade"
+      },
+      {
+        "text": "septic tank",
+        "match": "BROAD",
+        "reason": "unrelated trade"
+      },
+      {
+        "text": "swimming pool",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "pool pump",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "boat bilge",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "marine pump",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "aquarium pump",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "car wash",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "car detailing",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "apartment",
+        "match": "BROAD",
+        "reason": "renter, off ICP"
+      },
+      {
+        "text": "for rent",
+        "match": "BROAD",
+        "reason": "renter"
+      },
+      {
+        "text": "tenant",
+        "match": "BROAD",
+        "reason": "renter"
+      },
+      {
+        "text": "landlord",
+        "match": "BROAD",
+        "reason": "commercial/rental owner"
+      },
+      {
+        "text": "commercial building",
+        "match": "BROAD",
+        "reason": "off ICP"
+      },
+      {
+        "text": "high rise",
+        "match": "BROAD",
+        "reason": "off ICP"
+      },
+      {
+        "text": "warehouse waterproofing",
+        "match": "BROAD",
+        "reason": "off ICP"
+      },
+      {
+        "text": "water damage restoration",
+        "match": "BROAD",
+        "reason": "extraction, not this offer"
+      },
+      {
+        "text": "flood cleanup",
+        "match": "BROAD",
+        "reason": "restoration, not this offer"
+      },
+      {
+        "text": "water extraction",
+        "match": "BROAD",
+        "reason": "restoration, not this offer"
+      },
+      {
+        "text": "servpro",
+        "match": "BROAD",
+        "reason": "restoration brand, not this service"
+      },
+      {
+        "text": "fire damage",
+        "match": "BROAD",
+        "reason": "unrelated restoration"
+      },
+      {
+        "text": "smoke damage",
+        "match": "BROAD",
+        "reason": "unrelated restoration"
+      },
+      {
+        "text": "carpet cleaning",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "dumpster rental",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "junk removal",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "pest control",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "termite",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "exterminator",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "dehumidifier for sale",
+        "match": "BROAD",
+        "reason": "product shopper"
+      },
+      {
+        "text": "vapor barrier roll",
+        "match": "BROAD",
+        "reason": "DIY material"
+      },
+      {
+        "text": "perforated pipe",
+        "match": "BROAD",
+        "reason": "DIY material"
+      },
+      {
+        "text": "pvc fittings",
+        "match": "BROAD",
+        "reason": "DIY material"
+      },
+      {
+        "text": "excavator rental",
+        "match": "BROAD",
+        "reason": "equipment rental"
+      },
+      {
+        "text": "backhoe rental",
+        "match": "BROAD",
+        "reason": "equipment rental"
+      },
+      {
+        "text": "mini excavator",
+        "match": "BROAD",
+        "reason": "equipment rental"
+      },
+      {
+        "text": "lawsuit",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "scam",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "youtube",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "reddit",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "forum",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "free download",
+        "match": "BROAD",
+        "reason": "non-buyer"
+      },
+      {
+        "text": "coupon code",
+        "match": "BROAD",
+        "reason": "promo hunter"
+      },
+      {
+        "text": "0 financing",
+        "match": "BROAD",
+        "reason": "banned claim query"
+      },
+      {
+        "text": "lifetime warranty",
+        "match": "BROAD",
+        "reason": "banned claim query"
+      },
+      {
+        "text": "same day service",
+        "match": "BROAD",
+        "reason": "banned claim query"
+      },
+      {
+        "text": "24 hour",
+        "match": "BROAD",
+        "reason": "banned claim query"
+      },
+      {
+        "text": "years in business",
+        "match": "BROAD",
+        "reason": "banned claim query"
+      },
+      {
+        "text": "franchise opportunity",
+        "match": "BROAD",
+        "reason": "B2B"
+      },
+      {
+        "text": "business for sale",
+        "match": "BROAD",
+        "reason": "B2B"
+      },
+      {
+        "text": "investor relations",
+        "match": "BROAD",
+        "reason": "B2B"
+      },
+      {
+        "text": "basement ideas",
+        "match": "BROAD",
+        "reason": "design inspiration, not repair"
+      },
+      {
+        "text": "basement finishing",
+        "match": "BROAD",
+        "reason": "remodel, not this rain offer"
+      },
+      {
+        "text": "egress window",
+        "match": "BROAD",
+        "reason": "not this flight offer"
+      },
+      {
+        "text": "interior designer",
+        "match": "BROAD",
+        "reason": "unrelated"
+      },
+      {
+        "text": "real estate",
+        "match": "BROAD",
+        "reason": "unrelated"
+      }
+    ],
+    "pmax_asset_groups": [
+      {
+        "name": "Reactive Storm-Triggered Homeowners | Rain",
+        "audience": "Reactive Storm-Triggered Homeowners",
+        "theme": "Rain",
+        "topic": "Rain",
+        "asset_group_name": "Reactive Storm-Triggered Homeowners | Rain",
+        "landing_page": "https://thewaterproofingpros.com/",
+        "live_doc_tab": "GAds | PMax | Storm Homeowners",
+        "campaign_name": "Rain | PMax",
+        "search_themes": [
+          "basement waterproofing",
+          "basement waterproofing contractor",
+          "basement waterproofing near me",
+          "basement waterproofing companies",
+          "basement waterproofing services",
+          "basement waterproofing cost",
+          "basement sealing and waterproofing",
+          "basement waterproofing systems",
+          "basement waterproofing experts",
+          "dry basement companies near me",
+          "foundation waterproofing near me",
+          "foundation waterproofing",
+          "foundation waterproofing services",
+          "foundation waterproofing cost",
+          "foundation wall waterproofing",
+          "waterproofing companies near me",
+          "waterproofing services",
+          "waterproofing service near me",
+          "flooded basement waterproofing",
+          "crawl space encapsulation",
+          "crawlspace encapsulation",
+          "crawl space encapsulation contractors",
+          "crawl space encapsulation service",
+          "crawl space repair",
+          "crawl space waterproofing",
+          "crawl space repair companies",
+          "basement and crawl space waterproofing",
+          "sump pump installation",
+          "sump pump battery backup",
+          "backup sump pump",
+          "backup sump pump system",
+          "replace sump pump",
+          "submersible sump pump installation",
+          "sump pump for french drain",
+          "foundation crack repair",
+          "foundation crack repair near me",
+          "leaky foundation repair",
+          "fix leaking foundation",
+          "french drain system installation",
+          "french drain basement",
+          "interior french drain",
+          "french drain for basement flooding",
+          "basement drainage system",
+          "basement drainage companies",
+          "interior drainage system",
+          "wet basement repair",
+          "wet basement contractors near me",
+          "wet basement waterproofing",
+          "leaky basement repair",
+          "fix basement leak"
+        ],
+        "negative_keywords": [
+          {
+            "text": "diy",
+            "match": "BROAD",
+            "reason": "DIY product or self-install"
+          },
+          {
+            "text": "how to",
+            "match": "BROAD",
+            "reason": "informational, not a hire query"
+          },
+          {
+            "text": "tutorial",
+            "match": "BROAD",
+            "reason": "informational"
+          },
+          {
+            "text": "jobs",
+            "match": "BROAD",
+            "reason": "employment"
+          },
+          {
+            "text": "careers",
+            "match": "BROAD",
+            "reason": "employment"
+          },
+          {
+            "text": "hiring",
+            "match": "BROAD",
+            "reason": "employment"
+          },
+          {
+            "text": "salary",
+            "match": "BROAD",
+            "reason": "employment"
+          },
+          {
+            "text": "employment",
+            "match": "BROAD",
+            "reason": "employment"
+          },
+          {
+            "text": "glassdoor",
+            "match": "BROAD",
+            "reason": "employment research"
+          },
+          {
+            "text": "indeed",
+            "match": "BROAD",
+            "reason": "employment"
+          },
+          {
+            "text": "resume",
+            "match": "BROAD",
+            "reason": "employment"
+          },
+          {
+            "text": "internship",
+            "match": "BROAD",
+            "reason": "employment"
+          },
+          {
+            "text": "classes",
+            "match": "BROAD",
+            "reason": "education"
+          },
+          {
+            "text": "training",
+            "match": "BROAD",
+            "reason": "education"
+          },
+          {
+            "text": "certification",
+            "match": "BROAD",
+            "reason": "education"
+          },
+          {
+            "text": "school",
+            "match": "BROAD",
+            "reason": "education"
+          },
+          {
+            "text": "license exam",
+            "match": "BROAD",
+            "reason": "education"
+          },
+          {
+            "text": "wholesale",
+            "match": "BROAD",
+            "reason": "trade buyer"
+          },
+          {
+            "text": "home depot",
+            "match": "BROAD",
+            "reason": "retail materials"
+          },
+          {
+            "text": "lowes",
+            "match": "BROAD",
+            "reason": "retail materials"
+          },
+          {
+            "text": "menards",
+            "match": "BROAD",
+            "reason": "retail materials"
+          },
+          {
+            "text": "ace hardware",
+            "match": "BROAD",
+            "reason": "retail materials"
+          },
+          {
+            "text": "amazon",
+            "match": "BROAD",
+            "reason": "retail"
+          },
+          {
+            "text": "ebay",
+            "match": "BROAD",
+            "reason": "retail"
+          },
+          {
+            "text": "walmart",
+            "match": "BROAD",
+            "reason": "retail"
+          },
+          {
+            "text": "tool rental",
+            "match": "BROAD",
+            "reason": "rental, not a homeowner hire"
+          },
+          {
+            "text": "equipment rental",
+            "match": "BROAD",
+            "reason": "rental"
+          },
+          {
+            "text": "sunbelt rentals",
+            "match": "BROAD",
+            "reason": "rental"
+          },
+          {
+            "text": "united rentals",
+            "match": "BROAD",
+            "reason": "rental"
+          },
+          {
+            "text": "used sump pump",
+            "match": "BROAD",
+            "reason": "used equipment shopper"
+          },
+          {
+            "text": "drylok",
+            "match": "BROAD",
+            "reason": "DIY paint-on sealer"
+          },
+          {
+            "text": "flex seal",
+            "match": "BROAD",
+            "reason": "DIY product"
+          },
+          {
+            "text": "hydraulic cement",
+            "match": "BROAD",
+            "reason": "DIY patch product"
+          },
+          {
+            "text": "waterproof paint",
+            "match": "BROAD",
+            "reason": "DIY coating"
+          },
+          {
+            "text": "mold removal",
+            "match": "BROAD",
+            "reason": "off-offer remediation"
+          },
+          {
+            "text": "mold remediation",
+            "match": "BROAD",
+            "reason": "off-offer; disease-adjacent"
+          },
+          {
+            "text": "black mold",
+            "match": "BROAD",
+            "reason": "disease-adjacent, off claim"
+          },
+          {
+            "text": "asbestos removal",
+            "match": "BROAD",
+            "reason": "unrelated abatement"
+          },
+          {
+            "text": "lead paint",
+            "match": "BROAD",
+            "reason": "unrelated abatement"
+          },
+          {
+            "text": "roofing contractor",
+            "match": "BROAD",
+            "reason": "unrelated trade"
+          },
+          {
+            "text": "roof leak",
+            "match": "BROAD",
+            "reason": "unrelated trade"
+          },
+          {
+            "text": "gutter cleaning",
+            "match": "BROAD",
+            "reason": "unrelated maintenance"
+          },
+          {
+            "text": "window replacement",
+            "match": "BROAD",
+            "reason": "unrelated trade"
+          },
+          {
+            "text": "plumbing supplies",
+            "match": "BROAD",
+            "reason": "retail"
+          },
+          {
+            "text": "well pump",
+            "match": "BROAD",
+            "reason": "unrelated water system"
+          },
+          {
+            "text": "sewer line",
+            "match": "BROAD",
+            "reason": "unrelated trade"
+          },
+          {
+            "text": "septic tank",
+            "match": "BROAD",
+            "reason": "unrelated trade"
+          },
+          {
+            "text": "swimming pool",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "pool pump",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "boat bilge",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "marine pump",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "aquarium pump",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "car wash",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "car detailing",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "apartment",
+            "match": "BROAD",
+            "reason": "renter, off ICP"
+          },
+          {
+            "text": "for rent",
+            "match": "BROAD",
+            "reason": "renter"
+          },
+          {
+            "text": "tenant",
+            "match": "BROAD",
+            "reason": "renter"
+          },
+          {
+            "text": "landlord",
+            "match": "BROAD",
+            "reason": "commercial/rental owner"
+          },
+          {
+            "text": "commercial building",
+            "match": "BROAD",
+            "reason": "off ICP"
+          },
+          {
+            "text": "high rise",
+            "match": "BROAD",
+            "reason": "off ICP"
+          },
+          {
+            "text": "warehouse waterproofing",
+            "match": "BROAD",
+            "reason": "off ICP"
+          },
+          {
+            "text": "water damage restoration",
+            "match": "BROAD",
+            "reason": "extraction, not this offer"
+          },
+          {
+            "text": "flood cleanup",
+            "match": "BROAD",
+            "reason": "restoration, not this offer"
+          },
+          {
+            "text": "water extraction",
+            "match": "BROAD",
+            "reason": "restoration, not this offer"
+          },
+          {
+            "text": "servpro",
+            "match": "BROAD",
+            "reason": "restoration brand, not this service"
+          },
+          {
+            "text": "fire damage",
+            "match": "BROAD",
+            "reason": "unrelated restoration"
+          },
+          {
+            "text": "smoke damage",
+            "match": "BROAD",
+            "reason": "unrelated restoration"
+          },
+          {
+            "text": "carpet cleaning",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "dumpster rental",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "junk removal",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "pest control",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "termite",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "exterminator",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "dehumidifier for sale",
+            "match": "BROAD",
+            "reason": "product shopper"
+          },
+          {
+            "text": "vapor barrier roll",
+            "match": "BROAD",
+            "reason": "DIY material"
+          },
+          {
+            "text": "perforated pipe",
+            "match": "BROAD",
+            "reason": "DIY material"
+          },
+          {
+            "text": "pvc fittings",
+            "match": "BROAD",
+            "reason": "DIY material"
+          },
+          {
+            "text": "excavator rental",
+            "match": "BROAD",
+            "reason": "equipment rental"
+          },
+          {
+            "text": "backhoe rental",
+            "match": "BROAD",
+            "reason": "equipment rental"
+          },
+          {
+            "text": "mini excavator",
+            "match": "BROAD",
+            "reason": "equipment rental"
+          },
+          {
+            "text": "lawsuit",
+            "match": "BROAD",
+            "reason": "non-buyer"
+          },
+          {
+            "text": "scam",
+            "match": "BROAD",
+            "reason": "non-buyer"
+          },
+          {
+            "text": "youtube",
+            "match": "BROAD",
+            "reason": "non-buyer"
+          },
+          {
+            "text": "reddit",
+            "match": "BROAD",
+            "reason": "non-buyer"
+          },
+          {
+            "text": "forum",
+            "match": "BROAD",
+            "reason": "non-buyer"
+          },
+          {
+            "text": "free download",
+            "match": "BROAD",
+            "reason": "non-buyer"
+          },
+          {
+            "text": "coupon code",
+            "match": "BROAD",
+            "reason": "promo hunter"
+          },
+          {
+            "text": "0 financing",
+            "match": "BROAD",
+            "reason": "banned claim query"
+          },
+          {
+            "text": "lifetime warranty",
+            "match": "BROAD",
+            "reason": "banned claim query"
+          },
+          {
+            "text": "same day service",
+            "match": "BROAD",
+            "reason": "banned claim query"
+          },
+          {
+            "text": "24 hour",
+            "match": "BROAD",
+            "reason": "banned claim query"
+          },
+          {
+            "text": "years in business",
+            "match": "BROAD",
+            "reason": "banned claim query"
+          },
+          {
+            "text": "franchise opportunity",
+            "match": "BROAD",
+            "reason": "B2B"
+          },
+          {
+            "text": "business for sale",
+            "match": "BROAD",
+            "reason": "B2B"
+          },
+          {
+            "text": "investor relations",
+            "match": "BROAD",
+            "reason": "B2B"
+          },
+          {
+            "text": "basement ideas",
+            "match": "BROAD",
+            "reason": "design inspiration, not repair"
+          },
+          {
+            "text": "basement finishing",
+            "match": "BROAD",
+            "reason": "remodel, not this rain offer"
+          },
+          {
+            "text": "egress window",
+            "match": "BROAD",
+            "reason": "not this flight offer"
+          },
+          {
+            "text": "interior designer",
+            "match": "BROAD",
+            "reason": "unrelated"
+          },
+          {
+            "text": "real estate",
+            "match": "BROAD",
+            "reason": "unrelated"
+          }
+        ]
+      }
+    ],
+    "pmax": {
+      "asset_groups": [
+        {
+          "name": "Reactive Storm-Triggered Homeowners | Rain",
+          "audience": "Reactive Storm-Triggered Homeowners",
+          "theme": "Rain",
+          "topic": "Rain",
+          "asset_group_name": "Reactive Storm-Triggered Homeowners | Rain",
+          "landing_page": "https://thewaterproofingpros.com/",
+          "live_doc_tab": "GAds | PMax | Storm Homeowners",
+          "campaign_name": "Rain | PMax",
+          "search_themes": [
+            "basement waterproofing",
+            "basement waterproofing contractor",
+            "basement waterproofing near me",
+            "basement waterproofing companies",
+            "basement waterproofing services",
+            "basement waterproofing cost",
+            "basement sealing and waterproofing",
+            "basement waterproofing systems",
+            "basement waterproofing experts",
+            "dry basement companies near me",
+            "foundation waterproofing near me",
+            "foundation waterproofing",
+            "foundation waterproofing services",
+            "foundation waterproofing cost",
+            "foundation wall waterproofing",
+            "waterproofing companies near me",
+            "waterproofing services",
+            "waterproofing service near me",
+            "flooded basement waterproofing",
+            "crawl space encapsulation",
+            "crawlspace encapsulation",
+            "crawl space encapsulation contractors",
+            "crawl space encapsulation service",
+            "crawl space repair",
+            "crawl space waterproofing",
+            "crawl space repair companies",
+            "basement and crawl space waterproofing",
+            "sump pump installation",
+            "sump pump battery backup",
+            "backup sump pump",
+            "backup sump pump system",
+            "replace sump pump",
+            "submersible sump pump installation",
+            "sump pump for french drain",
+            "foundation crack repair",
+            "foundation crack repair near me",
+            "leaky foundation repair",
+            "fix leaking foundation",
+            "french drain system installation",
+            "french drain basement",
+            "interior french drain",
+            "french drain for basement flooding",
+            "basement drainage system",
+            "basement drainage companies",
+            "interior drainage system",
+            "wet basement repair",
+            "wet basement contractors near me",
+            "wet basement waterproofing",
+            "leaky basement repair",
+            "fix basement leak"
+          ],
+          "negative_keywords": [
+            {
+              "text": "diy",
+              "match": "BROAD",
+              "reason": "DIY product or self-install"
+            },
+            {
+              "text": "how to",
+              "match": "BROAD",
+              "reason": "informational, not a hire query"
+            },
+            {
+              "text": "tutorial",
+              "match": "BROAD",
+              "reason": "informational"
+            },
+            {
+              "text": "jobs",
+              "match": "BROAD",
+              "reason": "employment"
+            },
+            {
+              "text": "careers",
+              "match": "BROAD",
+              "reason": "employment"
+            },
+            {
+              "text": "hiring",
+              "match": "BROAD",
+              "reason": "employment"
+            },
+            {
+              "text": "salary",
+              "match": "BROAD",
+              "reason": "employment"
+            },
+            {
+              "text": "employment",
+              "match": "BROAD",
+              "reason": "employment"
+            },
+            {
+              "text": "glassdoor",
+              "match": "BROAD",
+              "reason": "employment research"
+            },
+            {
+              "text": "indeed",
+              "match": "BROAD",
+              "reason": "employment"
+            },
+            {
+              "text": "resume",
+              "match": "BROAD",
+              "reason": "employment"
+            },
+            {
+              "text": "internship",
+              "match": "BROAD",
+              "reason": "employment"
+            },
+            {
+              "text": "classes",
+              "match": "BROAD",
+              "reason": "education"
+            },
+            {
+              "text": "training",
+              "match": "BROAD",
+              "reason": "education"
+            },
+            {
+              "text": "certification",
+              "match": "BROAD",
+              "reason": "education"
+            },
+            {
+              "text": "school",
+              "match": "BROAD",
+              "reason": "education"
+            },
+            {
+              "text": "license exam",
+              "match": "BROAD",
+              "reason": "education"
+            },
+            {
+              "text": "wholesale",
+              "match": "BROAD",
+              "reason": "trade buyer"
+            },
+            {
+              "text": "home depot",
+              "match": "BROAD",
+              "reason": "retail materials"
+            },
+            {
+              "text": "lowes",
+              "match": "BROAD",
+              "reason": "retail materials"
+            },
+            {
+              "text": "menards",
+              "match": "BROAD",
+              "reason": "retail materials"
+            },
+            {
+              "text": "ace hardware",
+              "match": "BROAD",
+              "reason": "retail materials"
+            },
+            {
+              "text": "amazon",
+              "match": "BROAD",
+              "reason": "retail"
+            },
+            {
+              "text": "ebay",
+              "match": "BROAD",
+              "reason": "retail"
+            },
+            {
+              "text": "walmart",
+              "match": "BROAD",
+              "reason": "retail"
+            },
+            {
+              "text": "tool rental",
+              "match": "BROAD",
+              "reason": "rental, not a homeowner hire"
+            },
+            {
+              "text": "equipment rental",
+              "match": "BROAD",
+              "reason": "rental"
+            },
+            {
+              "text": "sunbelt rentals",
+              "match": "BROAD",
+              "reason": "rental"
+            },
+            {
+              "text": "united rentals",
+              "match": "BROAD",
+              "reason": "rental"
+            },
+            {
+              "text": "used sump pump",
+              "match": "BROAD",
+              "reason": "used equipment shopper"
+            },
+            {
+              "text": "drylok",
+              "match": "BROAD",
+              "reason": "DIY paint-on sealer"
+            },
+            {
+              "text": "flex seal",
+              "match": "BROAD",
+              "reason": "DIY product"
+            },
+            {
+              "text": "hydraulic cement",
+              "match": "BROAD",
+              "reason": "DIY patch product"
+            },
+            {
+              "text": "waterproof paint",
+              "match": "BROAD",
+              "reason": "DIY coating"
+            },
+            {
+              "text": "mold removal",
+              "match": "BROAD",
+              "reason": "off-offer remediation"
+            },
+            {
+              "text": "mold remediation",
+              "match": "BROAD",
+              "reason": "off-offer; disease-adjacent"
+            },
+            {
+              "text": "black mold",
+              "match": "BROAD",
+              "reason": "disease-adjacent, off claim"
+            },
+            {
+              "text": "asbestos removal",
+              "match": "BROAD",
+              "reason": "unrelated abatement"
+            },
+            {
+              "text": "lead paint",
+              "match": "BROAD",
+              "reason": "unrelated abatement"
+            },
+            {
+              "text": "roofing contractor",
+              "match": "BROAD",
+              "reason": "unrelated trade"
+            },
+            {
+              "text": "roof leak",
+              "match": "BROAD",
+              "reason": "unrelated trade"
+            },
+            {
+              "text": "gutter cleaning",
+              "match": "BROAD",
+              "reason": "unrelated maintenance"
+            },
+            {
+              "text": "window replacement",
+              "match": "BROAD",
+              "reason": "unrelated trade"
+            },
+            {
+              "text": "plumbing supplies",
+              "match": "BROAD",
+              "reason": "retail"
+            },
+            {
+              "text": "well pump",
+              "match": "BROAD",
+              "reason": "unrelated water system"
+            },
+            {
+              "text": "sewer line",
+              "match": "BROAD",
+              "reason": "unrelated trade"
+            },
+            {
+              "text": "septic tank",
+              "match": "BROAD",
+              "reason": "unrelated trade"
+            },
+            {
+              "text": "swimming pool",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "pool pump",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "boat bilge",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "marine pump",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "aquarium pump",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "car wash",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "car detailing",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "apartment",
+              "match": "BROAD",
+              "reason": "renter, off ICP"
+            },
+            {
+              "text": "for rent",
+              "match": "BROAD",
+              "reason": "renter"
+            },
+            {
+              "text": "tenant",
+              "match": "BROAD",
+              "reason": "renter"
+            },
+            {
+              "text": "landlord",
+              "match": "BROAD",
+              "reason": "commercial/rental owner"
+            },
+            {
+              "text": "commercial building",
+              "match": "BROAD",
+              "reason": "off ICP"
+            },
+            {
+              "text": "high rise",
+              "match": "BROAD",
+              "reason": "off ICP"
+            },
+            {
+              "text": "warehouse waterproofing",
+              "match": "BROAD",
+              "reason": "off ICP"
+            },
+            {
+              "text": "water damage restoration",
+              "match": "BROAD",
+              "reason": "extraction, not this offer"
+            },
+            {
+              "text": "flood cleanup",
+              "match": "BROAD",
+              "reason": "restoration, not this offer"
+            },
+            {
+              "text": "water extraction",
+              "match": "BROAD",
+              "reason": "restoration, not this offer"
+            },
+            {
+              "text": "servpro",
+              "match": "BROAD",
+              "reason": "restoration brand, not this service"
+            },
+            {
+              "text": "fire damage",
+              "match": "BROAD",
+              "reason": "unrelated restoration"
+            },
+            {
+              "text": "smoke damage",
+              "match": "BROAD",
+              "reason": "unrelated restoration"
+            },
+            {
+              "text": "carpet cleaning",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "dumpster rental",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "junk removal",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "pest control",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "termite",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "exterminator",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "dehumidifier for sale",
+              "match": "BROAD",
+              "reason": "product shopper"
+            },
+            {
+              "text": "vapor barrier roll",
+              "match": "BROAD",
+              "reason": "DIY material"
+            },
+            {
+              "text": "perforated pipe",
+              "match": "BROAD",
+              "reason": "DIY material"
+            },
+            {
+              "text": "pvc fittings",
+              "match": "BROAD",
+              "reason": "DIY material"
+            },
+            {
+              "text": "excavator rental",
+              "match": "BROAD",
+              "reason": "equipment rental"
+            },
+            {
+              "text": "backhoe rental",
+              "match": "BROAD",
+              "reason": "equipment rental"
+            },
+            {
+              "text": "mini excavator",
+              "match": "BROAD",
+              "reason": "equipment rental"
+            },
+            {
+              "text": "lawsuit",
+              "match": "BROAD",
+              "reason": "non-buyer"
+            },
+            {
+              "text": "scam",
+              "match": "BROAD",
+              "reason": "non-buyer"
+            },
+            {
+              "text": "youtube",
+              "match": "BROAD",
+              "reason": "non-buyer"
+            },
+            {
+              "text": "reddit",
+              "match": "BROAD",
+              "reason": "non-buyer"
+            },
+            {
+              "text": "forum",
+              "match": "BROAD",
+              "reason": "non-buyer"
+            },
+            {
+              "text": "free download",
+              "match": "BROAD",
+              "reason": "non-buyer"
+            },
+            {
+              "text": "coupon code",
+              "match": "BROAD",
+              "reason": "promo hunter"
+            },
+            {
+              "text": "0 financing",
+              "match": "BROAD",
+              "reason": "banned claim query"
+            },
+            {
+              "text": "lifetime warranty",
+              "match": "BROAD",
+              "reason": "banned claim query"
+            },
+            {
+              "text": "same day service",
+              "match": "BROAD",
+              "reason": "banned claim query"
+            },
+            {
+              "text": "24 hour",
+              "match": "BROAD",
+              "reason": "banned claim query"
+            },
+            {
+              "text": "years in business",
+              "match": "BROAD",
+              "reason": "banned claim query"
+            },
+            {
+              "text": "franchise opportunity",
+              "match": "BROAD",
+              "reason": "B2B"
+            },
+            {
+              "text": "business for sale",
+              "match": "BROAD",
+              "reason": "B2B"
+            },
+            {
+              "text": "investor relations",
+              "match": "BROAD",
+              "reason": "B2B"
+            },
+            {
+              "text": "basement ideas",
+              "match": "BROAD",
+              "reason": "design inspiration, not repair"
+            },
+            {
+              "text": "basement finishing",
+              "match": "BROAD",
+              "reason": "remodel, not this rain offer"
+            },
+            {
+              "text": "egress window",
+              "match": "BROAD",
+              "reason": "not this flight offer"
+            },
+            {
+              "text": "interior designer",
+              "match": "BROAD",
+              "reason": "unrelated"
+            },
+            {
+              "text": "real estate",
+              "match": "BROAD",
+              "reason": "unrelated"
+            }
+          ]
+        }
+      ]
+    },
+    "search_themes": [
+      "basement waterproofing",
+      "basement waterproofing contractor",
+      "basement waterproofing near me",
+      "basement waterproofing companies",
+      "basement waterproofing services",
+      "basement waterproofing cost",
+      "basement sealing and waterproofing",
+      "basement waterproofing systems",
+      "basement waterproofing experts",
+      "dry basement companies near me",
+      "foundation waterproofing near me",
+      "foundation waterproofing",
+      "foundation waterproofing services",
+      "foundation waterproofing cost",
+      "foundation wall waterproofing",
+      "waterproofing companies near me",
+      "waterproofing services",
+      "waterproofing service near me",
+      "flooded basement waterproofing",
+      "crawl space encapsulation",
+      "crawlspace encapsulation",
+      "crawl space encapsulation contractors",
+      "crawl space encapsulation service",
+      "crawl space repair",
+      "crawl space waterproofing",
+      "crawl space repair companies",
+      "basement and crawl space waterproofing",
+      "sump pump installation",
+      "sump pump battery backup",
+      "backup sump pump",
+      "backup sump pump system",
+      "replace sump pump",
+      "submersible sump pump installation",
+      "sump pump for french drain",
+      "foundation crack repair",
+      "foundation crack repair near me",
+      "leaky foundation repair",
+      "fix leaking foundation",
+      "french drain system installation",
+      "french drain basement",
+      "interior french drain",
+      "french drain for basement flooding",
+      "basement drainage system",
+      "basement drainage companies",
+      "interior drainage system",
+      "wet basement repair",
+      "wet basement contractors near me",
+      "wet basement waterproofing",
+      "leaky basement repair",
+      "fix basement leak"
+    ],
+    "assets": {
+      "callouts": [
+        {
+          "text": "Free In-Home Inspection"
+        },
+        {
+          "text": "Family-Owned Local Team"
+        },
+        {
+          "text": "Basement Waterproofing"
+        },
+        {
+          "text": "Crawl Space Solutions"
+        },
+        {
+          "text": "Sump Pump Installation"
+        },
+        {
+          "text": "NJ Licensed Contractor"
+        },
+        {
+          "text": "We Come By, You Stay Dry"
+        },
+        {
+          "text": "Foundation Repair Help"
+        }
+      ],
+      "structured_snippets": [
+        {
+          "header": "Service catalog",
+          "values": [
+            "Basement Waterproofing",
+            "Sump Pump Systems",
+            "Foundation Repair",
+            "Crawl Space Encapsulation",
+            "Interior Drainage",
+            "Free Home Inspection"
+          ]
+        },
+        {
+          "header": "Types",
+          "values": [
+            "Interior Drainage",
+            "Exterior Sealing",
+            "Sump Pump Systems",
+            "Foundation Crack Repair",
+            "Basement Dig-Outs",
+            "Crawl Space Barriers"
+          ]
+        }
+      ],
+      "sitelinks": [
+        {
+          "link_text": "Basement Waterproofing",
+          "description1": "Wet Basement and Foundation Help",
+          "description2": "Interior Drainage and Sump Pumps",
+          "url": "https://thewaterproofingpros.com/basement-waterproofing/"
+        },
+        {
+          "link_text": "Free Home Inspection",
+          "description1": "No-Pressure In-Home Visit",
+          "description2": "Talk Through What You Are Seeing",
+          "url": "https://thewaterproofingpros.com/contact/"
+        },
+        {
+          "link_text": "About Our Team",
+          "description1": "Family-Owned in Wall, NJ",
+          "description2": "Local Waterproofing Specialists",
+          "url": "https://thewaterproofingpros.com/about-us/"
+        },
+        {
+          "link_text": "Service Area",
+          "description1": "New Jersey and Eastern PA",
+          "description2": "Homeowners Across the Region",
+          "url": "https://thewaterproofingpros.com/service-area/"
+        },
+        {
+          "link_text": "Why Choose Us",
+          "description1": "A Local Family-Owned Team",
+          "description2": "Calm Help for a Wet Basement",
+          "url": "https://thewaterproofingpros.com/why-choose-us/"
+        },
+        {
+          "link_text": "Contact Us Now",
+          "description1": "Start With a Conversation",
+          "description2": "Call or Send a Note Today",
+          "url": "https://thewaterproofingpros.com/contact/"
+        }
+      ],
+      "call_extension": {
+        "phone_number": "(732) 500-2616",
+        "country_code": "US",
+        "source": "https://thewaterproofingpros.com/contact/"
+      }
+    },
+    "keyword_source": "clients/waterproofing-pros/briefs/rain-trigger/keywords.json",
+    "themes_dropped_for_max_50": [
+      {
+        "text": "local basement waterproofing",
+        "reason": "PMax search theme cap is 50; dropped the lower-volume near-duplicate"
+      },
+      {
+        "text": "interior french drain system",
+        "reason": "PMax search theme cap is 50; dropped the lower-volume near-duplicate"
+      },
+      {
+        "text": "french drain installation in basement",
+        "reason": "PMax search theme cap is 50; dropped the lower-volume near-duplicate"
+      },
+      {
+        "text": "interior basement drainage system",
+        "reason": "PMax search theme cap is 50; dropped the lower-volume near-duplicate"
+      },
+      {
+        "text": "wet basement repair companies near me",
+        "reason": "PMax search theme cap is 50; dropped the lower-volume near-duplicate"
+      }
+    ]
+  },
+  "qa": {
+    "passed": true,
+    "failures": [],
+    "warnings": []
+  },
+  "recommendations": {
+    "channels": [
+      {
+        "channel": "Google Local Services Ads",
+        "suggested_budget": "Leave the existing LSA daily budget at $378. It is not part of the $164.38 rain pool.",
+        "rationale": "Google Ads Scripts cannot pause Local Services. On a rain day the rain PMax takes the Search + PMax $164.38 and LSA keeps spending, so total account spend is not flat unless LSA is paused by hand. LSA also carries the '24 hours' profile line; confirm or correct it there.",
+        "source": "BRIEF_MEMORY.md live Google read 2026-09-30 (customer 1173238911, LSA campaign 23045604477 at $378/day); https://adstransparency.google.com/advertiser/AR17152212498011652097?region=US"
+      },
+      {
+        "channel": "Google Search (existing always-on campaign)",
+        "suggested_budget": "Recommendation only. Consider keeping the existing Search campaign live during rain mode, even at a reduced share of the $164.38, rather than pausing it.",
+        "rationale": "Search queries that exactly match a Search keyword take priority over PMax, and PMax search themes (up to 50 per asset group) rank the same as phrase and broad keywords. When Search is paused, PMax takes all of that query traffic. Separately, Google advises against frequent status changes on PMax (learning can take up to 3 weeks). Pausing Search on every rain day hands peak-intent 'basement leaking' queries to a PMax that keeps re-learning. An industry guide for waterproofing says to raise always-on budgets on storm days rather than switching new campaigns on. Search is not a built section of this flight; this is the parent's call.",
+        "source": "https://support.google.com/google-ads/answer/13810170 ; https://support.google.com/google-ads/answer/14767319 ; https://support.google.com/google-ads/answer/11385582 ; https://support.google.com/google-ads/answer/13020501 ; https://www.elev8operations.com/guides/how-to-get-more-basement-waterproofing-leads-2026"
+      },
+      {
+        "channel": "Nextdoor",
+        "suggested_budget": "Do not fund from this flight. Test only with incremental budget.",
+        "rationale": "Neighbor posts about street flooding match the rain trigger. Nextdoor Ads Manager targets by city or ZIP with homeownership filters, and its 'Neighbor Conversations' placement shows ads inside relevant threads such as home-repair discussions. Nextdoor says 77% of users are homeowners. Same-size competitor Down Under holds Nextdoor Neighborhood Fave 2023–2025. No client Nextdoor business page was found. This flight's rule is flat spend, so Nextdoor stays a recommendation.",
+        "source": "https://nextdoorcrm.my.site.com/s/article/Create-an-ad-group ; https://business.nextdoor.com/en-us/advertise-with-nextdoor-ads-manager ; https://www.duwaterproofing.com/about/ ; catalogs/platforms/nextdoor.md"
+      }
+    ],
+    "posted_to_slack": true
+  },
+  "geo_needs_confirmation": false,
+  "landing_pages": [
+    {
+      "url": "https://thewaterproofingpros.com/",
+      "angle": "Confirmed flight URL. Brand, 5.0 reviews widget, services, click-to-call. Verified 2026-09-30: no HTML form on the page (0 form/input/textarea). 'REQUEST INFO' links to #contact, which has no form, and the top banner promotes the Nov 5 Grand Opening.",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": true
+    },
+    {
+      "url": "https://thewaterproofingpros.com/basement-waterproofing/",
+      "angle": "Core wet-basement page: FloodBuster Pro, 'Don't wait until the next storm causes damage'. Strongest rain-message match on site, but no form.",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://thewaterproofingpros.com/service-area/basement-waterproofing-toms-river-nj/",
+      "angle": "Town page with nor'easter, saturated-ground, and storm/outage backup copy. The same template exists for about 20 rain-universe towns. A future asset-group or LP option; no form.",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false
+    }
+  ]
+}

@@ -1,0 +1,1144 @@
+{
+  "client_slug": "slims-chicken",
+  "flight_slug": "phenix-city",
+  "researched_at": "2026-09-14",
+  "research_window": {
+    "started_local": "2026-09-14T14:54:00-04:00",
+    "ended_local": "2026-09-14T16:09:00-04:00",
+    "notes": "Copy-language refresh (not a new targeting/budget brief). Kept geo, competitive set, and Families package. Used OpenClaw browser SEARCH FIELDS on Meta Ad Library, LinkedIn Ad Library, TikTok Commercial Content Library, Pinterest Ads Repository, Google Ads Transparency Center (US), plus TikTok Creative Center Top Ads search box. Recorded advertiser, hook, offer, format, proof, library URL. Did not write headlines/captions or pick catalog targeting."
+  },
+  "vertical": "restaurants_food",
+  "vertical_plain_language": "Fast-casual / QSR chicken restaurant (tenders, wings, sandwiches, salads/wraps, sides, jar desserts, catering) — Phenix City, Alabama location only.",
+  "vertical_benchmark_mapping": "restaurants_food",
+  "offer": "Phenix City Slim Chickens dine-in (table-number; food brought out; dining-room attendant per CX), drive-thru, patio, app/online pickup, delivery partners, and catering. Flight promo: $5 off Slims Rewards signup (brand site: $5 off $10+; FAQ copy also mentions 14-day vs 3-month validity variants); CX also lists $1 20 oz drinks, $3 fried sides, $5 jar desserts on app or online. Brand CTAs: visit the store and order catering.",
+  "icp": "Middle-aged families in Phenix City (including lower-income households) plus higher-income families on the Georgia / Columbus side of the state line who will cross US-280 for a sit-down chicken meal, weekend/football hosting, or catering. $3,200/month supports one named package, not a split. CX also named the Black community as an ideal customer — record as operator intent only; do not encode race as a targeting spec.",
+  "geo_from_site": "Official SPA location page did not emit a street address in static HTML. Independent, consistent local sources list 2041 US Highway 280 (Phenix Corners shopping center), Phenix City, AL — also written 2041 US-280/431 (highways concurrent) and sometimes 'Suite 431' on aggregators. Phone (334) 408-4252. Hours in local coverage: Sun–Thu 10:30 a.m.–11 p.m., Fri–Sat 10:30 a.m.–midnight. Third-party listings append zip 36867 (Restaurantji, East Alabama Chamber, Grubhub) — not confirmed on slimchickens.com. Packet/CX '2041 US HWY 290' is almost certainly a typo for US-280. This flight is this store only; closest other Slim Chickens ~100 miles per CX. GA-side families: Columbus / Muscogee labels only.",
+  "geo_needs_confirmation": true,
+  "address_verification": {
+    "cx_address": "2041 US HWY 290, Phenix City, AL",
+    "likely_correct_address": "2041 US Highway 280, Phenix City, AL (Phenix Corners); also listed as 2041 US-280/431",
+    "zip_on_third_party_listings": "36867",
+    "do_not_invent_zips_in_brief": true,
+    "sources": [
+      "https://www.wtvm.com/2025/07/24/slim-chickens-sets-opening-date-phenix-city-location/",
+      "https://www.citizenofeastalabama.com/lifestyle/family-brings-slim-chickens-restaurant-to-phenix-city/article_29b33b11-a67b-4b19-8679-f2a632c25533.html",
+      "https://www.ledger-enquirer.com/living/food-drink/article311517690.html",
+      "https://business.ealcc.com/list/member/slim-chickens-10058908",
+      "https://www.restaurantji.com/al/phenix-city/slim-chickens-/",
+      "https://www.grubhub.com/restaurant/slim-chickens-2041-us-highway-280-phenix-city/11926568"
+    ]
+  },
+  "gbp_status": "CX said they do not have a Google Business Profile and also listed GBP as a traction goal. Third-party Maps/aggregator listings exist (Restaurantji, Grubhub, Chamber). Recommend claiming/optimizing GBP as a channel recommendation, not a built campaign section.",
+  "competitive_radius": {
+    "label": "Columbus–Phenix City CSRA / Chattahoochee Valley: primary ~5–12 minute drive (QSR/fast-casual chicken), secondary ~15 minutes along US-280/431 and the AL–GA state line so Columbus families in the ICP are in-market. Not a statewide or 100-mile Slim Chickens brand radius.",
+    "rationale": "QSR primary trade areas are typically 5–7 minute drive; fast-casual ~7–12 minutes. This store is the Columbus area's first Slim Chickens (opened Aug 4, 2025) on the Alabama side of a bi-state shopping corridor; CX explicitly wants Georgia-side families. Competitors inventoried inside Phenix City plus Columbus (Whittlesey/Park Crossing, Veterans, Macon Rd, US-80, 280 Bypass).",
+    "source": "https://www.geod.app/blog/trade-area-analysis; https://passby.com/blog/restaurant-site-selection/; https://www.wtvm.com/2025/07/24/slim-chickens-sets-opening-date-phenix-city-location/; CX notes"
+  },
+  "tone": {
+    "adjectives": [
+      "Southern-hospitable",
+      "Friendly / at-home",
+      "Fresh",
+      "Handcrafted (hand-breaded)",
+      "Playful (gameday / 'well played')",
+      "Reward-forward",
+      "Family / community-proud",
+      "Casual fast-casual"
+    ],
+    "example_phrases": [
+      "Our mission was (and is) simple: to make the best hand-breaded chicken tenders using only the freshest ingredients, served in a friendly atmosphere where people can relax and feel at home.",
+      "Fresh. Delicious. Chicken.",
+      "Fresh, hand-breaded chicken with bold flavors.",
+      "Get your game face on. We make it easy to feed your gameday crowd.",
+      "Dish up the ultimate southern hospitality with fresh, delicious, hand-breaded and 100% natural chicken.",
+      "Must join Slims Rewards to receive $5 off an order of $10+.",
+      "We are investing in Phenix City because it is our hometown."
+    ],
+    "sources": [
+      "https://slimchickensfranchise.com/about-us/",
+      "https://www.slimchickens.co.uk/about-us",
+      "https://slimchickens.com/ (app bundle / schema.org)",
+      "https://slimchickens.com/catering/ (search-indexed copy + bundle)",
+      "https://slimchickens.com/rewards/",
+      "https://www.citizenofeastalabama.com/lifestyle/family-brings-slim-chickens-restaurant-to-phenix-city/article_29b33b11-a67b-4b19-8679-f2a632c25533.html",
+      "CX notes"
+    ]
+  },
+  "proof_points": [
+    "Founded 2003 in Fayetteville, AR; buttermilk-marinated, hand-breaded tenders and house sauces (franchise About, UK About).",
+    "NRN/Technomic: 215 US locations and $469.3M systemwide sales YE2025; ArrowStream Sep 2026: 220 US / 280+ worldwide.",
+    "Phenix City is the Columbus area's first Slim Chickens; WTVM: 13th in Alabama; opened Aug 4, 2025 at 2041 US Hwy 280, Phenix Corners; dine-in, drive-thru, patio; ~100 employees.",
+    "Operator: Austin Thomas; franchise group Griggs family (also Firehouse Subs, Krystal, two Culver's). Thomas cited menu diversity / Delta sides and hometown investment (Citizen of East Alabama, Aug 20, 2025).",
+    "Ledger-Enquirer tasting: tenders light/crispy/well seasoned; ~14 sauces named (honey mustard, Slim sauce, garlic Parmesan, mango habanero, Korean BBQ, sweet red chili, cayenne ranch, Buffalo).",
+    "Slims Rewards: 1 point per pre-tax $1; 50 points = $4; $5 off $10+ new-member offer; birthday free jar dessert with adult meal; app on iOS (1244055810) and Google Play.",
+    "Catering: party/office/gameday/wedding occasions; same-day catering often 2-hour lead; some catering 'allow 12 hours'; trays commonly 20/30/60/120 tenders or wings (location PDFs; prices vary). Bundle strings include Chicken & Waffles, grilled tenders, wraps, salads, jar desserts.",
+    "National social: Facebook, Instagram, X, YouTube, TikTok @slimchickens (schema.org sameAs).",
+    "CX ops: ~$70k/week now vs $80k goal; ~$19 AOV; ~15k guests/week; football/weekends packed; quarterly LTOs."
+  ],
+  "site_crawl": {
+    "homepage": "https://slimchickens.com/",
+    "packet_lp": "https://www.slimchickens.com/menu/slim-chickens-alabama-phenix-city",
+    "nav_groups": [
+      "Menu (location-specific SPA)",
+      "Catering",
+      "Rewards / Slims Rewards / app",
+      "About (routed /about; static HTML empty)",
+      "FAQs",
+      "Nutritional and allergen info",
+      "Contact-us",
+      "Jobs (slimchickens.com/jobs)",
+      "Franchise (slimchickensfranchise.com)",
+      "UK site (slimchickens.co.uk)",
+      "Fundraising request form"
+    ],
+    "pages_fetched": [
+      "https://www.slimchickens.com/menu/slim-chickens-alabama-phenix-city",
+      "https://www.slimchickens.com/sitemap.xml",
+      "https://slimchickens.com/",
+      "https://slimchickens.com/menu/",
+      "https://slimchickens.com/catering/",
+      "https://slimchickens.com/rewards/",
+      "https://slimchickens.com/about/",
+      "https://www.slimchickens.com/faqs/",
+      "https://slimchickensfranchise.com/about-us/",
+      "https://www.slimchickens.co.uk/about-us",
+      "https://play.google.com/store/apps/details?id=com.punchh.slimchickens",
+      "https://www.wtvm.com/2025/07/24/slim-chickens-sets-opening-date-phenix-city-location/",
+      "https://www.citizenofeastalabama.com/lifestyle/family-brings-slim-chickens-restaurant-to-phenix-city/article_29b33b11-a67b-4b19-8679-f2a632c25533.html",
+      "https://business.ealcc.com/list/member/slim-chickens-10058908",
+      "https://www.restaurantji.com/al/phenix-city/slim-chickens-/",
+      "https://www.nrn.com/fast-casual/how-slim-chickens-fly-thru-format-fits-into-its-broader-growth-strategy"
+    ],
+    "app_bundle_routes": [
+      "/menu",
+      "/catering",
+      "/catering/menu",
+      "/rewards",
+      "/about",
+      "/faqs",
+      "/contact-us",
+      "/nutritional-and-allergen-info",
+      "/loyaltyrewards/"
+    ],
+    "form_notes": "No dedicated lead-gen form on the location LP. Conversion path is in-app / web ordering (Punchh) and catering checkout (2-hour same-day lead; some catering 12 hours). Rewards signup is the strongest measurable offer hook. Call-the-store copy exists for custom catering. Weak for paid 'form fill' tracking without a custom LP or call/visit events."
+  },
+  "competitors": [
+    {
+      "name": "Crawford Chicken Shack",
+      "region": "Phenix City / Crawford AL (4601 US-80)",
+      "size": "smaller",
+      "size_proxy": "Single independent chicken shack; local review footprint only vs this ~100-employee franchise store.",
+      "focus": "Fresh fried chicken, wings, catfish, tenders; dine-in and call-ahead.",
+      "source": "https://www.roostcafeandbistro.com/crawford-chicken-shack-36870/; https://localitybiz.com/29845067/crawford-chicken-shack-phenix-city"
+    },
+    {
+      "name": "Yard Birds",
+      "region": "Phenix City, AL (5407 Summerville Rd Ste B)",
+      "size": "smaller",
+      "size_proxy": "Single local wings/tenders independent; 189 Restaurantji reviews vs national franchise.",
+      "focus": "Wings, tenders, sandwiches, fried pickles; cooked-to-order local hospitality.",
+      "source": "https://www.restaurantji.com/al/phenix-city/yard-birds-/"
+    },
+    {
+      "name": "Wing Master",
+      "region": "Columbus, GA (Veterans Pkwy + Macon Rd)",
+      "size": "smaller",
+      "size_proxy": "Family-owned, two Columbus locations; hand-battered tenders and 20+ sauces.",
+      "focus": "Tenders, wings, burgers, seafood, family trays.",
+      "source": "https://www.wingmastercolumbus.com/"
+    },
+    {
+      "name": "Jim Bob's Chicken Fingers",
+      "region": "Columbus, GA (6409 Whittlesey Blvd); also LaGrange",
+      "size": "smaller",
+      "size_proxy": "Independent two-store hometown brand since 1991 vs Slim Chickens 200+ unit system; Columbus unit sits in the same Whittlesey / Park Crossing chicken cluster as Cane's.",
+      "focus": "Chicken fingers, wings, burgers; family dining room; closed Sunday.",
+      "source": "https://jimbobschicken.com/"
+    },
+    {
+      "name": "Guthrie's",
+      "region": "Columbus, GA (3527 Macon Rd; 8100 Veterans Pkwy)",
+      "size": "same",
+      "size_proxy": "AL-origin chicken-finger specialist; 2 Columbus units; brand ~70 locations / 11 states (QSR Web) — closer to Slim's emerging-chain scale than CFA/Popeyes.",
+      "focus": "Tenders, fries, Texas toast, signature sauce — tenders-only menu vs Slim's broader menu.",
+      "source": "https://www.wtvm.com/2024/03/12/columbus-second-guthries-location-now-open/; https://www.qsrweb.com/articles/before-zaxbys-and-canes-there-was-guthries-now-the-pioneer-is-scaling/"
+    },
+    {
+      "name": "Zaxby's (local units)",
+      "region": "Phenix City (3908 US-80; also historically 3722 S Railroad) and Columbus (Bradley Park, Buena Vista, Schomburg; CREHQ 4 Columbus GA units Apr 2026)",
+      "size": "same",
+      "size_proxy": "Direct tenders + wings + salads format in the same trade area; multiple CSRA units vs this single Slim store. Brand is nationally bigger (~1,005 YE2025, QSR Magazine) — local competitive set is peer density, not brand rank.",
+      "focus": "Chicken Fingerz, wings, zalads, family/Zax Pack game-day bundles, app $5-off posts.",
+      "source": "https://www.restaurantji.com/al/phenix-city/zaxbys-/; https://crehq.com/data-store/zaxbys/united-states/georgia/; https://www.qsrmagazine.com/story/zaxbys-now-past-1000-locations-gathers-growth-momentum/"
+    },
+    {
+      "name": "Wingstop Phenix City",
+      "region": "2017 E 280 Bypass, Phenix City, AL 36867",
+      "size": "same",
+      "size_proxy": "One local unit on the same 280 Bypass corridor; flavored wings/tenders carryout-delivery specialist. National brand is much larger (2,728 US as of Jun 2026) — listed here as the local wings alternative families actually choose.",
+      "focus": "Custom wing flavors, tenders, late-night hours, bundles.",
+      "source": "https://locations.wingstop.com/al/phenix-city/wingstop-2473-phenix-city-al-36867"
+    },
+    {
+      "name": "Church's Texas Chicken Phenix City",
+      "region": "1306 U.S. 280 Bypass, Phenix City, AL 36867",
+      "size": "same",
+      "size_proxy": "Single Phenix City bone-in fried-chicken QSR on 280 Bypass (plus Columbus Fort Benning Rd). Brand ~774–885 US units.",
+      "focus": "Value fried chicken, tenders, family meals.",
+      "source": "https://locations.churchs.com/al/phenix-city/1306-u.s.-280-bypass; https://crehq.com/data-store/churchs-chicken/"
+    },
+    {
+      "name": "KFC Phenix City",
+      "region": "601 13th Street, Phenix City, AL 36867",
+      "size": "same",
+      "size_proxy": "One in-town KFC unit; national chain far larger, local footprint is one store like this Slim.",
+      "focus": "Bone-in fried chicken, tenders, sandwiches, family buckets.",
+      "source": "https://locations.kfc.com/al/phenix-city/601-13th-street"
+    },
+    {
+      "name": "Bojangles Columbus",
+      "region": "3264 Victory Drive, Columbus, GA 31903",
+      "size": "same",
+      "size_proxy": "One documented Columbus unit; brand 884 US (ScrapeHero Jun 2026) — regional chicken + biscuits alternative on the GA side of the ICP.",
+      "focus": "Seasoned fried chicken, biscuits, all-day breakfast, dirty rice.",
+      "source": "https://locations.bojangles.com/ga/columbus/3264-victory-drive-1180.html; https://www.scrapehero.com/location-reports/Bojangles-USA/"
+    },
+    {
+      "name": "Chick-fil-A",
+      "region": "Phenix City North 3711 US Hwy 280; Phenix City South 1132 Highway 280 Bypass; plus Columbus-area stores",
+      "size": "bigger",
+      "size_proxy": "Two Phenix City restaurants on the same 280 corridor plus metro density; ~3,484 US locations (xMap Jul 2026); category sales leader. Do not claim Slim beats CFA on service.",
+      "focus": "Chicken sandwich/nuggets, breakfast, catering ($300 delivery minimum on CFA location pages).",
+      "source": "https://www.chick-fil-a.com/locations/al/phenix-city-north; https://www.chick-fil-a.com/locations/al/phenix-city-south; https://www.xmap.ai/brand-location-intelligence-reports/number-of-chick-fil-a-locations-in-the-united-states-of-america"
+    },
+    {
+      "name": "Raising Cane's",
+      "region": "5720 Whittlesey Blvd, Columbus, GA 31909 (Columbus Park Crossing) — first Columbus unit, opened Jan 2026",
+      "size": "bigger",
+      "size_proxy": "~989–990 US locations (GIS Utils / RestaurantData Sep 2026); Circana AUV ~$6.3M; tenders-only national brand now inside the CSRA.",
+      "focus": "Chicken fingers, Cane's Sauce, Box/Caniac, Tailgate packs; strong TikTok/Meta cultural presence.",
+      "source": "https://locations.raisingcanes.com/ga/columbus/5720-whittlesey-blvd; https://www.wtvm.com/2026/01/12/raising-canes-opens-first-columbus-location-columbus-park-crossing/; https://gisutils.com/location-overview/raising-canes-locations-usa"
+    },
+    {
+      "name": "Popeyes",
+      "region": "Multiple Columbus GA units (e.g. 6751 Veterans Pkwy; aggregator lists ~5 city locations)",
+      "size": "bigger",
+      "size_proxy": "3,159 US restaurants (ScrapeHero Jul 2026); several CSRA units vs one Slim store.",
+      "focus": "Louisiana fried chicken, sandwiches, tenders, family meals.",
+      "source": "https://www.popeyes.com/restaurants/restaurant_878700; https://www.scrapehero.com/location-reports/Popeyes-USA/"
+    }
+  ],
+  "ad_library_searches": [
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Slim%20Chickens&search_type=keyword_unordered&media_type=all",
+      "query": "Slim Chickens (US, all ads, search field)",
+      "hits": 45,
+      "nothing_else_found": false,
+      "notes": "Browser search field returned ~45 results. National/franchise patterns: Dr Pepper Blasted Tenders LTO; 'now open in [city]' (Pasco, Batesville — not Phenix City); Rewards $5 off $10+ app; Golden Ticket; coming-soon neighborhood hype; $7.99 Chicken & Waffles Wednesday. No Phenix City store ads found. Query 'Phenix City Slim Chickens' returned no countable cards."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Raising%20Cane%27s&search_type=keyword_unordered&media_type=all",
+      "query": "Raising Cane's",
+      "hits": 1500,
+      "nothing_else_found": false,
+      "notes": "~1,500 active. Hooks: 'Chicken fingers made right'; secret sauce; Texas toast/lemonade process; 30th birthday legacy; One Love carousel."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Zaxby%27s&search_type=keyword_unordered&media_type=all",
+      "query": "Zaxby's",
+      "hits": 320,
+      "nothing_else_found": false,
+      "notes": "Legendary seasoning + 12 Signature Sauces + Zax Rewardz. Offer: 5 FREE Fingerz with $5 purchase. Line 'Free food hits different' / 'Now that's the sauce.'"
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Wingstop&search_type=keyword_unordered&media_type=all",
+      "query": "Wingstop",
+      "hits": 280,
+      "nothing_else_found": false,
+      "notes": "Club Wingstop early-access Lemon Pepper Trio; Watch Party Bundle ('four people, one order'); 'Game day prep made easy' + under $7/person."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=30PC%20Crew%20Pack&search_type=keyword_unordered",
+      "query": "30PC Crew Pack",
+      "hits": 8,
+      "nothing_else_found": false,
+      "notes": "Wingstop geo-localized: 'Game night, watch party, or just feeding the whole crew—Wingstop's 30PC Crew Pack is your go-to move.' CTA Order Online / Order Now + street address. Library IDs 1044360674831254, 1419452646675394. Pattern: occasion stack + named pack + go-to. Do not paste other cities' addresses."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Bring%20the%20flavor%20Wingstop&search_type=keyword_unordered",
+      "query": "Bring the flavor Wingstop",
+      "hits": 1700,
+      "nothing_else_found": false,
+      "notes": "Same Crew Pack / game-night family of ads (~1,700). Local Phenix City Wingstop site also uses 'FLAVOR YOU DONT WANNA MISS' / BRING THE FLAVOR — corridor competitor language, not Slim's line."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=table%20service%20chicken&search_type=keyword_unordered",
+      "query": "table service chicken",
+      "hits": 2100,
+      "nothing_else_found": true,
+      "notes": "First cards were health-supplement spam, not QSR table-service chicken. Confirms whitespace: nobody is buying ads on 'table service chicken' in this window."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Chick-fil-A&search_type=keyword_unordered&media_type=all",
+      "query": "Chick-fil-A",
+      "hits": 2900,
+      "nothing_else_found": false,
+      "notes": "Chicken & Waffles ('Sweet. Savory. Sandwiched.'); S'mores LTO. Separate catering query ~1,300: 'Easy get-togethers' / 'Fuel your crew' / 'You bring the event, we'll bring the meal.'"
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Chick-fil-A%20catering&search_type=keyword_unordered&media_type=all",
+      "query": "Chick-fil-A catering",
+      "hits": 1300,
+      "nothing_else_found": false
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Popeyes&search_type=keyword_unordered&media_type=all",
+      "query": "Popeyes",
+      "hits": 450,
+      "nothing_else_found": false,
+      "notes": "$6 Big Box ('so much food it didn't fit in the frame'); $20 Family Meal 'feeds your whole krewe.'"
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Bojangles&search_type=keyword_unordered&media_type=all",
+      "query": "Bojangles",
+      "hits": 980,
+      "nothing_else_found": false,
+      "notes": "Creator Spark-style #bojanglespartner; 'It's Bo time'; 'Stop by and get your fixins'; afternoon iced-coffee offer."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Guthrie%27s%20chicken&search_type=keyword_unordered&media_type=all",
+      "query": "Guthrie's chicken (not bare Guthrie's — hospital/news noise)",
+      "hits": 5,
+      "nothing_else_found": false,
+      "notes": "Advertiser Guthrie's Chicken: Hickory opening local hype + first-100 free for a year; 'It's more than chicken fingers and fries. It's a club.' Bare query 'Guthrie's' was hospitals/news — not usable."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=chicken%20catering&search_type=keyword_unordered",
+      "query": "chicken catering",
+      "hits": 1400,
+      "nothing_else_found": false,
+      "notes": "Church's Texas Chicken: 'The team is counting on you to bring the heat' / 'Serious flavor. Zero hassle.' Other hits were non-QSR caterers."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=gameday%20chicken%20family&search_type=keyword_unordered",
+      "query": "gameday chicken family",
+      "hits": 23,
+      "nothing_else_found": false,
+      "notes": "Thin for named chicken QSRs; grocers + BurgerFi catering. Named-brand gameday language lived under brand-name searches (Wingstop Watch Party, CFA catering)."
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?accountOwner=Slim%20Chickens&countries=US",
+      "query": "Slim Chickens (Company or advertiser field, US)",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "UI: No results found. Expected for local QSR consumer ads."
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?accountOwner=Raising%20Cane%27s&countries=US",
+      "query": "Raising Cane's",
+      "hits": 1,
+      "nothing_else_found": false,
+      "notes": "Jobs/recruiting: 'explore relevant opportunities with Raising Cane's Chicken' — not consumer visit copy."
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?accountOwner=Zaxby%27s&countries=US",
+      "query": "Zaxby's",
+      "hits": 4,
+      "nothing_else_found": false,
+      "notes": "Franchise: '$2.7 M AUV' / 'Claim your market' + recruiting. Not guest TikTok language."
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?accountOwner=Chick-fil-A&countries=US",
+      "query": "Chick-fil-A",
+      "hits": 285,
+      "nothing_else_found": false,
+      "notes": "CFA Supply employer-brand hospitality + community meal counts. Tone: people/teams/community — not sauce dunks."
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?accountOwner=Wingstop&countries=US",
+      "query": "Wingstop",
+      "hits": 9,
+      "nothing_else_found": false,
+      "notes": "IR/earnings + St. Jude walk + recruiting. Weak for guest copy."
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?accountOwner=Popeyes&countries=US",
+      "query": "Popeyes",
+      "hits": 0,
+      "nothing_else_found": true
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?accountOwner=Bojangles&countries=US",
+      "query": "Bojangles",
+      "hits": 15,
+      "nothing_else_found": false,
+      "notes": "Mix of franchise and guest catering: 'Be the office hero with Bo Catering'; 'Let Bojangles Catering handle the food'; 'Feed the Crowd. Bring the Flavor!'; 'Feeding a crowd? Bo caters everything from get-togethers to business meetings.'"
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?accountOwner=Guthrie%27s&countries=US",
+      "query": "Guthrie's",
+      "hits": 47,
+      "nothing_else_found": true,
+      "notes": "Hospital / people named Guthrie — not Guthrie's Chicken. nothing_else_found for the chicken brand."
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?keywords=catering%20chicken&countries=US",
+      "query": "Keyword field: catering chicken",
+      "hits": 6076010,
+      "nothing_else_found": true,
+      "notes": "Keyword search matched millions of unrelated promoted posts. No usable QSR chicken catering cards on the first screen. Brand-name advertiser search (Bojangles catering lines) was the useful LinkedIn path."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Slims%20Rewards&search_type=keyword_unordered&media_type=all",
+      "query": "Slims Rewards",
+      "hits": 5,
+      "nothing_else_found": false,
+      "notes": "Same $5-off-app creatives as Slim Chickens brand search (Pasco/Batesville). Confirms Rewards is the national paid offer language."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Dr%20Pepper%20Blasted&search_type=keyword_unordered",
+      "query": "Dr Pepper Blasted",
+      "hits": 12,
+      "nothing_else_found": false,
+      "notes": "Same Slim LTO creatives as brand search. PR same-day: nationwide Sep 14–Nov 16."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Texas%20toast%20chicken&search_type=keyword_unordered",
+      "query": "Texas toast chicken",
+      "hits": 230,
+      "nothing_else_found": false,
+      "notes": "Raising Cane's process ads (toast grilled to golden perfection / craveable combo)."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=hand-breaded%20tenders&search_type=keyword_unordered",
+      "query": "hand-breaded tenders",
+      "hits": 240,
+      "nothing_else_found": false,
+      "notes": "Cheddar's Tender Bundle; Bojangles TENDERTUES; PDQ kids meal. Hand-breaded is category-common; Slim franchise about still cites it."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=family%20meal%20Popeyes&search_type=keyword_unordered",
+      "query": "family meal Popeyes",
+      "hits": 41,
+      "nothing_else_found": false,
+      "notes": "Confirms $20 Family Meal 'feeds your whole krewe' / 'brings Popeyes bold flavor home.'"
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=chicken%20and%20waffles&search_type=keyword_unordered",
+      "query": "chicken and waffles",
+      "hits": 10000,
+      "nothing_else_found": false,
+      "notes": "Dominated by Chick-fil-A Chicken & Waffles ('Sweet. Savory. Sandwiched.' / 'A classic with a twist'). Slim national also runs $7.99 waffle Wednesday — category is in a waffle moment; confirm local price."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Honey%20Jalapeno%20Pimento&search_type=keyword_unordered",
+      "query": "Honey Jalapeno Pimento",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "No countable ads for this CX LTO name."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Phenix%20City%20restaurant&search_type=keyword_unordered",
+      "query": "Phenix City restaurant",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "No countable local restaurant ads. Valley chicken paid language is national brands, not independents in this library window."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Phenix%20Corners&search_type=keyword_unordered",
+      "query": "Phenix Corners",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "Browser search field; no countable Library ID cards. No paid ads using the shopping-center landmark in this window."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Order%20Catering%20chicken&search_type=keyword_unordered",
+      "query": "Order Catering chicken",
+      "hits": 590,
+      "nothing_else_found": true,
+      "notes": "First cards were independent restaurants (e.g. CWG daily specials / Commanders Football Sundays), not named chicken QSR. Usable Order Catering language still lives under CFA / Church's / Bojangles brand searches."
+    },
+    {
+      "library": "tiktok",
+      "url": "https://library.tiktok.com/ads?region=US&adv_name=Slim%20Chickens",
+      "query": "Slim Chickens (US advertiser name / keyword field; last shown 8/14/2026–9/14/2026)",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "Commercial Content Library search field worked. Total ads: 0. Repeat 0 for Raising Cane's, Zaxby's, Wingstop, Chick-fil-A, Popeyes, Bojangles, Guthrie's, chicken tenders, gameday, catering chicken. US library did not surface commercial QSR ads in this window."
+    },
+    {
+      "library": "tiktok",
+      "url": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+      "query": "Search by brand or product keywords: Slim Chickens (Creative Center Top Ads)",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "Search box filled; full Top Ads grid gated behind login. Logged-out dashboard showed Auto Services / Health / Live Events, not Food. Pipiads archive still documents a historic Zaxby's TikTok line: '9 Delicious Sauces. 5 Boneless Wings. 1 Deal of a Meal.'"
+    },
+    {
+      "library": "pinterest",
+      "url": "https://ads.pinterest.com/ads-repository/",
+      "query": "Advertiser name field: Slim Chickens; Raising Cane's; Zaxby's; Chick-fil-A; Wingstop; Popeyes; Bojangles; chicken",
+      "hits": 0,
+      "nothing_else_found": true,
+      "notes": "EU DSA repository UI. After Search, each US chicken advertiser returned 'No results match your search criteria.' Default unfiltered grid is EU CPG/fashion, not US QSR."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=slimchickens.com",
+      "query": "Website search field: slimchickens.com (US)",
+      "hits": 31,
+      "nothing_else_found": false,
+      "notes": "31 ads. Advertisers: Slim Chickens Global LLC (10 ads, video UGC last shown Sep 10, 2026 — creator at kitchen island, burned-in 'get. The chicken's so'); Cumulus Media New Holdings Inc.; Orbit Interactive Inc. Creative detail pages often hide body copy (video-only)."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=raisingcanes.com",
+      "query": "raisingcanes.com",
+      "hits": 20000,
+      "nothing_else_found": false,
+      "notes": "~20K ads. RAISING CANES RESTAURANTS LLC + Goodway Group. Sample video (last shown Sep 14, 2026): YouTube TrueView title 'Raising Cane's Secret Sauce' / product beauty of fingers + sauce."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=zaxbys.com",
+      "query": "zaxbys.com",
+      "hits": 21,
+      "nothing_else_found": false,
+      "notes": "21 ads. Tracy Gibson + Dentsu X, LLC."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=wingstop.com",
+      "query": "wingstop.com",
+      "hits": 300,
+      "nothing_else_found": false,
+      "notes": "~300 ads. VaynerMedia, LLC."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=chick-fil-a.com",
+      "query": "chick-fil-a.com",
+      "hits": 20000,
+      "nothing_else_found": false,
+      "notes": "~20K ads. Chick-fil-A, Inc. Some creatives hidden ('not able to show you this ad')."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=popeyes.com",
+      "query": "popeyes.com",
+      "hits": 2000,
+      "nothing_else_found": false,
+      "notes": "~2K ads. Popeyes Louisiana Kitchen, Inc."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=bojangles.com",
+      "query": "bojangles.com",
+      "hits": 5000,
+      "nothing_else_found": false,
+      "notes": "~5K ads. Bojangles' Restaurants, INC."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=churchs.com",
+      "query": "churchs.com (US website search)",
+      "hits": 300,
+      "nothing_else_found": false,
+      "notes": "~300 ads. Cajun Operating Company (Church's). Complements Meta catering 'bring the heat' cards."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=guthrieschicken.com",
+      "query": "guthrieschicken.com",
+      "hits": 22,
+      "nothing_else_found": false,
+      "notes": "22 ads. Simplifi Holdings, LLC + Guthries Franchising Inc."
+    }
+  ],
+  "successful_ad_examples": [
+    {
+      "advertiser": "Slim Chickens",
+      "platform": "Meta Ad Library",
+      "hook": "Sweet and savory Dr Pepper dry rub",
+      "offer": "Dr Pepper Blasted Tenders, exclusive / 'Exclusively at Slim Chickens'",
+      "format": "Short video (~9s) + static; Learn more → slimchickens.com",
+      "proof": "Active from Sep 1, 2026; Library IDs 1813958849949665, 1341737487942563, 1782816809570540",
+      "what_worked": "LTO flavor name in the first line. Exclusive + sensory (sweet/savory) without a long story. Pattern for TikTok: lead with the crave/offer, not a video recap.",
+      "source": "https://www.facebook.com/ads/library/?id=1813958849949665"
+    },
+    {
+      "advertiser": "Slim Chickens (CMO Patrick Noone / PR Newswire)",
+      "platform": "National PR + Meta LTO (same day as this research)",
+      "hook": "Whatcha Pickin'? This fall, we think we know. / Football is when our guests are most locked in.",
+      "offer": "Dr Pepper Blasted dry rub on tenders, tender bites, and wings; Sep 14–Nov 16, 2026; no extra charge; all domestic",
+      "format": "Press + paid Meta 'Sweet and savory Dr Pepper dry rub'",
+      "proof": "PR dated Sep 14, 2026 09:00 ET; Meta Library IDs 1813958849949665+",
+      "what_worked": "Brand platform is customization (Whatcha Pickin') + sauce/tenders as the reason people know Slim + football calendar. Dry rub is hand-applied after fry — not a sauce. Do not say brined in Dr Pepper.",
+      "source": "https://www.prnewswire.com/news-releases/slim-chickens-launches-dr-pepper-blasted-tenders-tender-bites-and-wings-302877169.html"
+    },
+    {
+      "advertiser": "Slim Chickens",
+      "platform": "Meta Ad Library",
+      "hook": "Your new go-to for chicken is here!",
+      "offer": "Now open in [city] with hand-breaded tenders, wings, and southern sides. Headline: Fresh Chicken Starts Here. CTA: Order now.",
+      "format": "6–15s video",
+      "proof": "Pasco/Batesville openings from Aug 3, 2026 (e.g. Library ID 1433969205201321). Phenix City equivalent was not in the library.",
+      "what_worked": "Local-open energy: new go-to + three menu proof words. For this flight, swap in Phenix City / Phenix Corners — do not paste Pasco/Batesville.",
+      "source": "https://www.facebook.com/ads/library/?id=1433969205201321"
+    },
+    {
+      "advertiser": "Slim Chickens",
+      "platform": "Meta Ad Library",
+      "hook": "Tired of the same old chicken tenders that taste the same every time?",
+      "offer": "Download the app; $5 off $10+ cooked-to-order tenders, wings, signature sauces. CTA: Download.",
+      "format": "~10s video, multiple versions; geo pin in creative",
+      "proof": "Started Jul 27, 2026; Library IDs 1746599540011552 / 1608424793961736",
+      "what_worked": "Problem-interrupt + Rewards $5. Matches this flight's signup offer. Copy should sell the $5 feeling, not other cities' street addresses.",
+      "source": "https://www.facebook.com/ads/library/?id=1746599540011552"
+    },
+    {
+      "advertiser": "Slim Chickens",
+      "platform": "Meta Ad Library",
+      "hook": "Give yourself something to look forward to every Wednesday.",
+      "offer": "$7.99 Chicken & Waffles, Wednesdays only. CTA: Order now.",
+      "format": "Static/video; started Sep 14, 2026",
+      "proof": "Library ID 2144974839388308",
+      "what_worked": "Menu-breadth + midweek ritual. Useful if this store runs the same LTO; confirm locally before pasting $7.99.",
+      "source": "https://www.facebook.com/ads/library/?id=2144974839388308"
+    },
+    {
+      "advertiser": "Slim Chickens Global LLC",
+      "platform": "Google Ads Transparency (US)",
+      "hook": "UGC kitchen-table taste: burned-in 'get. The chicken's so…'",
+      "offer": "Not printed as text on the detail card (video-only)",
+      "format": "YouTube/video; last shown Sep 10, 2026; 4 variations",
+      "proof": "Advertiser AR15337891447437262849; domain slimchickens.com = 31 ads including Cumulus + Orbit Interactive",
+      "what_worked": "Creator first-bite energy. National paid still uses taste-test UGC — same pattern as AdParlor dry-rub. Do not transcribe this VO into Phenix City captions.",
+      "source": "https://adstransparency.google.com/advertiser/AR15337891447437262849/creative/CR07270017414530596865?region=US"
+    },
+    {
+      "advertiser": "Slim Chickens Global LLC",
+      "platform": "Google Ads Transparency (US)",
+      "hook": "THAT'S 20 TENDER BONELESS BITES FOR TWELVE BUCKS / HERE'S WHAT YOU GET ALL THIS. FOR $12.",
+      "offer": "20 boneless bites + fries + 2 sauces for $12 (national display; last shown Sep 5, 2026)",
+      "format": "Image carousel/display",
+      "proof": "Creative CR00557663166507515905",
+      "what_worked": "Count + slang price ('twelve bucks') + sauces in the visual. Do not paste $12/20 bites as a Phenix City offer unless this store confirms the LTO.",
+      "source": "https://adstransparency.google.com/advertiser/AR15337891447437262849/creative/CR00557663166507515905?region=US"
+    },
+    {
+      "advertiser": "Cumulus Media New Holdings Inc. (Slim Chickens; funded by Adswerve)",
+      "platform": "Google Ads Transparency (US)",
+      "hook": "$12 SLIMS BONELESS HAUL / 20 TENDER BITES + FRIES & 2 SAUCES / WHATCHA PICKIN'?",
+      "offer": "Named $12 haul SKU (national display; last shown Sep 13, 2026)",
+      "format": "Image",
+      "proof": "Creative CR08337533116499361793 on slimchickens.com domain",
+      "what_worked": "National paid already uses WHATCHA PICKIN' as the closer plus a haul price. TikTok Fixed should not stack another WHATCHA PICKIN' if the video already burns it; sell visit/catering/Rewards instead. Do not paste $12 haul as this store's offer without confirmation.",
+      "source": "https://adstransparency.google.com/advertiser/AR13164014117301780481/creative/CR08337533116499361793?region=US"
+    },
+    {
+      "advertiser": "Slim Chickens (national, AdParlor)",
+      "platform": "TikTok + Meta (case study; TikTok US library returned 0 this window)",
+      "hook": "Taste-test LTO dry-rub wings",
+      "offer": "Promo awareness via #DiscoverYourWings",
+      "format": "12 mid/mega creators, then Meta amplification",
+      "proof": "7.6M views, 2.6M engagements, 4.9% ER; 72% 18–34",
+      "what_worked": "Native creator food video + paid boost. Informs Spark/boost, not a caption to copy.",
+      "source": "https://devadparlor.wpengine.com/success-story/custom-influencer-strategy-drives-qsr-promo-awareness/"
+    },
+    {
+      "advertiser": "Raising Cane's",
+      "platform": "Meta Ad Library",
+      "hook": "Every chicken finger we serve is cooked to perfection the second you order them.",
+      "offer": "No discount; craft/quality. Headlines: CHICKEN FINGERS / MADE RIGHT. Carousel: One Love / Texas Toast / fries / fingers + secret sauce.",
+      "format": "15s process videos + 142-variant carousels; 30th birthday plush (charity)",
+      "proof": "~1,500 US results; Library IDs 1074882288491378, 4407753149491524, 1763503784686347",
+      "what_worked": "Obsession with one ritual (made-to-order / sauce / toast). Energy is proud and simple, not chaotic. CTA is Learn more, not a hard promo.",
+      "source": "https://www.facebook.com/ads/library/?id=1074882288491378"
+    },
+    {
+      "advertiser": "RAISING CANES RESTAURANTS LLC",
+      "platform": "Google Ads Transparency (US)",
+      "hook": "Raising Cane's Secret Sauce (TrueView title on fingers + sauce beauty)",
+      "offer": "Brand/sauce obsession, not a $ offer",
+      "format": "YouTube video; last shown Sep 14, 2026; 3 variations",
+      "proof": "~20K ads on raisingcanes.com",
+      "what_worked": "Sauce as the hero name. Slim analog is house sauces / WHATCHA PICKIN feeling — do not say Secret Sauce or One Love.",
+      "source": "https://adstransparency.google.com/advertiser/AR04871295213554892801/creative/CR08403162140927590401?region=US"
+    },
+    {
+      "advertiser": "Raising Cane's",
+      "platform": "Facebook (organic/paid-looking posts) + TV tailgate",
+      "hook": "Box Combo is a sure thing on gameday / ORDER A TAILGATE",
+      "offer": "Tailgate/school/org packs; order online or app",
+      "format": "Static + promo video",
+      "proof": "Public Facebook posts; CBS Austin tailgate 2026",
+      "what_worked": "Named pack + hosting occasion. Maps to Slim catering trays, not copying Cane's SKU names.",
+      "source": "https://www.facebook.com/RaisingCanesChickenFingers/posts/order-canes-all-year-long-for-all-your-school-and-organization-needs-order-now/886996623456845/"
+    },
+    {
+      "advertiser": "Zaxbys",
+      "platform": "Meta Ad Library",
+      "hook": "Legendary seasoning. 12 Signature Sauces.",
+      "offer": "Join Zax Rewardz; 5 FREE Fingerz with any $5 purchase. 'Free food hits different.' 'Now that's the sauce.'",
+      "format": "6s video, many geo versions; Download / Sign up",
+      "proof": "~320 results; Library IDs 1568688224723413, 1903563830601979, 1717329149490595",
+      "what_worked": "Sauce count + membership offer in one punchy stack. Slim equivalent is Rewards $5 + house sauces — do not claim 12 sauces or free Fingerz.",
+      "source": "https://www.facebook.com/ads/library/?id=1903563830601979"
+    },
+    {
+      "advertiser": "Zaxby's",
+      "platform": "TikTok (historic paid; current US library 0) + national campaign",
+      "hook": "9 Delicious Sauces. 5 Boneless Wings. 1 Deal of a Meal. / Who's Got The Sauce?",
+      "offer": "Deal stack; later Sauce Sampler for Rewardz members",
+      "format": "App-install TikTok (2.3M impressions, Pipiads); TV/OLV Sauce Boss (Omar Epps); creator 1–10 sauce reviews",
+      "proof": "Pipiads Zaxby's Fingers & Wings; Marketing Dive 2025-04-23; QSR Magazine Sauce Boss",
+      "what_worked": "Count-rhythm captions; sauce = flavor AND swagger. CMO: food stays the star; do not trash other brands (explicitly not challenger comparison).",
+      "source": "https://www.pipiads.com/tiktok-ads-examples/zaxbysfingerswings-tiktok-ads-1719886050205745"
+    },
+    {
+      "advertiser": "Dentsu X, LLC (Zaxby's)",
+      "platform": "Google Ads Transparency (US)",
+      "hook": "ZAXBYS FAMOUS FINGERZ & SAUCES",
+      "offer": "ORDER NOW (on-image CTA)",
+      "format": "Display image; last shown Sep 4, 2026",
+      "proof": "Advertiser AR15416893376527597569; zaxbys.com domain 21 ads",
+      "what_worked": "Two-noun stack (Fingerz & Sauces) plus Order now. Same sauce-plus-tenders identity as Meta Rewardz ads.",
+      "source": "https://adstransparency.google.com/advertiser/AR15416893376527597569/creative/CR04134420396273303553?region=US"
+    },
+    {
+      "advertiser": "Wingstop",
+      "platform": "Meta Ad Library",
+      "hook": "Four people, one order, nobody stuck with a flavor they didn't pick.",
+      "offer": "Watch Party Bundle: 20 Classic Wings, Large Fry, Large Ranch — under $7/person. 'Game day prep made easy.'",
+      "format": "17–19s video + Order now",
+      "proof": "Started Sep 11, 2026; Library IDs 2240757646655335, 1388806186118722",
+      "what_worked": "Gameday + group fairness (everyone picks a flavor) + math per person. Slim analog: catering/gameday trays + sauce choice for the crew.",
+      "source": "https://www.facebook.com/ads/library/?id=1388806186118722"
+    },
+    {
+      "advertiser": "Wingstop",
+      "platform": "Meta Ad Library",
+      "hook": "Game night, watch party, or just feeding the whole crew—Wingstop's 30PC Crew Pack is your go-to move.",
+      "offer": "30PC Crew Pack; CTA Order Online / Order Now + local street (geo versions, e.g. Radcliff KY — not Phenix City).",
+      "format": "Multi-version local Meta; started ~Aug 18–22, 2026",
+      "proof": "Query '30PC Crew Pack' ~8 results; 'Bring the flavor Wingstop' ~1,700. Library IDs 1044360674831254, 1419452646675394",
+      "what_worked": "Occasion triad (game night / watch party / feeding the crew) + named pack + 'go-to move.' Slim analog: Order Catering / gameday trays as the go-to — do not use Crew Pack or other cities' addresses. Phenix City Wingstop site language is BRING THE FLAVOR / insane flavor — corridor competitor, not ours.",
+      "source": "https://www.facebook.com/ads/library/?id=1419452646675394"
+    },
+    {
+      "advertiser": "Wingstop",
+      "platform": "Meta Ad Library",
+      "hook": "Want the new Lemon Pepper Trio before everyone else? That's a Club Wingstop thing.",
+      "offer": "Members-first LTO (Chili Crunch / Chili Glaze)",
+      "format": "Short video; Order now",
+      "proof": "Library ID 1784999129589160; also 'Football's back and Lemon Pepper got better.'",
+      "what_worked": "FOMO + club membership. Slim analog is Slims Rewards / app — not 'Club Wingstop' language.",
+      "source": "https://www.facebook.com/ads/library/?id=1784999129589160"
+    },
+    {
+      "advertiser": "VaynerMedia, LLC (Wingstop)",
+      "platform": "Google Ads Transparency (US)",
+      "hook": "On-screen: only a few more weeks until there's confirmed football and wings with love every Sunday",
+      "offer": "Order now (YouTube overlay)",
+      "format": "Vertical video; last shown Aug 31, 2026; 2 variations",
+      "proof": "Advertiser AR03790633956722868225",
+      "what_worked": "Football countdown + wings as Sunday ritual. Matches CX packed football weekends. Do not copy 'with love every Sunday.'",
+      "source": "https://adstransparency.google.com/advertiser/AR03790633956722868225/creative/CR00414632921530368001?region=US"
+    },
+    {
+      "advertiser": "Chick-fil-A",
+      "platform": "Meta Ad Library",
+      "hook": "Easy get-togethers are in the air. / Fuel your crew with fall favorites.",
+      "offer": "Chick-fil-A Catering; 'Fall faves, delivered.' Local: 'You bring the event, we'll bring the meal.'",
+      "format": "6s video + Order now; local operator carousels",
+      "proof": "~1,300 catering-keyword hits; Library IDs 1093330159936364, 1350473500505643, 8541644385931976",
+      "what_worked": "Hospitality as ease of hosting, not 'better service than X.' Packet CTA Order Catering maps here. Do not claim we beat CFA on service.",
+      "source": "https://www.facebook.com/ads/library/?id=1093330159936364"
+    },
+    {
+      "advertiser": "Chick-fil-A",
+      "platform": "Meta Ad Library + OLV",
+      "hook": "Chicken & Waffles — Sweet. Savory. Sandwiched. / Did You Say Ranch (Jalapeño Ranch Club)",
+      "offer": "LTO sandwich/treats; Order now",
+      "format": "6–15s; ranch line-dance OLV (McCann)",
+      "proof": "Library IDs 1607279277578322, 1106834385629254; Gourmet Ads / Dailymotion 2026 ranch spots",
+      "what_worked": "Three-beat flavor lines; condiment-as-culture. Slim already has chicken & waffles + ranch-of-month — sell the feeling, don't dance-copy CFA.",
+      "source": "https://www.facebook.com/ads/library/?id=1106834385629254"
+    },
+    {
+      "advertiser": "Popeyes",
+      "platform": "Meta Ad Library",
+      "hook": "So much food it didn't fit in the frame. / Marinated 'til the flavors forget their manners.",
+      "offer": "$6 Big Box; $20 Family Meal (11pc tenders or 9pc bone-in, large side, 4 biscuits) — 'Feed everybody for $20'",
+      "format": "10–15s video; Order now",
+      "proof": "~450 results; Library IDs 1074131078496481, 1380484890896791, 1419547876905365",
+      "what_worked": "Overflow abundance + family price. Slim should not invent a $20 family meal; use catering/trays + Rewards if selling value.",
+      "source": "https://www.facebook.com/ads/library/?id=1419547876905365"
+    },
+    {
+      "advertiser": "Popeyes Louisiana Kitchen, Inc",
+      "platform": "Google Ads Transparency (US) — Search text",
+      "hook": "Popeyes $6 Big Box Is Back - Grab Your $6 Big Box Now",
+      "offer": "The $6 Big Box is back. Get your favorite Popeyes deal today. Sitelinks: $6 Big Box at Popeyes / Nearby & Only $6 at Popeyes",
+      "format": "Search text; last shown Sep 14, 2026; 4 variations",
+      "proof": "Creative CR17453956481954086913",
+      "what_worked": "Urgency ('is back' / grab now) + named value SKU. Slim should not invent a $6 box; Rewards $5 is the analog.",
+      "source": "https://adstransparency.google.com/advertiser/AR18332218392804589569/creative/CR17453956481954086913?region=US"
+    },
+    {
+      "advertiser": "Bojangles",
+      "platform": "Meta Ad Library + LinkedIn Ad Library",
+      "hook": "It's Bo time / Solo Bojangles run = new mom self-care / Stop by and get your fixins'",
+      "offer": "Creator partner posts; LinkedIn: office catering — 'Be the office hero'; 'Catering with Bo is undefeated' (franchisee social)",
+      "format": "29–44s UGC Spark-style; LinkedIn sponsored",
+      "proof": "Meta Library ID 1597591935072240; LinkedIn 15 US ads; BOJ of WNC LinkedIn gameday posts",
+      "what_worked": "Southern ritual language + catering as undefeated/host-hero. Matches football-weekend packed CX without trash-talking CFA.",
+      "source": "https://www.linkedin.com/ad-library/search?accountOwner=Bojangles&countries=US"
+    },
+    {
+      "advertiser": "Guthrie's Chicken",
+      "platform": "Meta Ad Library",
+      "hook": "HICKORY! YOU'RE GOING TO WANT TO GET HERE EARLY! / It's more than chicken fingers and fries. It's a club.",
+      "offer": "New-store: first 100 in line get free Guthrie's for a year; Guthrie's Club rewards",
+      "format": "Long primary text, local opening",
+      "proof": "Library IDs 1647510753431388, 964171633379689; Original Obsession campaign on Meta/TikTok (MediaPost 2025-09-18)",
+      "what_worked": "ALL-CAPS hometown hype + obsession/club identity. Slim Phenix City can use valley hype without copying Hickory or 'the original chicken finger' claim.",
+      "source": "https://www.facebook.com/ads/library/?id=1647510753431388"
+    },
+    {
+      "advertiser": "Simplifi Holdings, LLC (Guthrie's)",
+      "platform": "Google Ads Transparency (US)",
+      "hook": "Super Fan character (Guthrie's hat/tee) holding a tender — Original Obsession visual",
+      "offer": "Not printed on the ATC card (video-only)",
+      "format": "Vertical video; last shown Aug 31, 2026; 2 variations",
+      "proof": "guthrieschicken.com 22 ads; MediaPost Original Obsession on Meta/TikTok/CTV",
+      "what_worked": "Personify fan obsession. Slim analog is sauce-pick identity, not a Super Fan clone and not 'original chicken finger' claim.",
+      "source": "https://adstransparency.google.com/advertiser/AR00565706807029268481/creative/CR08558380472298635265?region=US"
+    },
+    {
+      "advertiser": "Church's Texas Chicken",
+      "platform": "Meta Ad Library",
+      "hook": "The team is counting on you to bring the heat.",
+      "offer": "Catering — 'Serious flavor. Zero hassle. A win for the team.'",
+      "format": "10s video; Order now → catering.churchs.com",
+      "proof": "Keyword 'chicken catering'; Library ID 4000802460228223",
+      "what_worked": "Sports-team catering metaphor. Fits gameday CTA without naming CFA.",
+      "source": "https://www.facebook.com/ads/library/?id=4000802460228223"
+    },
+    {
+      "advertiser": "Chick-fil-A (local operators / nano-creators)",
+      "platform": "TikTok + Instagram (playbook; not this flight's TikTok library)",
+      "hook": "Opening-day POV / friends-and-family preview",
+      "offer": "New store discovery",
+      "format": "Unscripted 15–40 nano-creators within ~15–20 miles",
+      "proof": "Influencers Time opening playbook",
+      "what_worked": "Local faces for a still-new valley store. Pattern only — do not write creator scripts here.",
+      "source": "https://www.influencers-time.com/how-chick-fil-a-uses-nano-creators-to-turn-openings-into-buz/"
+    },
+    {
+      "advertiser": "KFC (historic TikTok; US Commercial Library 0 this window)",
+      "platform": "TikTok (Pipiads archive, GB)",
+      "hook": "Stop. Listen. Chicken.",
+      "offer": "20 Hot Wings Bucket £7.99. Believe in deals. Believe in chicken. CTA: Order now.",
+      "format": "In-feed; ~3.8M impressions (Oct–Nov 2024)",
+      "proof": "Pipiads KFC TikTok example",
+      "what_worked": "Caption sells the offer in one punchy stack (interrupt + named SKU + price + belief), not a recap of the film. Slim analog: Rewards $5 / visit / catering — do not paste £7.99 or 'Believe in chicken.'",
+      "source": "https://www.pipiads.com/tiktok-ads-examples/kfc-tiktok-ads-1811798802825314"
+    }
+  ],
+  "industry_copy_angles": [
+    {
+      "angle": "New-to-market / first-in-the-valley awareness",
+      "why_it_works": "Store opened Aug 4, 2025 as Columbus area's first Slim Chickens. National Slim Meta now uses 'Your new go-to for chicken is here!' for other new cities; Guthrie's uses ALL-CAPS hometown opening hype. CFA nano-creator openings still apply.",
+      "application_notes": "Phenix City / Phenix Corners / valley — not Pasco/Batesville. TikTok: feeling of finally having Slim here.",
+      "source": "https://www.wtvm.com/2025/07/24/slim-chickens-sets-opening-date-phenix-city-location/; Meta Library ID 1433969205201321; Guthrie's Library ID 1647510753431388",
+      "durable": true
+    },
+    {
+      "angle": "Hospitality / table service (without beating Chick-fil-A)",
+      "why_it_works": "CX differentiator is table-number dine-in. CFA paid catering copy sells ease ('you bring the event, we'll bring the meal'), not a service war. Zaxby's CMO said they will not push off other brands.",
+      "application_notes": "Show the dining-room ritual in video; caption sells being taken care of vs typical counter chicken. Never name CFA in a win. Meta queries for table service / food brought to table / Phenix Corners returned no chicken-QSR ads — whitespace vs counter brands.",
+      "source": "CX/AM notes; https://www.facebook.com/ads/library/?id=8541644385931976; https://www.marketingdive.com/news/zaxbys-cmo-breaking-through-chicken-category-sauce/745923/",
+      "durable": true
+    },
+    {
+      "angle": "App / Slims Rewards value",
+      "why_it_works": "Slim's own Meta: tired-of-same-tenders + $5 off $10+. Zaxby's stacks Rewardz + free Fingerz ('Free food hits different'). Wingstop/Guthrie's sell club early access.",
+      "application_notes": "Lead with live Rewards $5; confirm expiry. Packet also has $1 drinks / $3 sides / $5 jars on app — only if still live.",
+      "source": "https://www.facebook.com/ads/library/?id=1746599540011552; https://www.facebook.com/ads/library/?id=1717329149490595; https://slimchickens.com/rewards/",
+      "durable": true
+    },
+    {
+      "angle": "Catering / hosting / gameday",
+      "why_it_works": "Live library language is crew/hosting: Wingstop Watch Party + under $7/person; CFA Fuel your crew; Popeyes feed the krewe; Church's bring the heat; Bojangles office hero / catering undefeated; Cane's ORDER A TAILGATE. CX football/weekends packed.",
+      "application_notes": "Packet CTA includes Order Catering. Do not quote other cities' tray prices.",
+      "source": "https://www.facebook.com/ads/library/?id=1388806186118722; https://www.facebook.com/ads/library/?id=1350473500505643; https://www.linkedin.com/ad-library/search?accountOwner=Bojangles&countries=US",
+      "durable": true
+    },
+    {
+      "angle": "Menu breadth vs tenders-only rivals",
+      "why_it_works": "Cane's/Guthrie's stay tenders-short; Slim operator cited diversity. National Slim Meta still runs Chicken & Waffles Wednesday. CFA also sells waffle LTOs — category is hungry for sweet/savory, not tenders-only.",
+      "application_notes": "Families who will not all eat tenders. Confirm $7.99 waffle locally before using that price.",
+      "source": "Citizen of East Alabama; Meta Library ID 2144974839388308; CFA Library ID 1106834385629254",
+      "durable": true
+    },
+    {
+      "angle": "LTO / sauce-of-the-moment / product spotlight",
+      "why_it_works": "Slim Meta Dr Pepper Blasted Tenders; AdParlor dry-rub creators; Wingstop Lemon Pepper Trio members-first; CFA ranch-as-culture; Zaxby's Who's Got The Sauce platform.",
+      "application_notes": "CX quarterly LTOs plus live national Dr Pepper Blasted (Sep 14–Nov 16, 2026, all domestic, no upcharge — dry rub, not a sauce; football/tailgate launch). Confirm store is running it before pasting. Funny + product spotlight already work for this operator.",
+      "source": "https://www.facebook.com/ads/library/?id=1813958849949665; https://www.prnewswire.com/news-releases/slim-chickens-launches-dr-pepper-blasted-tenders-tender-bites-and-wings-302877169.html",
+      "durable": true
+    },
+    {
+      "angle": "Craft / buttermilk hand-breaded quality",
+      "why_it_works": "Cane's Meta 'made right' / cooked the second you order. Franchise/UK about: buttermilk marinade + hand-breaded. Ledger: moist, well-seasoned.",
+      "application_notes": "24h brine is CX-only unless on-pack. Site-safe: buttermilk + hand-breaded.",
+      "source": "https://www.facebook.com/ads/library/?id=1074882288491378; https://slimchickensfranchise.com/about-us/",
+      "durable": true
+    },
+    {
+      "angle": "Sauce choice as identity / low-stakes fun",
+      "why_it_works": "Zaxby's CMO: guests want to own concoctions; sauce = energy/charisma. Wingstop: nobody stuck with a flavor they didn't pick. Client films already ask WHATCHA PICKIN'. Google Slim UGC is first-bite reaction.",
+      "application_notes": "Caption sells the fun of picking sauces/spicy-or-classic — not a sauce inventory list and not a recap of the pour shot.",
+      "source": "https://www.marketingdive.com/news/zaxbys-cmo-breaking-through-chicken-category-sauce/745923/; Wingstop Library ID 2240757646655335; ATC Slim CR07270017414530596865",
+      "durable": true,
+      "campaign_specific": true
+    },
+    {
+      "angle": "Easy stop / small win after the drive",
+      "why_it_works": "Client SIPS films lock 'easy exit' / 'small wins hit big.' QSR TikTok local-feed playbooks use 'two minutes off the highway' CTAs. Guthrie's GS&F: drive a 'pit stop.'",
+      "application_notes": "GA-side drive-in families. Do not invent exits/zips. Feeling only.",
+      "source": "BRIEF_MEMORY creative review; https://www.influencers-time.com/how-a-qsr-chain-used-tiktok-local-feed-to-drive-foot-traffic/; https://www.mediapost.com/publications/article/409196/guthries-banks-on-chicken-obsession.html",
+      "durable": false,
+      "campaign_specific": true
+    },
+    {
+      "angle": "Offer-in-caption, feeling-not-footage",
+      "why_it_works": "KFC historic TikTok captions stack interrupt + named SKU + price then Order now (3.8M impressions). Slim national Google display stacks count + $12 + WHATCHA PICKIN. qsr.pro: tell them to visit / try the item; video carries the hook.",
+      "application_notes": "TikTok Fixed ≤100 one line: sell Rewards $5, catering/gameday, local go-to, sauce-pick joy — not a shot list of the seven 9:16s. Do not paste UK/KFC prices or $12 haul.",
+      "source": "https://www.pipiads.com/tiktok-ads-examples/kfc-tiktok-ads-1811798802825314; https://qsr.pro/articles/qsr-brands-tiktok-marketing-sales-2026; ATC Slim CR08337533116499361793",
+      "durable": true,
+      "campaign_specific": true
+    }
+  ],
+  "claims_ok": [
+    "Hand-breaded, buttermilk-marinated / southern-style marinade tenders using fresh ingredients (franchise + UK about).",
+    "100% all-natural tenders language on franchise about / catering menus (do not upgrade to organic/antibiotic claims).",
+    "House / dipping sauces; Ledger named ~14 including Slim sauce.",
+    "Menu includes tenders, wings, sandwiches, wraps, salads, chicken & waffles, fried sides, jar desserts (site bundle + CX).",
+    "Dine-in, drive-thru, patio at Phenix Corners (WTVM).",
+    "Table-number dine-in with food brought out and dining-room attendant (CX/AM — not on static site HTML).",
+    "Slims Rewards $5 off $10+ new member (confirm live expiry 14 days vs 3 months before paste); 1 pt/$1; 50 pts = $4; birthday jar dessert.",
+    "Catering for parties, offices, gameday, weddings; same-day often 2 hours; call store for custom (site bundle).",
+    "Columbus area's first Slim Chickens; 13th in Alabama; opened Aug 4, 2025; hometown Griggs/Thomas operators (local news).",
+    "App + delivery partners exist (CX + Play Store + schema).",
+    "Dr Pepper Blasted dry rub on tenders/bites/wings nationwide Sep 14–Nov 16, 2026 at no extra charge (not a sauce; not brined in Dr Pepper). PR says all domestic locations — still confirm Phenix City is live before pasting.",
+    "Slims Rewards signup gift: $5 off $10+; expires 14 days from account creation (slimchickens.com/rewards rules, fetched 2026-09-14). Prefer this over older FAQ 3-month language for the signup gift."
+  ],
+  "claims_avoid": [
+    "Better customer service than Chick-fil-A (explicit AM/CX exclusion). Do not quote Restaurantji 'comparable to CFA' as our claim.",
+    "Address 2041 US HWY 290 (unverified; sources say US-280 / 280/431).",
+    "Invented zips, cities, or a multi-store Slim Chickens geo. Other Slim locations are not this client.",
+    "National unit counts or Fly-Thru formats as if they describe this restaurant's experience.",
+    "Tray prices copied from other cities' PDFs as Phenix City prices.",
+    "We beat Cane's/Zaxby's/Wingstop on tenders, speed, or value without a sourced local proof.",
+    "Race, income, or 'Black community' as a targeting parameter. ICP notes stay in strategy prose only.",
+    "Guaranteed $80k/week from ads.",
+    "National $12 Slims Boneless Haul (20 tender bites + fries + 2 sauces) is in Google display — do not paste as this store's price without confirmation.",
+    "Do not paste Wingstop Crew Pack / BRING THE FLAVOR / other cities' street addresses as Slim copy."
+  ],
+  "client_description": "Reach middle-aged people with families at this Phenix City Slim Chickens only — a new-to-the-area store that needs local awareness so people actually visit and order catering. Cover and CX also want families on the Georgia side of the state line who will cross over for a meal. Operator notes about value-seeking Phenix City, higher-income Georgia-side families, and the Black community describe who they care about as a market, not who we buy against. Do not expand to other Slim Chickens cities. Rewards $5-off signup and app LTOs are offers, not a second audience.",
+  "audience_targeting_details": "One package at $3,200/month: families in the Phenix City + Columbus state-line trade area (middle-aged parents; mix of Phenix City value-seeking households and higher-income GA-side families). Interests/behaviors for TikTok: Food & Beverage / Restaurants & Dining, cooking & recipes, team sports / football gameday, parenting. Location: city/metro + radius around the US-280 store (zips pending confirmation). Exclude other Slim markets. Do not use race as a targeting input.",
+  "audience_packages": [
+    {
+      "name": "Families",
+      "rationale": "Matches existing live Doc tab TAds | Video | Families. ICP is family meal + hosting at one new store; $3,200/mo cannot fund a clean AL vs GA split. One package covers Phenix City and GA-side families with geo, not two ad groups."
+    }
+  ],
+  "channel_recommendations": [
+    {
+      "channel": "Facebook / Instagram (Meta)",
+      "suggested_budget": "If added later: ~$800–$1,200/mo of a larger mix; do not take it from TikTok unless Mitchell adds Meta to the Brief.",
+      "rationale": "CX traction list included Facebook/Instagram. National Slim already amplified creator food video on Meta (AdParlor). Local families 30–54 still reachable on IG/FB; Cane's maintains a large Meta creative set. Recommendation only — Brief is TikTok-only.",
+      "source": "CX notes; https://devadparlor.wpengine.com/success-story/custom-influencer-strategy-drives-qsr-promo-awareness/; https://www.opus.pro/agent/ads-library/raising-canes-ads"
+    },
+    {
+      "channel": "Google Business Profile (organic + local pack)",
+      "suggested_budget": "Ops time / $0 media; optional Local Services-style is N/A. If paid: $200–$400/mo Local campaigns later.",
+      "rationale": "CX said they lack GBP and also want GBP traction. High-intent 'chicken near me / tenders Phenix City' still goes through Maps. Third-party listings already show 2041 US-280.",
+      "source": "CX notes; https://www.restaurantji.com/al/phenix-city/slim-chickens-/; https://www.grubhub.com/restaurant/slim-chickens-2041-us-highway-280-phenix-city/11926568"
+    },
+    {
+      "channel": "Google Search (brand + chicken-near-me)",
+      "suggested_budget": "If added: ~$400–$800/mo test; not in this flight.",
+      "rationale": "New brand in-market; Search captures Cane's/CFA/Zaxby's conquest and branded 'Slim Chickens Phenix City' lookups. ATC could not be read this pass, so this is category-logic plus missing GBP, not a copied Google ad.",
+      "source": "Category competitive density (CFA x2, Cane's, Zaxby's, Wingstop on 280); geo_needs_confirmation"
+    }
+  ],
+  "non_catalog_targeting_clues": [
+    {
+      "platform": "tiktok",
+      "labels": [
+        "Location: United States → Alabama → Phenix City (and radius around 2041 US-280 once zip/address confirmed)",
+        "Location: Georgia → Columbus / Columbus metro (state-line families; labels only until zips confirmed)",
+        "Age: ~25–54 (middle-aged families per cover; AdParlor national Slim skew was 18–34 — keep family 25–54 as primary, 18–24 as optional test not a second package)",
+        "Interest: Food & Beverage → Restaurants & Dining",
+        "Interest: Food & Beverage → Cooking & Recipes / Snacks",
+        "Interest: Sports & Outdoors → Team Sports (football / gameday)",
+        "Interest: parenting / family lifestyle if shown in Ads Manager",
+        "Behaviors: video interactions with restaurant/food/hashtag content; local hashtags such as Phenix City / Columbus food (use as creative tags, confirm in-platform)",
+        "Spark Ads / creator amplification if local UGC exists",
+        "Do not target race, 'Black community,' or income as a TikTok interest"
+      ],
+      "source": "https://ads.tiktok.com/resources/help/article/location-targeting?lang=en; https://tikadtools.com/blog/tiktok-interests-list/; https://www.stackmatix.com/blog/tiktok-advertising-restaurants-local; packet/CX ICP",
+      "nothing_else_found": false
+    }
+  ],
+  "landing_pages": [
+    {
+      "url": "https://www.slimchickens.com/menu/slim-chickens-alabama-phenix-city",
+      "angle": "Visit / order this location (stock LP on the Campaign Brief)",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": true,
+      "notes": "SPA menu/order for this store. No lead form. Use for awareness/visit; suggest a custom visit LP with map, corrected US-280 address, hours, table-service differentiator, Rewards $5, dual CTA Visit + Catering."
+    },
+    {
+      "url": "https://slimchickens.com/catering/",
+      "angle": "Order catering / hosting / gameday",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true,
+      "notes": "Brand catering story + start-order CTA. Confirm Phenix City catering is enabled (bundle includes 'Catering not available at this location' as a possible state). Custom catering LP/form if checkout is weak."
+    },
+    {
+      "url": "https://slimchickens.com/rewards/",
+      "angle": "Slims Rewards / $5 signup / app deals",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "notes": "Offer education; actual signup is in the app. Fine as secondary click-through for Rewards ads."
+    },
+    {
+      "url": "(concept only — do not invent a live URL)",
+      "angle": "Dedicated CPC visit + catering page for Phenix City",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": true,
+      "notes": "Concept: hero of this store, US-280/Phenix Corners, hours, menu highlights (tenders/waffles/sauces/jars), table service, football catering trays, Rewards $5, click-to-call Austin's store, embed map. Needed because stock LP has no form and GBP may be missing."
+    }
+  ],
+  "gaps": [
+    "TikTok Commercial Content Library US returned 0 ads for every chicken brand and vertical query this window (search field worked; inventory empty).",
+    "TikTok Creative Center Top Ads search is login-gated; logged-out grid was not Food.",
+    "Pinterest Ads Repository (EU) returned no results for US chicken advertisers after using the advertiser-name Search field.",
+    "No Meta ads found for Phenix City Slim Chickens specifically.",
+    "Google ATC video cards often omit body copy; captured titles/thumbnails only.",
+    "Rewards $5 expiry: rewards-page rules say signup gift expires 14 days from account creation (2026-09-14). Keep flagging any remaining FAQ 3-month language until ops confirms store Punchh config.",
+    "24-hour brine still CX-only.",
+    "Do not use other cities' $7.99 waffle / Golden Ticket / first-100-free mechanics unless Phenix City confirms.",
+    "Meta 'table service chicken' search was supplement spam, not QSR — no sourced competitor table-service ads to swipe."
+  ],
+  "research_type": "copy_language_refresh",
+  "competitor_ad_language_patterns": {
+    "opening_hooks": [
+      "Flavor-first noun pile in one breath (Zaxby's 'Legendary seasoning. 12 Signature Sauces.'; Slim national 'Sweet and savory Dr Pepper dry rub').",
+      "Rhetorical interrupt ('Tired of the same old chicken tenders…'; Popeyes overflow 'didn't fit in the frame').",
+      "Local shout ('HICKORY!'; Slim 'Your new go-to for chicken is here!').",
+      "Occasion lock ('Game day prep made easy'; CFA 'Easy get-togethers are in the air').",
+      "Do not open TikTok Fixed copy by describing the video (night drive, Sadie, selfie chaos) — hooks sell the feeling the spot already shows."
+    ],
+    "energy": [
+      "Upbeat, crave, slightly cocky-but-fun — sauce as personality (Zaxby's Who's Got The Sauce = flavor + swagger; CMO: keep food the star).",
+      "Cane's is calmer pride ('made right' / One Love), not shouty discount energy.",
+      "Popeyes and Wingstop go loud on abundance and FOMO.",
+      "QSR TikTok 2026: native in-feed energy, first-second hook, simple CTA (qsr.pro); authenticity over TV polish."
+    ],
+    "ctas": [
+      "Visit / Order now / Download the app / Order catering / Join rewards.",
+      "This flight packet: Visit us & Order Catering. Rewards $5 is a live offer — use as hook not a second competing CTA in the same 100-char line unless the variant is the Rewards A/B.",
+      "National Slim uses Order now / Download / Learn more; Cane's often Learn more (brand)."
+    ],
+    "sauce_obsession": [
+      "Category winners personify sauce choice (Zaxby's 12 sauces + Sauce Boss; Cane's Secret Sauce as the named star; Wingstop flavor nobody-gets-stuck; Slim national 'signature sauces' + Dr Pepper dry rub).",
+      "Creative videos already burn WHATCHA PICKIN' / spicy or classic — captions should sell the joy of picking, not recap the pour.",
+      "Do not steal Who's Got The Sauce, Secret Sauce, or Club Wingstop."
+    ],
+    "local_hype": [
+      "New-unit formula: city name + now open + 3 menu proofs (Slim Pasco/Batesville; Guthrie's Hickory first-100).",
+      "Phenix City still has no Meta ads in-library — whitespace. Use Phenix City / Columbus valley / Phenix Corners, not other Slim cities.",
+      "Highway-exit / easy stop is on the client's own SIPS films — sell the easy-win feeling, don't narrate the Toyota wheel."
+    ],
+    "table_hospitality": [
+      "CFA ads sell ease and 'you bring the event' — not a service-war. Zaxby's CMO rejected direct comparison to other chicken brands.",
+      "Bojangles LinkedIn: office hero / handle the food so you can handle everything else.",
+      "CX table-number + food brought out is Slim's dine-in differentiator vs counter-only chicken — never vs Chick-fil-A."
+    ],
+    "catering_gameday": [
+      "Named bundles + per-person math (Wingstop Watch Party); occasion triad + named pack (Wingstop 30PC Crew Pack 'game night, watch party, or just feeding the whole crew'); feed-the-crew (CFA Fuel your crew; Popeyes whole krewe; Church's bring the heat).",
+      "Cane's ORDER A TAILGATE; Bojangles Catering with Bo is undefeated / Big Bo Box tailgate.",
+      "CX: football/weekends packed; packet CTA includes Order Catering — under-used in prior Fixed copy (BRIEF_MEMORY)."
+    ],
+    "do_not_copy_into_our_ads": "Record patterns only. Do not paste competitor lines, prices, or city names into Slim Phenix City Fixed copy."
+  },
+  "copy_specialist_notes": {
+    "assignment": "TikTok Fixed only: one line ≤100 characters including spaces (catalogs/platforms/tiktok.md). Upbeat seller copy in Ad Copy; no second field; no hashtags-as-strategy or URLs. Sell the feeling or the live offer. Do not narrate Video 1–7 shot-by-shot.",
+    "do_not_write_here": "This research file must not contain drafted headlines or captions. Parent/copy specialist writes those.",
+    "video_relationship": "Seven 9:16 spots already have burned-in VO (easy exit, sauce choice, table hospitality, crew night, hangout, long-drive stop, counter chaos). Captions should add visit/catering/Rewards energy that matches the angle, not repeat on-screen lines or describe the footage.",
+    "feeling_buckets_for_variants": [
+      "Easy win / right stop after a long day or drive (SIPS 01/02) — local convenience feeling, not a map recap.",
+      "Sauce-pick joy / low-stakes flavor (Shorts 04, CounterChoice) — category-proven sauce obsession; brand platform Whatcha Pickin' + live Dr Pepper Blasted dry rub (confirm store).",
+      "Table brought-out hospitality (Anthem, CAPCUT Adam) — compare to counter-only chicken, never CFA.",
+      "Crew/gameday feed (CAPCUT night out; packet football weekends) — Watch Party / Fuel your crew pattern.",
+      "Rewards $5 signup — Slim's own Meta pattern + Zax Rewardz analog; confirm 14-day vs 3-month expiry before offer overlay.",
+      "Catering / Order Catering — CFA/Bojangles/Church's/Cane's hosting language; still a packet CTA.",
+      "Menu breadth / chicken & waffles / jars — Slim national Wednesday waffle ad + operator diversity vs tenders-only."
+    ],
+    "energy_words_from_libraries": "go-to, go-to move, hits different, game day prep, fuel your crew, easy get-togethers, look forward to, cooked-to-order, house sauces, now here — as patterns, not a swipe file.",
+    "tiktok_caption_mechanics": "Winning QSR captions (KFC GB 'Stop. Listen. Chicken. [SKU] [price]'; Zaxby's historic '9 sauces. 5 wings. 1 deal') sell offer/feeling in one line. qsr.pro 2026: native in-feed, first-second hook lives in the VIDEO; caption CTA is visit / try a menu item / simple. Packet CTAs: Visit us & Order Catering. Do not spend the 100 chars narrating night-drive / table-drop / selfie chaos already on screen.",
+    "hard_avoids": [
+      "Better service than Chick-fil-A.",
+      "Pasco, Batesville, Hickory, or other Slim cities.",
+      "Unconfirmed $7.99 waffle, Golden Ticket, or $12 boneless haul mechanics at this store.",
+      "24-hour brine as a site-cited claim.",
+      "Invented family-meal prices.",
+      "Race/income as targeting or in-ad identity copy.",
+      "Narrating the creative (walk-in, table drop, selfie chaos) instead of selling the feeling/offer.",
+      "Do not paste WHATCHA PICKIN' as the whole caption if the spot already burns it (national Google display already uses that closer)."
+    ]
+  }
+}

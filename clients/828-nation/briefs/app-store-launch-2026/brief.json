@@ -1,0 +1,1740 @@
+{
+  "slug": "828-nation",
+  "cover": {
+    "client_name": "828 Nation LLC",
+    "campaign_goal": "App Downloads / User Acquisition (target users actively searching for connection & community apps in the App Store). CX: get users — 1–2K people on the app having conversations.",
+    "ad_budget": "$500/month (Good $400 / Better $500 / Best $625). Launch uses Better. Best is not authorized.",
+    "strategy_due_date": "2026-08-18",
+    "estimated_flight": {
+      "start": "2026-08-24",
+      "end": "2026-09-24",
+      "note": "Ads should be launched Monday-Thursday for quality assurance. App Store ads must launch Monday 2026-08-24 (not Sunday night)."
+    },
+    "platforms": {
+      "meta": false,
+      "google_ads": {
+        "enabled": false,
+        "search": false,
+        "pmax": false,
+        "dgen": false,
+        "youtube": false
+      },
+      "linkedin": false,
+      "tiktok": false,
+      "reddit": false,
+      "pinterest": false,
+      "lsa": false,
+      "other": "Apple Search Ads (App Store)"
+    },
+    "new_ad_accounts": "other",
+    "new_ad_accounts_other": "Apple Ads account/campaign details not in packet — confirm 828 Nation LLC / adamId 6761372238 is the billed advertiser.",
+    "whatconverts": "other",
+    "whatconverts_other": "Not specified. Destination is the US App Store listing, not a web form.",
+    "audience_targeting_details": "Apple Search Ads / US storefront, new downloaders, 14-state geo only (TX, FL, TN, GA, AL, OK, MO, AR, NC, SC, KY, OH, IN, KS). Target age is 18–34; Mitchell confirmed 2026-08-19. Do not advertise under 18. Keyword themes: Christian community / Christian social / Bible discussion / faith conversation / connection after church — plus brand '828 Nation'. Exclude dating-intent queries. Customer type: new (app has no ratings; CX said not launched yet, but listing has been live since mid-July 2026). Device: iPhone primary.",
+    "offer_or_promo": "N/A — Free App Download / Join the Movement",
+    "call_to_action": "Join the Conversation / Find Your People",
+    "creative_assets_url": "https://docs.google.com/document/d/1zamn6p8i-eY6EauQ-TVOB9Lk-jWNGs4J44KGkXD3KYI/edit?usp=sharing",
+    "lead_follow_up": {
+      "retargeting_ad": true,
+      "email_automation": true,
+      "sms_automation": true
+    },
+    "notes_or_requests": "Mitchell override 2026-08-19: Apple Search Ads only. Do not build Meta, Google, LinkedIn, TikTok, YouTube, Reddit, or Pinterest. Budget $500 monthly (not the $1,000/mo Google & Search cell). Geo: 14 states only (TX, FL, TN, GA, AL, OK, MO, AR, NC, SC, KY, OH, IN, KS). Age 18–34; do not target under 18. Advertiser 828 Nation LLC adamId 6761372238 / artistId 1889180421 — not 828 Media, LLC. Launch Monday 2026-08-24. Not dating. MOTM do not use yet. Size-reference Doc only (no creative Drive folder)."
+  },
+  "budget": {
+    "status": "pending",
+    "currency": "USD",
+    "period": "monthly",
+    "platform": "apple_search_ads",
+    "placement": "Search Results only",
+    "campaign": "US | Search Results | Faith Community Seekers",
+    "assumptions_required": true,
+    "spend_source": {
+      "packet_field": "budget_range",
+      "min": 500,
+      "max": 500,
+      "confirmed_monthly": 500,
+      "label": "Mitchell 2026-08-19: Apple Ads budget is $500 monthly. Brief $1,000/mo Google & Search is not this flight."
+    },
+    "benchmark": {
+      "file": "benchmarks/cpc-cvr.json",
+      "file_status": "filled",
+      "apple_search_ads_row": "missing",
+      "proxy_used": false,
+      "note": "No apple_search_ads / app-install / CPT / CPA row exists. Google and Meta rows must not be used as proxies. CPT, CPA, CVR, taps, clicks, and installs are left blank until account data or a catalog ASA row exists."
+    },
+    "flight": {
+      "start": "2026-08-24",
+      "end": "2026-09-24",
+      "launch_weekday_rule": "Go live Monday 2026-08-24 (not Sunday night) so tech can resolve post-soft-launch errors.",
+      "monthly_cap": 500,
+      "do_not_prorate_flight_days": true,
+      "prorate_note": "Packet period is monthly. Do not scale $500 into a 32-day flight total. Campaign daily cap exists only to stay inside the $500 monthly ceiling."
+    },
+    "allocation_logic": {
+      "confirmed_tier": "Better",
+      "confirmed_monthly_usd": 500,
+      "campaign_daily_cap_usd": 16.67,
+      "campaign_daily_cap_formula": "500/30; Apple Ads campaign daily budget only — not CPT and not a volume forecast",
+      "one_campaign_reason": "Apple four-theme outline (brand/category/competitor/discovery as separate campaigns) starves at $500/month. Collapse to one US Search Results campaign with themed ad groups (apple-asa-keywords recommended_structure).",
+      "mix": {
+        "brand": 0.2,
+        "generic_christian_community": 0.6,
+        "search_match_discovery": 0.2,
+        "competitor": 0.0
+      },
+      "mix_rationale": [
+        "Brand 20% ($100 at Better): must-build protection for listing name/seller queries; new 0-rating app will not need a large brand pool, but Search Match must stay off so discovery cannot steal brand.",
+        "Christian Community 60% ($300 at Better): must-build majority on Exact generic faith-community / Christian social queries from apple-asa-keywords.json.",
+        "Search Match discovery 20% ($100 at Better): must-build but capped. No bidded keywords. Harvest only after exact-negating brand/generic/competitor terms.",
+        "Competitor $0 paused: optional_start_paused in keywords. Do not conquest YouVersion/Hallow/Churchome. Do not unpause FaithCircle/Grow/Called tests if they crowd out brand+generic.",
+        "Skip Today tab, Search tab, and Product Pages placements until Search Results is stable (research + keywords)."
+      ],
+      "native_controls": {
+        "campaign_daily_budget": "Set once on US | Search Results | Faith Community Seekers (~$16.67).",
+        "ad_group_daily_budget": "Apple Search Ads does not give a reliable per-ad-group daily budget equivalent to these line spends. $100/$300/$100 are monitoring shares, not UI fields to invent.",
+        "bids": "Manage Bids (manual max CPT). Use the account's suggested default max CPT in-UI if shown. Do not type a guessed CPT/CPA here.",
+        "do_not_use": "Maximize Conversions / Automated Ad Group (locks Search Match ON and blocks keyword-level bids)."
+      }
+    },
+    "launch_pacing": {
+      "go_live": "2026-08-24",
+      "not_before": "Monday morning Eastern — do not enable Sunday night 2026-08-23",
+      "day_1_to_3": [
+        "Campaign daily cap stays $16.67. Do not raise it to 'catch up' spend.",
+        "Confirm Search Match OFF on Brand, Christian Community, and Competitor; ON only on Discovery.",
+        "Confirm Exact match on all positives before save (new keywords default Broad and cannot be edited after save).",
+        "Watch Search Terms for dating/singles bleed; Broad negatives from apple-asa-keywords.json must be Broad in the UI (Apple defaults negatives to Exact).",
+        "Do not unpause Competitor tests."
+      ],
+      "week_1": [
+        "If Discovery share of spend is clearly running ahead of Brand+Generic, lower only the Discovery default max CPT using the UI suggestion ladder — do not invent a CPT number in this file.",
+        "Graduate clean Discovery queries to Exact in Brand or Christian Community, then Exact-negative them in Discovery.",
+        "If an ad group is On Hold (audience under 5000 after 18–34 + 14 states + Personalized Ads Off drop-off), do not expand nationwide or under-18; ask Mitchell."
+      ],
+      "rest_of_flight": [
+        "Keep the monthly ceiling at $500. Good ($400) is a lower-spend option if delivery is messy; Best ($625) is not authorized.",
+        "Competitor remains $0 unless brand+generic are stable and Mitchell approves moving share out of Generic — still no YouVersion/Hallow/Churchome.",
+        "Do not add Today / Search tab / Product Pages to spend this $500."
+      ]
+    },
+    "guardrails": [
+      "Spend source is packet budget_range $500 monthly. Ignore CX pitch, $1,000 Google & Search, and any 80/125% tier except as labeled skill scaffolding.",
+      "No CPT, CPA, CVR, taps, clicks, or installs in this plan. apple-asa-keywords.json metrics are all null; intake listed ASA CPT/CPA as missing.",
+      "Do not proxy google_search/* or meta_leads/* from benchmarks/cpc-cvr.json (research.vertical_note).",
+      "Bid strategy: Manage Bids only. Maximize Conversions is a launch blocker.",
+      "Search Results only. No Today tab, Search tab, or Product Pages.",
+      "Geo: US campaign country; ad-group admin areas TX, FL, TN, GA, AL, OK, MO, AR, NC, SC, KY, OH, IN, KS only. No nationwide, cities, ZIPs, or radii.",
+      "Age 18–34. Do not target under 18.",
+      "Customer type: New or All. Not Returning.",
+      "Device: iPhone; confirm iPad off.",
+      "Advertiser/app: 828 Nation LLC adamId 6761372238 / artistId 1889180421. Do not bill 828 Media, LLC.",
+      "Destination: default US product page. Custom product pages unconfirmed.",
+      "Positioning: faith/community conversation. Not dating. Not church-ops. Not Android.",
+      "If Discovery or Competitor crowds Brand+Generic, pause the crowding ad group before raising daily budget.",
+      "special_ad_category on packet is NONE; do not invent Apple political-ad spend rules."
+    ],
+    "questions": [
+      "What suggested default max CPT does the Apple Ads UI show for this app/storefront (do not guess)?",
+      "Is there a CPA or CPT cap Mitchell wants applied after the first live days?",
+      "Can the account restrict the 14 listed states via ad-group location refinement? If not, geo is a blocker — do not go nationwide.",
+      "Do custom product pages exist in App Store Connect?",
+      "When (if ever) should Competitor tests take share from Generic inside the same $500?"
+    ],
+    "notes": [
+      "status=pending because benchmarks/cpc-cvr.json has no Apple Search Ads row and intake/research/keywords forbid inventing CPT/CPA/volume.",
+      "Tiers follow plan-budget single-number rule (Good 80% / Better 100% / Best 125%) of the confirmed $500. Launch uses Better only.",
+      "Allocation shares 20/60/20/0 (Brand / Christian Community / Discovery / Competitor paused) come from apple-asa-keywords recommended_structure priorities, not from a cost model.",
+      "Line spend figures are intended monthly mix against the tier total. They are not forecasts of taps or installs.",
+      "Do not print a Math section in brief.md or the live Doc Budget Breakdown tab."
+    ],
+    "tiers": [
+      {
+        "name": "Good",
+        "suggested_ad_spend": 400,
+        "benchmark_ref": "",
+        "tier_note": "Skill single-number assumption: 80% of confirmed $500. Not a performance forecast. Not an ASA daily budget field.",
+        "lines": [
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Brand",
+            "priority": "must_build",
+            "search_match": "off",
+            "spend": 80,
+            "spend_share": 0.2,
+            "formula": "spend=0.20*400; no taps/installs math — no ASA benchmark row",
+            "benchmark_ref": ""
+          },
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Christian Community",
+            "priority": "must_build",
+            "search_match": "off",
+            "spend": 240,
+            "spend_share": 0.6,
+            "formula": "spend=0.60*400; no taps/installs math — no ASA benchmark row",
+            "benchmark_ref": ""
+          },
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Search Match discovery",
+            "priority": "must_build_capped",
+            "search_match": "on",
+            "spend": 80,
+            "spend_share": 0.2,
+            "formula": "spend=0.20*400; cap discovery so it cannot consume brand+generic; no taps/installs math",
+            "benchmark_ref": ""
+          },
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Competitor tests",
+            "priority": "optional_paused",
+            "search_match": "off",
+            "spend": 0,
+            "spend_share": 0,
+            "formula": "paused at launch; $0 of this tier",
+            "benchmark_ref": ""
+          }
+        ]
+      },
+      {
+        "name": "Better",
+        "suggested_ad_spend": 500,
+        "benchmark_ref": "",
+        "tier_note": "Confirmed Mitchell 2026-08-19 monthly Apple Ads spend. Use this tier for launch.",
+        "lines": [
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Brand",
+            "priority": "must_build",
+            "search_match": "off",
+            "spend": 100,
+            "spend_share": 0.2,
+            "formula": "spend=0.20*500; intended mix via Search Match off + monitoring, not an invented CPT",
+            "benchmark_ref": ""
+          },
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Christian Community",
+            "priority": "must_build",
+            "search_match": "off",
+            "spend": 300,
+            "spend_share": 0.6,
+            "formula": "spend=0.60*500; majority of the $500 on exact generic faith-community queries",
+            "benchmark_ref": ""
+          },
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Search Match discovery",
+            "priority": "must_build_capped",
+            "search_match": "on",
+            "spend": 100,
+            "spend_share": 0.2,
+            "formula": "spend=0.20*500; harvest only; exact-negative all brand/generic/competitor terms",
+            "benchmark_ref": ""
+          },
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Competitor tests",
+            "priority": "optional_paused",
+            "search_match": "off",
+            "spend": 0,
+            "spend_share": 0,
+            "formula": "paused; do not fund conquest until brand+generic are stable inside $500",
+            "benchmark_ref": ""
+          }
+        ]
+      },
+      {
+        "name": "Best",
+        "suggested_ad_spend": 625,
+        "benchmark_ref": "",
+        "tier_note": "Skill single-number assumption: 125% of $500. Not approved. Do not spend $625 unless Mitchell raises the monthly cap.",
+        "lines": [
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Brand",
+            "priority": "must_build",
+            "search_match": "off",
+            "spend": 125,
+            "spend_share": 0.2,
+            "formula": "spend=0.20*625; unauthorized unless budget is raised; no taps/installs math",
+            "benchmark_ref": ""
+          },
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Christian Community",
+            "priority": "must_build",
+            "search_match": "off",
+            "spend": 375,
+            "spend_share": 0.6,
+            "formula": "spend=0.60*625; unauthorized unless budget is raised; no taps/installs math",
+            "benchmark_ref": ""
+          },
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Search Match discovery",
+            "priority": "must_build_capped",
+            "search_match": "on",
+            "spend": 125,
+            "spend_share": 0.2,
+            "formula": "spend=0.20*625; unauthorized unless budget is raised; no taps/installs math",
+            "benchmark_ref": ""
+          },
+          {
+            "platform": "apple_search_ads",
+            "audience_package": "Faith Community Seekers",
+            "ad_group": "Faith Community Seekers | Competitor tests",
+            "priority": "optional_paused",
+            "search_match": "off",
+            "spend": 0,
+            "spend_share": 0,
+            "formula": "still paused in this unapproved stretch; $0",
+            "benchmark_ref": ""
+          }
+        ]
+      }
+    ]
+  },
+  "targeting": {
+    "client_description": "828 Nation is a free iOS social-networking app (828 Nation: Community) from 828 Nation LLC. It positions itself as the place conversations continue after church, conferences, classrooms, and events — a values-and-faith community feed rather than a church-event tool, Discord/Reddit substitute, or dating product. The US listing is live (v1.0.6, 0 ratings). This flight is Apple Search Ads only, $500 monthly, geo limited to 14 listed states, destination the US App Store product page (app ID 6761372238).",
+    "shared": {
+      "status": "ok",
+      "platform": "Apple Search Ads",
+      "placement": "Search Results",
+      "audiences": [
+        {
+          "name": "Faith Community Seekers",
+          "age_range": [
+            "18–34"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [],
+          "geo_targets": [
+            "Campaign country: United States",
+            "Included admin areas only (Mitchell confirmed 2026-08-19): TX, FL, TN, GA, AL, OK, MO, AR, NC, SC, KY, OH, IN, KS",
+            "Do not add nationwide US, cities, ZIP codes, or radii"
+          ],
+          "device": "iPhone",
+          "customer_type": "New users preferred; All users acceptable",
+          "interests_behaviors": [
+            {
+              "label": "Christian community",
+              "source": "intake/828-nation.json Brief audience interests"
+            },
+            {
+              "label": "Connection apps",
+              "source": "intake/828-nation.json Brief audience interests"
+            },
+            {
+              "label": "Bible study",
+              "source": "intake/828-nation.json Brief audience interests"
+            },
+            {
+              "label": "Christian social apps",
+              "source": "intake/828-nation.json Brief audience interests"
+            },
+            {
+              "label": "Faith-based discussions",
+              "source": "intake/828-nation.json Brief audience interests"
+            }
+          ],
+          "custom_audiences": [
+            "None — 0-rating launch; no first-party ASA user lists"
+          ],
+          "exclusions": [
+            "Under 18 (Mitchell 2026-08-19; CX 13+ superseded)",
+            "Dating / singles / mingle / hookup intent (not a dating app)",
+            "Nationwide US and any city/ZIP/radius",
+            "iPad as a spend split (leave iPhone-only)",
+            "Returning users as the primary customer type (no meaningful prior user pool)",
+            "828 Media, LLC (artistId 1649050790) — not the billed advertiser"
+          ]
+        }
+      ]
+    },
+    "google": {
+      "status": "skipped",
+      "reason": "Apple Search Ads only this flight. Mitchell override 2026-08-19."
+    },
+    "meta": {
+      "status": "skipped",
+      "reason": "Apple Search Ads only this flight. Mitchell override 2026-08-19."
+    },
+    "linkedin": {
+      "status": "skipped",
+      "reason": "Apple Search Ads only this flight. Mitchell override 2026-08-19."
+    },
+    "lsa": {
+      "status": "skipped",
+      "reason": "Apple Search Ads only this flight. Mitchell override 2026-08-19."
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "Apple Search Ads only this flight. Mitchell override 2026-08-19."
+    },
+    "apple_search_ads": {
+      "status": "ok",
+      "platform": "apple_search_ads",
+      "nothing_else_found": false,
+      "app": {
+        "name": "828 Nation: Community",
+        "subtitle": "Where Conversations Continue",
+        "adam_id": 6761372238,
+        "artist_id": 1889180421,
+        "artist_name": "828 Nation LLC",
+        "storefront": "US",
+        "listing_url": "https://apps.apple.com/us/app/828-nation-community/id6761372238",
+        "destination": "US App Store product page (default; custom product pages not confirmed in App Store Connect)"
+      },
+      "placement": {
+        "label": "Search Results",
+        "source": "briefs/828-nation/research.json non_catalog_targeting_clues; briefs/828-nation/apple-asa-keywords.json recommended_structure",
+        "do_not_build": [
+          "Today tab",
+          "Search tab",
+          "Product Pages"
+        ]
+      },
+      "bid_strategy": {
+        "label": "Manage Bids (manual max CPT)",
+        "source": "https://ads.apple.com/app-store/help/campaigns/0095-maximize-conversions",
+        "note": "Do not start on Maximize Conversions: Search Match is locked on in the Automated Ad Group and keyword-level bids cannot be managed. Max CPT/CPA not in intake — do not invent."
+      },
+      "campaigns": [
+        {
+          "name": "US | Search Results | Faith Community Seekers",
+          "audience_package": "Faith Community Seekers",
+          "countries": [
+            "US"
+          ],
+          "placement": "Search Results",
+          "audience_settings": {
+            "age": {
+              "min": 18,
+              "max": 34,
+              "ui_bands": [
+                "18–24",
+                "25–34"
+              ],
+              "label": "18–34",
+              "source": "intake/828-nation.json Mitchell confirmed 2026-08-19",
+              "do_not_target_under_18": true,
+              "note": "US youngest targetable age is 18. Do not leave All Ages: listing is 13+/12+, and Apple only auto-restricts to 18+ for 15+ (or higher) rated apps. Applying age excludes users with Personalized Ads off."
+            },
+            "gender": {
+              "label": "All",
+              "source": "briefs/828-nation/apple-asa-keywords.json audience_settings_to_apply (packet did not specify)"
+            },
+            "device": {
+              "label": "iPhone",
+              "source": "briefs/828-nation/research.json audience_targeting_details; briefs/828-nation/apple-asa-keywords.json audience_settings_to_apply",
+              "verify": "Confirm iPad is off in Apple Ads UI."
+            },
+            "customer_type": {
+              "preferred": "New users",
+              "acceptable": "All users",
+              "avoid": "Returning users",
+              "source": "https://ads.apple.com/app-store/help/ad-groups/0021-modify-audience-settings",
+              "note": "New users preferred for UA on a 0-rating app. First use of New users can take up to 7 days to exclude prior downloaders. All users acceptable if New users holds the ad group. Avoid Returning users (no meaningful prior user pool)."
+            },
+            "location": {
+              "campaign_country": {
+                "label": "United States",
+                "source": "https://ads.apple.com/app-store/countries-and-regions"
+              },
+              "refinement_level": "admin_area",
+              "include_only": true,
+              "do_not_include_localities": true,
+              "admin_areas": [
+                {
+                  "label": "Texas",
+                  "code": "TX",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "Florida",
+                  "code": "FL",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "Tennessee",
+                  "code": "TN",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "Georgia",
+                  "code": "GA",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "Alabama",
+                  "code": "AL",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "Oklahoma",
+                  "code": "OK",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "Missouri",
+                  "code": "MO",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "Arkansas",
+                  "code": "AR",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "North Carolina",
+                  "code": "NC",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "South Carolina",
+                  "code": "SC",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "Kentucky",
+                  "code": "KY",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "Ohio",
+                  "code": "OH",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "Indiana",
+                  "code": "IN",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                },
+                {
+                  "label": "Kansas",
+                  "code": "KS",
+                  "source": "intake/828-nation.json geo Mitchell confirmed 2026-08-19"
+                }
+              ],
+              "count": 14,
+              "state_level_targeting_must_verify_in_apple_ads_ui": true,
+              "flag": "FLAG: State-level targeting must be verified in the Apple Ads UI. Packet forbids nationwide US. Confirm all 14 admin areas appear in the location-refinement picker and that the ad group is include-only those states (no localities, cities, ZIPs, or radii). Location refinements cannot be used on multi-country campaigns. If the picker cannot restrict to these 14 admin areas, do not fall back to nationwide — treat as a blocker.",
+              "source": "intake/828-nation.json; briefs/828-nation/research.json geo_asa_note; https://ads.apple.com/app-store/help/ad-groups/0021-modify-audience-settings"
+            }
+          },
+          "ad_groups": [
+            {
+              "name": "Faith Community Seekers | Brand",
+              "audience_package": "Faith Community Seekers",
+              "priority": "must_build",
+              "search_match": "off",
+              "audience_settings": "Same campaign audience settings (18–34, iPhone, New users preferred, 14 admin areas). Apply at ad-group level in Apple Ads."
+            },
+            {
+              "name": "Faith Community Seekers | Christian Community",
+              "audience_package": "Faith Community Seekers",
+              "priority": "must_build",
+              "search_match": "off",
+              "audience_settings": "Same campaign audience settings (18–34, iPhone, New users preferred, 14 admin areas). Apply at ad-group level in Apple Ads."
+            },
+            {
+              "name": "Faith Community Seekers | Search Match discovery",
+              "audience_package": "Faith Community Seekers",
+              "priority": "must_build_capped",
+              "search_match": "on",
+              "audience_settings": "Same campaign audience settings (18–34, iPhone, New users preferred, 14 admin areas). Apply at ad-group level in Apple Ads."
+            },
+            {
+              "name": "Faith Community Seekers | Competitor tests",
+              "audience_package": "Faith Community Seekers",
+              "priority": "optional_paused",
+              "search_match": "off",
+              "status": "optional_start_paused",
+              "audience_settings": "Same campaign audience settings if unpaused. Do not fund on $500 until brand + generic + discovery are stable."
+            }
+          ]
+        }
+      ],
+      "flags": [
+        {
+          "id": "asa_admin_area_ui_verify",
+          "severity": "blocker_if_unavailable",
+          "flag": "State-level targeting must be verified in Apple Ads UI. The 14 states (TX, FL, TN, GA, AL, OK, MO, AR, NC, SC, KY, OH, IN, KS) are confirmed by Mitchell; Apple public docs only confirm United States as a campaign country. Confirm Admin Area include-only in the ad-group location-refinement picker. Do not assume nationwide US. If admin-area restriction is unavailable, stop and ask Mitchell — do not expand geo.",
+          "source": "briefs/828-nation/research.json geo_asa_note; briefs/828-nation/apple-asa-keywords.json verify_in_apple_ads_ui Location"
+        },
+        {
+          "id": "asa_audience_volume_minimum",
+          "severity": "watch",
+          "flag": "Apple will hold an ad group if the refined audience is under 5000 customers. 18–34 + 14 states + age/geo refinements (which also drop Personalized Ads Off) may trip this. If On Hold, do not expand nationwide or under-18; ask Mitchell before loosening age/geo.",
+          "source": "briefs/828-nation/apple-asa-keywords.json verify_in_apple_ads_ui Audience volume minimum"
+        },
+        {
+          "id": "special_ad_category_none",
+          "severity": "confirm",
+          "flag": "Packet special_ad_category NONE. Listing is community/faith; archived homepage is more political. Confirm in-account whether Apple political/issues declarations apply; do not assume.",
+          "source": "intake/828-nation.json notes"
+        }
+      ],
+      "exclusions": [
+        {
+          "label": "Dating / singles / mingle / hookup / named dating apps",
+          "source": "intake/828-nation.json exclusions_notes; briefs/828-nation/apple-asa-keywords.json universal.negative_keywords"
+        },
+        {
+          "label": "Kids / teen / VBS / Sunday school queries",
+          "source": "briefs/828-nation/apple-asa-keywords.json universal.negative_keywords; paid age 18–34"
+        },
+        {
+          "label": "Android / Google Play / APK",
+          "source": "briefs/828-nation/research.json claims_avoid"
+        },
+        {
+          "label": "Church management / Planning Center / Discord / Reddit replacement queries",
+          "source": "briefs/828-nation/apple-asa-keywords.json universal.negative_keywords"
+        }
+      ]
+    }
+  },
+  "copy": {
+    "fixed": {
+      "status": "skipped",
+      "reason": "LinkedIn and TikTok are not on this flight.",
+      "landing_page": "https://apps.apple.com/us/app/828-nation-community/id6761372238",
+      "variants": []
+    },
+    "mads": {
+      "status": "skipped",
+      "reason": "Apple Search Ads only this flight. Mitchell override 2026-08-19."
+    },
+    "gads": {
+      "status": "skipped",
+      "reason": "Apple Search Ads only this flight. Mitchell override 2026-08-19."
+    },
+    "apple_search_ads": {
+      "status": "ok",
+      "unit_heading": "ASA — Faith Community Seekers",
+      "note": "Apple Search Ads Search Results has no RSA, headline, or description unit. The tap destination is the App Store product page. Creative is listing metadata, screenshot order, optional app preview, and (only if created later) a custom product page. Do not invent ad-text fields.",
+      "app": {
+        "name": "828 Nation: Community",
+        "subtitle": "Where Conversations Continue",
+        "adam_id": 6761372238,
+        "artist_name": "828 Nation LLC",
+        "storefront": "US",
+        "listing_url": "https://apps.apple.com/us/app/828-nation-community/id6761372238",
+        "price": "Free",
+        "primary_genre": "Social Networking"
+      },
+      "destination": {
+        "type": "default_product_page",
+        "url": "https://apps.apple.com/us/app/828-nation-community/id6761372238",
+        "custom_product_page": {
+          "exists": false,
+          "status": "not_confirmed",
+          "do_not_claim": "No custom product page is confirmed in App Store Connect. Do not write ASA creative as if a CPP is live. Default US listing only.",
+          "if_created_later": "Optional later: one CPP per query cluster (brand vs Christian community) so screenshots match Search Results intent. Fetch-style CPP matching is a future test, not a launch asset."
+        }
+      },
+      "live_listing_copy_to_keep": {
+        "source": "https://apps.apple.com/us/app/828-nation-community/id6761372238 fetched 2026-08-19",
+        "name": "828 Nation: Community",
+        "subtitle": "Where Conversations Continue",
+        "hero_lines": [
+          "What happens when the event ends?",
+          "828 Nation is where conversations continue.",
+          "Because the strongest communities aren't built by algorithms. They're built by people who share purpose.",
+          "Find your voice. Find your people. Build your future. Join the movement."
+        ],
+        "do_not_rewrite_for_asa": "Search Results ads inherit this listing. Launch copy should stay aligned with these lines. Do not replace them with generic Download Now promo."
+      },
+      "approved_ctas": [
+        {
+          "text": "Join the Conversation",
+          "source": "Campaign Brief call_to_action; listing conversation language"
+        },
+        {
+          "text": "Find Your People",
+          "source": "Campaign Brief call_to_action; listing Find your people"
+        },
+        {
+          "text": "Where Conversations Continue",
+          "source": "Live listing subtitle"
+        }
+      ],
+      "cta_notes": [
+        "Apple's GET / Download control is store chrome, not advertiser copy. Do not treat Download Now as the Brief's primary voice.",
+        "Curiosity first: open-ended questions, then Join the Conversation / Find Your People.",
+        "Do not add Android or Play Store logos on this iOS destination."
+      ],
+      "approved_message_angles": [
+        {
+          "name": "Curiosity — after the event",
+          "priority": 1,
+          "hook": "What happens when the event ends?",
+          "proof_on_listing": "Hero and screenshots: leaving a church service, conference, classroom, or gathering; the conversation does not have to stop.",
+          "use_for": "Default screenshot 1 and app-preview open. Brand + Christian Community ad groups.",
+          "avoid": "Do not turn this into a dating after-party or a political rally."
+        },
+        {
+          "name": "Join the Conversation",
+          "priority": 2,
+          "hook": "Keep talking about faith, purpose, leadership, and community — not another scroll feed.",
+          "proof_on_listing": "Shared social feed, posts/comments, daily encouragement and conversation starters.",
+          "use_for": "Screenshot 2–3 (Share & Engage). Primary Brief CTA.",
+          "avoid": "Generic promo, guaranteed friends, star ratings (0 reviews)."
+        },
+        {
+          "name": "Find Your People",
+          "priority": 3,
+          "hook": "Find your voice. Find your people.",
+          "proof_on_listing": "Join communities focused on faith, leadership, personal growth, and culture. Listing close: Find your people. Build your future. Join the movement.",
+          "use_for": "Screenshot 4 (communities). Christian Community queries.",
+          "avoid": "Find your match / singles / romance. Listing 'relationships' is a community topic, not dating."
+        },
+        {
+          "name": "Purpose over algorithms",
+          "priority": 4,
+          "hook": "The strongest communities aren't built by algorithms.",
+          "proof_on_listing": "Built for people who want more than endless scrolling; values-and-purpose connection.",
+          "use_for": "Later screenshot or preview beat. Tone match only.",
+          "avoid": "Partisan campaigning, elections, or archived homepage 'future of this country' language."
+        }
+      ],
+      "screenshot_and_preview_concepts": [
+        {
+          "slot": 1,
+          "listing_theme": "what-happens-after-the-conversation-ends",
+          "concept": "Full-bleed question: What happens when the event ends? Young-adult 18–34 energy, church/conference afterglow, no dating cues.",
+          "cta_on_frame": "Where Conversations Continue"
+        },
+        {
+          "slot": 2,
+          "listing_theme": "the-conversation-shouldnt-end",
+          "concept": "Product UI: feed or thread still going after the gathering. Caption: The conversation shouldn't end.",
+          "cta_on_frame": "Join the Conversation"
+        },
+        {
+          "slot": 3,
+          "listing_theme": "find-your-voice",
+          "concept": "Compose/comment screen. Caption: Share your voice. Thoughtful discussion, not dance/UGC chaos.",
+          "cta_on_frame": "Join the Conversation"
+        },
+        {
+          "slot": 4,
+          "listing_theme": "find-your-people",
+          "concept": "Communities list: faith, leadership, personal growth, culture. Caption: Find your people. Do not isolate 'relationships' as romance.",
+          "cta_on_frame": "Find Your People"
+        },
+        {
+          "slot": 5,
+          "listing_theme": "explore-faith",
+          "concept": "Faith community + conversation starters / daily encouragement. Caption: Explore faith together.",
+          "cta_on_frame": "Join the Conversation"
+        },
+        {
+          "slot": 6,
+          "listing_theme": "build-your-future",
+          "concept": "Growth/resources screen. Caption: Build your future. Join the movement. No election/country-future overlay.",
+          "cta_on_frame": "Find Your People"
+        }
+      ],
+      "app_preview_video": {
+        "status": "use_if_client_supplies",
+        "length": "15–30 seconds (App Store preview)",
+        "concept": "Open on What happens when the event ends? Cut to feed + communities. Close on Join the Conversation / Find Your People over the live UI. Polished, street-style recording is fine; not TikTok-dance. If the app song is available, use that audio. Do not use MOTM / Charlie Kirk cuts (CX: do not use yet).",
+        "fallback": "If no preview is ready for 2026-08-24, ship screenshot order on the default listing. Do not delay Search Results for a video."
+      },
+      "creative_assets": {
+        "brief": "App Store screenshots, video previews, brand graphic assets. Size-reference Doc only — no creative Drive folder URL.",
+        "size_reference_doc": "https://docs.google.com/document/d/1zamn6p8i-eY6EauQ-TVOB9Lk-jWNGs4J44KGkXD3KYI/edit?usp=sharing",
+        "note": "ASA Search Results uses listing screenshots/preview. Do not invent a Meta/Google creative pack."
+      },
+      "promotional_text_optional": {
+        "note": "Optional App Store Connect promotional text (not an ASA ad field). Only if the client updates the listing. Stay curiosity + Brief CTAs.",
+        "suggested": "What happens when the event ends? Keep talking with people who share your faith and purpose. Join the conversation. Find your people."
+      },
+      "claims_ok": [
+        "Where conversations continue / what happens when the event ends",
+        "Free to download",
+        "Faith, purpose, leadership, community, future",
+        "Join communities; share/comment; follow voices; daily encouragement",
+        "Find your voice / find your people / join the movement",
+        "Social connection / community — not dating"
+      ],
+      "claims_avoid": [
+        "Star ratings, review counts, or loved-by-X (0 ratings as of 2026-08-19)",
+        "Dating, matchmaking, meet singles, Christian Mingle/SALT-style romance",
+        "Guaranteed friends, outcomes, or connections",
+        "Under-18 invite language (paid age is 18–34)",
+        "Invented Hillsdale / PragerU / Josh Howerton / Lakepointe partnerships",
+        "Charlie Kirk quotes / MOTM buckets",
+        "Android / Play Store CTAs",
+        "Elections, candidates, partisan campaigning, or archived homepage political lines",
+        "Generic Download Now as the primary voice",
+        "Waitlist / early-access exclusivity (v1.0.6 is live)",
+        "Any claim that a custom product page is live"
+      ]
+    }
+  },
+  "search": {
+    "status": "skipped",
+    "reason": "Google Search/PMax are not on this flight. Keyword plan is Apple Search Ads Exact + campaign negatives in apple_search_ads / briefs/828-nation/apple-asa-keywords.json."
+  },
+  "apple_search_ads": {
+    "status": "ok",
+    "unit_heading": "ASA — Faith Community Seekers",
+    "campaign": {
+      "name": "US | Search Results | Faith Community Seekers",
+      "audience_package": "Faith Community Seekers",
+      "placement": "Search Results",
+      "countries": [
+        "US"
+      ],
+      "bid_strategy": "Manage Bids (manual max CPT). Do not start on Maximize Conversions.",
+      "destination": "https://apps.apple.com/us/app/828-nation-community/id6761372238",
+      "app": {
+        "name": "828 Nation: Community",
+        "subtitle": "Where Conversations Continue",
+        "adam_id": 6761372238,
+        "artist_id": 1889180421,
+        "artist_name": "828 Nation LLC",
+        "storefront": "US",
+        "primary_genre": "Social Networking",
+        "secondary_genre": "Education",
+        "listing_url": "https://apps.apple.com/us/app/828-nation-community/id6761372238",
+        "destination": "US App Store product page (default; custom product pages not confirmed in App Store Connect)"
+      }
+    },
+    "keyword_plan_source": "briefs/828-nation/apple-asa-keywords.json",
+    "apple_match_types": {
+      "note": "Apple Ads Search Results keywords support EXACT and BROAD only. There is no Phrase match. Search Match is an ad-group toggle, not a keyword match type.",
+      "positive": {
+        "EXACT": "Matches the selected term and closer variants (spelling, word order, translations). Default for tight brand/generic/competitor control. UI: wrap with [brackets] when adding, or set match type to Exact before save.",
+        "BROAD": "Default for new keywords. Matches related terms, category-adjacent queries, and similar-product names. Too leaky for a $500 dating-sensitive launch except as an optional later discovery expansion."
+      },
+      "negative": {
+        "EXACT": "Apple default for negatives. Blocks that exact term only, not reordered or extended queries.",
+        "BROAD": "Blocks when all words are present in any order. Use for dating/singles stems so variants still get blocked."
+      },
+      "search_match": {
+        "is_match_type": false,
+        "behavior": "Ad-group setting. Matches from listing metadata, similar apps in the genre, and other App Store search data. Default ON for Manage Bids; required/locked ON in Maximize Conversions Automated Ad Group.",
+        "source": "https://ads.apple.com/app-store/help/campaigns/0006-understand-search-match"
+      },
+      "sources": [
+        "https://ads.apple.com/app-store/help/keywords/0059-understand-keyword-match-types",
+        "https://ads.apple.com/app-store/help/keywords/0060-use-negative-keywords",
+        "https://ads.apple.com/app-store/help/campaigns/0006-understand-search-match"
+      ]
+    },
+    "recommended_structure": {
+      "rationale": "Apple's published Search Results best practice is four campaign themes (brand, category, competitor, discovery). At $500/month for a 0-rating launch, split that into four funded campaigns and the account starves. Collapse into one US Search Results campaign with themed ad groups. Skip Today tab, Search tab, and Product Pages until Search Results is stable.",
+      "placement": "Search Results only",
+      "bid_strategy": "Manage Bids (manual max CPT). Do not start on Maximize Conversions: Search Match is locked on in the Automated Ad Group and keyword-level bids cannot be managed.",
+      "campaigns": [
+        {
+          "name": "US | Search Results | Faith Community Seekers",
+          "countries": [
+            "US"
+          ],
+          "ad_groups": [
+            {
+              "key": "brand",
+              "name": "Faith Community Seekers | Brand",
+              "priority": "must_build",
+              "search_match": "off",
+              "positive_match": "EXACT",
+              "job": "Protect brand queries for the live listing name and seller."
+            },
+            {
+              "key": "generic",
+              "name": "Faith Community Seekers | Christian Community",
+              "priority": "must_build",
+              "search_match": "off",
+              "positive_match": "EXACT",
+              "job": "High-intent App Store queries that describe a Christian community / Christian social app, aligned to listing language (faith, community, conversation, church after-event)."
+            },
+            {
+              "key": "competitor",
+              "name": "Faith Community Seekers | Competitor tests",
+              "priority": "optional_paused",
+              "search_match": "off",
+              "positive_match": "EXACT",
+              "job": "Small exact tests of closest Social Networking peers only. Pause if CPT crowds out brand + generic. Do not conquest YouVersion/Hallow/Churchome on this budget."
+            },
+            {
+              "key": "discovery",
+              "name": "Faith Community Seekers | Search Match discovery",
+              "priority": "must_build_capped",
+              "search_match": "on",
+              "positive_match": null,
+              "job": "No bidded keywords. Harvest queries from listing metadata + similar Social Networking apps. Apply campaign-level negatives and exact-negatives of every brand/generic/competitor exact so discovery does not cannibalize."
+            }
+          ]
+        }
+      ],
+      "skipped_for_budget": [
+        "Separate Broad-match discovery ad group of all exact terms (Apple four-campaign outline). Revisit only if Search Match harvests clean commercial queries and monthly budget increases.",
+        "Today tab / Search tab / Product Pages placements.",
+        "Bible / prayer category conquest (YouVersion, Hallow) and church-branded apps (Churchome)."
+      ],
+      "structure_source": "https://ads.apple.com/app-store/best-practices/campaign-structure"
+    },
+    "audience_settings_to_apply": {
+      "device": "iPhone (listing is iOS Universal; spend should follow iPhone). Verify iPad off in UI.",
+      "customer_type": "New users preferred for UA; All users acceptable on a 0-rating app. First use of New users can take up to 7 days to exclude prior downloaders.",
+      "age": "Set min 18 and max 34 in ad-group demographics. US youngest targetable age is 18. Reporting buckets are 18-24 and 25-34; selecting 18-34 is valid. Do not leave All Ages: listing is 13+/12+, and Apple only auto-restricts to 18+ for 15+ (or higher) rated apps.",
+      "gender": "All / do not refine (packet did not specify).",
+      "location": "Campaign: United States. Ad group location refinement: include admin areas TX, FL, TN, GA, AL, OK, MO, AR, NC, SC, KY, OH, IN, KS. Do not include localities. US is on Apple's location-refinement country list.",
+      "sources": [
+        "https://ads.apple.com/app-store/help/ad-groups/0021-modify-audience-settings",
+        "https://ads.apple.com/app-store/help/reporting/0025-use-the-charts-dashboard",
+        "https://ads.apple.com/app-store/countries-and-regions"
+      ]
+    },
+    "ad_groups": [
+      {
+        "name": "Faith Community Seekers | Brand",
+        "audience": "Faith Community Seekers",
+        "theme": "Brand",
+        "search_match": "off",
+        "status": null,
+        "keywords": [
+          {
+            "text": "828 nation",
+            "match": "EXACT",
+            "source": "listing_track_name"
+          },
+          {
+            "text": "828 nation community",
+            "match": "EXACT",
+            "source": "listing_track_name"
+          },
+          {
+            "text": "828 nation: community",
+            "match": "EXACT",
+            "source": "listing_track_name"
+          },
+          {
+            "text": "828nation",
+            "match": "EXACT",
+            "source": "bundle_and_brand_stem"
+          },
+          {
+            "text": "828 nation app",
+            "match": "EXACT",
+            "source": "listing_track_name"
+          },
+          {
+            "text": "828 nation llc",
+            "match": "EXACT",
+            "source": "seller_name"
+          },
+          {
+            "text": "where conversations continue",
+            "match": "EXACT",
+            "source": "listing_subtitle"
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "828 media",
+            "match": "BROAD"
+          },
+          {
+            "text": "dating",
+            "match": "BROAD"
+          }
+        ],
+        "keywords_note": null,
+        "negative_keywords_note": null,
+        "do_not_bid": null
+      },
+      {
+        "name": "Faith Community Seekers | Christian Community",
+        "audience": "Faith Community Seekers",
+        "theme": "Christian community / Christian social",
+        "search_match": "off",
+        "status": null,
+        "keywords": [
+          {
+            "text": "christian community app",
+            "match": "EXACT",
+            "source": "peer_titles_faithcircle_biblecrew"
+          },
+          {
+            "text": "christian social app",
+            "match": "EXACT",
+            "source": "grow_listing_title"
+          },
+          {
+            "text": "christian social network",
+            "match": "EXACT",
+            "source": "primary_genre_social_networking"
+          },
+          {
+            "text": "christian community",
+            "match": "EXACT",
+            "source": "peer_titles"
+          },
+          {
+            "text": "faith community app",
+            "match": "EXACT",
+            "source": "828_listing_faith_communities"
+          },
+          {
+            "text": "christian friends app",
+            "match": "EXACT",
+            "source": "faithcircle_community_and_friends"
+          },
+          {
+            "text": "christian friends",
+            "match": "EXACT",
+            "source": "faithcircle_listing"
+          },
+          {
+            "text": "bible study community",
+            "match": "EXACT",
+            "source": "biblecrew_subtitle_fellowship"
+          },
+          {
+            "text": "bible study group app",
+            "match": "EXACT",
+            "source": "biblecrew_community_feature"
+          },
+          {
+            "text": "faith discussion app",
+            "match": "EXACT",
+            "source": "828_listing_conversations_about_faith"
+          },
+          {
+            "text": "christian discussion app",
+            "match": "EXACT",
+            "source": "828_listing_discussions"
+          },
+          {
+            "text": "church community app",
+            "match": "EXACT",
+            "source": "828_listing_after_church_service"
+          },
+          {
+            "text": "christian conversation",
+            "match": "EXACT",
+            "source": "828_listing_conversations_continue"
+          },
+          {
+            "text": "faith based social app",
+            "match": "EXACT",
+            "source": "research_interests_plus_genre"
+          },
+          {
+            "text": "christian hangout app",
+            "match": "EXACT",
+            "source": "faithcircle_live_hangouts"
+          },
+          {
+            "text": "find christian friends",
+            "match": "EXACT",
+            "source": "faithcircle_find_your_people"
+          },
+          {
+            "text": "christian community forum",
+            "match": "EXACT",
+            "source": "828_shared_social_feed"
+          },
+          {
+            "text": "values based community app",
+            "match": "EXACT",
+            "source": "828_listing_share_purpose_values"
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "dating",
+            "match": "BROAD"
+          },
+          {
+            "text": "singles",
+            "match": "BROAD"
+          },
+          {
+            "text": "bible",
+            "match": "EXACT"
+          },
+          {
+            "text": "prayer",
+            "match": "EXACT"
+          }
+        ],
+        "keywords_note": null,
+        "negative_keywords_note": null,
+        "do_not_bid": null
+      },
+      {
+        "name": "Faith Community Seekers | Competitor tests",
+        "audience": "Faith Community Seekers",
+        "theme": "Closest Social Networking peers",
+        "search_match": "off",
+        "status": "optional_start_paused",
+        "keywords": [
+          {
+            "text": "faithcircle",
+            "match": "EXACT",
+            "source": "https://apps.apple.com/us/app/faithcircle-christian-app/id1281948119"
+          },
+          {
+            "text": "faithcircle christian",
+            "match": "EXACT",
+            "source": "https://apps.apple.com/us/app/faithcircle-christian-app/id1281948119"
+          },
+          {
+            "text": "grow christian social",
+            "match": "EXACT",
+            "source": "https://apps.apple.com/us/app/grow-christian-social-app/id1616149826"
+          },
+          {
+            "text": "grow christian app",
+            "match": "EXACT",
+            "source": "https://apps.apple.com/us/app/grow-christian-social-app/id1616149826"
+          },
+          {
+            "text": "called grow disciples",
+            "match": "EXACT",
+            "source": "https://apps.apple.com/us/app/called-grow-disciples/id6445821834"
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "dating",
+            "match": "BROAD"
+          },
+          {
+            "text": "pastor",
+            "match": "BROAD"
+          },
+          {
+            "text": "church management",
+            "match": "BROAD"
+          }
+        ],
+        "keywords_note": null,
+        "negative_keywords_note": null,
+        "do_not_bid": [
+          {
+            "text": "bible",
+            "reason": "YouVersion occupies this; Reference/reader intent, not 828's social feed."
+          },
+          {
+            "text": "youversion",
+            "reason": "Category-defining faith app; $500 cannot contest efficiently."
+          },
+          {
+            "text": "hallow",
+            "reason": "Prayer/meditation, different job-to-be-done."
+          },
+          {
+            "text": "churchome",
+            "reason": "Church-branded weekly service app; CX analog of what 828 is not."
+          },
+          {
+            "text": "biblecrew",
+            "reason": "Bible study/reference-first; optional later, not launch."
+          }
+        ]
+      },
+      {
+        "name": "Faith Community Seekers | Search Match discovery",
+        "audience": "Faith Community Seekers",
+        "theme": "Discovery",
+        "search_match": "on",
+        "status": null,
+        "keywords": [],
+        "negative_keywords": [],
+        "keywords_note": "Add no positive keywords. Apple: Search Match ad group should not include bidded keywords. Review Search Terms and graduate winners to Exact in Brand or Christian Community, then Exact-negative them here.",
+        "negative_keywords_note": "Also apply every Exact positive from Brand, Christian Community, and Competitor as Exact negatives in this ad group (or campaign-level) so discovery only fills residual queries.",
+        "do_not_bid": null
+      }
+    ],
+    "universal": {
+      "level": "campaign",
+      "negative_keywords": [
+        {
+          "text": "dating",
+          "match": "BROAD",
+          "reason": "Not a dating app; CX prior dating-policy issues."
+        },
+        {
+          "text": "date",
+          "match": "BROAD",
+          "reason": "Dating stem; Exact-only would miss christian date app."
+        },
+        {
+          "text": "singles",
+          "match": "BROAD",
+          "reason": "Christian singles / dating App Store intent."
+        },
+        {
+          "text": "mingle",
+          "match": "BROAD",
+          "reason": "Christian Mingle neighborhood."
+        },
+        {
+          "text": "hookup",
+          "match": "BROAD",
+          "reason": "Off-offer."
+        },
+        {
+          "text": "tinder",
+          "match": "BROAD",
+          "reason": "Dating app conquest."
+        },
+        {
+          "text": "bumble",
+          "match": "BROAD",
+          "reason": "Dating app conquest."
+        },
+        {
+          "text": "hinge",
+          "match": "BROAD",
+          "reason": "Dating app conquest."
+        },
+        {
+          "text": "christian mingle",
+          "match": "BROAD",
+          "reason": "Named dating product."
+        },
+        {
+          "text": "salt",
+          "match": "EXACT",
+          "reason": "SALT dating app; Exact so we do not block salt-of-the-earth style faith copy in Search Match."
+        },
+        {
+          "text": "holy dating",
+          "match": "BROAD",
+          "reason": "HOLY dating app."
+        },
+        {
+          "text": "cdff",
+          "match": "BROAD",
+          "reason": "Christian dating for free."
+        },
+        {
+          "text": "match.com",
+          "match": "BROAD",
+          "reason": "Dating."
+        },
+        {
+          "text": "marriage",
+          "match": "BROAD",
+          "reason": "Often spouse-finding, not community conversation."
+        },
+        {
+          "text": "girlfriend",
+          "match": "BROAD",
+          "reason": "Romance intent."
+        },
+        {
+          "text": "boyfriend",
+          "match": "BROAD",
+          "reason": "Romance intent."
+        },
+        {
+          "text": "kids",
+          "match": "BROAD",
+          "reason": "Kids church / VBS apps; paid age is 18-34."
+        },
+        {
+          "text": "toddler",
+          "match": "BROAD",
+          "reason": "Children's faith apps."
+        },
+        {
+          "text": "vbs",
+          "match": "BROAD",
+          "reason": "Vacation Bible School kids products."
+        },
+        {
+          "text": "sunday school",
+          "match": "BROAD",
+          "reason": "Children's curriculum, not 828."
+        },
+        {
+          "text": "teen",
+          "match": "BROAD",
+          "reason": "Under-18; flight age is 18-34."
+        },
+        {
+          "text": "discord",
+          "match": "BROAD",
+          "reason": "Gamer/server replacement queries."
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD",
+          "reason": "Forum replacement / off-ICP."
+        },
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "Employment, not community."
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "Employment."
+        },
+        {
+          "text": "church management",
+          "match": "BROAD",
+          "reason": "ChMS / planning software."
+        },
+        {
+          "text": "planning center",
+          "match": "BROAD",
+          "reason": "Church ops tool."
+        },
+        {
+          "text": "bible",
+          "match": "EXACT",
+          "reason": "Reader intent; keep bible study community as a positive Exact elsewhere."
+        },
+        {
+          "text": "prayer",
+          "match": "EXACT",
+          "reason": "Hallow-style prayer app intent."
+        },
+        {
+          "text": "meditation",
+          "match": "BROAD",
+          "reason": "Wellness/prayer audio apps."
+        },
+        {
+          "text": "android",
+          "match": "BROAD",
+          "reason": "This flight is iOS ASA only."
+        },
+        {
+          "text": "google play",
+          "match": "BROAD",
+          "reason": "Wrong store."
+        },
+        {
+          "text": "mod",
+          "match": "BROAD",
+          "reason": "Piracy/mod APK queries."
+        },
+        {
+          "text": "apk",
+          "match": "BROAD",
+          "reason": "Android sideload."
+        },
+        {
+          "text": "porn",
+          "match": "BROAD",
+          "reason": "Unsafe / off-brand."
+        },
+        {
+          "text": "lgbt",
+          "match": "BROAD",
+          "reason": "Not claimed on the live listing; avoid unintended identity-dating bleed until Mitchell confirms."
+        }
+      ]
+    },
+    "verify_in_apple_ads_ui": [
+      {
+        "setting": "Advertiser / app",
+        "must": "828 Nation LLC, adamId 6761372238, artistId 1889180421. Do not bill 828 Media, LLC (artist 1649050790)."
+      },
+      {
+        "setting": "Placement",
+        "must": "Search Results campaign. Confirm Today / Search tab / Product Pages are not created."
+      },
+      {
+        "setting": "Bid strategy",
+        "must": "Manage Bids so Search Match can be turned off on Brand/Generic/Competitor. Confirm Maximize Conversions is not selected."
+      },
+      {
+        "setting": "Search Match",
+        "must": "OFF on Brand, Christian Community, Competitor. ON only on Discovery. New Manage Bids ad groups default Search Match ON — toggle before launch."
+      },
+      {
+        "setting": "Keyword match type on create",
+        "must": "Set Exact before save for all positives in Brand/Generic/Competitor. New keywords default Broad and match type cannot be edited after save (pause + re-add)."
+      },
+      {
+        "setting": "Negative match type",
+        "must": "UI defaults negatives to Exact. Dating/kids/jobs stems in this file marked BROAD must be switched to Broad in the UI or they will not block variants."
+      },
+      {
+        "setting": "Age",
+        "must": "18–34. Confirm min/max in demographics. Do not target under 18. Applying age excludes users with Personalized Ads off (Apple: a large share of App Store search volume)."
+      },
+      {
+        "setting": "Location",
+        "must": "Campaign country US. Ad-group admin-area include-only: TX, FL, TN, GA, AL, OK, MO, AR, NC, SC, KY, OH, IN, KS. Confirm the 14 states appear in the location-refinement picker. Location refinements cannot be used on multi-country campaigns."
+      },
+      {
+        "setting": "Audience volume minimum",
+        "must": "Apple will hold an ad group if the refined audience is under 5000 customers. 18–34 + 14 states + age/geo refinements (which also drop Personalized Ads Off) may trip this. If the ad group is On Hold, do not expand nationwide or under-18; ask Mitchell before loosening age/geo."
+      },
+      {
+        "setting": "Device",
+        "must": "iPhone. Confirm iPad is not left on by default compatibility."
+      },
+      {
+        "setting": "Customer type",
+        "must": "New users or All users. Avoid Returning users (no meaningful prior user pool)."
+      },
+      {
+        "setting": "Max CPT / CPA cap",
+        "must": "Not in intake. Do not invent. Use account suggested default max CPT if present, then watch Search Terms. No CPA target was provided."
+      },
+      {
+        "setting": "Daily budget",
+        "must": "$500 monthly ≈ ~$16–17/day if spent evenly. Confirm campaign daily cap in UI. No CPT/CPA invented."
+      },
+      {
+        "setting": "Custom product pages",
+        "must": "Unconfirmed. Default US product page 6761372238 until App Store Connect CPPs exist."
+      },
+      {
+        "setting": "Apple political / issues ads",
+        "must": "Packet special_ad_category NONE. Listing is community/faith, archived site is more political. Confirm in-account whether additional declarations apply; do not assume."
+      }
+    ],
+    "metrics": {
+      "search_volume": null,
+      "suggested_cpt": null,
+      "suggested_cpa": null,
+      "note": "No public Apple keyword volumes or CPT/CPA were available. Intake listed ASA CPT/CPA as missing. Do not fill from Google Planner or industry guesswork."
+    },
+    "listing_creative": {
+      "status": "ok",
+      "unit_heading": "ASA — Faith Community Seekers",
+      "note": "Apple Search Ads Search Results has no RSA, headline, or description unit. The tap destination is the App Store product page. Creative is listing metadata, screenshot order, optional app preview, and (only if created later) a custom product page. Do not invent ad-text fields.",
+      "app": {
+        "name": "828 Nation: Community",
+        "subtitle": "Where Conversations Continue",
+        "adam_id": 6761372238,
+        "artist_name": "828 Nation LLC",
+        "storefront": "US",
+        "listing_url": "https://apps.apple.com/us/app/828-nation-community/id6761372238",
+        "price": "Free",
+        "primary_genre": "Social Networking"
+      },
+      "destination": {
+        "type": "default_product_page",
+        "url": "https://apps.apple.com/us/app/828-nation-community/id6761372238",
+        "custom_product_page": {
+          "exists": false,
+          "status": "not_confirmed",
+          "do_not_claim": "No custom product page is confirmed in App Store Connect. Do not write ASA creative as if a CPP is live. Default US listing only.",
+          "if_created_later": "Optional later: one CPP per query cluster (brand vs Christian community) so screenshots match Search Results intent. Fetch-style CPP matching is a future test, not a launch asset."
+        }
+      },
+      "live_listing_copy_to_keep": {
+        "source": "https://apps.apple.com/us/app/828-nation-community/id6761372238 fetched 2026-08-19",
+        "name": "828 Nation: Community",
+        "subtitle": "Where Conversations Continue",
+        "hero_lines": [
+          "What happens when the event ends?",
+          "828 Nation is where conversations continue.",
+          "Because the strongest communities aren't built by algorithms. They're built by people who share purpose.",
+          "Find your voice. Find your people. Build your future. Join the movement."
+        ],
+        "do_not_rewrite_for_asa": "Search Results ads inherit this listing. Launch copy should stay aligned with these lines. Do not replace them with generic Download Now promo."
+      },
+      "approved_ctas": [
+        {
+          "text": "Join the Conversation",
+          "source": "Campaign Brief call_to_action; listing conversation language"
+        },
+        {
+          "text": "Find Your People",
+          "source": "Campaign Brief call_to_action; listing Find your people"
+        },
+        {
+          "text": "Where Conversations Continue",
+          "source": "Live listing subtitle"
+        }
+      ],
+      "cta_notes": [
+        "Apple's GET / Download control is store chrome, not advertiser copy. Do not treat Download Now as the Brief's primary voice.",
+        "Curiosity first: open-ended questions, then Join the Conversation / Find Your People.",
+        "Do not add Android or Play Store logos on this iOS destination."
+      ],
+      "approved_message_angles": [
+        {
+          "name": "Curiosity — after the event",
+          "priority": 1,
+          "hook": "What happens when the event ends?",
+          "proof_on_listing": "Hero and screenshots: leaving a church service, conference, classroom, or gathering; the conversation does not have to stop.",
+          "use_for": "Default screenshot 1 and app-preview open. Brand + Christian Community ad groups.",
+          "avoid": "Do not turn this into a dating after-party or a political rally."
+        },
+        {
+          "name": "Join the Conversation",
+          "priority": 2,
+          "hook": "Keep talking about faith, purpose, leadership, and community — not another scroll feed.",
+          "proof_on_listing": "Shared social feed, posts/comments, daily encouragement and conversation starters.",
+          "use_for": "Screenshot 2–3 (Share & Engage). Primary Brief CTA.",
+          "avoid": "Generic promo, guaranteed friends, star ratings (0 reviews)."
+        },
+        {
+          "name": "Find Your People",
+          "priority": 3,
+          "hook": "Find your voice. Find your people.",
+          "proof_on_listing": "Join communities focused on faith, leadership, personal growth, and culture. Listing close: Find your people. Build your future. Join the movement.",
+          "use_for": "Screenshot 4 (communities). Christian Community queries.",
+          "avoid": "Find your match / singles / romance. Listing 'relationships' is a community topic, not dating."
+        },
+        {
+          "name": "Purpose over algorithms",
+          "priority": 4,
+          "hook": "The strongest communities aren't built by algorithms.",
+          "proof_on_listing": "Built for people who want more than endless scrolling; values-and-purpose connection.",
+          "use_for": "Later screenshot or preview beat. Tone match only.",
+          "avoid": "Partisan campaigning, elections, or archived homepage 'future of this country' language."
+        }
+      ],
+      "screenshot_and_preview_concepts": [
+        {
+          "slot": 1,
+          "listing_theme": "what-happens-after-the-conversation-ends",
+          "concept": "Full-bleed question: What happens when the event ends? Young-adult 18–34 energy, church/conference afterglow, no dating cues.",
+          "cta_on_frame": "Where Conversations Continue"
+        },
+        {
+          "slot": 2,
+          "listing_theme": "the-conversation-shouldnt-end",
+          "concept": "Product UI: feed or thread still going after the gathering. Caption: The conversation shouldn't end.",
+          "cta_on_frame": "Join the Conversation"
+        },
+        {
+          "slot": 3,
+          "listing_theme": "find-your-voice",
+          "concept": "Compose/comment screen. Caption: Share your voice. Thoughtful discussion, not dance/UGC chaos.",
+          "cta_on_frame": "Join the Conversation"
+        },
+        {
+          "slot": 4,
+          "listing_theme": "find-your-people",
+          "concept": "Communities list: faith, leadership, personal growth, culture. Caption: Find your people. Do not isolate 'relationships' as romance.",
+          "cta_on_frame": "Find Your People"
+        },
+        {
+          "slot": 5,
+          "listing_theme": "explore-faith",
+          "concept": "Faith community + conversation starters / daily encouragement. Caption: Explore faith together.",
+          "cta_on_frame": "Join the Conversation"
+        },
+        {
+          "slot": 6,
+          "listing_theme": "build-your-future",
+          "concept": "Growth/resources screen. Caption: Build your future. Join the movement. No election/country-future overlay.",
+          "cta_on_frame": "Find Your People"
+        }
+      ],
+      "app_preview_video": {
+        "status": "use_if_client_supplies",
+        "length": "15–30 seconds (App Store preview)",
+        "concept": "Open on What happens when the event ends? Cut to feed + communities. Close on Join the Conversation / Find Your People over the live UI. Polished, street-style recording is fine; not TikTok-dance. If the app song is available, use that audio. Do not use MOTM / Charlie Kirk cuts (CX: do not use yet).",
+        "fallback": "If no preview is ready for 2026-08-24, ship screenshot order on the default listing. Do not delay Search Results for a video."
+      },
+      "creative_assets": {
+        "brief": "App Store screenshots, video previews, brand graphic assets. Size-reference Doc only — no creative Drive folder URL.",
+        "size_reference_doc": "https://docs.google.com/document/d/1zamn6p8i-eY6EauQ-TVOB9Lk-jWNGs4J44KGkXD3KYI/edit?usp=sharing",
+        "note": "ASA Search Results uses listing screenshots/preview. Do not invent a Meta/Google creative pack."
+      },
+      "promotional_text_optional": {
+        "note": "Optional App Store Connect promotional text (not an ASA ad field). Only if the client updates the listing. Stay curiosity + Brief CTAs.",
+        "suggested": "What happens when the event ends? Keep talking with people who share your faith and purpose. Join the conversation. Find your people."
+      },
+      "claims_ok": [
+        "Where conversations continue / what happens when the event ends",
+        "Free to download",
+        "Faith, purpose, leadership, community, future",
+        "Join communities; share/comment; follow voices; daily encouragement",
+        "Find your voice / find your people / join the movement",
+        "Social connection / community — not dating"
+      ],
+      "claims_avoid": [
+        "Star ratings, review counts, or loved-by-X (0 ratings as of 2026-08-19)",
+        "Dating, matchmaking, meet singles, Christian Mingle/SALT-style romance",
+        "Guaranteed friends, outcomes, or connections",
+        "Under-18 invite language (paid age is 18–34)",
+        "Invented Hillsdale / PragerU / Josh Howerton / Lakepointe partnerships",
+        "Charlie Kirk quotes / MOTM buckets",
+        "Android / Play Store CTAs",
+        "Elections, candidates, partisan campaigning, or archived homepage political lines",
+        "Generic Download Now as the primary voice",
+        "Waitlist / early-access exclusivity (v1.0.6 is live)",
+        "Any claim that a custom product page is live"
+      ]
+    }
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Default listing, curiosity first",
+      "description": "Launch Monday 2026-08-24 on the live US product page. Screenshot 1 = What happens when the event ends? CTAs on frames: Join the Conversation / Find Your People. No CPP. No dating or political overlays. App preview only if already in App Store Connect."
+    },
+    {
+      "week": "Week 2",
+      "title": "Reorder toward Find Your People",
+      "description": "If tap-through is weak, swap slot 1 to Find Your People / communities still using listing language. Keep curiosity in slot 2. Do not add ratings, conquest screenshots of other apps, or election creative."
+    },
+    {
+      "week": "Week 4",
+      "title": "Preview vs screenshots only",
+      "description": "If a preview is now approved, test preview-on vs screenshots-only on the same default product page. Still do not claim a custom product page unless App Store Connect shows one. If a CPP is created later, that is a new test — not assumed here."
+    }
+  ],
+  "research": {
+    "vertical": "faith_community_social_app",
+    "client_description": "828 Nation is a free iOS social-networking app (828 Nation: Community) from 828 Nation LLC. It positions itself as the place conversations continue after church, conferences, classrooms, and events — a values-and-faith community feed rather than a church-event tool, Discord/Reddit substitute, or dating product. The US listing is live (v1.0.6, 0 ratings). This flight is Apple Search Ads only, $500 monthly, geo limited to 14 listed states, destination the US App Store product page (app ID 6761372238).",
+    "audience_packages": [
+      {
+        "name": "Faith Community Seekers",
+        "rationale": "$500 monthly cannot fund multiple ICPs. One package: people already searching the App Store for Christian community, faith conversation, or a place to keep church/event connections going. Maps to a single Search Results campaign/ad group cluster (brand + generic faith-community + Discovery/Search Match). Age 18–34; confirmed by Mitchell on 2026-08-19."
+      }
+    ],
+    "listing_facts": {
+      "track_name": "828 Nation: Community",
+      "subtitle": "Where Conversations Continue",
+      "adam_id": 6761372238,
+      "artist_id": 1889180421,
+      "artist_name": "828 Nation LLC",
+      "developer_page_actual": "https://apps.apple.com/us/developer/828-nation-llc/id1889180421",
+      "storefront": "US",
+      "version": "1.0.6",
+      "price": "Free",
+      "user_rating_count": 0,
+      "average_user_rating": 0,
+      "primary_genre": "Social Networking",
+      "genres": [
+        "Social Networking",
+        "Education"
+      ],
+      "minimum_os": "15.1",
+      "file_size_bytes": "77267968",
+      "screenshot_themes": [
+        "what-happens-after-the-conversation-ends",
+        "the-conversation-shouldnt-end",
+        "find-your-voice",
+        "find-your-people",
+        "explore-faith",
+        "build-your-future"
+      ],
+      "privacy_nutrition": {
+        "data_used_to_track_you": [
+          "Contact Info"
+        ],
+        "data_linked_to_you": [
+          "Location",
+          "Contact Info",
+          "Contacts",
+          "User Content",
+          "Usage Data",
+          "Diagnostics"
+        ]
+      }
+    },
+    "claims_ok": [
+      "Where conversations continue / what happens when the event ends (listing + site)",
+      "Free to download (US listing)",
+      "Faith, purpose, leadership, relationships, community, future (listing bullets)",
+      "Join communities; share/comment; follow voices; daily encouragement (listing)",
+      "Social connection / community — not a dating app (Privacy + Terms)",
+      "Find your voice / find your people / join the movement (listing + Brief CTAs)",
+      "United States availability (Privacy Policy)"
+    ],
+    "claims_avoid": [
+      "Any star rating, review count, or 'loved by X users' — 0 ratings.",
+      "Dating, matchmaking, 'meet singles', or Christian Mingle/SALT-style romance (legal pages + CX prior Meta dating-policy issues).",
+      "Guaranteed friends, outcomes, or connections (Terms: no guarantee of relationships/friendships/outcomes).",
+      "Targeting or inviting users under 18 (Mitchell 2026-08-19: final paid age is 18–34; CX 13+ superseded). Listing 13+/12+ and Privacy/Terms 16+ are product facts, not targeting. Do not recommend under-18.",
+      "Nationwide US or cities/ZIPs beyond the 14 listed states.",
+      "Invented Hillsdale/PragerU/Josh Howerton/Lakepointe partnerships in ads — CX named them as future org/sponsorship interest, not proven live claims on the listing.",
+      "Charlie Kirk quotes / MOTM buckets — CX marks MOTM do not use yet.",
+      "Android/Play Store CTAs in this Apple Ads flight (homepage links Play; ASA destination is iOS only).",
+      "Overt partisan campaigning on the live product page; the archived /home/ page is more political ('future of this country', 'everyday Americans'). Do not escalate to elections/politics creative unless Mitchell confirms special-ad / Apple political-ad handling.",
+      "Generic 'download now' promo language as the Brief's primary voice — Brief wants curiosity / Join the Conversation."
+    ],
+    "blockers": [
+      "Apple Search Ads account details missing: keywords, CPT/CPA goals, match types, custom product pages, campaign vs ad group structure.",
+      "ASA geo: 14 states required; Apple public docs only confirm US as a country. Confirm state-level targeting in-account.",
+      "special_ad_category left NONE; archived homepage is more political. Confirm whether Issues/Elections/Politics (or Apple political-ad rules) apply. Do not invent.",
+      "0 ratings / soft-launch: AM wants ASA live Monday 2026-08-24 (not Sunday night) so tech can fix post-soft-launch errors. Creative Drive folder missing (size-reference Doc only).",
+      "Website still 'early access / July launch' while v1.0.6 is live — do not promise waitlist exclusivity.",
+      "No exact cpc-cvr.json vertical for ASA social/faith apps."
+    ],
+    "sources": [
+      "https://apps.apple.com/us/app/828-nation-community/id6761372238",
+      "https://itunes.apple.com/lookup?id=6761372238&country=us",
+      "https://itunes.apple.com/lookup?id=1889180421&entity=software",
+      "https://itunes.apple.com/lookup?id=1649050790&entity=software",
+      "https://apps.apple.com/us/developer/828-nation-llc/id1889180421",
+      "https://apps.apple.com/cd/developer/828-media-llc/id1649050790",
+      "https://828nation.com/",
+      "https://828nation.com/page-sitemap.xml",
+      "https://828nation.com/privacy-policy/",
+      "https://828nation.com/terms-of-service/",
+      "https://828nation.com/csae/",
+      "https://828nation.com/home/",
+      "https://ads.apple.com/app-store",
+      "https://ads.apple.com/app-store/success-stories/fetch",
+      "https://ads.apple.com/app-store/countries-and-regions",
+      "https://splitmetrics.com/blog/experts-on-apple-search-ads/",
+      "https://apps.apple.com/us/app/faithcircle-christian-app/id1281948119",
+      "https://apps.apple.com/us/app/grow-christian-social-app/id1616149826",
+      "https://apps.apple.com/us/app/called-grow-disciples/id6445821834",
+      "https://apps.apple.com/us/app/bible/id282935706",
+      "https://apps.apple.com/us/app/hallow-prayer-meditation/id1405323394",
+      "https://apps.apple.com/us/app/biblecrew-christian-community/id6503729796",
+      "https://apps.apple.com/us/app/churchome/id1437013777",
+      "intake/828-nation.json"
+    ],
+    "built_platform_this_flight": "Apple Search Ads (App Store). Schema enum other. Do not build Meta, Google, LinkedIn, TikTok, YouTube, Reddit, or Pinterest sections."
+  },
+  "recommendations": {
+    "channels": [],
+    "note": "Empty on purpose. This flight is Apple Ads only. Homepage/CX mention Play Store and existing social (Facebook, Instagram, LinkedIn, TikTok, Pinterest, Reddit, X); those must not become built sections. $500 monthly is already below common ASA starter ranges cited by SplitMetrics (~$1.5–2K/month). Do not divert this amount to other platforms."
+  },
+  "qa": {
+    "passed": true,
+    "failures": [],
+    "warnings": [
+      "Budget status pending: no Apple Search Ads row in benchmarks/cpc-cvr.json; no CPT/CPA/clicks/installs invented.",
+      "Apple Search Ads is not a standard section in template/section-map.json or template/doc-fill-map.json copy_units.",
+      "State-level ASA geo must be verified in Apple Ads UI (14 admin areas). Packet forbids nationwide fallback.",
+      "Custom product pages not confirmed in App Store Connect.",
+      "special_ad_category NONE — confirm Apple political/issues declarations if needed.",
+      "Creative Drive folder missing (size-reference Doc only)."
+    ]
+  },
+  "blockers": [
+    "template/doc mapping: no Apple Search Ads heading, child-tab naming, or Targeting table in section-map.json / doc-fill-map.json — live Doc fill cannot place ASA campaign, keywords, or listing creative without a schema/map change.",
+    "Budget Breakdown Doc columns expect Estimated CPC / Clicks / Conversions; this flight has no forecast metrics (budget.status=pending).",
+    "ASA geo: confirm all 14 admin areas in Apple Ads location-refinement picker; do not go nationwide if unavailable.",
+    "Max CPT / CPA not in intake — use in-UI suggested default only; do not invent.",
+    "Apple Ads account details / custom product pages unconfirmed.",
+    "Confirm advertiser is 828 Nation LLC (6761372238 / 1889180421), not 828 Media, LLC.",
+    "special_ad_category NONE vs archived homepage political tone — confirm in-account.",
+    "Audience volume: 18–34 + 14 states + Personalized Ads Off drop-off may hold ad groups under 5000 customers."
+  ]
+}

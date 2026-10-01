@@ -1,0 +1,823 @@
+{
+  "slug": "eat-clean-bro",
+  "cta_label": "Order Now",
+  "landing_page_notes": [
+    "High-Protein Achievers: https://eatcleanbro.com/collections/high-protein",
+    "Time-Starved Professionals: https://eatcleanbro.com/collections/best-sellers",
+    "Active Health-Conscious Households: https://eatcleanbro.com/",
+    "Best Sellers & Introductory Offer: https://eatcleanbro.com/collections/best-sellers"
+  ],
+  "fixed": {
+    "status": "skipped",
+    "reason": "LinkedIn and TikTok are not on this flight.",
+    "variants": []
+  },
+  "mads": {
+    "ad_sets": [
+      {
+        "name": "High-Protein Achievers",
+        "audience": "High-Protein Achievers",
+        "unit_heading": "MAds | High-Protein Achievers",
+        "live_doc_tab": "MAds | High-Protein Achievers",
+        "landing_page": "https://eatcleanbro.com/collections/high-protein",
+        "headlines": [
+          {
+            "text": "Fuel Your Fall Training"
+          },
+          {
+            "text": "High Protein, Big Flavor"
+          },
+          {
+            "text": "40\u201362g Protein Hero Dishes"
+          },
+          {
+            "text": "Dinner Without Meal Prep"
+          },
+          {
+            "text": "Try Chicken Parm Tonight"
+          },
+          {
+            "text": "See Your Macros Clearly"
+          },
+          {
+            "text": "30% Off Your First Order"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Fresh, never-frozen meals"
+          },
+          {
+            "text": "Heat and eat in 2\u20134 minutes"
+          },
+          {
+            "text": "Explore high-protein favorites"
+          },
+          {
+            "text": "RD-certified nutrition details"
+          },
+          {
+            "text": "Bro-BQ flavor meets convenience"
+          },
+          {
+            "text": "Chef-prepared and cooked daily"
+          },
+          {
+            "text": "Order now and save 30%"
+          }
+        ],
+        "cta": "ORDER_NOW",
+        "primary_text": [
+          {
+            "text": "Your training calendar is full, but your meal prep does not have to be. Keep fresh, chef-prepared high-protein meals in your week and take 30% off your first order."
+          },
+          {
+            "text": "Get the flavor you crave after a long day, from Chicken Parm to Korean Beef. Fresh, never-frozen meals make it easier to stay ready for your next workout."
+          },
+          {
+            "text": "Want the numbers before you choose dinner? Explore RD-certified nutritional transparency and hero dishes with 40\u201362g protein, then order the meals that fit your goals."
+          },
+          {
+            "text": "Fall gets busy fast. Reach for fresh meals cooked daily and heat dinner in 2\u20134 minutes, so you can spend less time prepping and more time doing what moves you."
+          },
+          {
+            "text": "High protein can still taste like a meal you look forward to. Try Bro-BQ flavor with clear nutrition and an easy order that fits your packed training week."
+          },
+          {
+            "text": "You already put in the work at the gym. Give yourself an easier dinner with all-natural, chef-prepared meals made without artificial preservatives, chemicals or fillers."
+          },
+          {
+            "text": "Meet your new high-protein routine with meals built for real flavor and clear nutrition. Order now and enjoy 30% off as a new customer while your fall schedule fills up."
+          }
+        ]
+      },
+      {
+        "name": "Time-Starved Professionals",
+        "audience": "Time-Starved Professionals",
+        "unit_heading": "MAds | Time-Starved Professionals",
+        "live_doc_tab": "MAds | Time-Starved Professionals",
+        "landing_page": "https://eatcleanbro.com/collections/best-sellers",
+        "headlines": [
+          {
+            "text": "Take Back Your Evening"
+          },
+          {
+            "text": "Dinner After A Long Day"
+          },
+          {
+            "text": "Fresh Meals In Minutes"
+          },
+          {
+            "text": "Make Lunch Less Work"
+          },
+          {
+            "text": "Try The Best Sellers"
+          },
+          {
+            "text": "Skip The Takeout Debate"
+          },
+          {
+            "text": "Your First Order: 30% Off"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Heat in just 2\u20134 minutes"
+          },
+          {
+            "text": "Flavor for packed workdays"
+          },
+          {
+            "text": "Fresh meals, cooked daily"
+          },
+          {
+            "text": "Find your next easy lunch"
+          },
+          {
+            "text": "Chicken Parm or Korean Beef?"
+          },
+          {
+            "text": "Know the nutrition details"
+          },
+          {
+            "text": "Save 30% on your first order"
+          }
+        ],
+        "cta": "ORDER_NOW",
+        "primary_text": [
+          {
+            "text": "When meetings run late, dinner should not become another project. Choose fresh, chef-prepared best sellers that heat in 2\u20134 minutes and make the most of your evening."
+          },
+          {
+            "text": "Swap the same old takeout decision for something you will actually look forward to. Chicken Parm and Korean Beef bring bold flavor to a busy week without the cooking marathon."
+          },
+          {
+            "text": "Your lunch break is too short for guesswork. Browse RD-certified nutritional details, pick meals that work for you and keep your packed weekday moving with less fuss."
+          },
+          {
+            "text": "You can close the laptop and still eat well tonight. Fresh, never-frozen meals are cooked daily, so an easy dinner is ready to heat when your workday finally ends."
+          },
+          {
+            "text": "A packed fall calendar does not have to mean bland food. Bring Bro-BQ flavor to the table with chef-prepared meals that keep convenience refreshingly simple."
+          },
+          {
+            "text": "Your first order is a good time to rethink busy-week meals. Explore best sellers, take 30% off as a new customer and reclaim the minutes you usually spend deciding dinner."
+          },
+          {
+            "text": "Fresh meals stay in the fridge for up to 7 days, so you can plan for the week ahead. Once opened, enjoy within 48 hours; when it is time to eat, heat in 2\u20134 minutes."
+          }
+        ]
+      },
+      {
+        "name": "Active Health-Conscious Households",
+        "audience": "Active Health-Conscious Households",
+        "unit_heading": "MAds | Active Health-Conscious Households",
+        "live_doc_tab": "MAds | Active Health-Conscious Households",
+        "landing_page": "https://eatcleanbro.com/",
+        "headlines": [
+          {
+            "text": "Make Weeknights Easier"
+          },
+          {
+            "text": "Family Trays Serve Four"
+          },
+          {
+            "text": "Dinner For A Full Calendar"
+          },
+          {
+            "text": "Flavor Everyone Can Explore"
+          },
+          {
+            "text": "Under $10 Per Portion"
+          },
+          {
+            "text": "Fresh Meals, Clear Nutrition"
+          },
+          {
+            "text": "Take 30% Off Your First Order"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Family trays serve four"
+          },
+          {
+            "text": "Dinner without the long prep"
+          },
+          {
+            "text": "Heat meals in 2\u20134 minutes"
+          },
+          {
+            "text": "Explore flavorful choices"
+          },
+          {
+            "text": "RD-certified nutrition details"
+          },
+          {
+            "text": "Under $10 per tray portion"
+          },
+          {
+            "text": "Order now and save 30%"
+          }
+        ],
+        "cta": "ORDER_NOW",
+        "primary_text": [
+          {
+            "text": "When fall evenings fill with everyone else\u2019s plans, dinner can still come together. Explore fresh, chef-prepared meals and family trays that serve four, then get back to your night."
+          },
+          {
+            "text": "Give your household more to look forward to at dinner. Chicken Parm, Bro-BQ and Korean Beef bring big flavor to the table without turning a busy weeknight into kitchen duty."
+          },
+          {
+            "text": "Feeding four should feel doable on a packed night. Family trays serve four for under $10 per portion, making it easier to put dinner on the table and move on with the evening."
+          },
+          {
+            "text": "You want to know what is going on the table. Browse RD-certified nutritional details and choose fresh meals with the transparency to make dinner decisions feel easier."
+          },
+          {
+            "text": "The workday, the household calendar and dinner all want your attention. Fresh meals cooked daily heat in 2\u20134 minutes, giving your evening a little more room to breathe."
+          },
+          {
+            "text": "A new routine can start with a better first dinner. Order fresh, never-frozen chef-prepared meals and take 30% off your first order as a new customer."
+          },
+          {
+            "text": "Keep a few easy options in the fridge for the busiest nights. Fresh meals keep for up to 7 days unopened; once opened, enjoy within 48 hours and leave more time for life."
+          }
+        ]
+      },
+      {
+        "name": "Best Sellers & Introductory Offer",
+        "audience": "Best Sellers & Introductory Offer",
+        "unit_heading": "MAds | Best Sellers & Intro Offer",
+        "live_doc_tab": "MAds | Best Sellers & Intro Offer",
+        "landing_page": "https://eatcleanbro.com/collections/best-sellers",
+        "headlines": [
+          {
+            "text": "Start With The Best Sellers"
+          },
+          {
+            "text": "30% Off Your First Order"
+          },
+          {
+            "text": "Try Chicken Parm Tonight"
+          },
+          {
+            "text": "Fresh, Never-Frozen Meals"
+          },
+          {
+            "text": "Discover Bro-BQ Flavor"
+          },
+          {
+            "text": "6,000+ Five-Star Reviews"
+          },
+          {
+            "text": "Your First Easy Dinner"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Explore best-selling meals"
+          },
+          {
+            "text": "New customers save 30%"
+          },
+          {
+            "text": "Ready to heat in 2\u20134 minutes"
+          },
+          {
+            "text": "Chef-prepared, cooked daily"
+          },
+          {
+            "text": "Pick your next favorite flavor"
+          },
+          {
+            "text": "See clear nutrition details"
+          },
+          {
+            "text": "Order now for a busy week"
+          }
+        ],
+        "cta": "ORDER_NOW",
+        "primary_text": [
+          {
+            "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors and take 30% off your first order as a new customer. Your busy week deserves an easier meal."
+          },
+          {
+            "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+          },
+          {
+            "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+          },
+          {
+            "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+          },
+          {
+            "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers, find your next favorite meal and take 30% off as a new customer."
+          },
+          {
+            "text": "Put your first order to work for your fall calendar. Stock your fridge with fresh meals that keep for up to 7 days unopened, and enjoy them within 48 hours once opened."
+          },
+          {
+            "text": "Try the best sellers instead of planning another round of meal prep. Order now for chef-prepared flavor, 2\u20134 minute heating and 30% off your first order as a new customer."
+          }
+        ]
+      }
+    ],
+    "cta": "ORDER_NOW"
+  },
+  "gads": {
+    "search": {
+      "status": "skipped"
+    },
+    "dgen": {
+      "status": "skipped"
+    },
+    "pmax": {
+      "asset_groups": [
+        {
+          "name": "High-Protein Achievers",
+          "audience": "High-Protein Achievers",
+          "unit_heading": "GAds | PMax | High-Protein Achievers",
+          "live_doc_tab": "GAds | PMax | High-Protein Achievers",
+          "landing_page": "https://eatcleanbro.com/collections/high-protein",
+          "headlines": [
+            {
+              "text": "Fuel Your Training"
+            },
+            {
+              "text": "Protein First"
+            },
+            {
+              "text": "Eat Right"
+            },
+            {
+              "text": "Fresh Meal Fuel"
+            },
+            {
+              "text": "High-Protein Meals"
+            },
+            {
+              "text": "40\u201362g Protein Hero Dishes"
+            },
+            {
+              "text": "Flavor Meets Your Macros"
+            },
+            {
+              "text": "Skip The Meal Prep"
+            },
+            {
+              "text": "Fresh, Never Frozen"
+            },
+            {
+              "text": "Chicken Parm Awaits"
+            },
+            {
+              "text": "Try Korean Beef"
+            },
+            {
+              "text": "Bring On Bro-BQ"
+            },
+            {
+              "text": "Know Your Nutrition"
+            },
+            {
+              "text": "RD-Certified Nutrition"
+            },
+            {
+              "text": "Heat In 2\u20134 Minutes"
+            },
+            {
+              "text": "Made For Busy Training Days"
+            },
+            {
+              "text": "Chef-Prepared Favorites"
+            },
+            {
+              "text": "Take 30% Off Your First Order"
+            },
+            {
+              "text": "Find Your Protein Favorite"
+            },
+            {
+              "text": "Order Now"
+            }
+          ],
+          "long_headlines": [
+            {
+              "text": "Fuel Your Fall Training With Fresh, Chef-Prepared Meals and 30% Off Your First Order"
+            },
+            {
+              "text": "Reach Your Protein Goals With Flavor-First Meals That Heat in Just Two to Four Minutes"
+            },
+            {
+              "text": "From Chicken Parm to Korean Beef, Get the Protein and Flavor Your Week Deserves"
+            },
+            {
+              "text": "Make a Busy Training Week Easier With Fresh Meals and Clear Nutritional Details"
+            },
+            {
+              "text": "Get Forty to Sixty-Two Grams of Protein in Hero Dishes Without the Meal-Prep Marathon"
+            },
+            {
+              "text": "Enjoy Bro-BQ Flavor and Macro Transparency With Fresh Meals Ready When You Are"
+            },
+            {
+              "text": "Order Fresh, High-Protein Favorites and Take 30% Off As a New Customer Today"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Explore hero dishes with 40\u201362g protein and flavor worth looking forward to."
+            },
+            {
+              "text": "Fresh, never-frozen meals make a packed training week easier."
+            },
+            {
+              "text": "Choose Chicken Parm, Korean Beef or Bro-BQ for your next easy meal."
+            },
+            {
+              "text": "See RD-certified nutritional details before you pick your meals."
+            },
+            {
+              "text": "Heat a chef-prepared meal in 2\u20134 minutes after your workout."
+            },
+            {
+              "text": "Skip the meal-prep marathon without skipping a flavorful dinner."
+            },
+            {
+              "text": "Order now and take 30% off your first order as a new customer."
+            }
+          ]
+        },
+        {
+          "name": "Time-Starved Professionals",
+          "audience": "Time-Starved Professionals",
+          "unit_heading": "GAds | PMax | Time-Starved Professionals",
+          "live_doc_tab": "GAds | PMax | Time-Starved Professionals",
+          "landing_page": "https://eatcleanbro.com/collections/best-sellers",
+          "headlines": [
+            {
+              "text": "Reclaim Dinner"
+            },
+            {
+              "text": "Lunch, Solved"
+            },
+            {
+              "text": "Busy Day? Eat Well"
+            },
+            {
+              "text": "Fresh In Minutes"
+            },
+            {
+              "text": "Skip The Takeout Debate"
+            },
+            {
+              "text": "Dinner After Work, Easier"
+            },
+            {
+              "text": "Explore The Best Sellers"
+            },
+            {
+              "text": "Chicken Parm Tonight"
+            },
+            {
+              "text": "Try Korean Beef"
+            },
+            {
+              "text": "Make Time For Flavor"
+            },
+            {
+              "text": "Fresh Meals, Cooked Daily"
+            },
+            {
+              "text": "Heat In 2\u20134 Minutes"
+            },
+            {
+              "text": "No Meal-Prep Marathon"
+            },
+            {
+              "text": "Clear Nutrition Details"
+            },
+            {
+              "text": "Chef-Prepared Convenience"
+            },
+            {
+              "text": "Your Fall Calendar Is Full"
+            },
+            {
+              "text": "Easy Meals For Long Days"
+            },
+            {
+              "text": "30% Off Your First Order"
+            },
+            {
+              "text": "Flavor Beyond Takeout"
+            },
+            {
+              "text": "Order Now"
+            }
+          ],
+          "long_headlines": [
+            {
+              "text": "Trade the Weeknight Takeout Scramble for Fresh Chef-Prepared Meals Ready in Minutes"
+            },
+            {
+              "text": "Take Back Your Busy Fall Evenings With Flavorful Meals That Heat in Two to Four Minutes"
+            },
+            {
+              "text": "Make Lunch the Easiest Part of Your Day With Fresh Meals and Clear Nutrition"
+            },
+            {
+              "text": "Discover Chicken Parm and Korean Beef Without Adding Another Task to Your Calendar"
+            },
+            {
+              "text": "Fresh Meals Cooked Daily Help Keep Your Busy Week Moving Without More Meal Prep"
+            },
+            {
+              "text": "Order Best Sellers for Your Packed Schedule and Save 30% As a New Customer Today"
+            },
+            {
+              "text": "Keep Flavor on the Calendar Even When Your Workday Runs Longer Than Planned"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Make the most of a short lunch break with fresh, chef-prepared meals."
+            },
+            {
+              "text": "Heat dinner in 2\u20134 minutes when the workday runs long."
+            },
+            {
+              "text": "Swap the takeout debate for Chicken Parm or Korean Beef."
+            },
+            {
+              "text": "Browse best sellers and see RD-certified nutritional details."
+            },
+            {
+              "text": "Meals cooked daily bring big flavor to a packed calendar."
+            },
+            {
+              "text": "Keep fresh meals in the fridge for up to 7 days; enjoy within 48 hours once opened."
+            },
+            {
+              "text": "Take 30% off your first order as a new customer. Order now."
+            }
+          ]
+        },
+        {
+          "name": "Active Health-Conscious Households",
+          "audience": "Active Health-Conscious Households",
+          "unit_heading": "GAds | PMax | Active Health-Conscious Households",
+          "live_doc_tab": "GAds | PMax | Active Health-Conscious Households",
+          "landing_page": "https://eatcleanbro.com/",
+          "headlines": [
+            {
+              "text": "Dinner Made Easy"
+            },
+            {
+              "text": "Feed Four"
+            },
+            {
+              "text": "Fresh For Fall"
+            },
+            {
+              "text": "Family Trays"
+            },
+            {
+              "text": "Weeknight Flavor For Four"
+            },
+            {
+              "text": "Trays Serve Four"
+            },
+            {
+              "text": "Under $10 Per Portion"
+            },
+            {
+              "text": "Less Prep, More Evening"
+            },
+            {
+              "text": "Fresh Meals For Busy Nights"
+            },
+            {
+              "text": "Chicken Parm For Dinner"
+            },
+            {
+              "text": "Bring Home Bro-BQ"
+            },
+            {
+              "text": "Explore Korean Beef"
+            },
+            {
+              "text": "Heat In 2\u20134 Minutes"
+            },
+            {
+              "text": "Know What Is For Dinner"
+            },
+            {
+              "text": "Clear Nutrition Details"
+            },
+            {
+              "text": "Fresh, Never-Frozen Meals"
+            },
+            {
+              "text": "Chef-Prepared Choices"
+            },
+            {
+              "text": "Make Room For Your Night"
+            },
+            {
+              "text": "30% Off Your First Order"
+            },
+            {
+              "text": "Order Now"
+            }
+          ],
+          "long_headlines": [
+            {
+              "text": "Make Fall Weeknights Easier With Fresh Meals and Family Trays That Serve Four"
+            },
+            {
+              "text": "Bring Flavor to a Packed Family Calendar With Chef-Prepared Meals Ready in Minutes"
+            },
+            {
+              "text": "Discover Family Trays Under Ten Dollars Per Portion for an Easier Dinner Routine"
+            },
+            {
+              "text": "Give Your Household More Dinner Options With Chicken Parm, Bro-BQ and Korean Beef"
+            },
+            {
+              "text": "Skip the Dinner Debate With Fresh Meals Cooked Daily and Easy to Heat at Home"
+            },
+            {
+              "text": "Make Room for the Moments After Dinner With Fresh Meals for Your Busiest Nights"
+            },
+            {
+              "text": "Start a Fresh Weeknight Routine With Thirty Percent Off Your First Order This Fall"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Family trays serve four for under $10 per portion."
+            },
+            {
+              "text": "Make a packed fall weeknight easier with fresh, chef-prepared meals."
+            },
+            {
+              "text": "Choose Chicken Parm, Bro-BQ or Korean Beef for dinner."
+            },
+            {
+              "text": "Browse RD-certified nutritional details as you plan your household\u2019s meals."
+            },
+            {
+              "text": "Fresh meals cooked daily heat in just 2\u20134 minutes."
+            },
+            {
+              "text": "Spend less time on dinner prep and more time enjoying your evening."
+            },
+            {
+              "text": "New customers can take 30% off their first order. Order now."
+            }
+          ]
+        },
+        {
+          "name": "Best Sellers & Introductory Offer",
+          "audience": "Best Sellers & Introductory Offer",
+          "unit_heading": "GAds | PMax | Best Sellers & Intro Offer",
+          "live_doc_tab": "GAds | PMax | Best Sellers & Intro Offer",
+          "landing_page": "https://eatcleanbro.com/collections/best-sellers",
+          "headlines": [
+            {
+              "text": "Start Here"
+            },
+            {
+              "text": "Best Sellers"
+            },
+            {
+              "text": "Try Something Fresh"
+            },
+            {
+              "text": "Your First Easy Meal"
+            },
+            {
+              "text": "30% Off Your First Order"
+            },
+            {
+              "text": "Explore Best-Selling Meals"
+            },
+            {
+              "text": "Fresh, Never Frozen"
+            },
+            {
+              "text": "Chef-Prepared Favorites"
+            },
+            {
+              "text": "Chicken Parm Awaits"
+            },
+            {
+              "text": "Discover Bro-BQ"
+            },
+            {
+              "text": "Try Korean Beef"
+            },
+            {
+              "text": "Heat In 2\u20134 Minutes"
+            },
+            {
+              "text": "Flavor For Busy Days"
+            },
+            {
+              "text": "See The Nutrition"
+            },
+            {
+              "text": "Cooked Daily"
+            },
+            {
+              "text": "6,000+ Five-Star Reviews"
+            },
+            {
+              "text": "Make Your First Order Count"
+            },
+            {
+              "text": "Pick Your Next Favorite"
+            },
+            {
+              "text": "New Customer? Save 30%"
+            },
+            {
+              "text": "Order Now"
+            }
+          ],
+          "long_headlines": [
+            {
+              "text": "Explore Best-Selling Fresh Meals and Save Thirty Percent on Your First Order Today"
+            },
+            {
+              "text": "Try Chef-Prepared Favorites With the New-Customer Offer for Your Busy Fall Days"
+            },
+            {
+              "text": "From Chicken Parm to Korean Beef, Find Your Next Easy Meal Among the Best Sellers"
+            },
+            {
+              "text": "Make Your First Order Count With Flavorful Meals Ready in Two to Four Minutes"
+            },
+            {
+              "text": "Get Fresh, Never-Frozen Meals Cooked Daily and a New-Customer Deal Worth Trying"
+            },
+            {
+              "text": "See Why There Are Over Six Thousand Five-Star Reviews, Then Pick Your First Meal"
+            },
+            {
+              "text": "Order Best Sellers Today and Take Thirty Percent Off Your First Order As a New Customer"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Browse best sellers and take 30% off your first order as a new customer."
+            },
+            {
+              "text": "Try Chicken Parm, Bro-BQ or Korean Beef when your week gets busy."
+            },
+            {
+              "text": "Fresh, never-frozen meals are chef-prepared and cooked daily."
+            },
+            {
+              "text": "Heat your next flavorful meal in just 2\u20134 minutes."
+            },
+            {
+              "text": "Explore RD-certified nutritional details before your first order."
+            },
+            {
+              "text": "Discover the meals behind 6,000+ five-star reviews."
+            },
+            {
+              "text": "Find an easier fall meal among the best sellers. Order now."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "youtube": {
+    "status": "skipped"
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Convenience Launch",
+      "what_changes": "Lead with busy-season time savings and 2\u20134 minute heating, tailored to each audience.",
+      "description": "Lead with busy-season time savings and 2\u20134 minute heating, tailored to each audience."
+    },
+    {
+      "week": "Week 2",
+      "title": "Flavor Test",
+      "what_changes": "Shift the lead message to Chicken Parm, Bro-BQ and Korean Beef; retain the same audience packages and landing pages.",
+      "description": "Shift the lead message to Chicken Parm, Bro-BQ and Korean Beef; retain the same audience packages and landing pages."
+    },
+    {
+      "week": "Week 4",
+      "title": "Introductory Offer Test",
+      "what_changes": "Lead with 30% off for new customers and compare against the convenience and flavor messages.",
+      "description": "Lead with 30% off for new customers and compare against the convenience and flavor messages."
+    }
+  ]
+}

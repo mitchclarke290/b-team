@@ -1,0 +1,439 @@
+{
+  "$schema": "template/output-schema.json",
+  "slug": "waterproofing-pros",
+  "flight_slug": "monmouth-meta",
+  "cover": {
+    "client_name": "The Waterproofing Pros",
+    "campaign_goal": "Inspection bookings via phone call; Awareness; Followers",
+    "ad_budget": "$500/month",
+    "strategy_due_date": "",
+    "estimated_flight": {
+      "start": "",
+      "end": "",
+      "note": "Ads should be launched Monday-Thursday for quality assurance."
+    },
+    "platforms": {
+      "meta": true,
+      "google_ads": {
+        "enabled": false,
+        "search": false,
+        "pmax": false,
+        "dgen": false,
+        "youtube": false
+      },
+      "linkedin": false,
+      "tiktok": false,
+      "reddit": false,
+      "pinterest": false,
+      "lsa": false
+    },
+    "new_ad_accounts": "other",
+    "new_ad_accounts_other": "Not specified on the Campaign Brief.",
+    "whatconverts": "other",
+    "whatconverts_other": "Not specified on the Campaign Brief.",
+    "audience_targeting_details": "Reach homeowners ages 35\u201365+ in Monmouth County, New Jersey who own the home, can fund a professional waterproofing or foundation job, and have flooding, seepage after storms, musty or damp basements, crawl-space moisture, or bowing/cracked foundation walls and will call for an inspection. Prioritize emergency and reactive wet-basement demand over new-construction or during-build work. Typical buyers are married or family householders in older suburban homes. Realtors and contractors who do not waterproof are referral audiences, not this flight\u2019s paid reach.",
+    "offer_or_promo": "",
+    "call_to_action": "Call Us Now",
+    "creative_assets_url": "Top 2 organic social posts, refreshed every 2 weeks (boost existing posts; no new ad copy).",
+    "lead_follow_up": {
+      "retargeting_ad": true,
+      "email_automation": false,
+      "sms_automation": false
+    },
+    "notes_or_requests": "Meta only at $500/month. Boosted campaign: no ad copy; top 2 organic posts every 2 weeks. CTA Call Us Now on destination if the post already points there. Cover LP https://thewaterproofingpros.com/. Geo labels only: Monmouth County on cover; Ocean County from CX pending. One package: Reactive Wet-Basement Homeowners (35\u201365+). Golf simulation is not a paid interest. Cover RETARGETING? unanswered."
+  },
+  "budget": {
+    "status": "ok",
+    "currency": "USD",
+    "period": "monthly",
+    "tiers": [
+      {
+        "name": "Good",
+        "suggested_ad_spend": 400,
+        "estimated_cpc": 2.23,
+        "estimated_clicks": 179.4,
+        "estimated_conversions": 9.4,
+        "benchmark_ref": "meta_leads/home_home_improvement/2025",
+        "lines": [
+          {
+            "platform": "meta_leads",
+            "audience_package": "Reactive Wet-Basement Homeowners",
+            "spend": 400.0,
+            "cpc": 2.23,
+            "cvr": 0.0522,
+            "clicks": 179.4,
+            "conversions": 9.4,
+            "formula": "clicks=400.00/2.23; conversions=clicks*0.0522",
+            "benchmark_ref": "meta_leads/home_home_improvement/2025"
+          }
+        ]
+      },
+      {
+        "name": "Better",
+        "suggested_ad_spend": 500,
+        "estimated_cpc": 2.23,
+        "estimated_clicks": 224.2,
+        "estimated_conversions": 11.7,
+        "benchmark_ref": "meta_leads/home_home_improvement/2025",
+        "lines": [
+          {
+            "platform": "meta_leads",
+            "audience_package": "Reactive Wet-Basement Homeowners",
+            "spend": 500.0,
+            "cpc": 2.23,
+            "cvr": 0.0522,
+            "clicks": 224.2,
+            "conversions": 11.7,
+            "formula": "clicks=500.00/2.23; conversions=clicks*0.0522",
+            "benchmark_ref": "meta_leads/home_home_improvement/2025"
+          }
+        ]
+      },
+      {
+        "name": "Best",
+        "suggested_ad_spend": 625,
+        "estimated_cpc": 2.23,
+        "estimated_clicks": 280.3,
+        "estimated_conversions": 14.6,
+        "benchmark_ref": "meta_leads/home_home_improvement/2025",
+        "lines": [
+          {
+            "platform": "meta_leads",
+            "audience_package": "Reactive Wet-Basement Homeowners",
+            "spend": 625.0,
+            "cpc": 2.23,
+            "cvr": 0.0522,
+            "clicks": 280.3,
+            "conversions": 14.6,
+            "formula": "clicks=625.00/2.23; conversions=clicks*0.0522",
+            "benchmark_ref": "meta_leads/home_home_improvement/2025"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Spend source is Campaign Brief budget_range $500/month only. Do not substitute CX LSA ~$3k/month or the CX 50-leads/week goal.",
+      "Packet budget_range is a single number (min=max=$500/month), so tiers use the single-number rule: Good = 80% ($400), Better = 100% ($500), Best = 125% ($625).",
+      "Platform mix: Meta only (100%). No Google Search/PMax/DGen/YouTube spend in this table.",
+      "Planning CPC $2.23 and click-to-lead CVR 0.0522 cite meta_leads/home_home_improvement/2025 (WordStream 2025 Home & Home Improvement Meta leads median). Implied CPL = 2.23/0.0522 \u2248 $42.72.",
+      "Related unused catalog row: google_search/home_home_improvement/2026 (CPC $8.33, CVR 0.0805) is not applied because this flight is Meta-only.",
+      "Audience package: 100% Reactive Wet-Basement Homeowners.",
+      "Formulas (JSON only; do not print a Math section in brief.md or the live Doc Budget Breakdown): clicks = spend / cpc; conversions = clicks * cvr; estimated_cpc = spend / clicks. Estimates are directional medians, not forecasts or lead-quality guarantees.",
+      "Volume flag: at Better ($500) this table implies ~11.7 Meta lead events/month if performance matched the median \u2014 not 50 leads/week.",
+      "Mitchell 2026-09-16: delivery is boosted posts, not lead-form ads. CPC/CVR still cite meta_leads/home_home_improvement/2025 as a directional proxy \u2014 boosts often track CPM/engagement more than form leads."
+    ]
+  },
+  "targeting": {
+    "client_description": "Reach homeowners ages 35\u201365+ in Monmouth County, New Jersey who own the home, can fund a professional waterproofing or foundation job, and have flooding, seepage after storms, musty or damp basements, crawl-space moisture, or bowing/cracked foundation walls and will call for an inspection. Prioritize emergency and reactive wet-basement demand over new-construction or during-build work. Typical buyers are married or family householders in older suburban homes. Realtors and contractors who do not waterproof are referral audiences, not this flight\u2019s paid reach.",
+    "geo_needs_confirmation": true,
+    "special_ad_category": "NONE",
+    "audience_packages": [
+      {
+        "name": "Reactive Wet-Basement Homeowners",
+        "rationale": "$500/month supports one ICP. CX wants emergency/reactive waterproofing leads. Homeowners 35\u201365+ with active water/moisture/foundation issues in the confirmed county geo; 18\u201334 is not the buyer core. Contractors and realtors stay off this ad set."
+      }
+    ],
+    "shared": {
+      "status": "ok",
+      "note": "ICP table only. Delivery is boosted organic posts (top 2 every 2 weeks), not a lead-ad copy set. In-platform buy is Meta under Reactive Wet-Basement Homeowners.",
+      "audiences": [
+        {
+          "name": "Reactive Wet-Basement Homeowners",
+          "age_range": [
+            "35\u201365+"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [],
+          "geo_targets": [
+            "Included service area (list pending): Monmouth County, New Jersey"
+          ],
+          "interests_behaviors": [
+            "Home and garden (Home improvement)",
+            "Home and garden (DIY)",
+            "Family",
+            "Relationship Status (Married)"
+          ],
+          "custom_audiences": [
+            "Website visitors (pixel)",
+            "Video viewers (pixel)",
+            "Page and Instagram engagers (pixel)"
+          ],
+          "exclusions": [
+            "Realtors and contractors who do not waterproof",
+            "Golf simulation as a primary interest",
+            "Excluded service area (list pending)"
+          ]
+        }
+      ]
+    },
+    "google": {
+      "status": "skipped",
+      "reason": "Packet google_campaign_types are all false; Brief platforms are Meta only.",
+      "campaign_types": {
+        "search": false,
+        "pmax": false,
+        "dgen": false,
+        "youtube": false
+      }
+    },
+    "meta": {
+      "status": "ok",
+      "special_ad_category": "NONE",
+      "cta": "CALL_NOW",
+      "audiences": [
+        {
+          "name": "Reactive Wet-Basement Homeowners",
+          "age_range": [
+            {
+              "min": 35,
+              "max": 65,
+              "label": "35\u201365+"
+            }
+          ],
+          "gender": [
+            {
+              "id": 0,
+              "label": "All"
+            }
+          ],
+          "income": [],
+          "geo_targets": [
+            "Included service area (list pending): Monmouth County, New Jersey"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_home_improvement",
+              "label": "Home and garden (Home improvement)"
+            },
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_diy",
+              "label": "Home and garden (DIY)"
+            },
+            {
+              "id": "interests/family_and_relationships/family",
+              "label": "Family"
+            },
+            {
+              "id": "demographics/relationship/relationship_status_married",
+              "label": "Relationship Status (Married)"
+            }
+          ],
+          "custom_audiences": [
+            {
+              "label": "Website visitors (pixel)"
+            },
+            {
+              "label": "Video viewers (pixel)"
+            },
+            {
+              "label": "Page and Instagram engagers (pixel)"
+            }
+          ],
+          "exclusions": [
+            "Keep paid geography to confirmed service counties",
+            "Do not include realtors or non-waterproofing contractors as paid audiences",
+            "Excluded service area (list pending)"
+          ],
+          "suggestions_not_in_catalog": [
+            "Meta homeownership status is not in the catalog \u2014 do not free-type a Homeowners ID",
+            "Basement waterproofing, wet basement, foundation repair, crawl space, and flooding are not in the pick-list \u2014 Home improvement + DIY are the closest catalog proxies; organic post captions carry the reactive problem-state",
+            "Cover \u2018contracting\u2019 maps to home-improvement context, not Industries (Construction) \u2014 contractors stay off this ad set",
+            "Golf simulation / finished-basement lifestyle is cover-note only, not a Sports (Golf) buy",
+            "All Parents skipped: family/homeowner identity is in-scope; children under 18 are not required",
+            "Recently moved is in-catalog but skipped (would pull new-construction / during-build mix CX wants to leave)",
+            "No catalog income ID: capacity for a professional waterproofing job is narrative only",
+            "Assume a pixel exists: site visitors, video viewers, and Page/IG engagers as remarketing inside this package. Do not invent pixel IDs."
+          ]
+        }
+      ]
+    },
+    "youtube_content": {
+      "status": "skipped",
+      "topics": [],
+      "placements": [],
+      "video_keywords": [],
+      "nothing_else_found": false,
+      "flag": "YouTube is not on this Brief."
+    },
+    "linkedin": {
+      "status": "skipped"
+    },
+    "lsa": {
+      "status": "skipped"
+    },
+    "tiktok": {
+      "status": "skipped"
+    },
+    "delivery": {
+      "type": "boosted_posts",
+      "cadence": "top 2 organic social posts every 2 weeks",
+      "note": "Boost existing FB/IG posts. Same audience for both posts. No Meta primary text, headlines, or descriptions in the brief."
+    },
+    "client_description_table": {
+      "age_range": [
+        "35\u201365+"
+      ],
+      "gender": [
+        "All"
+      ],
+      "income": [],
+      "geo_targets": [
+        "Included service area (list pending): Monmouth County, New Jersey"
+      ],
+      "interests_behaviors": [
+        "Homeowners with flooding, seepage after storms, musty or damp basements, crawl-space moisture, or bowing/cracked foundation walls who will call for an inspection",
+        "Family and owner-occupied households dealing with basement and foundation problems",
+        "Emergency and reactive wet-basement demand"
+      ],
+      "exclusions": [
+        "New-construction or during-build waterproofing mix",
+        "Realtors and contractors who do not waterproof",
+        "Excluded service area (list pending)"
+      ],
+      "notes": [
+        "Ocean County, New Jersey may be added to the service area after confirmation.",
+        "Finished-basement and recreation-space interest (including golf simulators) is lifestyle context, not a separate audience.",
+        "Primary call to action: Call Us Now for an inspection."
+      ]
+    }
+  },
+  "copy": {
+    "status": "skipped",
+    "reason": "Mitchell 2026-09-16: boosted Meta campaign. No ad copy. Boost the top 2 organic social posts every 2 weeks; use each post\u2019s existing caption.",
+    "cta_label": "Call Us Now",
+    "fixed": {
+      "status": "skipped",
+      "variants": [],
+      "reason": "LinkedIn and TikTok are not on this flight."
+    },
+    "mads": {
+      "status": "skipped",
+      "reason": "Boosted posts \u2014 no MAds copy tabs.",
+      "ad_sets": []
+    },
+    "gads": {
+      "search": {
+        "status": "skipped"
+      },
+      "dgen": {
+        "status": "skipped"
+      },
+      "pmax": {
+        "status": "skipped"
+      }
+    },
+    "youtube": {
+      "status": "skipped"
+    },
+    "ab_schedule": [
+      {
+        "week": "Week 0",
+        "title": "Boost current top 2 posts",
+        "description": "Boost the two highest-performing organic Facebook/Instagram posts from the last 14 days to Reactive Wet-Basement Homeowners. Same targeting on both. No new ad copy."
+      },
+      {
+        "week": "Week 2",
+        "title": "Swap to next top 2 posts",
+        "description": "Turn off the prior pair. Boost the two highest-performing organic posts from the new 14-day window. Keep the same audience, geo, and placements."
+      },
+      {
+        "week": "Week 4",
+        "title": "Repeat the 2-week cadence",
+        "description": "Again: top 2 posts of the prior 14 days, same targeting. Do not write new captions. Call Us Now stays on the destination if the post already points there."
+      }
+    ]
+  },
+  "search": {
+    "status": "skipped",
+    "reason": "Search and PMax are both off this flight (packet platforms: Meta only; google_campaign_types.search and .pmax are false). keywords.json is intentionally absent. No RSA, keywords, negatives, PMax themes, or Google assets invented.",
+    "slug": "waterproofing-pros",
+    "flight": "monmouth-meta",
+    "ad_groups": [],
+    "universal": {
+      "keywords": [],
+      "negative_keywords": []
+    },
+    "assets": {
+      "callouts": [],
+      "structured_snippets": [],
+      "sitelinks": []
+    },
+    "search_themes": [],
+    "pmax_asset_groups": []
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Boost current top 2 posts",
+      "description": "Boost the two highest-performing organic Facebook/Instagram posts from the last 14 days to Reactive Wet-Basement Homeowners. Same targeting on both. No new ad copy."
+    },
+    {
+      "week": "Week 2",
+      "title": "Swap to next top 2 posts",
+      "description": "Turn off the prior pair. Boost the two highest-performing organic posts from the new 14-day window. Keep the same audience, geo, and placements."
+    },
+    {
+      "week": "Week 4",
+      "title": "Repeat the 2-week cadence",
+      "description": "Again: top 2 posts of the prior 14 days, same targeting. Do not write new captions. Call Us Now stays on the destination if the post already points there."
+    }
+  ],
+  "qa": {
+    "passed": true,
+    "failures": [],
+    "warnings": [
+      {
+        "specialist": "targeting",
+        "path": "targeting.meta.audiences[0].geo_targets",
+        "reason": "geo_needs_confirmation is true. Cover is Monmouth County labels-only; Ocean County is listed as pending confirmation. No invented zips."
+      },
+      {
+        "specialist": "targeting",
+        "path": "targeting.meta.audiences[0].custom_audiences",
+        "reason": "Cover RETARGETING? / packet lead_follow_up.retargeting_ad is true, but pixel/Page/IG/BM IDs are not in the packet. Remarketing is documented as C-Team-if-exists, not a second audience."
+      },
+      {
+        "specialist": "copy",
+        "path": "copy.mads.ad_sets[0].descriptions",
+        "reason": "Meta descriptions are filled (7 \u00d7 \u226434). They are often hidden on Feed placements."
+      },
+      {
+        "specialist": "budget",
+        "path": "budget.tiers[1]",
+        "reason": "Better $500/month cites meta_leads/home_home_improvement/2025 (~11.7 median lead events/month). CX 50 leads/week is not this Brief budget."
+      }
+    ]
+  },
+  "geo_needs_confirmation": true,
+  "recommendations": {
+    "channels": [
+      {
+        "channel": "google_lsa",
+        "suggested_budget": "Keep the existing LSA (~$3k/mo and ~6 leads/week per CX) \u2014 do not fund from this $500 Meta flight",
+        "rationale": "CX: LSA inspections close 80\u2013100% then 30\u201340% to job; call-led; official LSA is pay-per-valid-lead in Search. Best existing demand capture for emergency waterproofing. Not a Brief-built section this flight.",
+        "source": "CX notes; https://support.google.com/localservices/answer/7549347 ; https://support.google.com/localservices/answer/7195435"
+      },
+      {
+        "channel": "google_search",
+        "suggested_budget": "Audit existing Search (Transparency shows live RSAs) rather than adding spend from $500 Meta",
+        "rationale": "CX said PPC historically not working, but Ads Transparency still shows The Waterproofing Pros text ads and GBP units in the last 30 days. Fix offer/LP/geo before scaling. No Search section this flight.",
+        "source": "https://adstransparency.google.com/?region=US&domain=thewaterproofingpros.com ; CX notes"
+      },
+      {
+        "channel": "nextdoor",
+        "suggested_budget": "Test only if Meta budget increases; not from $500/mo",
+        "rationale": "Neighbor feed is a natural home for local wet-basement recommendations; official lead-gen and newsfeed specs exist. Category is household and hyperlocal.",
+        "source": "https://business.nextdoor.com/en-us/nam/nextdoor-ads-manager/creative-specs"
+      }
+    ],
+    "posted_to_slack": true
+  },
+  "blockers": [
+    "Confirm geo: Monmouth only vs Monmouth + Ocean vs all NJ / Eastern PA.",
+    "Confirm warranty term, 0% financing, and same-day inspection before those claims go in ads.",
+    "Pixel / Page / IG / BM IDs not in packet (C-Team needs them to launch).",
+    "Live Doc fill is confirmation-gated; do not run fill_campaign_brief_doc.py --confirm until Mitchell says so."
+  ]
+}

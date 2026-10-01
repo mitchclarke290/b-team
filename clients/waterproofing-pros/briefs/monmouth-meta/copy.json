@@ -1,0 +1,40 @@
+{
+  "status": "skipped",
+  "reason": "Mitchell 2026-09-16: boosted Meta campaign. No ad copy. Boost the top 2 organic social posts every 2 weeks; use each post’s existing caption.",
+  "cta_label": "Call Us Now",
+  "fixed": {
+    "status": "skipped",
+    "variants": [],
+    "reason": "LinkedIn and TikTok are not on this flight."
+  },
+  "mads": {
+    "status": "skipped",
+    "reason": "Boosted posts — no MAds copy tabs.",
+    "ad_sets": []
+  },
+  "gads": {
+    "search": { "status": "skipped" },
+    "dgen": { "status": "skipped" },
+    "pmax": { "status": "skipped" }
+  },
+  "youtube": {
+    "status": "skipped"
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Boost current top 2 posts",
+      "description": "Boost the two highest-performing organic Facebook/Instagram posts from the last 14 days to Reactive Wet-Basement Homeowners. Same targeting on both. No new ad copy."
+    },
+    {
+      "week": "Week 2",
+      "title": "Swap to next top 2 posts",
+      "description": "Turn off the prior pair. Boost the two highest-performing organic posts from the new 14-day window. Keep the same audience, geo, and placements."
+    },
+    {
+      "week": "Week 4",
+      "title": "Repeat the 2-week cadence",
+      "description": "Again: top 2 posts of the prior 14 days, same targeting. Do not write new captions. Call Us Now stays on the destination if the post already points there."
+    }
+  ]
+}

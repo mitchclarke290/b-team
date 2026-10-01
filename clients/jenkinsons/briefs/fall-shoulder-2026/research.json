@@ -1,0 +1,422 @@
+{
+  "crawled_at": "2026-08-18",
+  "flight": {
+    "start": "2026-09-08",
+    "end": "2026-11-01",
+    "platforms_in_scope": [
+      "meta",
+      "google_search",
+      "google_pmax",
+      "google_youtube"
+    ],
+    "budget_note": "Campaign Brief $8,000 until Nov 1 ≈ $145/day. PMax is in this flight (Mitchell 2026-08-18 override of CX phase-2 / prior research that treated PMax as out of scope)."
+  },
+  "vertical": "family amusement / boardwalk entertainment (amusement park, aquarium, arcades, parties)",
+  "benchmark_vertical": "arts_entertainment",
+  "vertical_note": "Best catalog fit is arts_entertainment (WordStream 'Arts & Entertainment'): Jenkinson’s sells visits to rides, arcade play, aquarium exhibits/shows, and family events — entertainment attractions, not lodging/travel booking. sports_recreation is the closest runner-up (outdoor rec / amusement) but the site’s core language is family entertainment on the Jersey Shore, not sports. travel is a weaker fit (no hotels, packages, or trip booking). Budget specialist should use google_search/arts_entertainment/2026 and meta_leads/arts_entertainment/2025; this flight’s KPI is site traffic, not leads, so treat CVR as directional only.",
+  "offer": "Shoulder-season visit (2026-09-08 to 2026-11-01), not peak summer. Campaign Brief live angles: Amusement Park open weekends; Arcade + Aquarium open daily; birthday parties + group events; Boo at the Boardwalk (last two weekends in October). Site ride-park calendar supports weekend (and some weekday) hours into Oct with limited rides / weather / staffing; aquarium listed OPEN DAILY on pricing; South Arcade listed daily. Weekly summer specials (Family Mondays through Aug 31; $25 Tuesday wristbands Memorial Day–Labor Day; Half Price Ride Wednesdays through Sep 2; Night Owl 1/2-price aquarium Mon–Wed through Sep 7 excluding Labor Day; Friday $25 wristband nights through Labor Day; Dive & Dine Fridays) expire before launch — tribe API returns 0 promo events between 2026-09-08 and 2026-11-01. Do not treat those as in-flight offers. In-flight site events not listed on the Brief: First Responders Night Fri Sep 11; Local Appreciation Weekend Sat–Sun Sep 12–13 ($20 3-hour wristband for Monmouth & Ocean County residents with ID). Boo 2026 page is not published (404); 2025 blog and a stale events-booatheboardwalk page exist only.",
+  "icp": "Moms with kids (CX). Goal is new boardwalk visitors beyond the currently maxed local crowd, plus retargeting from first-party data they already have (emails, pixels, zip heat maps). Geo: Monmouth County, Ocean County, and surrounding (zips pending). Secondary use-cases on-site: birthday/group planners and aquarium group/education bookings (Sep–Feb recommended) — not a second paid ICP at ~$145/day across Meta + Search + PMax + YouTube.",
+  "geo_from_site": "Physical: Jenkinson’s Boardwalk, Point Pleasant Beach, NJ 08742. Contact: 300 Ocean Avenue, Point Pleasant Beach, NJ 08742, 732-892-0600, information@jenkinsons.com (https://jenkinsons.com/contact-us/). Amusement Park / Jenkinson's South: 500 Boardwalk, Point Pleasant Beach, NJ 08742, 732-295-4334 (ride-park event venue JSON). History page: Point Pleasant Beach boardwalk; Manasquan River inlet. Local Appreciation Weekend copy explicitly invites Monmouth and Ocean County residents (photo ID / proof of residency). Site does not publish a zip list or 'areas we serve' map. Directions page is a venue directory, not driving directions.",
+  "geo_needs_confirmation": true,
+  "geo_proposed": "Included labels only: Monmouth County, NJ; Ocean County, NJ; surrounding areas (list pending). Do not invent zips, towns, or radii. Confirm surrounding-area zips with Mitchell before launch.",
+  "tone": {
+    "adjectives": [
+      "high-energy",
+      "sensory",
+      "family-thrill",
+      "playful",
+      "classic-boardwalk",
+      "kid-wonder",
+      "weekend-urgent",
+      "Jersey-Shore"
+    ],
+    "example_phrases": [
+      "It's the moment you've all been waiting for... Patriot's Run, our brand new family roller coaster celebrating America's 250th anniversary, is officially OPEN",
+      "Scream if you want to go faster! The Super Himalaya is a classic ride that accelerates in a circular motion forward and backward",
+      "Jaw-some! ... the Shark Escape is a must-try ride at Jenkinson's Boardwalk during your next visit",
+      "Take on the Adventure Lookout Ropes Course — a thrilling two-level experience featuring climbing elements, a zip line, and stunning ocean views high above the boardwalk",
+      "Who's ready to be one of the first riders?",
+      "Looking for the best spook-tacular family-friendly Halloween event at the Jersey Shore?"
+    ],
+    "voice_direction": "Sound like a Saturday already underway on the Point Pleasant boardwalk: coaster screams, arcade bells, salt air, kids dragging mom to Patriot's Run and then the sharks. Lead with verbs and sensory hits (ride, scream, whirl, soar, dive, play, celebrate) — not brochure verbs (enjoy, experience, plan your perfect visit). Energy is loud family-thrill, the Grey Sky 'theme-park commercial' register: kids under 13, big smiles, laughter in the air. Warmth and kid-wonder for daily aquarium + arcade (give moms a reason for a random fall weekday, Adventure Aquarium-style). FOMO only where the calendar is actually scarce: amusement park weekends (not daily rides in fall) and Boo the last two October weekends. Stay Jenkinson’s: classic Jersey Shore boardwalk, Patriot's Run as a family coaster (~25 mph, ocean views), kiddie rides, punny ride names (Jaw-some, fin-tastic, Boo-tastic, spook-tacular). Avoid: generic tourism copy; Disney 'magic' language; Six Flags adult haunt / Fright Fest / Jason / mazes 'not recommended under 13'; expired Labor Day and through-Sep-7 weekday specials (Family Mondays, $25 Tuesday wristbands, half-price Wednesdays, Night Owl); claiming the ride park is open daily this flight. CTA remains Learn More. Do not paste competitor copy into our ads.",
+    "tov_findings": {
+      "energy_and_hooks": "Successful park ads open on a feeling, not a list of amenities. Disney Infinite Worlds uses a child's yell and a mother's scream ('A world of Ahhhhhs!') as the hook; Heide Park turned the park name into one continuous scream; Merlin Summer of Fun starts 'waaaay before families squeeze into the car' with kids rehearsing the day out to get Mum to say yes. Jenkinson’s site already has this gear on Patriot's Run ('the moment you've all been waiting for') and ride blurbs ('Scream if you want to go faster') — copy should live there, not in the homepage's quieter 'premier family-friendly destination' line.",
+      "verbs_and_sensory": "Theme-park ads sell sound and body: screams, drops, salt air, arcade noise, ocean views from the ropes. Grey Sky's brief for this client was 'big smiles and laughter in the air' plus sharks, penguins, seals, stingrays. Site ride copy is full of action (zip, spin, twist, soar, glide, whirl, pop a wheelie). Prefer those over 'classic boardwalk fun to enjoy.'",
+      "fomo_vs_warmth": "FOMO works for limited windows (weekend ride hours, Boo last two Oct weekends, new-ride firsts). Warmth/wonder works for always-on aquarium and arcade — Adventure Aquarium's 'Make today an adventure' drove off-peak moms/kids by giving a reason for an ordinary day, not 'we're open.' Do not manufacture fake urgency on daily attractions.",
+      "family_vs_thrill": "Family parks recruit kids as the hero (LEGOLAND 'Calling All Heroes' / 'LEGOLAND Needs You') and keep thrill inside family scale. Heide Park's scream is the energy ceiling to borrow, not the product: Jenkinson’s is Patriot's Run + kiddie park + aquarium, not Fright Fest. Six Flags itself splits the same fall window: Kids Boo Fest = 'Halloween fun without the fright'; Fright Fest = 13+ nights. Boo at the Boardwalk is the Kids Boo Fest side (afternoon trick-or-treat, kiddie rides). Morey's default TOV is 'fun, goofy vibes'; their sentimental Dear Summer spot was a one-time departure — Jenkinson’s ads should default to playful energy, with nostalgia as seasoning (Flitzer / generations), not the whole meal."
+    },
+    "sources": [
+      "https://jenkinsons.com/ (homepage hero, recrawl 2026-08-18)",
+      "https://jenkinsons.com/amusement-park/ (ride blurbs: Scream if you want to go faster, Jaw-some, zip/spin/twist, Patriot's Run NOW OPEN)",
+      "https://jenkinsons.com/patriots-run-is-officially-open-at-jenkinsons-boardwalk/ (It's the moment you've all been waiting for; Who's ready to be one of the first riders?)",
+      "https://jenkinsons.com/aquarium/ (education/conservation + TOP FLOOR IS OPEN / Wally the sloth)",
+      "https://jenkinsons.com/boo-at-the-boardwalk-2025-at-jenkinsons-boardwalk/ (spook-tacular / Boo-tastic family Halloween voice; 2025 dates/prices not for 2026 ads)",
+      "https://jenkinsons.com/groups-parties/ (Celebrate a special birthday; Book now for discounted rates for the Fall or Winter)",
+      "https://greyskyfilms.com/work/jenkinsons-boardwalk/ (client spots: emulate theme-park/cruise grandeur; kids under 13; smiles and laughter)",
+      "https://themeparkmarketing.com/theme-park-advertising/ (families = kid-friendly + value; thrill-seekers = bold language/speed; seasonal guests = limited-time urgency; video over static)",
+      "No brand guide in packet — derive from site + CX + cited park ads"
+    ]
+  },
+  "proof_points": [
+    "Premier family-friendly Jersey Shore destination with amusement park, aquarium, arcades, and games (https://jenkinsons.com/)",
+    "Amusement Park: over 28 rides for all ages on the beach; hours weather/crowd permitting. Ride finder on the amusement-park page listed 30 rides on 2026-08-18 crawl (https://jenkinsons.com/amusement-park/)",
+    "Patriot’s Run now open: family coaster ~40' / 1,100+ ft of track / ~25 mph; SBF VISA; largest ride investment in Jenkinson’s history; America’s 250th theming (https://jenkinsons.com/patriots-run-is-officially-open-at-jenkinsons-boardwalk/; https://jenkinsons.com/amusement-park/)",
+    "Aquarium: privately owned on the Point Pleasant Beach boardwalk since June 1991; marine life + conservation education; renovated top floor with Wally the sloth / rainforest (https://jenkinsons.com/aquarium/; https://jenkinsons.com/history/)",
+    "Aquarium admission (pricing page): children 2 & under Free; ages 3–11 $13; ages 12+ $19; seniors 65+ $15; listed OPEN DAILY (https://jenkinsons.com/plan-your-visit/pricing/). Summer 10am–10pm hours posted through Sep 7 (https://jenkinsons.com/aquarium/hours-admission/) — confirm post–Sep 7 hours before ads; do not invent fall clock times",
+    "Four arcades (South, Pavilion, Frank’s Fun Center, South Beach) with posted hours and 1/2-price happy hours; South Arcade daily 11am (https://jenkinsons.com/arcades/). Directions page also says South Arcade daily year-round; Frank’s Fun Center listed weekends on /arcades/ but 'open daily, year-round' on /directions/ — confirm before copy",
+    "3-hour unlimited-rides wristband $48.95 Mon–Fri / $52.95 Sat–Sun & holidays; includes Adventure Lookout Ropes Course, 5 arcade credits, kids-menu item with adult meal at Boardwalk Bar & Grill; sold at in-person ticket booths (https://jenkinsons.com/specials-discounts/; https://jenkinsons.com/plan-your-visit/pricing/)",
+    "Cashless Boardwalk Bounce system for rides/arcades (https://jenkinsons.com/amusement-park/; https://jenkinsons.com/boardwalkbounce/)",
+    "Birthday parties: Ride Park (in season) and South Arcade party package year-round, including a private party room; Fall/Winter discounted rates promoted; aquarium birthdays via birthdays@jenkinsons.com (https://jenkinsons.com/groups-parties/; https://jenkinsons.com/birthdays/)",
+    "South Arcade party: private room, food included; $20 arcade card, 1 hour unlimited video games, pizza + soda; min 10 / max 20 guests; 500 Boardwalk, Point Pleasant Beach, NJ 08742 (https://jenkinsons.com/birthdays/)",
+    "Group sales: aquarium groups recommended Sep–Feb; no groups on weekends/holidays; book 2 weeks ahead; 732-892-3274 (https://jenkinsons.com/group-sales/; https://jenkinsons.com/aquarium/groups-education/groups/). Aquarium group rates page still says 'effective October 2020'",
+    "History: Jenkinson’s Pavilion 1928; Storino family since late 1970s; aquarium opened 1991 after Pavilion fire rebuild (https://jenkinsons.com/history/)",
+    "Addresses: 300 Ocean Ave (boardwalk) and 500 Boardwalk / Jenkinson's South (https://jenkinsons.com/contact-us/; tribe venue JSON)",
+    "Ride park post-Labor Day calendar (tentative, limited rides / weather / crowds): Sep 12 12–9pm, Sep 13 12–6pm, then weekend hours into October plus some weekdays (e.g. Sep 21 12–6pm; Sep 28–Oct 1 2–7pm; Oct 12 12–6pm); Oct 17/18/24/25 listed 12–5pm (tribe events API 2026-08-18; https://jenkinsons.com/event/amusement-park-hours-12pm-5pm/2026-10-17/). Brief angle is weekends — do not claim daily ride-park in fall",
+    "Local Appreciation Weekend 2026-09-12 & 09-13: Monmouth & Ocean County residents $20 3-hour unlimited wristband with proof of residency; ropes course closed that weekend (https://jenkinsons.com/event/local-appreciation-weekend/2026-09-12/)",
+    "First Responders Night 2026-09-11 5–10pm: free unlimited rides + ropes for first responders and immediate family with ID; half-price aquarium 5–8pm, mini golf, fun house (https://jenkinsons.com/event/first-responders-night-2/)",
+    "Boo at the Boardwalk 2025 ran Oct 18, 19, 25, 26 12–4pm: kiddie rides, trick-or-treating, aquarium activities, Boo-tastic $25 and Spook-tacular $34.95 packages (https://jenkinsons.com/boo-at-the-boardwalk-2025-at-jenkinsons-boardwalk/). 2026 Boo URL not found (404 on /boo-at-the-boardwalk-2026-at-jenkinsons-boardwalk/). Stale https://jenkinsons.com/events-booatheboardwalk/ still shows Oct 26–27 copy from a prior year. Tribe search for 'boo' did not return a 2026 Boo event. Brief timing: last two weekends in October (2026 = Oct 17–18 and Oct 24–25, which match posted 12–5pm ride hours)",
+    "Official social: Facebook https://www.facebook.com/JenksBoardwalk/ (~120K followers; page also lists amusement-park FB https://www.facebook.com/JenksAmusementPark); Instagram https://www.instagram.com/JenksBoardwalk/; YouTube https://www.youtube.com/user/JenkinsonsBoardwalk; Twitter https://twitter.com/JenksBoardwalk/; handle @JenksBoardwalk used on-site for weather/fireworks updates (https://jenkinsons.com/contact-us/; event copy)"
+  ],
+  "competitors": [
+    {
+      "name": "Casino Pier & Breakwater Beach (Seaside Heights, NJ)",
+      "source": "Obvious Ocean County boardwalk amusement competitor; not named on jenkinsons.com. Paid Facebook + YouTube + Search case: https://www.conduitdigital.us/digital-marketing-case-study-skyrocketing-sales-for-our-clients"
+    },
+    {
+      "name": "Keansburg Amusement Park (Keansburg, NJ)",
+      "source": "Obvious Monmouth County family amusement / boardwalk competitor; not named on jenkinsons.com. Public Facebook promo posts e.g. holiday sale: https://www.facebook.com/KeansburgAmusementRunawayRapids/"
+    },
+    {
+      "name": "Morey’s Piers (Wildwood, NJ)",
+      "source": "Obvious Jersey Shore family amusement destination; not named on jenkinsons.com. Omni/TV 'Dear Summer' campaign: https://wildwoodvideoarchive.com/moreys-piers-launches-dear-summer-contest/"
+    },
+    {
+      "name": "Six Flags Great Adventure (Jackson, NJ)",
+      "source": "Regional Ocean County family theme park; not named on jenkinsons.com. 2026 fall: Kids Boo Fest (family daytime Halloween, select days Sep 12–Nov 1) vs Fright Fest (nights, not for under 13) overlapping this flight: https://amusementtoday.com/2026/08/six-flags-great-adventure-goes-big-for-fall-with-four-new-haunted-mazes-family-halloween-fun-and-more-ways-to-play/"
+    },
+    {
+      "name": "Adventure Aquarium (Camden, NJ)",
+      "source": "Regional NJ aquarium competitor for moms/kids day trips; not named on jenkinsons.com. Membership + TV/video campaigns: https://abccreative.com/work/adventure-aquarium"
+    },
+    {
+      "name": "iPlay America (Freehold, NJ)",
+      "source": "Indoor family entertainment in Monmouth County; not named on jenkinsons.com. Useful as indoor/weather alternative, not a boardwalk analog."
+    }
+  ],
+  "successful_ad_examples": [
+    {
+      "advertiser": "Jenkinson’s Boardwalk (this client)",
+      "platform": "YouTube / social / on-site LCD",
+      "what_worked": "Two 30-second family spots plus extra cutdowns. Cast of kids under 13 + two adults; locations: aquarium (sharks, penguins, seals, stingrays), arcade, mini golf, rides, ropes course, Point Pleasant Beach. Framed like a theme-park/cruise commercial (smiles, memories) rather than a price scream. Ran on jenkinsons.com, YouTube, social, and boardwalk LCD screens. Informs YouTube + Meta video: kid-forward, multi-attraction montage, not expired weekday specials.",
+      "source": "https://greyskyfilms.com/work/jenkinsons-boardwalk/ (Grey Sky Films production write-up; also 2017 prior spot). Official channel listed from site footer: https://www.youtube.com/user/JenkinsonsBoardwalk"
+    },
+    {
+      "advertiser": "Jenkinson’s Boardwalk (this client — organic Facebook offer posts; CX says FB ads currently running)",
+      "platform": "Facebook",
+      "what_worked": "Public posts lead with a named package/price and a photo of the offer graphic: Easter Sale (BOGO ride cards, family 5-pack aquarium + mini golf + fun house), Perky’s Package (up to 37% savings; ages 11 & under $29.95 / 12+ $33.95 bundling aquarium + arcade card + mini golf + treat), Dine and Dive (free child aquarium admission with paid kids meal). Pattern: bundle + savings % + on-site purchase, not generic 'visit us'. Do not reuse those expired offers in this flight; reuse the package-and-proof structure for weekend rides / daily aquarium / Boo once 2026 details publish.",
+      "source": "https://www.facebook.com/JenksBoardwalk/posts/perkys-package-is-back-with-savings-up-to-37-this-package-is-packed-with-admissi/1069426991883759/; https://www.facebook.com/JenksBoardwalk/posts/dive-into-the-discounts-during-our-easter-sale-enjoy-buy-one-get-one-free-ride-c/1075855701240888/; https://www.facebook.com/JenksBoardwalk/posts/introducing-dine-and-dive-at-oceanside-dining-kids-receive-a-free-admission-pass/1126593182833806/. Meta Ad Library HTML was not extractable this crawl (login wall); CX notes Meta ads are live and 'severely lacking.'"
+    },
+    {
+      "advertiser": "Casino Pier (Seaside Heights, NJ)",
+      "platform": "Facebook + YouTube + Google Search + programmatic",
+      "what_worked": "Ocean County–first geo, then surrounding counties. Facebook awareness → conversion (prior year: 160k users / ~7k converted; 2019: 1.2M impressions, 348k reach, 20,518 clicks). YouTube used for consideration: competitor-site visitors, other local family activities, and Google-search behavior; ~99k Ocean County + 51.8k surrounding-county video impressions plus remarketing. Paid Search last-click to sale LPs. Result on a 5-day Easter ½-price ticket flash: +$40,680 revenue on +$7k budget vs prior year (~480% ROI), +38% site traffic, +28% engagement, +20% sales. Closest Jersey Shore boardwalk analog for this mix (Meta + Search + YouTube + now PMax).",
+      "source": "https://www.conduitdigital.us/digital-marketing-case-study-skyrocketing-sales-for-our-clients (published 2020-05-13, covering 2018–2019 Easter sale)"
+    },
+    {
+      "advertiser": "Adventure Aquarium (Camden, NJ)",
+      "platform": "Paid social / digital / OOH / TV (agency case)",
+      "what_worked": "ICP explicitly moms and kids. Problem was off-peak weekday traffic (people already come for big exhibits). Creative gave a reason to visit 'an ordinary Tuesday' via 'Make today an adventure,' not just 'we’re open.' Membership-sale launch exceeded enrollment 66% YoY and revenue goal 85%. 2026 follow-on spot (Format / AB&C) follows a child’s imagination home — kid POV, emotion over exhibit laundry-list — with alternate edits for seasonal events. Maps to Jenkinson’s shoulder-season aquarium + weekend-rides job: give moms a reason for a random fall day, lead with kid wonder.",
+      "source": "https://abccreative.com/work/adventure-aquarium ; https://abccreative.com/news/2023/03/06/abc-collaborates-with-adventure-aquarium-in-big-membership-drive-marketing-campaign ; https://lbbonline.com/news/Format-Adventure-Aquarium-Home (2026-07-29)"
+    },
+    {
+      "advertiser": "Morey’s Piers (Wildwood, NJ)",
+      "platform": "TV + omni-channel (YouTube/social/UGC)",
+      "what_worked": "Jersey Shore peer. Default TOV is 'fun, goofy vibes' (agency One Trick Pony). 2021 Dear Summer was a one-time sentimental departure: kid VO poem ('Dear Summer... dreamed more of coasters to fly on'), ~80% Instagram UGC of rides/waterparks/boardwalk, TV + omni-channel. Informs YouTube: real guest footage + playful boardwalk energy outperform generic ride montages. Do not copy the Dear Summer poem; take the kid-forward, sensory, shore-memory pattern. Grey Sky's Jenkinson’s spots already sit closer to Morey's goofy default than to Disney prestige.",
+      "source": "https://wildwood365.blogspot.com/2021/06/moreys-piers-launches-new-dear-summer.html ; https://www.youtube.com/watch?v=M6enuI-XbOE ; LinkedIn recap https://www.linkedin.com/posts/moreyspiers_dear-summer-activity-6815654040941154304-ZJVt ; Morey's authenticity ('we are not a theme park, we are a seaside amusement park') https://blooloop.com/theme-park/in-depth/moreys-piers-seaside-amusement-park/"
+    },
+    {
+      "advertiser": "Walt Disney World (Infinite Worlds Await, 2025)",
+      "platform": "TV / digital video",
+      "what_worked": "National theme-park TOV, not a copy model for claims. Hook is sensory and kid-voiced: a child yells 'Mickey Mouse!'; a mother screams on a drop as the announcer says 'A world of Ahhhhhs!'; mix of wonder (princesses) and thrill (drops) in the same 90s. Closes 'For whatever you love, infinite worlds await.' Lesson: put the scream and the kid yell in the first seconds; do not open on hours/pricing. Do not use Disney 'magic' language in Jenkinson’s ads.",
+      "source": "https://www.laughingplace.com/w/disney-parks/walt-disney-world-infinite-worlds-commercial-2025/ ; https://www.wdwmagic.com/attractions/magic-kingdom/news/03jan2025-disney-world-debuts-new-infinite-worlds-await-commercial-highlighting-iconic-park-experiences.htm"
+    },
+    {
+      "advertiser": "Walt Disney World (This Is Magic)",
+      "platform": "TV + social (Cannes Silver Lion, Brand Storytelling)",
+      "what_worked": "Unscripted real guests, no voice-over, no music bed — 259 people, 57 moments. Authentic family reaction outperformed polished park B-roll. Maps to Jenkinson’s Grey Sky kid-cast spots and Morey's UGC: show laughter and ride faces, don't narrate 'family-friendly destination.' Do not borrow the 'This Is Magic' line.",
+      "source": "https://thewaltdisneycompany.com/news/this-is-magic-ad-campaign-walt-disney-world-cannes-lion/"
+    },
+    {
+      "advertiser": "LEGOLAND (Calling All Heroes / LEGOLAND Needs You — Galacticoaster)",
+      "platform": "Meta, TikTok, YouTube, CTV, Performance Max (running through 2027)",
+      "what_worked": "New family coaster launched as a kid-hero mission, not a spec sheet. 'LEGOLAND is a place where families get to play together on an epic scale' (Cornett CD). Recruitment-drive tone: Calling All Heroes / LEGOLAND Needs You. 15s and 30s films. Maps to Patriot's Run as the in-flight new-ride event: invite families aboard, don't recite 40'/1,100 ft/25 mph as the hook (those are proof, not the open).",
+      "source": "https://www.citybiz.co/article/881258/cornett-sends-families-into-orbit-for-legolands-new-galacticoaster/ ; https://adamandevetbwa.com/work/calling-all-heroes/"
+    },
+    {
+      "advertiser": "Heide Park Resort (Adventure is calling)",
+      "platform": "TV + social + OOH/print",
+      "what_worked": "Owned the scream: logo stretched into one continuous 'Heide Paaaaaaaaaaaaark' yell on coasters. Rallying cry 'Adventure is calling' for all-ages thrill days. Energy ceiling for boardwalk ads (put the scream in the creative) — not the product for Jenkinson’s (family coaster + aquarium, not adult adrenaline park).",
+      "source": "https://www.tbwamcr.com/adventureiscalling"
+    },
+    {
+      "advertiser": "Merlin Entertainments (Summer of Fun)",
+      "platform": "UK multi-attraction (theme parks / family days out)",
+      "what_worked": "Skipped ride laundry-lists. Captured pre-visit FOMO: kids turning living rooms into parks to get Mum and Dad to say yes. 'The best adventures begin long before the first ride.' ICP is the mom decision-maker; the kid is the energy. Directly useful for Jenkinson’s CX ICP (moms with kids) and Meta/YouTube hooks.",
+      "source": "https://www.tbwamcr.com/merlinentertainments/summeroffun"
+    },
+    {
+      "advertiser": "Holiday World & Splashin' Safari (Happy Halloween Weekends)",
+      "platform": "15s/30s online video, audio, social, display, OOH",
+      "what_worked": "Closest family-park analog for this Sep–Nov shoulder. Industry context: Halloween events can boost autumn park performance ~30% (Forbes, cited by the agency). Spots titled 'From Corn Maze to Amazing' sold family amusement-park Halloween vs local hayrides — playful puns, not horror. Lean media mix. Maps to Boo at the Boardwalk: afternoon family fun + rides, not Fright Fest. Do not copy their lines.",
+      "source": "https://williamsrandall.com/news/2024/happy-halloween-weekends/"
+    },
+    {
+      "advertiser": "Holiday World & Splashin' Safari (Thunderbird launch)",
+      "platform": "TV, radio, OOH, Google pre-roll, Search, display, email",
+      "what_worked": "New-ride launch aimed at women 25–44 with school-age kids. Creative sold 'thunderous squeals of delight,' not just 0–60 specs. Strong sales conversion and near $5 ROAS; record attendance. Pattern for Patriot's Run: lead with family scream/delight, use height/speed as support. Dial the intensity down to Jenkinson’s family coaster (not a launched wing coaster).",
+      "source": "https://williamsrandall.com/work/holiday-world-thunderbird-launch/"
+    },
+    {
+      "advertiser": "Six Flags Great Adventure (Kids Boo Fest 2026 language — family analog only)",
+      "platform": "Park PR / events marketing (overlapping Jackson, NJ fall competitor)",
+      "what_worked": "Same fall window as this flight. Official split: 'Before fear takes over at night, Halloween belongs to families.' Kids Boo Fest = 'Halloween fun without the fright' (trick-or-treat, games, family rides, costumes, daytime, all ages). Fright Fest = nights, not recommended under 13, Jason/Final Destination mazes. Jenkinson’s Boo is the Kids Boo Fest side. Steal the family-daytime frame; do not steal Fright Fest horror copy or 'candy to coasters to creatures after dark.'",
+      "source": "https://amusementtoday.com/2026/08/six-flags-great-adventure-goes-big-for-fall-with-four-new-haunted-mazes-family-halloween-fun-and-more-ways-to-play/ ; https://www.sixflags.com/greatadventure/events"
+    },
+    {
+      "advertiser": "Keansburg Amusement Park (Monmouth County boardwalk peer)",
+      "platform": "Site/press + Instagram",
+      "what_worked": "Jersey Shore family amusement voice: 'beacon of thrills and nostalgic family fun,' 'A fun day of thrills awaits,' Spring BOGO with #themonmouthmoms / #njthingstodo. Mixes thrill language with classic Tilt-a-Whirl / arcade / beach — same register as Jenkinson’s ride blurbs. Owner quote leans affordable tradition. Informs energy + local-mom hashtags; do not reuse their sale/BOGO (Jenkinson’s in-flight offer is not a preseason ticket sale).",
+      "source": "https://keansburgamusementpark.com/keansburg-amusement-park-launches-double-the-fun-sale/ ; https://www.instagram.com/p/DG8RbP2snH1/"
+    }
+  ],
+  "successful_ad_examples_checked_empty_would_have_said": null,
+  "ad_sources_checked": [
+    "jenkinsons.com recrawl 2026-08-18: homepage, amusement-park ride blurbs, Patriot's Run blog, aquarium, arcades, birthdays, groups-parties, Boo 2025 recap",
+    "https://greyskyfilms.com/work/jenkinsons-boardwalk/",
+    "https://themeparkmarketing.com/theme-park-advertising/",
+    "Disney Infinite Worlds + This Is Magic (cited URLs in successful_ad_examples)",
+    "LEGOLAND Calling All Heroes / LEGOLAND Needs You (citybiz + adamandevetbwa)",
+    "Heide Park Adventure is calling; Merlin Summer of Fun (tbwamcr.com)",
+    "Holiday World Happy Halloween Weekends + Thunderbird (williamsrandall.com)",
+    "Six Flags Great Adventure Kids Boo Fest vs Fright Fest (amusementtoday.com 2026-08)",
+    "Morey's Piers Dear Summer (wildwood365 + blooloop authenticity quote)",
+    "Keansburg Double the Fun + Instagram BOGO",
+    "Adventure Aquarium Make today an adventure (abccreative.com) + homepage Learn More CTA",
+    "Casino Pier Conduit case (prior research; page JS-heavy this recrawl)",
+    "OpenClaw web_search tool disabled this run; used Cursor web search + OpenClaw web_fetch",
+    "Meta Ad Library still not extractable; tiktok.com/@jenksboardwalk previously 403"
+  ],
+  "claims_ok": [
+    "Family-friendly Jersey Shore / Point Pleasant Beach, NJ boardwalk destination (homepage)",
+    "Amusement park, aquarium, arcades, games, mini golf, fun house, ropes course, beach (site nav + pricing)",
+    "Over 28 rides for all ages (amusement-park page; ride finder showed 30 on crawl day)",
+    "Patriot’s Run now open — new family coaster (amusement-park page + blog)",
+    "Aquarium since 1991; marine education and conservation (aquarium page)",
+    "Arcade + aquarium described as daily on pricing/arcade pages; confirm hours before each ad (weather/crowd subject to change). Aquarium 10am–10pm listing ends Sep 7 — confirm fall hours",
+    "Amusement Park weekends / posted fall calendar hours (Brief + ride-park events); some extra weekdays exist on the calendar — do not claim daily ride-park in fall",
+    "Birthday parties at Ride Park (in season) and South Arcade year-round; group events / aquarium groups (groups-parties, birthdays, group-sales)",
+    "Boo at the Boardwalk as the annual fall family Halloween event — use Brief timing (last two weekends in October) until a 2026 page publishes; do not paste 2024/2025 dates or prices",
+    "Local Appreciation Weekend Sep 12–13 2026 for Monmouth & Ocean County residents ($20 3-hour wristband, ID required) — in-flight, site-live",
+    "First Responders Night Sep 11 2026 — in-flight, site-live",
+    "Boardwalk Bounce cashless cards",
+    "In-person wristband/ticket purchase (pricing 'Get Started' buttons empty href in prior crawls)",
+    "Weather permitting / hours subject to change (repeated on ride and arcade pages)",
+    "PMax is a built campaign this flight (Search + PMax + Meta + YouTube)"
+  ],
+  "claims_avoid": [
+    "Family Mondays, $25 Tuesday all-day wristbands, Half Price Ride Wednesdays, Friday $25 wristband nights, Night Owl 1/2-price aquarium, or Dive & Dine as live offers after they expire (Family Mondays through Aug 31; Tuesday/Friday wristbands Memorial Day–Labor Day; Half Price Wednesdays through Sep 2; Night Owl through Sep 7 excluding Labor Day) unless Mitchell confirms an extension. Tribe promo category is empty for 2026-09-08 to 2026-11-01",
+    "Boo 2025 dates (Oct 18/19/25/26) or stale events-booatheboardwalk dates (Oct 26–27) as 2026 dates",
+    "Invented 2026 Boo schedule, packages, or prices until a 2026 page is live",
+    "2024 fall blog dates as this flight",
+    "Amusement park open daily during this flight — Brief and calendar are weekend / selected dates, limited rides, weather/staffing",
+    "Adventure Lookout open during Local Appreciation Weekend (event page says it will NOT be open)",
+    "National / out-of-state campaign; invented zips, towns, or radii",
+    "Guaranteed hours, ride counts on a given day, or 'unlimited everything'",
+    "Online ticket purchase / 'Get Started' as a working checkout",
+    "Maelstrom Landing 2027 as a current attraction",
+    "Expired Labor Day fireworks / through-Sep-7 summer weekday specials as the post-Sep-8 offer",
+    "Treating PMax as out of scope — it is in this flight",
+    "Six Flags Fright Fest / horror as a Jenkinson’s Boo analog (Kids Boo Fest is the family overlap; Fright Fest is 13+ nights)"
+  ],
+  "client_description": "Jenkinson’s Boardwalk in Point Pleasant Beach, NJ is a family amusement destination on the Jersey Shore: a beachfront ride park (28+ rides, including the new Patriot’s Run), a privately owned aquarium (open since 1991), four arcades, mini golf, a fun house, ropes course, and food. This flight (Sep 8–Nov 1, 2026) promotes post–Labor Day visits — weekend (and selected weekday) amusement-park hours, daily arcade and aquarium, birthday/group events, and Boo at the Boardwalk in late October — not expired summer weekday specials.",
+  "audience_targeting_details": "Moms with kids in Monmouth County, Ocean County, and surrounding areas (zip list pending — labels only). Prospect for new boardwalk visitors; retarget from first-party data they already have (emails, pixels, zip heat maps). Do not run a national geo. Special-ad category none. Platforms this flight: Meta, Google Search, PMax, YouTube.",
+  "audience_packages": [
+    {
+      "name": "Moms with Kids",
+      "rationale": "CX ICP. Primary prospecting name for Meta ad sets, Search ad groups, PMax asset groups, and YouTube. Promote weekend rides, daily aquarium/arcade, parties, and Boo. ~$145/day across four platforms cannot support extra demographic splits; keep this as the learning ICP."
+    },
+    {
+      "name": "New boardwalk visitors",
+      "rationale": "Brief + CX: boardwalk is maxed with current visitors; they want new people. Same demo as Moms with Kids, different job: exclude known customers / first-party lists and weight surrounding-area geo once zips exist. Not a second age/gender split — a prospecting layer so Search/PMax/YouTube do not only recapture locals who already come."
+    },
+    {
+      "name": "Past visitors / first-party",
+      "rationale": "Brief + CX: retarget from emails, pixels, and customer data they shared. Keep spend smaller than Moms with Kids (reactivation/frequency, not a second ICP). Casino Pier case showed remarketing + prior-customer lists as the efficient layer next to Ocean County prospecting. Strategy label only — no catalog IDs here."
+    }
+  ],
+  "channel_recommendations": [
+    {
+      "channel": "TikTok",
+      "suggested_budget": "Incremental $15–25/day (~10–17% of the $145 Brief day) if Mitchell adds TikTok; do not carve it out of Meta/Search/PMax/YouTube unless the Brief changes. Test, not a built section.",
+      "rationale": "ICP is moms with kids; organic TikTok already tags Jenkinson’s Aquarium/boardwalk with #njmom, #kidsactivitiesinnj, #thingstodoinnjwithkids and mentions @jenksboardwalk / @jenkinsonsaquarium. CX has a photographer/videographer on site weekly and a new commercial due — short vertical UGC matches Grey Sky’s kid-forward 30s spots better than another static Meta placement. CX already called Meta 'severely lacking'; TikTok is the adjacent video surface, not a LinkedIn/LSA play.",
+      "source": "https://airial.travel/attractions/united-states/point-pleasant-beach/jenkinsons-aquarium-ufpTMUpR (quotes public TikToks); site handle @JenksBoardwalk; Grey Sky 30s family spots https://greyskyfilms.com/work/jenkinsons-boardwalk/; CX notes (weekly video + Meta gap). tiktok.com/@jenksboardwalk returned 403 this crawl."
+    },
+    {
+      "channel": "CTV / OTT",
+      "suggested_budget": "Not this $8k / ~$145-day flight. Revisit only if Mitchell lifts budget toward the CX $26k/90-day pitch. Rough split then: ~15–20% of a larger video budget, always with Search/Meta conversion coverage.",
+      "rationale": "Regional family attractions use CTV to reach moms on the living-room screen (Holiday World CTV/OTT + display: 3,750 conversions / 469% ROAS over 90 days to female HH decision-makers; Moody Gardens mixed OTT/CTV + first-party device ID for return-visit families). Jenkinson’s already has 30s spots. At $145/day across four built platforms, CTV CPMs would starve Search/PMax learning.",
+      "source": "https://www.q1media.com/pages/case-studies-blogs/holiday-world-and-splashin-safari ; https://calculatedconversions.com/case_studies/moody-gardens/ ; Grey Sky spots already exist for 15/30s edits"
+    }
+  ],
+  "non_catalog_targeting_clues": [
+    {
+      "platform": "youtube",
+      "labels": [
+        "Topics (researched labels, not catalog IDs): family amusement parks / theme parks; aquariums and marine life; Jersey Shore / New Jersey beach day trips; boardwalks; family Halloween / trick-or-treating (not horror Fright Fest); kids activities / family entertainment",
+        "Placements — official: youtube.com/user/JenkinsonsBoardwalk (linked from jenkinsons.com footer/contact)",
+        "Placements — visitor videos about this client: 'Jenkinsons Boardwalk Point Pleasant Beach NJ Walking Tour in 4K' QuietAdventures https://www.youtube.com/watch?v=oI6cxTUUYlc (keywords: point pleasant, jenkinsons boardwalk, Jersey shore); 'Jenkinson's Aquarium Tour - Sharks, Seals, and Penguins!' https://www.youtube.com/watch?v=-mHOBz2BeoA; 'Jenkinson's Aquarium || Puppets Gone Wild' https://www.youtube.com/watch?v=lmqieX1TAVA",
+        "Placements — similar Jersey Shore / NJ family attraction channels to consider or exclude as competitors: Moreys Piers (e.g. https://www.youtube.com/watch?v=ET7HIED4W5A); Adventure Aquarium creative running year-round with seasonal edits (https://lbbonline.com/news/Format-Adventure-Aquarium-Home). Casino Pier YouTube was used in-market vs competitor sites and 'other local family activities' (Conduit case)",
+        "Video keywords (sourced from titles/tags/site language, not invented catalog IDs): jenkinsons boardwalk; jenkinsons aquarium; point pleasant beach boardwalk; jersey shore amusement park; jersey shore aquarium; family rides point pleasant; patriot's run jenkinsons; boo at the boardwalk; things to do ocean county nj; things to do monmouth county nj; aquarium near me new jersey",
+        "Geo for YouTube: Monmouth + Ocean + surrounding labels only (same as packet). Casino Pier video delivery concentrated in Ocean County then surrounding counties — same pattern."
+      ],
+      "source": "Site YouTube link https://www.youtube.com/user/JenkinsonsBoardwalk; Grey Sky https://greyskyfilms.com/work/jenkinsons-boardwalk/; YouTube videos listed above; Casino Pier YouTube geo/competitor method https://www.conduitdigital.us/digital-marketing-case-study-skyrocketing-sales-for-our-clients; Adventure Aquarium year-round + seasonal video https://lbbonline.com/news/Format-Adventure-Aquarium-Home",
+      "nothing_else_found": false
+    }
+  ],
+  "landing_pages": [
+    {
+      "url": "https://jenkinsons.com/plan-your-visit/pricing/",
+      "angle": "Amusement park weekends + arcade/aquarium daily — hours and prices",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "Best plan-your-visit URL. Aquarium rates (2 & under Free; 3–11 $13; 12+ $19; 65+ $15), arcade hours, wristband/credit prices. OPEN DAILY on aquarium block. Stronger than homepage for CPC/Search/PMax."
+    },
+    {
+      "url": "https://jenkinsons.com/amusement-park/",
+      "angle": "Amusement park weekends / rides (Patriot’s Run, 28+ rides)",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "Links to ride schedule. Wristbands sold in person. Pair with pricing. Fall hours are limited rides / weather / staffing."
+    },
+    {
+      "url": "https://jenkinsons.com/old-amusement-park-old/ride-schedule/",
+      "angle": "Amusement park hours calendar (canonical ride-schedule redirect)",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "https://jenkinsons.com/ride-schedule/ historically 302s here. Use for 'when are we open' Search. Tentative in-season/post-season calendar."
+    },
+    {
+      "url": "https://jenkinsons.com/aquarium/",
+      "angle": "Arcade + aquarium daily — aquarium hero",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "Mission, exhibits, upcoming aquarium programs. No ticket cart found. Secondary: https://jenkinsons.com/aquarium/hours-admission/ (summer Open 10am–10pm through Sep 7; confirm fall hours)."
+    },
+    {
+      "url": "https://jenkinsons.com/arcades/",
+      "angle": "Arcade + aquarium daily — four arcades + happy hours",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "South Arcade daily; Pavilion daily; Frank’s Fun Center listed weekends here (directions page says daily year-round — confirm). 1/2-price windows are ongoing arcade specials, not the expired ride weekday specials."
+    },
+    {
+      "url": "https://jenkinsons.com/groups-parties/",
+      "angle": "Birthday parties + group events",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "Hub: aquarium parties (email birthdays@jenkinsons.com), ride park + South Arcade parties (Fall/Winter discount called out), Inlet weddings/banquets/corporate, beach picnics, group sales. Phone/email CTAs, not a full form."
+    },
+    {
+      "url": "https://jenkinsons.com/birthdays/",
+      "angle": "Birthday parties (South Arcade package)",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "Package details + 500 Boardwalk address. Booking CTA in nav is PartyWirks (strong off-site form)."
+    },
+    {
+      "url": "https://us.partywirks.com/storefront_express/main/vendor/jenkinsonssouth/637?package=3103",
+      "angle": "Birthday parties — arcade & ride park booking form",
+      "form_quality": "strong",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "Nav label: Arcade & Ride Park Birthdays. Only strong conversion form found. Confirm with Mitchell before sending paid traffic off jenkinsons.com."
+    },
+    {
+      "url": "https://jenkinsons.com/group-sales/",
+      "angle": "Group events / aquarium groups (off-season Sep–Feb recommended)",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "Phone 732-892-3274 / groupsales@jenkinsons.com. Rates dated 'effective October 2020' on aquarium groups page — confirm before quoting prices in ads. Also https://jenkinsons.com/aquarium/groups-education/groups/"
+    },
+    {
+      "url": "https://jenkinsons.com/events-booatheboardwalk/",
+      "angle": "Boo at the Boardwalk — placeholder until 2026 page exists",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": true,
+      "note": "Stale copy (Oct 26–27, prior-year packages). No 2026 URL (404 on /boo-at-the-boardwalk-2026-at-jenkinsons-boardwalk/). 2025 recap: https://jenkinsons.com/boo-at-the-boardwalk-2025-at-jenkinsons-boardwalk/. Do not use 2025 dates/prices in ads. Dedicated 2026 Boo LP strongly suggested before the late-Oct push; until then hold Boo traffic or use events hub. Last two weekends of Oct 2026 already have ride-park hours 12–5pm on the calendar."
+    },
+    {
+      "url": "https://jenkinsons.com/events/",
+      "angle": "Boo / fall events hub (swap to 2026 Boo URL when published)",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "Live calendar. As of crawl, upcoming featured list through Local Appreciation Weekend; no Boo 2026 event objects."
+    },
+    {
+      "url": "https://jenkinsons.com/event/local-appreciation-weekend/2026-09-12/",
+      "angle": "Local Appreciation Weekend (Sep 12–13) — first in-flight weekend",
+      "form_quality": "none",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "Not on the Brief offer list but live on-site and matches packet geo (Monmouth + Ocean). Use Sep 8–13 only. Duplicate day URL: /2026-09-13/."
+    },
+    {
+      "url": "https://jenkinsons.com/event/first-responders-night-2/",
+      "angle": "First Responders Night (Sep 11) — early-flight only",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "On-page pre-register Gravity Form. Narrow eligibility. Use Sep 8–11 only; not a core Brief angle."
+    },
+    {
+      "url": "https://jenkinsons.com/",
+      "angle": "Brand / fallback only",
+      "form_quality": "weak",
+      "use_now": false,
+      "cpc_lp_suggested": true,
+      "note": "Homepage is a welcome + blog/event tiles + nav CTAs (Ride schedule, Pricing & Hours, Birthday Parties). Weak for CPC. Dedicated visit/Boo LPs would outperform if client will build them. Prefer pricing / attraction URLs above. PMax can still use homepage as a brand URL among stronger LPs."
+    },
+    {
+      "url": "https://jenkinsons.com/specials-discounts/",
+      "angle": "Do not use as primary post-Sep-8 offer LP",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "CX wanted this loaded as Google assets in summer. Most listed ride specials expire before Sep 8. Arcade 1/2-price happy hours and the evergreen 3-hour wristband price may still be valid — confirm, then use pricing/arcades instead of this mixed page."
+    },
+    {
+      "url": "https://jenkinsons.com/contact-us/",
+      "angle": "General inquiry (not a visit LP)",
+      "form_quality": "strong",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "Gravity Form: Name*, Email*, Subject, Comments*. Wrong intent for traffic campaigns. Address confirmation only."
+    }
+  ],
+  "tov_refresh": {
+    "date": "2026-08-18",
+    "focus": "Theme-park / amusement-park / boardwalk advertising tone of voice so copy can get louder and more excited. Audience packages, LPs, channel recs, proof, claims, geo, offer, ICP, competitors, and flight/platforms kept from prior research.",
+    "cta": "Learn More",
+    "flight": "2026-09-08 to 2026-11-01"
+  }
+}

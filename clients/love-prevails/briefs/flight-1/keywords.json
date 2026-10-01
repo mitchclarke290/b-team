@@ -1,0 +1,2071 @@
+{
+  "status": "ok",
+  "keyword_planner": {
+    "status": "unavailable",
+    "reason": "MCP has customers_list_accessible_customers, metadata_get_resource_metadata, search_search only \u2014 no GenerateKeywordIdeas. search_search customer_id 1657939311 with login_customer_id MCC 5671434588: The customer account can't be accessed because it is not yet enabled or has been deactivated. Accessible IDs do not include 1657939311. Did not use other listed CIDs as a stand-in client account. Finished from live SERPs; volumes/CPC not invented.",
+    "customer_id_used": "1657939311",
+    "client_customer_id": null,
+    "asked_mitchell_for_client_id": false
+  },
+  "seeds": [
+    {
+      "query": "family interventionist near me",
+      "source": "research"
+    },
+    {
+      "query": "professional addiction interventionist for family",
+      "source": "research"
+    },
+    {
+      "query": "hire professional interventionist",
+      "source": "serp"
+    },
+    {
+      "query": "alcohol interventionist for family",
+      "source": "research"
+    },
+    {
+      "query": "interventionist Colorado",
+      "source": "research"
+    },
+    {
+      "query": "interventionist California",
+      "source": "research"
+    },
+    {
+      "query": "cost of professional interventionist",
+      "source": "research"
+    },
+    {
+      "query": "sober transport to rehab",
+      "source": "site"
+    },
+    {
+      "query": "sober escort to treatment",
+      "source": "serp"
+    },
+    {
+      "query": "sober companion for loved one",
+      "source": "research"
+    },
+    {
+      "query": "hire sober companion after rehab",
+      "source": "serp"
+    },
+    {
+      "query": "loved one needs intervention help",
+      "source": "cx"
+    },
+    {
+      "query": "how to do an intervention for a family member",
+      "source": "research"
+    },
+    {
+      "query": "certified interventionist near me",
+      "source": "serp"
+    }
+  ],
+  "serp_notes": [
+    {
+      "query": "family interventionist near me",
+      "source_url": "https://family-intervention.com/directory/intervention/california/",
+      "paa": [
+        "Why You Need a Professional Interventionist",
+        "What to Consider when Choosing an Interventionist"
+      ],
+      "related": [
+        "family intervention services near me",
+        "professional interventionist",
+        "certified interventionist"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "professional addiction interventionist for family",
+      "source_url": "https://addictioninterventions.com/",
+      "paa": [
+        "How to choose a professional interventionist",
+        "Does insurance cover an interventionist"
+      ],
+      "related": [
+        "hire professional interventionist",
+        "certified intervention professional",
+        "family checklist interventionist"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "sober transport to rehab",
+      "source_url": "https://professionalinterventions.com/sober-transport/",
+      "paa": [
+        "Can you arrange sober transport without an intervention?",
+        "Is sober transport different from rideshare?"
+      ],
+      "related": [
+        "sober escort to treatment",
+        "rehab transportation",
+        "nationwide sober transport"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "sober companion for loved one",
+      "source_url": "https://www.feinbergcare.com/sober-companion",
+      "paa": [
+        "When to consider a sober companion for your loved one",
+        "Are sober companions therapists?"
+      ],
+      "related": [
+        "24/7 sober companion",
+        "live in sober companion",
+        "sober companion cost"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "how to do an intervention for a family member",
+      "source_url": "https://www.mayoclinic.org/diseases-conditions/mental-illness/in-depth/intervention/art-20047451",
+      "paa": [
+        "Should you work with a professional interventionist?",
+        "How do you stage an intervention step by step?"
+      ],
+      "related": [
+        "how to stage an intervention",
+        "intervention letter",
+        "professional vs DIY intervention"
+      ],
+      "ads_seen": [],
+      "intent": "informational"
+    },
+    {
+      "query": "interventionist Colorado",
+      "source_url": "https://family-intervention.com/directory/intervention/colorado/",
+      "paa": [
+        "What does an addiction interventionist do?",
+        "How do I find a good addiction interventionist near me?"
+      ],
+      "related": [
+        "interventionist Denver",
+        "Colorado drug alcohol intervention",
+        "certified interventionist Colorado"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "interventionist California",
+      "source_url": "https://canaminterventions.com/finding-an-interventionist-in-california-a-guide-to-helping-your-loved-one/",
+      "paa": [
+        "How to hire a professional drug interventionist in 2026",
+        "What credentials should a California interventionist have?"
+      ],
+      "related": [
+        "drug intervention California",
+        "certified interventionist California",
+        "interventionist Los Angeles"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "cost of professional interventionist",
+      "source_url": "https://www.issup.net/node/33681",
+      "paa": [
+        "How much does a professional interventionist cost?",
+        "Does insurance cover intervention services?"
+      ],
+      "related": [
+        "interventionist fees",
+        "sober escorting cost",
+        "travel fees intervention"
+      ],
+      "ads_seen": [],
+      "intent": "mixed"
+    },
+    {
+      "query": "hire professional interventionist for family",
+      "source_url": "https://nextstepintervention.com/how-to-find-an-interventionist/",
+      "paa": [
+        "Interventionist vs therapist",
+        "How fast can an interventionist arrive?"
+      ],
+      "related": [
+        "certified interventionist near me",
+        "emergency interventionist",
+        "24 hour intervention"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "sober escort to treatment",
+      "source_url": "https://soberescorts.com/sober-transport/",
+      "paa": [],
+      "related": [
+        "rehab transportation",
+        "sober travel companion",
+        "airport sober escort"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "hire sober companion after rehab",
+      "source_url": "https://spearheadhealth.com/blog/how-much-does-a-sober-companion-cost-in-2025-a-guide-for-families-and-family-offices/",
+      "paa": [
+        "How much does a sober companion cost?",
+        "Top questions families ask about sober companions"
+      ],
+      "related": [
+        "live in sober companion",
+        "sober companion daily rate",
+        "sober coach after rehab"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "loved one needs intervention help",
+      "source_url": "https://addictioninterventions.com/substance-abuse-interventions/drug",
+      "paa": [
+        "When is it time for a professional drug intervention?",
+        "Call 911 vs plan an intervention"
+      ],
+      "related": [
+        "family intervention services near me",
+        "help a loved one get treatment",
+        "certified interventionists 24/7"
+      ],
+      "ads_seen": [],
+      "intent": "mixed"
+    }
+  ],
+  "ad_groups": [
+    {
+      "name": "Families Seeking Help | Intervention",
+      "audience": "Families Seeking Help",
+      "theme": "Intervention",
+      "keywords": [
+        {
+          "text": "family interventionist near me",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "professional interventionist",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "hire interventionist",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "certified interventionist",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "alcohol interventionist",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "drug interventionist",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "addiction interventionist",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "family intervention services",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "professional family intervention",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interventionist Colorado",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interventionist California",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interventionist Denver",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "hire professional interventionist",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "certified intervention professional",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "family intervention for addiction",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interventionist for loved one",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "nationwide interventionist",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "traveling interventionist",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "substance abuse interventionist",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "emergency interventionist",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interventionist for adult child",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interventionist for spouse",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "alcohol intervention for family",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "drug intervention for family",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "professional addiction interventionist",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "family addiction intervention",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "intervention specialist near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interventionist Los Angeles",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interventionist who travels",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "same day interventionist",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "professional intervention services",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interventionist consultation",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "family intervention specialist",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "opioid interventionist",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "prescription drug interventionist",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interventionist for parent",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "in person family intervention",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interventionist for alcoholic",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "addiction interventionist near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "family intervention services near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "sober transport",
+          "match": "BROAD",
+          "reason": "route to transport ad group"
+        },
+        {
+          "text": "sober escort",
+          "match": "BROAD",
+          "reason": "route to transport"
+        },
+        {
+          "text": "rehab transportation",
+          "match": "PHRASE",
+          "reason": "route to transport"
+        },
+        {
+          "text": "sober companion",
+          "match": "BROAD",
+          "reason": "route to companion ad group"
+        },
+        {
+          "text": "sober coach",
+          "match": "BROAD",
+          "reason": "route to companion"
+        },
+        {
+          "text": "recovery companion",
+          "match": "PHRASE",
+          "reason": "route to companion"
+        },
+        {
+          "text": "live in companion",
+          "match": "PHRASE",
+          "reason": "route to companion"
+        },
+        {
+          "text": "how to do an intervention",
+          "match": "PHRASE",
+          "reason": "DIY Mayo/Hazelden informational"
+        },
+        {
+          "text": "how to stage an intervention",
+          "match": "PHRASE",
+          "reason": "DIY guides"
+        },
+        {
+          "text": "intervention letter",
+          "match": "BROAD",
+          "reason": "DIY worksheet"
+        },
+        {
+          "text": "intervention guide pdf",
+          "match": "PHRASE",
+          "reason": "DIY download"
+        },
+        {
+          "text": "signs of addiction",
+          "match": "PHRASE",
+          "reason": "education not hire"
+        },
+        {
+          "text": "when to intervene",
+          "match": "PHRASE",
+          "reason": "PAA informational"
+        },
+        {
+          "text": "rock bottom",
+          "match": "PHRASE",
+          "reason": "sensational content"
+        },
+        {
+          "text": "family first intervention",
+          "match": "PHRASE",
+          "reason": "competitor brand"
+        },
+        {
+          "text": "drunk whisperer",
+          "match": "BROAD",
+          "reason": "competitor brand"
+        },
+        {
+          "text": "orca recovery",
+          "match": "PHRASE",
+          "reason": "competitor brand"
+        },
+        {
+          "text": "todd zalkins",
+          "match": "BROAD",
+          "reason": "competitor brand"
+        },
+        {
+          "text": "clear path intervention",
+          "match": "PHRASE",
+          "reason": "competitor brand"
+        },
+        {
+          "text": "mental health only intervention",
+          "match": "PHRASE",
+          "reason": "psych-only vs SUD family offer"
+        },
+        {
+          "text": "sex addiction intervention",
+          "match": "PHRASE",
+          "reason": "off core alcohol/drugs ICP"
+        },
+        {
+          "text": "gaming addiction",
+          "match": "BROAD",
+          "reason": "off core"
+        },
+        {
+          "text": "porn addiction",
+          "match": "BROAD",
+          "reason": "off core"
+        },
+        {
+          "text": "hoarding intervention",
+          "match": "BROAD",
+          "reason": "wrong vertical"
+        },
+        {
+          "text": "cult intervention",
+          "match": "BROAD",
+          "reason": "wrong vertical"
+        },
+        {
+          "text": "teen drug intervention",
+          "match": "PHRASE",
+          "reason": "youth vs 50+ ICP"
+        },
+        {
+          "text": "school counselor intervention",
+          "match": "PHRASE",
+          "reason": "education setting"
+        },
+        {
+          "text": "hr employee assistance intervention",
+          "match": "PHRASE",
+          "reason": "B2B EAP not family lead"
+        },
+        {
+          "text": "insurance cover interventionist",
+          "match": "PHRASE",
+          "reason": "coverage shopping"
+        },
+        {
+          "text": "cheapest interventionist",
+          "match": "PHRASE",
+          "reason": "bargain not AOV fit"
+        }
+      ]
+    },
+    {
+      "name": "Families Seeking Help | Sober Transport",
+      "audience": "Families Seeking Help",
+      "theme": "Sober Transport",
+      "keywords": [
+        {
+          "text": "sober transport to rehab",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transport to treatment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober escort to treatment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rehab transportation",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transportation services",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "escort to rehab",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transport after intervention",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "nationwide sober transport",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "airport sober escort",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "professional sober transport",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "transport loved one to rehab",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober escort to detox",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "door to door sober transport",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "safe transport to treatment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "recovery transport services",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober travel companion rehab",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "fly with loved one to rehab",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "transport to residential treatment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transport Colorado",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transport California",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transport to detox",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rehab transportation nationwide",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "drug rehab transportation",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "alcohol rehab transport",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober escort from home to rehab",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "treatment center transportation",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "intervention sober transport",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "discharge sober transport",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transport by air",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transport by car",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "safe passage to rehab",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "interstate sober transport",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transport to treatment center",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "hire sober transport",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transport for family",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "hospital to rehab transport",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober escort services",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transport to inpatient",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rehab travel companion",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober transport Parker Colorado",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "interventionist",
+          "match": "BROAD",
+          "reason": "route to intervention ad group"
+        },
+        {
+          "text": "family intervention",
+          "match": "PHRASE",
+          "reason": "route to intervention"
+        },
+        {
+          "text": "hire interventionist",
+          "match": "PHRASE",
+          "reason": "route to intervention"
+        },
+        {
+          "text": "sober companion hourly",
+          "match": "PHRASE",
+          "reason": "route to companion"
+        },
+        {
+          "text": "live in sober companion",
+          "match": "PHRASE",
+          "reason": "route to companion"
+        },
+        {
+          "text": "sober living shuttle",
+          "match": "PHRASE",
+          "reason": "housing shuttle"
+        },
+        {
+          "text": "nmt medical transport",
+          "match": "BROAD",
+          "reason": "NEMT"
+        },
+        {
+          "text": "wheelchair van",
+          "match": "BROAD",
+          "reason": "ADA medical"
+        },
+        {
+          "text": "dialysis transport",
+          "match": "BROAD",
+          "reason": "medical"
+        },
+        {
+          "text": "medicaid nmt",
+          "match": "BROAD",
+          "reason": "NEMT billing"
+        },
+        {
+          "text": "prisoner transport",
+          "match": "BROAD",
+          "reason": "corrections"
+        },
+        {
+          "text": "extradition",
+          "match": "BROAD",
+          "reason": "law enforcement"
+        },
+        {
+          "text": "uber xl",
+          "match": "BROAD",
+          "reason": "rideshare"
+        },
+        {
+          "text": "airport pickup only",
+          "match": "PHRASE",
+          "reason": "generic travel"
+        },
+        {
+          "text": "car service to airport",
+          "match": "PHRASE",
+          "reason": "livery"
+        },
+        {
+          "text": "how much does sober transport cost",
+          "match": "PHRASE",
+          "reason": "price-only research"
+        },
+        {
+          "text": "diy drive to rehab",
+          "match": "PHRASE",
+          "reason": "family driving themselves"
+        },
+        {
+          "text": "what is sober transport",
+          "match": "PHRASE",
+          "reason": "definitional blog"
+        },
+        {
+          "text": "sober escort jobs",
+          "match": "PHRASE",
+          "reason": "employment"
+        },
+        {
+          "text": "become a sober escort",
+          "match": "PHRASE",
+          "reason": "career"
+        },
+        {
+          "text": "g3 recovery",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "soberescorts.com",
+          "match": "BROAD",
+          "reason": "competitor"
+        },
+        {
+          "text": "alyst health transport",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "axiom health transport",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "pet in cabin",
+          "match": "BROAD",
+          "reason": "wrong trip type"
+        },
+        {
+          "text": "unaccompanied minor airline",
+          "match": "PHRASE",
+          "reason": "airline UM"
+        },
+        {
+          "text": "stretchers",
+          "match": "BROAD",
+          "reason": "medical flight"
+        },
+        {
+          "text": "air ambulance",
+          "match": "BROAD",
+          "reason": "medical aviation"
+        },
+        {
+          "text": "insurance pay for transport",
+          "match": "PHRASE",
+          "reason": "coverage shopping"
+        },
+        {
+          "text": "free ride to detox",
+          "match": "PHRASE",
+          "reason": "unpaid"
+        }
+      ]
+    },
+    {
+      "name": "People Seeking Sober Support | Sober Companion",
+      "audience": "People Seeking Sober Support",
+      "theme": "Sober Companion",
+      "keywords": [
+        {
+          "text": "sober companion for loved one",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion services",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "24/7 sober companion",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "live in sober companion",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "hire sober companion",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "professional sober companion",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion after rehab",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "recovery companion",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion after treatment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion cost",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "post rehab sober companion",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober peer coach",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "recovery coach for loved one",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion travel",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion Colorado",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion California",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "in home sober companion",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "early recovery companion",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "family hire sober companion",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion 24 hour",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion near me",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "live in recovery companion",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober coach after rehab",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "24 hour sober companion",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion for adult child",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion for spouse",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "hire recovery companion",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "aftercare sober companion",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "transition from rehab companion",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion daily rate",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "part time sober companion",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion for travel",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "discreet sober companion",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "one on one sober companion",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "private sober companion",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "recovery companion after treatment",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion Parker Colorado",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "accountability companion recovery",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "sober companion relapse prevention",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "live in sober coach",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "interventionist near me",
+          "match": "PHRASE",
+          "reason": "route to intervention"
+        },
+        {
+          "text": "stage an intervention",
+          "match": "PHRASE",
+          "reason": "route to intervention"
+        },
+        {
+          "text": "sober transport to rehab",
+          "match": "PHRASE",
+          "reason": "route to transport"
+        },
+        {
+          "text": "sober escort to treatment",
+          "match": "PHRASE",
+          "reason": "route to transport"
+        },
+        {
+          "text": "aa sponsor",
+          "match": "BROAD",
+          "reason": "12-step not paid companion"
+        },
+        {
+          "text": "become a sober companion",
+          "match": "PHRASE",
+          "reason": "career"
+        },
+        {
+          "text": "sober companion jobs",
+          "match": "PHRASE",
+          "reason": "employment"
+        },
+        {
+          "text": "sober companion salary",
+          "match": "PHRASE",
+          "reason": "comp research"
+        },
+        {
+          "text": "sober companion certification",
+          "match": "PHRASE",
+          "reason": "training; cert not currently claimable"
+        },
+        {
+          "text": "ccar recovery coach course",
+          "match": "PHRASE",
+          "reason": "training"
+        },
+        {
+          "text": "what does a sober companion do",
+          "match": "PHRASE",
+          "reason": "definitional"
+        },
+        {
+          "text": "sober companion celebrity",
+          "match": "PHRASE",
+          "reason": "entertainment"
+        },
+        {
+          "text": "fortune sober companion",
+          "match": "PHRASE",
+          "reason": "press curiosity"
+        },
+        {
+          "text": "nanny",
+          "match": "BROAD",
+          "reason": "childcare"
+        },
+        {
+          "text": "babysitter",
+          "match": "BROAD",
+          "reason": "childcare"
+        },
+        {
+          "text": "home health aide",
+          "match": "BROAD",
+          "reason": "medical aide"
+        },
+        {
+          "text": "cna live in",
+          "match": "PHRASE",
+          "reason": "nursing"
+        },
+        {
+          "text": "bodyguard",
+          "match": "BROAD",
+          "reason": "security"
+        },
+        {
+          "text": "life coach career",
+          "match": "PHRASE",
+          "reason": "generic coaching jobs"
+        },
+        {
+          "text": "dating coach",
+          "match": "BROAD",
+          "reason": "wrong vertical"
+        },
+        {
+          "text": "alyst health companion",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "feinberg consulting",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "solace health group",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "spearhead health",
+          "match": "PHRASE",
+          "reason": "competitor"
+        },
+        {
+          "text": "executive only 4000 a day",
+          "match": "PHRASE",
+          "reason": "press price curiosity"
+        },
+        {
+          "text": "insurance cover sober companion",
+          "match": "PHRASE",
+          "reason": "coverage shopping"
+        },
+        {
+          "text": "free sober companion",
+          "match": "PHRASE",
+          "reason": "unpaid"
+        },
+        {
+          "text": "volunteer peer support",
+          "match": "PHRASE",
+          "reason": "unpaid peer"
+        },
+        {
+          "text": "sober living manager",
+          "match": "PHRASE",
+          "reason": "housing staff"
+        },
+        {
+          "text": "oxford house chore",
+          "match": "PHRASE",
+          "reason": "housing"
+        }
+      ]
+    }
+  ],
+  "pmax_search_themes": [],
+  "universal": {
+    "negative_keywords": [
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "employment seekers"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "career",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "resume",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD",
+        "reason": "training/jobs"
+      },
+      {
+        "text": "certification course",
+        "match": "BROAD",
+        "reason": "become-an-interventionist training"
+      },
+      {
+        "text": "how to become",
+        "match": "BROAD",
+        "reason": "career path"
+      },
+      {
+        "text": "training program",
+        "match": "BROAD",
+        "reason": "education not leads"
+      },
+      {
+        "text": "degree",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "wikipedia",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "reddit",
+        "match": "BROAD",
+        "reason": "forum research"
+      },
+      {
+        "text": "tiktok",
+        "match": "BROAD",
+        "reason": "entertainment"
+      },
+      {
+        "text": "youtube video",
+        "match": "BROAD",
+        "reason": "content not hire"
+      },
+      {
+        "text": "dr phil",
+        "match": "BROAD",
+        "reason": "TV entertainment"
+      },
+      {
+        "text": "intervention tv",
+        "match": "BROAD",
+        "reason": "A&E show"
+      },
+      {
+        "text": "celebrity",
+        "match": "BROAD",
+        "reason": "gossip"
+      },
+      {
+        "text": "netflix",
+        "match": "BROAD",
+        "reason": "entertainment"
+      },
+      {
+        "text": "template",
+        "match": "BROAD",
+        "reason": "DIY letters"
+      },
+      {
+        "text": "script pdf",
+        "match": "BROAD",
+        "reason": "DIY"
+      },
+      {
+        "text": "letter example",
+        "match": "BROAD",
+        "reason": "DIY"
+      },
+      {
+        "text": "worksheet",
+        "match": "BROAD",
+        "reason": "DIY"
+      },
+      {
+        "text": "diy",
+        "match": "BROAD",
+        "reason": "self-staged"
+      },
+      {
+        "text": "how to stage an intervention yourself",
+        "match": "PHRASE",
+        "reason": "DIY informational"
+      },
+      {
+        "text": "aa meeting",
+        "match": "BROAD",
+        "reason": "mutual aid not service"
+      },
+      {
+        "text": "na meeting",
+        "match": "BROAD",
+        "reason": "mutual aid"
+      },
+      {
+        "text": "al-anon meeting",
+        "match": "BROAD",
+        "reason": "mutual aid"
+      },
+      {
+        "text": "smart recovery",
+        "match": "BROAD",
+        "reason": "meetings"
+      },
+      {
+        "text": "rehab near me",
+        "match": "PHRASE",
+        "reason": "facility seeker; client is not a licensed facility"
+      },
+      {
+        "text": "detox near me",
+        "match": "PHRASE",
+        "reason": "medical detox facility"
+      },
+      {
+        "text": "inpatient rehab",
+        "match": "PHRASE",
+        "reason": "facility admission"
+      },
+      {
+        "text": "best rehab",
+        "match": "PHRASE",
+        "reason": "facility shopping"
+      },
+      {
+        "text": "luxury rehab",
+        "match": "BROAD",
+        "reason": "facility"
+      },
+      {
+        "text": "medicaid rehab",
+        "match": "BROAD",
+        "reason": "coverage shopping"
+      },
+      {
+        "text": "insurance covered rehab",
+        "match": "PHRASE",
+        "reason": "facility billing"
+      },
+      {
+        "text": "free rehab",
+        "match": "PHRASE",
+        "reason": "facility/free seekers"
+      },
+      {
+        "text": "scholarship",
+        "match": "BROAD",
+        "reason": "financial aid"
+      },
+      {
+        "text": "volunteer",
+        "match": "BROAD",
+        "reason": "unpaid"
+      },
+      {
+        "text": "nonprofit grant",
+        "match": "BROAD",
+        "reason": "funding"
+      },
+      {
+        "text": "501c3",
+        "match": "BROAD",
+        "reason": "not a confirmed claim"
+      },
+      {
+        "text": "methadone clinic",
+        "match": "BROAD",
+        "reason": "MAT clinic"
+      },
+      {
+        "text": "suboxone doctor",
+        "match": "BROAD",
+        "reason": "medical"
+      },
+      {
+        "text": "psychiatrist",
+        "match": "BROAD",
+        "reason": "clinical only"
+      },
+      {
+        "text": "therapist near me",
+        "match": "PHRASE",
+        "reason": "therapy-only"
+      },
+      {
+        "text": "couples counseling",
+        "match": "BROAD",
+        "reason": "off offer"
+      },
+      {
+        "text": "eating disorder treatment",
+        "match": "PHRASE",
+        "reason": "facility/clinical"
+      },
+      {
+        "text": "gambling addiction hotline",
+        "match": "PHRASE",
+        "reason": "hotline not hire"
+      },
+      {
+        "text": "suicide hotline",
+        "match": "BROAD",
+        "reason": "crisis line not ads"
+      },
+      {
+        "text": "samhsa locator",
+        "match": "BROAD",
+        "reason": "directory"
+      },
+      {
+        "text": "teen intervention",
+        "match": "BROAD",
+        "reason": "minor ICP mismatch vs 50+ family of adults"
+      },
+      {
+        "text": "high school",
+        "match": "BROAD",
+        "reason": "youth"
+      },
+      {
+        "text": "college student cheap",
+        "match": "BROAD",
+        "reason": "youth/price"
+      },
+      {
+        "text": "uber",
+        "match": "BROAD",
+        "reason": "rideshare not escort"
+      },
+      {
+        "text": "lyft",
+        "match": "BROAD",
+        "reason": "rideshare"
+      },
+      {
+        "text": "taxi to hospital",
+        "match": "PHRASE",
+        "reason": "medical transport"
+      },
+      {
+        "text": "ambulance",
+        "match": "BROAD",
+        "reason": "EMS"
+      },
+      {
+        "text": "nursing home transport",
+        "match": "BROAD",
+        "reason": "wrong vertical"
+      },
+      {
+        "text": "pet transport",
+        "match": "BROAD",
+        "reason": "wrong vertical"
+      },
+      {
+        "text": "airport shuttle",
+        "match": "BROAD",
+        "reason": "generic travel"
+      },
+      {
+        "text": "greyhound",
+        "match": "BROAD",
+        "reason": "bus"
+      },
+      {
+        "text": "cheap",
+        "match": "BROAD",
+        "reason": "bargain shoppers"
+      },
+      {
+        "text": "free interventionist",
+        "match": "PHRASE",
+        "reason": "unpaid/impossible"
+      },
+      {
+        "text": "craigslist",
+        "match": "BROAD",
+        "reason": "unvetted"
+      },
+      {
+        "text": "indeed",
+        "match": "BROAD",
+        "reason": "jobs"
+      },
+      {
+        "text": "ziprecruiter",
+        "match": "BROAD",
+        "reason": "jobs"
+      },
+      {
+        "text": "linkedin job",
+        "match": "BROAD",
+        "reason": "jobs"
+      },
+      {
+        "text": "salary.com",
+        "match": "BROAD",
+        "reason": "comp research"
+      },
+      {
+        "text": "what is an interventionist",
+        "match": "PHRASE",
+        "reason": "definitional"
+      },
+      {
+        "text": "johnson model pdf",
+        "match": "PHRASE",
+        "reason": "academic/DIY model"
+      },
+      {
+        "text": "arise model training",
+        "match": "PHRASE",
+        "reason": "practitioner training"
+      },
+      {
+        "text": "love first book",
+        "match": "PHRASE",
+        "reason": "book not hire; avoid competitor slogan"
+      },
+      {
+        "text": "cali estes",
+        "match": "BROAD",
+        "reason": "client-rejected inspiration"
+      },
+      {
+        "text": "addictions academy course",
+        "match": "PHRASE",
+        "reason": "training"
+      },
+      {
+        "text": "ncip exam",
+        "match": "BROAD",
+        "reason": "credential test"
+      },
+      {
+        "text": "cip exam",
+        "match": "BROAD",
+        "reason": "credential test"
+      },
+      {
+        "text": "legal advice",
+        "match": "BROAD",
+        "reason": "attorney"
+      },
+      {
+        "text": "power of attorney",
+        "match": "BROAD",
+        "reason": "legal"
+      },
+      {
+        "text": "conservatorship",
+        "match": "BROAD",
+        "reason": "legal"
+      },
+      {
+        "text": "involuntary commitment",
+        "match": "BROAD",
+        "reason": "legal/medical hold"
+      },
+      {
+        "text": "5150",
+        "match": "BROAD",
+        "reason": "psych hold CA"
+      },
+      {
+        "text": "jail",
+        "match": "BROAD",
+        "reason": "corrections"
+      },
+      {
+        "text": "prison",
+        "match": "BROAD",
+        "reason": "corrections"
+      },
+      {
+        "text": "drug test kit",
+        "match": "BROAD",
+        "reason": "retail"
+      },
+      {
+        "text": "naloxone buy",
+        "match": "BROAD",
+        "reason": "pharmacy"
+      },
+      {
+        "text": "fentanyl test strips",
+        "match": "BROAD",
+        "reason": "harm reduction retail"
+      },
+      {
+        "text": "sober living near me",
+        "match": "PHRASE",
+        "reason": "housing"
+      },
+      {
+        "text": "oxford house",
+        "match": "BROAD",
+        "reason": "housing"
+      },
+      {
+        "text": "halfway house",
+        "match": "BROAD",
+        "reason": "housing"
+      },
+      {
+        "text": "php iop near me",
+        "match": "PHRASE",
+        "reason": "facility levels"
+      },
+      {
+        "text": "dual diagnosis hospital",
+        "match": "PHRASE",
+        "reason": "inpatient psych"
+      },
+      {
+        "text": "veterans va rehab",
+        "match": "PHRASE",
+        "reason": "VA system"
+      },
+      {
+        "text": "tricare rehab",
+        "match": "BROAD",
+        "reason": "military insurance facility"
+      },
+      {
+        "text": "workers comp",
+        "match": "BROAD",
+        "reason": "wrong payer"
+      },
+      {
+        "text": "statistics",
+        "match": "BROAD",
+        "reason": "research papers"
+      },
+      {
+        "text": "pubmed",
+        "match": "BROAD",
+        "reason": "academic"
+      },
+      {
+        "text": "quizlet",
+        "match": "BROAD",
+        "reason": "students"
+      },
+      {
+        "text": "definition",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "meaning",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "history of",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "success rate 90",
+        "match": "PHRASE",
+        "reason": "guarantee shopping"
+      }
+    ]
+  }
+}

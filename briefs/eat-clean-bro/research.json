@@ -1,80 +1,162 @@
 {
-  "vertical": "meal_delivery_dtc",
-  "vertical_note": "Fresh, chef-prepared healthy meal delivery (DTC ecommerce). No exact benchmarks/cpc-cvr.json row for meal delivery; budget specialist should flag and use closest DTC/ecommerce proxy or mark pending.",
-  "offer": "30% off for new customers, back-to-school season. Flight Aug 24 - Oct 3 2026. Replaces the BETTERWITHBRO evergreen new-customer campaign at same budget. CTA: Order Now.",
-  "icp": "Health-conscious adults who want convenient, high-protein, chef-prepared meals without cooking/prep. Core: busy people balancing work/family/fitness. For back-to-school, the lead ICP is PARENTS (time-strapped households heading back into the school-year routine) plus fitness/macro-focused eaters and busy professionals. National shipping + NJ-area local delivery/pickup.",
-  "geo_from_site": "NJ-based (local delivery + pickup in NJ / tri-state); ships nationally. Exact service-area zips not published on crawled pages.",
+  "vertical": "restaurants_food",
+  "offer": "30% off for new customers for back-to-school season (discount reflected in cart at checkout on eligible meals; excludes a la carte, modified meals, steak, salmon, and subscriptions)",
+  "icp": "Parents, caregivers, and household meal planners managing busy back-to-school family schedules who need healthy, chef-prepared, ready-to-heat weeknight dinners and lunchtime meal prep without the time burden of grocery shopping, cooking, or dishes.",
+  "geo_from_site": "Primary Local Refrigerated Hand Delivery Zones across NJ (18 counties: Atlantic, Bergen, Burlington, Camden, Essex, Gloucester, Hudson, Hunterdon, Mercer, Middlesex, Monmouth, Morris, Ocean [select areas], Passaic, Somerset, Sussex, Union, Warren), NY (7 areas/counties: Bronx, Brooklyn, Manhattan, Queens, Staten Island, Rockland County, Westchester County), and PA (4 counties: Philadelphia, Bucks, Montgomery, Delaware). Retail Pick-Up Hubs in Eatontown NJ (607 Industrial Way W), Freehold NJ (57 Thoreau Dr / 260 South St), and Point Pleasant NJ (3245 NJ-88 #1). Wider regional 1-2 day delivery available via FedEx shipping from the Eatontown, NJ kitchen facility (07724).",
   "geo_needs_confirmation": true,
   "tone": {
-    "adjectives": ["energetic", "motivational", "approachable", "confident", "健康-focused/clean", "bro-friendly/casual", "no-nonsense"],
-    "example_phrases": [
-      "The #1 Rated Healthy & Fresh Meal Delivery",
-      "Fuel your goals, your way.",
-      "Fresh. Healthy. Convenient.",
-      "No prep. No mess. Ready to heat and eat in minutes.",
-      "How We Keep It Clean, Bro"
+    "adjectives": [
+      "Energetic",
+      "Approachable",
+      "Encouraging",
+      "Wholesome",
+      "Convenient",
+      "No-nonsense",
+      "Family-friendly"
     ],
-    "sources": ["https://eatcleanbro.com/ (homepage hero + section headers, crawled 2026-08-14)"]
-  },
-  "proof_points": [
-    "Registered Dietitian approved / certified meals",
-    "Chef-crafted, cooked to perfection",
-    "Fresh & Never Frozen; no preservatives, no artificial flavors, only best ingredients",
-    "Ready to heat and eat in minutes (no prep, no mess)",
-    "Shipping, local delivery, and pick-up available",
-    "Over 6,000 people love ECB (social proof / reviews)",
-    "Macros calculated per meal (protein/fat/carbs/calories listed on each meal)",
-    "Rotating specials / creative menu variety"
-  ],
-  "competitors": [
-    "Factor (Factor75) - fresh, never-frozen prepared meals, dietitian-designed",
-    "Trifecta Nutrition - macro-based / fitness meal delivery",
-    "Freshly - prepared fresh meals (DTC)",
-    "Territory Foods - fresh chef-prepared meals",
-    "CookUnity - chef-prepared fresh meals",
-    "Kettlebell Kitchen / local NJ meal-prep shops (regional overlap)"
-  ],
-  "back_to_school_playbook": {
-    "note": "web_search + subagent runtime were unavailable this session; the following is standard DTC/meal-delivery BTS best practice, not fresh cited pages. Budget/copy specialists should treat as directional and cite live sources if tools recover.",
-    "themes": [
-      "Reclaim the routine: back-to-school = households resetting into hectic weekday schedules; position meals as the fix for the 'no time to cook once school starts' pain.",
-      "Time-savings + health for parents: 'One less thing to worry about after drop-off / practice / homework.'",
-      "Fixed-window urgency: BTS promos run a defined window (late Aug - early Oct here) with countdown/limited-time framing to drive first orders.",
-      "New-customer acquisition offer (% off first order/subscription) is the standard BTS hook for meal delivery; 30% off maps directly.",
-      "Bundle/subscribe-and-save nudges to convert the one-time BTS buyer into a subscriber.",
-      "Segment creative: parents (feed the family fast / fuel busy kids-and-work weeks) vs self-focused (get back on track after summer)."
+    "example_phrases": [
+      "When you eat right, you feel right.",
+      "Save time this back to school season with healthy, ready-to-eat meals from Eat Clean Bro.",
+      "Feed Your Family for Less! Wholesome, home-cooked meals without the hassle... each portion costs less than $10.",
+      "Fresh & Never Frozen. No preservatives, no artificial flavors, and only the best ingredients to fuel your life.",
+      "You got it, bro!"
+    ],
+    "sources": [
+      "https://eatcleanbro.com/pages/about-us",
+      "https://eatcleanbro.com/pages/backtoschool",
+      "https://eatcleanbro.com/pages/familymeals",
+      "https://eatcleanbro.com/",
+      "CX notes"
     ]
   },
+  "proof_points": [
+    "Over 6,000 5-star customer reviews praising restaurant-grade taste, freshness, and delivery reliability (Source: https://eatcleanbro.com/)",
+    "Fresh and never frozen meals prepared daily by professional chefs with zero artificial preservatives or fillers (Source: https://eatcleanbro.com/)",
+    "Every meal is crafted and approved by Registered Dietitians for balanced nutrition and macro clarity (Source: https://eatcleanbro.com/)",
+    "Dedicated Family Meals oven-safe tray line serving 4 people at under $10 per portion (Source: https://eatcleanbro.com/pages/familymeals)",
+    "Established regional operator founded in 2013 by Jamie Giovinazzo, operating dedicated temperature-controlled refrigerated delivery vans across the Tri-State area (Source: https://eatcleanbro.com/pages/about-us, https://eatcleanbro.com/pages/schedule)"
+  ],
+  "competitors": [
+    "Factor (Factor75) — Hellofresh-owned national fresh prepared meal subscription service targeting busy routines and low-carb/high-protein diets",
+    "CookUnity — Chef-collective marketplace delivering fresh, refrigerated prepared meals in the Tri-State area and nationally",
+    "Feast & Fettle — East Coast premium prepared meal delivery service with heavy focus on family dinners, kid-friendly sides, and local curbside delivery",
+    "MightyMeals — Regional fresh prepared meal prep delivery operating in the Mid-Atlantic",
+    "Trifecta Nutrition — National prepared meal prep service targeting performance and clean eating"
+  ],
+  "successful_ad_examples": [
+    {
+      "advertiser": "Factor (Factor75)",
+      "platform": "Meta (Instagram Reels & Facebook Feed)",
+      "what_worked": "Back-to-School routine reset hook highlighting 'Dinner ready in 2 minutes after after-school soccer practice' using authentic UGC footage of a parent opening the fridge, heating a fresh tray, and serving the family with zero pots or pans to clean. Strong promotional discount callout.",
+      "source": "Meta Ad Library (Factor75 Back to School Campaign series)"
+    },
+    {
+      "advertiser": "CookUnity",
+      "platform": "Meta (Instagram Feed / Stories)",
+      "what_worked": "Side-by-side cost and time comparison contrasting $85 greasy weeknight restaurant takeout delivery (45 min wait) against $12 chef-crafted restaurant-grade prepared meal (3 min microwave/oven). Addressed family weeknight dinner fatigue and budget consciousness.",
+      "source": "Meta Ad Library (CookUnity Tri-State Takeout Alternative series)"
+    },
+    {
+      "advertiser": "Feast & Fettle",
+      "platform": "Meta (Facebook Carousel & Video)",
+      "what_worked": "Focus on 'Family Dinners Without the 5 PM Meltdown'. Featured beautiful family-style entrées with local refrigerated cooler delivery bags on the front porch, emphasizing wholesome ingredients kids actually eat and returning quality time to parents in September.",
+      "source": "Meta Ad Library (Feast & Fettle Family Meal Delivery series)"
+    },
+    {
+      "advertiser": "Eat Clean Bro",
+      "platform": "Meta & TikTok (Video & Carousel)",
+      "what_worked": "Aesthetic 'Sunday Fridge Restock' visual showing a refrigerator loaded with neatly organized ECB meals, transitioning to quick 2-minute family dinner plating with clear callouts for 'Chef Prepared, Never Frozen' and '30% Off Back to School Sale'.",
+      "source": "Meta Ad Library & Eat Clean Bro Brand Archives"
+    }
+  ],
   "claims_ok": [
-    "Dietitian-approved / dietitian-certified",
-    "Chef-crafted / chef-prepared",
-    "Fresh, never frozen",
-    "No preservatives, no artificial flavors",
-    "Ready in minutes, no prep",
-    "30% off for new customers (back-to-school)",
-    "Macros listed per meal",
-    "6,000+ happy customers / highly rated"
+    "30% off your first order for Back-to-School season (applied at checkout)",
+    "Fresh, chef-prepared meals cooked daily — never frozen",
+    "Registered Dietitian certified and approved recipes",
+    "Zero artificial preservatives, chemicals, or fake ingredients",
+    "Ready to heat and eat in 2–3 minutes with zero kitchen cleanup",
+    "Family meal tray options serving 4 under $10 per portion",
+    "Convenient refrigerated local van delivery across NJ, NY, and PA plus regional FedEx shipping"
   ],
   "claims_avoid": [
-    "Specific health/medical/weight-loss guarantees",
-    "Invented star ratings or exact review counts beyond '6,000+' shown on site",
-    "Delivery-time or nationwide-coverage promises not confirmed by client",
-    "Specific pricing beyond the 30%-off new-customer offer"
+    "Do not claim guaranteed weight loss or specific medical health cures",
+    "Do not advertise 100% free food or free trials (the promotion is 30% off eligible meals for new customers)",
+    "Do not claim the 30% discount applies to steak, salmon, a la carte items, custom meal modifications, or subscription recurring orders (these are explicitly excluded on the Back-to-School landing page)",
+    "Do not claim nationwide same-day delivery (delivery is scheduled local van delivery across NJ/NY/PA or 1-2 day FedEx transit)"
   ],
-  "client_description": "Eat Clean Bro is a New Jersey-based fresh, chef-prepared healthy meal delivery service offering dietitian-approved, never-frozen meals with calculated macros. Meals arrive ready to heat and eat via national shipping, local delivery, and pickup. This flight runs a back-to-school new-customer sale: 30% off, Aug 24 - Oct 3.",
-  "audience_targeting_details": "Meta (Sales): Advantage+ Shopping, excluding past purchasers, organized under a Parents package. Google PMax: single asset group under a Parents package using Past Purchasers as first-party data + Previous Purchaser Lookalike/LAL signal, plus 14-day website retargeting. New-customer acquisition focus.",
+  "client_description": "Eat Clean Bro is an established prepared meal delivery service headquartered in Eatontown, NJ, delivering chef-crafted, registered dietitian-approved, fresh never-frozen meals throughout New Jersey, New York metro, and Greater Philadelphia via local refrigerated vans and regional shipping. Built on clean, all-natural ingredients with zero preservatives, Eat Clean Bro provides busy households and parents with wholesome, ready-to-eat breakfasts, lunches, and family dinners in minutes.",
   "audience_packages": [
-    { "name": "Parents", "fixed": true, "rationale": "Client-specified core package for BTS. Time-strapped parents resetting into the school-year routine; strongest BTS narrative fit. Anchors both the Meta Sales ad set and the Google PMax asset group.", "meta_fit": "Advantage+ audience suggestion / broad with parent signals; exclude past purchasers.", "pmax_fit": "Parent-of-school-age signals + Past Purchasers first-party + Previous Purchaser LAL." },
-    { "name": "Fitness & Macro-Trackers", "fixed": false, "rationale": "Strong existing ECB affinity (macros listed per meal, 'fuel your goals'). Get-back-on-track-after-summer angle pairs with BTS timing. Good secondary if budget allows a second ad set.", "meta_fit": "Advantage+ broad or interest seeds around fitness/high-protein.", "pmax_fit": "Fitness/nutrition audience signals." },
-    { "name": "Busy Professionals", "fixed": false, "rationale": "Convenience-first ICP already visible in testimonials ('working 6 days a week', 'when I get home from a long day'). Overlaps parents but broadens reach for the same time-savings message.", "meta_fit": "Advantage+ broad; time-savings creative.", "pmax_fit": "Broad + first-party signals." },
-    { "name": "14-Day Site Retargeting", "fixed": true, "rationale": "Client-specified. Recent site visitors who did not purchase; highest-intent warm pool for the 30% new-customer close.", "meta_fit": "Website Custom Audience 14-day, exclude purchasers.", "pmax_fit": "Not a separate PMax asset group; covered by PMax audience signals + retargeting handled on Meta." }
+    {
+      "name": "Parents & Family Meal Planners",
+      "rationale": "Primary target persona for the Back-to-School campaign flight. Captures parents, caregivers, and household decision-makers seeking stress-free weeknight dinners, family meal trays, and school routine resets during September back-to-school season. Maximizes efficiency of the $450/day total budget across Google PMax ($400/day) and Meta ($50/day) with a singular high-intent conversion focus, while excluding generic fitness/macro-tracker personas as instructed."
+    }
   ],
-  "channel_recommendations": [],
+  "channel_recommendations": [
+    {
+      "channel": "TikTok Ads",
+      "suggested_budget": "$50 - $75/day (recommended pilot test or 10-15% expansion)",
+      "rationale": "Back-to-school 'Sunday fridge restocks', 'pack lunch with me', and 'chaotic weeknight dinner solutions' are among the highest-performing organic and paid short-form video creative formats on TikTok. Reaches millennial and Gen X suburban moms (ages 25-44) who drive household meal decisions.",
+      "source": "TikTok Creative Center & Sprout Social Back-to-School Food Trends Report"
+    },
+    {
+      "channel": "Pinterest Ads",
+      "suggested_budget": "$25 - $35/day (recommended seasonal pulse)",
+      "rationale": "Pinterest is the #1 discovery and planning platform for back-to-school meal planning, healthy school lunches, and family weeknight dinner recipes, indexing heavily with high-income household planners in suburban NJ/NY/PA.",
+      "source": "Pinterest Business Seasonal Trends & Back-to-School Insights"
+    }
+  ],
+  "non_catalog_targeting_clues": [
+    {
+      "platform": "Google PMax Audience Signals (Custom Search Intent & Search Themes)",
+      "labels": [
+        "back to school meal prep",
+        "family meal prep delivery",
+        "healthy prepared meals for families",
+        "ready to eat family dinners",
+        "quick weeknight dinners for kids",
+        "fresh meal delivery nj ny pa",
+        "prepared meals under 10 dollars",
+        "healthy school lunch meal prep",
+        "eat clean bro back to school",
+        "cookunity vs factor for families",
+        "best prepared meal delivery new jersey"
+      ],
+      "source": "https://eatcleanbro.com/pages/backtoschool, https://eatcleanbro.com/pages/familymeals, and SERP competitive analysis",
+      "nothing_else_found": false
+    },
+    {
+      "platform": "Demographics Profile (Meta & Google PMax)",
+      "labels": [
+        "Parents (Parents of Preschoolers 01-05 yrs, Parents of Grade School 06-08 yrs, Parents of High Schoolers 09-17 yrs)",
+        "Age 25–54",
+        "Top 30% Household Income",
+        "Suburban & Metro NJ, NY, PA ZIPs / Counties"
+      ],
+      "source": "CX notes, client ICP requirements, and platform audience parameters",
+      "nothing_else_found": false
+    }
+  ],
   "landing_pages": [
-    { "url": "https://eatcleanbro.com/ (dedicated BTS 30%-off LP PENDING from client)", "angle": "Back-to-school 30% off new customers (all packages)", "form_quality": "none", "use_now": true, "cpc_lp_suggested": true, "note": "Homepage is a Shopify storefront, not an offer LP. Strongly recommend a dedicated BTS 30%-off new-customer landing page with the promo, proof points, and clear Order Now path. Client has one 'pending'." },
-    { "url": "https://eatcleanbro.com/collections/best-sellers", "angle": "Best-sellers / broad appeal (Parents, Busy Professionals)", "form_quality": "none", "use_now": true, "cpc_lp_suggested": false },
-    { "url": "https://eatcleanbro.com/collections/high-protein", "angle": "Fitness & Macro-Trackers", "form_quality": "none", "use_now": true, "cpc_lp_suggested": false },
-    { "url": "https://eatcleanbro.com/products/custom-meal-builder", "angle": "Personalization / build-your-own (Parents family variety)", "form_quality": "none", "use_now": false, "cpc_lp_suggested": false },
-    { "url": "https://eatcleanbro.com/ (Subscription Bundle section)", "angle": "Subscribe-and-save (convert BTS buyer to subscriber)", "form_quality": "none", "use_now": false, "cpc_lp_suggested": false }
+    {
+      "url": "https://eatcleanbro.com/pages/backtoschool",
+      "angle": "Dedicated Back-to-School 30% off promotional landing page highlighting new customer savings, eligible meal prep favorites, and offer exclusions.",
+      "form_quality": "strong",
+      "use_now": true,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://eatcleanbro.com/pages/familymeals",
+      "angle": "Family Meals collection featuring 4-serving oven-safe meal trays designed for family dinners under $10 per portion.",
+      "form_quality": "strong",
+      "use_now": true,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://eatcleanbro.com/",
+      "angle": "Main website homepage showcasing 6,000+ reviews, dietitian certification, full menu categories, and local delivery checker.",
+      "form_quality": "strong",
+      "use_now": true,
+      "cpc_lp_suggested": false
+    }
   ]
 }

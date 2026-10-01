@@ -141,11 +141,15 @@
     "parent_tab": "Ad Copy",
     "unused_template_tabs": ["MAds - Ad Group", "GAds - Ad Group"],
     "naming": {
-      "meta": "MAds — {audience}",
-      "search": "Search — {theme}",
-      "dgen": "DGen — {audience}",
-      "pmax": "PMax — {audience}",
-      "youtube": "YouTube — {audience}"
+      "pattern": "{abbr} | {campaign} | {audience} | {topic}",
+      "notes": "Omit unused segments. Reuse live titles. See catalogs/platforms/tab-naming.md",
+      "meta": "MAds | Leads | {audience}",
+      "search": "GAds | Search | {theme}",
+      "dgen": "GAds | DGen | {audience}",
+      "pmax": "GAds | PMax | {audience}",
+      "youtube": "GAds | YouTube | {audience}",
+      "tiktok": "TAds | Video | {audience}",
+      "linkedin": "LAds | Single Image | {audience}"
     },
     "table_geometry": {
       "notes": "Page-content width (US Letter / 1in margins ≈ 468pt), centered in the text frame. Header rows black with bold white text. Do not use the 611pt overflow.",

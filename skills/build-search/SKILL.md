@@ -5,7 +5,7 @@ description: Paste-ready RSA, Google assets/extensions, and keyword lists copied
 
 # Build search assets
 
-Read packet + research.json + `briefs/<slug>/keywords.json` (required when Search or PMax is on). Write `briefs/<slug>/search.json`.
+Read packet + research.json + `keywords.json` + `BRIEF_MEMORY.md` (under `clients/<client-slug>/briefs/<flight-slug>/` or `briefs/<slug>/`, keywords required when Search or PMax is on). Consult `clients/<client-slug>/CLIENT_MEMORY.md` as well. Write `search.json` in the active brief directory.
 
 ## Keywords come from the keywords specialist
 
@@ -13,7 +13,7 @@ Do **not** invent a parallel keyword list. Copy positives, per-group negatives, 
 
 ## Search ad groups
 
-Name every ad group `{audience} | {theme}` using `research.audience_packages` (same names as `keywords.json`). Live Doc tab: `Search — {theme}`.
+Name every ad group `{audience} | {theme}` using `research.audience_packages` (same names as `keywords.json`). Live Doc tab: `GAds | Search | {theme}` (add audience or a topic segment only if two Search tabs would collide). Reuse `live_doc_tab` if the Brief already has a Search child tab.
 
 For **each** Search ad group:
 
@@ -25,17 +25,20 @@ For **each** Search ad group:
 
 ## PMax
 
-For **each** PMax asset group: **50** search themes from `keywords.json`, ≤ 80 chars, no match type. Skip this section if PMax is not on the Campaign Brief.
+For **each** PMax asset group: **50** search themes from `keywords.json`, ≤ 80 chars, no match type, **no questions**. Drop any theme with `?` or interrogative phrasing; fill the shortfall only from non-question `serp_notes.related` or keyword texts in that file. **PMax campaign negative keywords:** paste the same **100** campaign/account negatives onto every PMax tab (from `keywords.json` universal negatives when Search is off, or `pmax_negative_keywords` when present). Skip this section if PMax is not on the Campaign Brief.
 
 ## Negatives
 
-- **100** universal negative keywords (account-level)
+- **100** universal negative keywords (account-level) whenever Search or PMax is on. These are required on the live `GAds - Universal Keywords` tab — never ship that tab empty.
 - **30** negatives **per Search ad group**
 - Prefer `BROAD` on simple stems so one negative covers variants
 - Surgical: do not block desired queries (e.g. do not negative `free` if the offer is free roof)
 - Match types only `BROAD` | `PHRASE` | `EXACT`
+- YouTube-only (no Search, no PMax): skip account-level keyword negatives (not applicable to that campaign type)
 
 ## Assets (paste shape in brief.md)
+
+Required whenever Google Ads Search is on (and whenever PMax is on). Live tab `GAds - Assets & Extensions` must be filled — never an empty Type/Details shell.
 
 Callouts: ≥4, ≤ 25 chars. brief.md = one paste line per callout, no counts.
 

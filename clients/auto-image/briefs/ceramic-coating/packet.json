@@ -1,0 +1,48 @@
+{
+  "slug": "auto-image",
+  "flight_slug": "ceramic-coating",
+  "client_name": "Auto Image - Ceramic Coating",
+  "campaign_goal": "Lead Submissions (Form submissions preferred)",
+  "website_urls": [
+    "https://www.autoimage.com/ceramic-coating/"
+  ],
+  "platforms": [
+    "google_search"
+  ],
+  "budget_range": {
+    "currency": "USD",
+    "period": "monthly",
+    "min": 1500,
+    "max": 3000,
+    "label": "Suggested budget range: $1,500 - $3,000/mo ($50 - $100/day) reallocated from underperforming Remote Start campaign"
+  },
+  "strategy_due_date": "2026-08-28",
+  "estimated_flight": {
+    "start": "ASAP",
+    "end": "Ongoing"
+  },
+  "cx_notes": "Auto Image rebranding and multi-channel ad strategy. Goal is high-intent local customer capture and lead generation across Brick, Sea Girt, Tinton Falls, and East Brunswick locations. Offline walk-in and form lead tracking via GoHighLevel and Adentro Wi-Fi. Underperforming Remote Start campaign budget to be reallocated to high-intent Ceramic Coating service.",
+  "am_notes": "Prioritize warm audiences first (site visitors, engagers, video viewers). Lookalikes built from actual leads/customers. Buyer intent keywords/interests (detailing, PPF, ceramic coating). Tight 15-mile radius around 4 shop locations. Age floor 28+. High-intent Google Search for queries like 'ceramic coating near me'. Forms preferred.",
+  "geo": "15-mile radius around Brick NJ (08723), East Brunswick NJ (08816), Sea Girt NJ (08750), and Tinton Falls NJ (07753)",
+  "geo_needs_confirmation": false,
+  "campaign_brief_url": "https://docs.google.com/document/d/14gBOH0R2ZHx92st9nyf__zx0lZgOzpYybiyToccsRkM/edit",
+  "google_campaign_types": {
+    "search": true,
+    "pmax": false,
+    "dgen": false,
+    "youtube": false
+  },
+  "offer": "N/A",
+  "call_to_action": "Get A Free Quote",
+  "creative_assets_url": "https://drive.google.com/drive/folders/1sYf4CRWPeZnYvx8lAl_7hdHUHP29SNq-?usp=sharing",
+  "lead_follow_up": {
+    "retargeting_ad": true,
+    "email_automation": true,
+    "sms_automation": true
+  },
+  "landing_pages": [
+    "https://www.autoimage.com/ceramic-coating/"
+  ],
+  "exclusions_notes": "Cut loose proxies/interests (CarMax, KBB, Parents). Exclude non-service areas outside the 15-mile radius.",
+  "special_ad_category": "NONE"
+}

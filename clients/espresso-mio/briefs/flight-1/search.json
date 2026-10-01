@@ -1,0 +1,2396 @@
+{
+  "status": "ok",
+  "source": "clients/espresso-mio/briefs/flight-1/keywords.json",
+  "notes": [
+    "Search is four service groups only (cafe/facility × maintenance/emergency). Keywords and negatives copied from keywords.json.",
+    "No ABM Search groups. ABM stays on Demand Gen.",
+    "PMax search themes copied from keywords.json (first 50 of 66, ≤80 chars, no match type).",
+    "Geo is regional service-area labels only; no invented zips or street addresses.",
+    "Structured snippet header from catalogs/google/assets.json."
+  ],
+  "ad_groups": [
+    {
+      "name": "Independent Cafe Operators & Founders | Preventative Maintenance",
+      "audience": "Independent Cafe Operators & Founders",
+      "theme": "Preventative Maintenance",
+      "live_doc_tab": "Search — Cafe Preventative Maintenance",
+      "landing_page": "https://espressomio.co/maintenance/",
+      "path1": "Cafe",
+      "path2": "Service",
+      "headlines": [
+        {
+          "text": "Cafe Machine Maintenance"
+        },
+        {
+          "text": "Scheduled Espresso Service"
+        },
+        {
+          "text": "Stop Saturday Rush Failures"
+        },
+        {
+          "text": "Genuine Parts On The Van"
+        },
+        {
+          "text": "Protect Cafe Bar Uptime"
+        },
+        {
+          "text": "Boiler And Group Head Care"
+        },
+        {
+          "text": "Maintenance Beats Breakdowns"
+        },
+        {
+          "text": "Cafe Service Plans That Fit"
+        },
+        {
+          "text": "Keep Shots Consistent"
+        },
+        {
+          "text": "50-Year Technician Heritage"
+        },
+        {
+          "text": "Water Quality And Calibration"
+        },
+        {
+          "text": "Train Staff On Daily Care"
+        },
+        {
+          "text": "Espresso Mio Maintenance"
+        },
+        {
+          "text": "Avoid Costly Machine Failures"
+        },
+        {
+          "text": "Commercial Espresso Tune-Ups"
+        },
+        {
+          "text": "Contact Us For Service Plans"
+        },
+        {
+          "text": "Peak-Condition Cafe Equipment"
+        },
+        {
+          "text": "Scheduled Preventative Care"
+        },
+        {
+          "text": "Keep The Line Pouring"
+        },
+        {
+          "text": "Master Techs For Cafe PMs"
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "Scheduled cafe maintenance keeps boilers from failing during Saturday rush. Contact us."
+        },
+        {
+          "text": "Service plans, genuine parts on the van, and staff workflow training from one partner."
+        },
+        {
+          "text": "Buy peak-condition uptime, not another emergency. Calibration and water care on a cadence."
+        },
+        {
+          "text": "50+ years of family-owned techs. Factory expertise on Thermoplan, WMF, Schaerer, and Jura."
+        },
+        {
+          "text": "A maintenance plan is cheaper than a Saturday crash. Talk with us about cafe care."
+        },
+        {
+          "text": "We service espresso you already run and machines we help you specify. Contact us."
+        }
+      ],
+      "keywords": [
+        {
+          "text": "commercial espresso machine maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine preventative maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "cafe espresso machine service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "coffee shop espresso machine maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "restaurant espresso machine maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "commercial espresso machine service contract",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine maintenance contract",
+          "match": "PHRASE"
+        },
+        {
+          "text": "quarterly espresso machine maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine calibration service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "commercial espresso machine tune up",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine scheduled service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "preventative maintenance espresso machine",
+          "match": "EXACT"
+        },
+        {
+          "text": "coffee shop equipment maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "cafe coffee machine service plan",
+          "match": "EXACT"
+        },
+        {
+          "text": "bakery espresso machine maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine water filtration service",
+          "match": "EXACT"
+        },
+        {
+          "text": "commercial espresso machine cleaning service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine pm service",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso bar maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "la marzocco maintenance service",
+          "match": "EXACT"
+        },
+        {
+          "text": "nuova simonelli maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine descaling service",
+          "match": "EXACT"
+        },
+        {
+          "text": "commercial espresso grinder maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine service new jersey",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine maintenance new york",
+          "match": "PHRASE"
+        },
+        {
+          "text": "coffee shop machine calibration",
+          "match": "EXACT"
+        },
+        {
+          "text": "restaurant coffee equipment maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine annual service",
+          "match": "EXACT"
+        },
+        {
+          "text": "cafe espresso technician",
+          "match": "PHRASE"
+        },
+        {
+          "text": "commercial espresso machine inspection",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine preventative service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "coffee shop preventative maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "scheduled espresso machine servicing",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine peak condition service",
+          "match": "EXACT"
+        },
+        {
+          "text": "thermoplan maintenance service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine maintenance massachusetts",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine service connecticut",
+          "match": "PHRASE"
+        },
+        {
+          "text": "cafe espresso machine service plan",
+          "match": "EXACT"
+        },
+        {
+          "text": "commercial coffee machine service contract",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine maintenance chicago",
+          "match": "EXACT"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "emergency",
+          "match": "BROAD",
+          "reason": "emergency group owns rescue"
+        },
+        {
+          "text": "emergency repair",
+          "match": "PHRASE",
+          "reason": "theme split"
+        },
+        {
+          "text": "24/7",
+          "match": "BROAD",
+          "reason": "emergency intent"
+        },
+        {
+          "text": "24 hour",
+          "match": "BROAD",
+          "reason": "emergency intent"
+        },
+        {
+          "text": "same day repair",
+          "match": "PHRASE",
+          "reason": "emergency intent"
+        },
+        {
+          "text": "machine down",
+          "match": "BROAD",
+          "reason": "emergency intent"
+        },
+        {
+          "text": "not working",
+          "match": "BROAD",
+          "reason": "emergency intent"
+        },
+        {
+          "text": "won't start",
+          "match": "BROAD",
+          "reason": "emergency intent"
+        },
+        {
+          "text": "broken espresso",
+          "match": "BROAD",
+          "reason": "emergency intent"
+        },
+        {
+          "text": "office coffee",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "hotel coffee",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "workplace coffee",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "facility manager",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "breakroom",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "corporate cafe",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "ocs",
+          "match": "BROAD",
+          "reason": "office coffee service"
+        },
+        {
+          "text": "office coffee service",
+          "match": "PHRASE",
+          "reason": "facility package"
+        },
+        {
+          "text": "hospitality",
+          "match": "BROAD",
+          "reason": "facility/hotel"
+        },
+        {
+          "text": "resort",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "guest room",
+          "match": "BROAD",
+          "reason": "hotel amenity"
+        },
+        {
+          "text": "vending",
+          "match": "BROAD",
+          "reason": "wrong equipment"
+        },
+        {
+          "text": "after hours",
+          "match": "BROAD",
+          "reason": "emergency dispatch"
+        },
+        {
+          "text": "weekend emergency",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "dispatch now",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "urgent repair",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "error code",
+          "match": "BROAD",
+          "reason": "breakdown"
+        },
+        {
+          "text": "no pressure",
+          "match": "BROAD",
+          "reason": "breakdown"
+        },
+        {
+          "text": "leaking now",
+          "match": "BROAD",
+          "reason": "breakdown"
+        },
+        {
+          "text": "same day",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "rapid response",
+          "match": "BROAD",
+          "reason": "emergency"
+        }
+      ]
+    },
+    {
+      "name": "Independent Cafe Operators & Founders | Emergency Repair",
+      "audience": "Independent Cafe Operators & Founders",
+      "theme": "Emergency Repair",
+      "live_doc_tab": "Search — Cafe Emergency Repair",
+      "landing_page": "https://espressomio.co/emergency-service/",
+      "path1": "Cafe",
+      "path2": "Repair",
+      "headlines": [
+        {
+          "text": "Cafe Espresso Emergency"
+        },
+        {
+          "text": "24/7 Bar-Down Dispatch"
+        },
+        {
+          "text": "Espresso Machine Rescue"
+        },
+        {
+          "text": "Restore Rush-Hour Pouring"
+        },
+        {
+          "text": "Stocked Repair Vehicle Fleet"
+        },
+        {
+          "text": "Commercial Espresso Repair"
+        },
+        {
+          "text": "Don't Lose Ticket Revenue"
+        },
+        {
+          "text": "After-Hours Cafe Repair"
+        },
+        {
+          "text": "Call For Emergency Help"
+        },
+        {
+          "text": "Genuine Parts On Dispatch"
+        },
+        {
+          "text": "Espresso Mio Emergency"
+        },
+        {
+          "text": "Get The Bar Pouring"
+        },
+        {
+          "text": "Rapid Cafe Tech Dispatch"
+        },
+        {
+          "text": "Contact Us When Bars Fail"
+        },
+        {
+          "text": "Restaurant Espresso Rescue"
+        },
+        {
+          "text": "Factory-Trained Repair Techs"
+        },
+        {
+          "text": "Mid-Rush Machine Failure"
+        },
+        {
+          "text": "12+ Vehicle Service Fleet"
+        },
+        {
+          "text": "Keep Regulars From Walking"
+        },
+        {
+          "text": "Emergency Cafe Machine Help"
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "Bar down costs tickets. We dispatch 24/7 with a 12+ vehicle fleet. Contact us."
+        },
+        {
+          "text": "Stocked vans carry genuine parts for Thermoplan, WMF, Schaerer, and Jura."
+        },
+        {
+          "text": "Skip parts-only shops. Family techs aim for same-day or next-business-day service."
+        },
+        {
+          "text": "Call (732) 426-3535 when the espresso machine fails. No minute-level ETAs."
+        },
+        {
+          "text": "Emergency commercial repair for cafes across our regional service area. Contact us."
+        },
+        {
+          "text": "Get the line moving again with factory-trained espresso techs. Contact us now."
+        }
+      ],
+      "keywords": [
+        {
+          "text": "commercial espresso machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine emergency repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "cafe espresso machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "coffee shop espresso machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "restaurant espresso machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine not working",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine repair near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "24 hour espresso machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "same day espresso machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "commercial coffee machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine technician near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine down repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "emergency coffee machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine won't start",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine no pressure",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine leaking",
+          "match": "EXACT"
+        },
+        {
+          "text": "thermoplan machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "thermoplan repair service",
+          "match": "EXACT"
+        },
+        {
+          "text": "jura commercial repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "schaerer espresso repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "wmf coffee machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine repair new jersey",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine repair new york",
+          "match": "PHRASE"
+        },
+        {
+          "text": "coffee machine repair chicago",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine repair washington dc",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine repair massachusetts",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine repair maine",
+          "match": "PHRASE"
+        },
+        {
+          "text": "on site espresso machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine repair connecticut",
+          "match": "PHRASE"
+        },
+        {
+          "text": "commercial espresso technician",
+          "match": "EXACT"
+        },
+        {
+          "text": "espresso machine breakdown repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine error code repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "milk system repair espresso",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine not heating",
+          "match": "EXACT"
+        },
+        {
+          "text": "black and white 4 repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine pump repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "cafe machine down technician",
+          "match": "PHRASE"
+        },
+        {
+          "text": "emergency espresso technician",
+          "match": "EXACT"
+        },
+        {
+          "text": "rapid response espresso repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "espresso machine repair tri-state",
+          "match": "EXACT"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "preventative maintenance",
+          "match": "PHRASE",
+          "reason": "pm group owns scheduled"
+        },
+        {
+          "text": "maintenance contract",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "service contract",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "scheduled service",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "quarterly maintenance",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "annual service",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "tune up",
+          "match": "BROAD",
+          "reason": "pm theme"
+        },
+        {
+          "text": "calibration appointment",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "office coffee",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "hotel coffee",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "workplace coffee",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "facility",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "breakroom",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "ocs",
+          "match": "BROAD",
+          "reason": "office coffee service"
+        },
+        {
+          "text": "corporate",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "preventative",
+          "match": "BROAD",
+          "reason": "pm theme"
+        },
+        {
+          "text": "pm visit",
+          "match": "BROAD",
+          "reason": "pm theme"
+        },
+        {
+          "text": "planned maintenance",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "service plan",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "maintenance plan",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "water filter schedule",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "office",
+          "match": "BROAD",
+          "reason": "facility package — keep cafe rescue tight"
+        },
+        {
+          "text": "hotel",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "resort",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "workplace",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "hospitality",
+          "match": "BROAD",
+          "reason": "facility package"
+        },
+        {
+          "text": "banquet",
+          "match": "BROAD",
+          "reason": "facility venues"
+        },
+        {
+          "text": "bean to cup office",
+          "match": "PHRASE",
+          "reason": "facility package"
+        },
+        {
+          "text": "superautomatic office",
+          "match": "PHRASE",
+          "reason": "facility package"
+        },
+        {
+          "text": "scheduled servicing",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        }
+      ]
+    },
+    {
+      "name": "Commercial & Facility Coffee Managers | Preventative Maintenance",
+      "audience": "Commercial & Facility Coffee Managers",
+      "theme": "Preventative Maintenance",
+      "live_doc_tab": "Search — Facility Preventative Maintenance",
+      "landing_page": "https://espressomio.co/maintenance/",
+      "path1": "Office",
+      "path2": "Service",
+      "headlines": [
+        {
+          "text": "Office Coffee Maintenance"
+        },
+        {
+          "text": "Workplace Machine Tune-Ups"
+        },
+        {
+          "text": "Hands-Off Breakroom Service"
+        },
+        {
+          "text": "Facility Coffee Service Plans"
+        },
+        {
+          "text": "Prevent Office Machine Fails"
+        },
+        {
+          "text": "Hotel Espresso Maintenance"
+        },
+        {
+          "text": "Calibration For Office Units"
+        },
+        {
+          "text": "Water Care For Workplace"
+        },
+        {
+          "text": "Fewer Breakroom Emergencies"
+        },
+        {
+          "text": "50-Year Facility Technicians"
+        },
+        {
+          "text": "Genuine Parts For Offices"
+        },
+        {
+          "text": "Scheduled Corporate Service"
+        },
+        {
+          "text": "Espresso Mio Office Care"
+        },
+        {
+          "text": "Keep Lobby Coffee Working"
+        },
+        {
+          "text": "Venue Machine Preventative"
+        },
+        {
+          "text": "Contact Us For Office Plans"
+        },
+        {
+          "text": "One Vendor For Upkeep"
+        },
+        {
+          "text": "Bean-To-Cup Service Plans"
+        },
+        {
+          "text": "Facilities Stay Out Of Repair"
+        },
+        {
+          "text": "Peak-Condition Office Coffee"
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "Scheduled care keeps office and hotel machines from becoming a facilities ticket."
+        },
+        {
+          "text": "Hands-off breakroom upkeep: calibration, water quality, genuine parts. Contact us."
+        },
+        {
+          "text": "One vendor for bean-to-cup service so HR is not babysitting a leaker. Contact us."
+        },
+        {
+          "text": "50+ years of family-owned techs on Thermoplan, WMF, Schaerer, and Jura offices."
+        },
+        {
+          "text": "Fewer emergencies, longer machine life. Ask us for a workplace service cadence."
+        },
+        {
+          "text": "Offices, hotels, and venues get planned service—not wait-until-it-dies coverage."
+        }
+      ],
+      "keywords": [
+        {
+          "text": "office coffee machine maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee machine service contract",
+          "match": "EXACT"
+        },
+        {
+          "text": "workplace coffee machine maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hotel espresso machine maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "hotel coffee machine service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "resort coffee machine maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "bean to cup maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee machine service plan",
+          "match": "EXACT"
+        },
+        {
+          "text": "commercial coffee machine maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "facility coffee machine maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "breakroom coffee machine service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "corporate coffee machine maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "office espresso machine service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hotel espresso machine service contract",
+          "match": "EXACT"
+        },
+        {
+          "text": "workplace espresso machine maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee equipment maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "bean to cup service contract",
+          "match": "PHRASE"
+        },
+        {
+          "text": "superautomatic coffee machine maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "office coffee machine preventative maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hotel coffee equipment service",
+          "match": "EXACT"
+        },
+        {
+          "text": "facilities coffee machine service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee machine calibration",
+          "match": "EXACT"
+        },
+        {
+          "text": "workplace coffee machine service plan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hospitality coffee machine maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "banquet coffee machine service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee machine maintenance new jersey",
+          "match": "EXACT"
+        },
+        {
+          "text": "office coffee machine maintenance new york",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hotel coffee machine maintenance chicago",
+          "match": "EXACT"
+        },
+        {
+          "text": "office coffee service maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "corporate espresso machine maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "office coffee machine pm",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hotel coffee machine preventative maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "workplace coffee equipment service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office bean to cup maintenance",
+          "match": "EXACT"
+        },
+        {
+          "text": "hotel bean to cup service",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee machine annual service",
+          "match": "EXACT"
+        },
+        {
+          "text": "facility espresso machine maintenance",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee machine service massachusetts",
+          "match": "EXACT"
+        },
+        {
+          "text": "hotel coffee machine service washington dc",
+          "match": "PHRASE"
+        },
+        {
+          "text": "commercial office coffee maintenance",
+          "match": "EXACT"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "coffee shop",
+          "match": "BROAD",
+          "reason": "cafe package"
+        },
+        {
+          "text": "cafe owner",
+          "match": "BROAD",
+          "reason": "cafe package"
+        },
+        {
+          "text": "bakery",
+          "match": "BROAD",
+          "reason": "cafe package"
+        },
+        {
+          "text": "espresso bar",
+          "match": "BROAD",
+          "reason": "cafe package"
+        },
+        {
+          "text": "portafilter",
+          "match": "BROAD",
+          "reason": "traditional cafe bar"
+        },
+        {
+          "text": "two group",
+          "match": "BROAD",
+          "reason": "cafe traditional"
+        },
+        {
+          "text": "three group",
+          "match": "BROAD",
+          "reason": "cafe traditional"
+        },
+        {
+          "text": "emergency",
+          "match": "BROAD",
+          "reason": "emergency group"
+        },
+        {
+          "text": "emergency repair",
+          "match": "PHRASE",
+          "reason": "theme split"
+        },
+        {
+          "text": "24/7",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "24 hour",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "same day repair",
+          "match": "PHRASE",
+          "reason": "emergency"
+        },
+        {
+          "text": "machine down",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "not working",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "won't start",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "broken",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "after hours",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "urgent repair",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "dispatch now",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "error code",
+          "match": "BROAD",
+          "reason": "breakdown"
+        },
+        {
+          "text": "leaking now",
+          "match": "BROAD",
+          "reason": "breakdown"
+        },
+        {
+          "text": "rapid response",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "same day",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "weekend emergency",
+          "match": "BROAD",
+          "reason": "emergency"
+        },
+        {
+          "text": "barista station",
+          "match": "BROAD",
+          "reason": "cafe bar"
+        },
+        {
+          "text": "roastery",
+          "match": "BROAD",
+          "reason": "off-icp cafe/roaster"
+        },
+        {
+          "text": "mobile coffee cart",
+          "match": "BROAD",
+          "reason": "cafe/mobile"
+        },
+        {
+          "text": "food truck",
+          "match": "BROAD",
+          "reason": "mobile cafe"
+        },
+        {
+          "text": "new cafe",
+          "match": "BROAD",
+          "reason": "founders equipment — pmax"
+        },
+        {
+          "text": "startup cafe",
+          "match": "BROAD",
+          "reason": "founders equipment — pmax"
+        }
+      ]
+    },
+    {
+      "name": "Commercial & Facility Coffee Managers | Emergency Repair",
+      "audience": "Commercial & Facility Coffee Managers",
+      "theme": "Emergency Repair",
+      "live_doc_tab": "Search — Facility Emergency Repair",
+      "landing_page": "https://espressomio.co/emergency-service/",
+      "path1": "Office",
+      "path2": "Repair",
+      "headlines": [
+        {
+          "text": "Office Machine Emergency"
+        },
+        {
+          "text": "24/7 Workplace Coffee Fix"
+        },
+        {
+          "text": "Breakroom Machine Down"
+        },
+        {
+          "text": "Hotel Espresso Emergency"
+        },
+        {
+          "text": "Restore Workplace Coffee"
+        },
+        {
+          "text": "Facility Espresso Rescue"
+        },
+        {
+          "text": "Stocked Vans For Offices"
+        },
+        {
+          "text": "Don't Lose Meeting Coffee"
+        },
+        {
+          "text": "Corporate Coffee Repair"
+        },
+        {
+          "text": "Venue Machine Emergency"
+        },
+        {
+          "text": "Call For 24/7 Dispatch"
+        },
+        {
+          "text": "Espresso Mio Office Repair"
+        },
+        {
+          "text": "Keep Employees Pouring"
+        },
+        {
+          "text": "Rapid Facility Tech Help"
+        },
+        {
+          "text": "Contact Us For Office Help"
+        },
+        {
+          "text": "After-Hours Office Repair"
+        },
+        {
+          "text": "Hospitality Coffee Rescue"
+        },
+        {
+          "text": "Protect Morale When Down"
+        },
+        {
+          "text": "Workplace Coffee Restored"
+        },
+        {
+          "text": "Guest-Facing Machine Rescue"
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "Breakroom down? 24/7 dispatch with a 12+ vehicle fleet for offices. Contact us."
+        },
+        {
+          "text": "Protect morale when workplace espresso fails. Stocked vans, genuine parts."
+        },
+        {
+          "text": "Facilities should not babysit a dead machine. Factory techs restore pouring."
+        },
+        {
+          "text": "We prioritize workplace coffee emergencies with no fixed arrival-time promise."
+        },
+        {
+          "text": "Hotels, offices, and venues get 24/7 commercial coffee rescue. Contact us."
+        },
+        {
+          "text": "Call (732) 426-3535 when the lobby or pantry machine stops pouring."
+        }
+      ],
+      "keywords": [
+        {
+          "text": "office coffee machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office espresso machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "workplace coffee machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hotel espresso machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "hotel coffee machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "resort espresso machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "office coffee machine not working",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hotel coffee machine down",
+          "match": "EXACT"
+        },
+        {
+          "text": "bean to cup machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "superautomatic coffee machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "office coffee machine technician",
+          "match": "PHRASE"
+        },
+        {
+          "text": "workplace espresso machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "emergency office coffee repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hotel coffee machine emergency repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "breakroom coffee machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "corporate coffee machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "facility coffee machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee machine same day repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "hotel coffee machine technician",
+          "match": "PHRASE"
+        },
+        {
+          "text": "jura office machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "schaerer office repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "wmf office coffee repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "thermoplan office repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee machine repair new jersey",
+          "match": "EXACT"
+        },
+        {
+          "text": "office coffee machine repair new york",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hotel coffee machine repair chicago",
+          "match": "EXACT"
+        },
+        {
+          "text": "office coffee machine repair washington dc",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee machine repair connecticut",
+          "match": "EXACT"
+        },
+        {
+          "text": "office coffee machine repair massachusetts",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hospitality espresso machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "venue coffee machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee machine leaking",
+          "match": "EXACT"
+        },
+        {
+          "text": "office coffee machine error",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hotel espresso machine not working",
+          "match": "EXACT"
+        },
+        {
+          "text": "workplace coffee machine emergency",
+          "match": "PHRASE"
+        },
+        {
+          "text": "on site office coffee repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "24 hour office coffee machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "banquet hall coffee machine repair",
+          "match": "EXACT"
+        },
+        {
+          "text": "corporate espresso machine repair",
+          "match": "PHRASE"
+        },
+        {
+          "text": "office coffee machine breakdown",
+          "match": "EXACT"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "coffee shop",
+          "match": "BROAD",
+          "reason": "cafe package"
+        },
+        {
+          "text": "cafe",
+          "match": "BROAD",
+          "reason": "cafe package"
+        },
+        {
+          "text": "bakery",
+          "match": "BROAD",
+          "reason": "cafe package"
+        },
+        {
+          "text": "espresso bar",
+          "match": "BROAD",
+          "reason": "cafe package"
+        },
+        {
+          "text": "portafilter",
+          "match": "BROAD",
+          "reason": "traditional cafe bar"
+        },
+        {
+          "text": "two group",
+          "match": "BROAD",
+          "reason": "cafe traditional"
+        },
+        {
+          "text": "three group",
+          "match": "BROAD",
+          "reason": "cafe traditional"
+        },
+        {
+          "text": "preventative maintenance",
+          "match": "PHRASE",
+          "reason": "pm group"
+        },
+        {
+          "text": "maintenance contract",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "service contract",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "scheduled service",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "quarterly maintenance",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "annual service",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "tune up",
+          "match": "BROAD",
+          "reason": "pm theme"
+        },
+        {
+          "text": "calibration",
+          "match": "BROAD",
+          "reason": "pm theme"
+        },
+        {
+          "text": "preventative",
+          "match": "BROAD",
+          "reason": "pm theme"
+        },
+        {
+          "text": "pm visit",
+          "match": "BROAD",
+          "reason": "pm theme"
+        },
+        {
+          "text": "planned maintenance",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "service plan",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "maintenance plan",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "water filter schedule",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "scheduled servicing",
+          "match": "PHRASE",
+          "reason": "pm theme"
+        },
+        {
+          "text": "new cafe",
+          "match": "BROAD",
+          "reason": "founders equipment"
+        },
+        {
+          "text": "startup cafe",
+          "match": "BROAD",
+          "reason": "founders equipment"
+        },
+        {
+          "text": "roastery",
+          "match": "BROAD",
+          "reason": "off-icp"
+        },
+        {
+          "text": "mobile coffee cart",
+          "match": "BROAD",
+          "reason": "mobile cafe"
+        },
+        {
+          "text": "food truck",
+          "match": "BROAD",
+          "reason": "mobile cafe"
+        },
+        {
+          "text": "barista station",
+          "match": "BROAD",
+          "reason": "cafe bar"
+        },
+        {
+          "text": "group head",
+          "match": "BROAD",
+          "reason": "traditional cafe repair jargon bleed"
+        },
+        {
+          "text": "shot time",
+          "match": "BROAD",
+          "reason": "cafe extraction diy"
+        }
+      ]
+    }
+  ],
+  "universal": {
+    "negative_keywords": [
+      {
+        "text": "diy",
+        "match": "BROAD",
+        "reason": "home/self repair"
+      },
+      {
+        "text": "how to repair",
+        "match": "BROAD",
+        "reason": "informational diy"
+      },
+      {
+        "text": "how to fix",
+        "match": "BROAD",
+        "reason": "informational diy"
+      },
+      {
+        "text": "youtube",
+        "match": "BROAD",
+        "reason": "video how-to"
+      },
+      {
+        "text": "tiktok",
+        "match": "BROAD",
+        "reason": "video how-to"
+      },
+      {
+        "text": "reddit",
+        "match": "BROAD",
+        "reason": "forum/diy"
+      },
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "career",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "technician course",
+        "match": "BROAD",
+        "reason": "training to become a tech"
+      },
+      {
+        "text": "become a technician",
+        "match": "BROAD",
+        "reason": "career"
+      },
+      {
+        "text": "sca technician",
+        "match": "BROAD",
+        "reason": "career education"
+      },
+      {
+        "text": "home espresso",
+        "match": "BROAD",
+        "reason": "residential"
+      },
+      {
+        "text": "residential",
+        "match": "BROAD",
+        "reason": "residential"
+      },
+      {
+        "text": "breville",
+        "match": "BROAD",
+        "reason": "home brand"
+      },
+      {
+        "text": "gaggia classic",
+        "match": "BROAD",
+        "reason": "home/prosumer"
+      },
+      {
+        "text": "rancilio silvia",
+        "match": "BROAD",
+        "reason": "home/prosumer"
+      },
+      {
+        "text": "used espresso machine",
+        "match": "BROAD",
+        "reason": "used equipment shopping"
+      },
+      {
+        "text": "ebay",
+        "match": "BROAD",
+        "reason": "marketplace"
+      },
+      {
+        "text": "amazon",
+        "match": "BROAD",
+        "reason": "marketplace"
+      },
+      {
+        "text": "craigslist",
+        "match": "BROAD",
+        "reason": "marketplace"
+      },
+      {
+        "text": "facebook marketplace",
+        "match": "BROAD",
+        "reason": "marketplace"
+      },
+      {
+        "text": "wholesale coffee beans",
+        "match": "BROAD",
+        "reason": "product shopping not service"
+      },
+      {
+        "text": "coffee beans bulk",
+        "match": "BROAD",
+        "reason": "product shopping"
+      },
+      {
+        "text": "recipe",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "latte art tutorial",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "barista job",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "resume",
+        "match": "BROAD",
+        "reason": "employment"
+      },
+      {
+        "text": "parts diagram",
+        "match": "BROAD",
+        "reason": "diy parts"
+      },
+      {
+        "text": "exploded view",
+        "match": "BROAD",
+        "reason": "diy parts"
+      },
+      {
+        "text": "pdf manual",
+        "match": "BROAD",
+        "reason": "diy docs"
+      },
+      {
+        "text": "free",
+        "match": "BROAD",
+        "reason": "non-commercial"
+      },
+      {
+        "text": "keurig",
+        "match": "BROAD",
+        "reason": "pod/home office appliance"
+      },
+      {
+        "text": "k-cup",
+        "match": "BROAD",
+        "reason": "pod systems"
+      },
+      {
+        "text": "nespresso vertuo",
+        "match": "BROAD",
+        "reason": "home capsule"
+      },
+      {
+        "text": "drip coffee maker",
+        "match": "BROAD",
+        "reason": "consumer drip"
+      },
+      {
+        "text": "mr coffee",
+        "match": "BROAD",
+        "reason": "consumer brand"
+      },
+      {
+        "text": "cuisinart",
+        "match": "BROAD",
+        "reason": "consumer brand"
+      },
+      {
+        "text": "kitchenaid",
+        "match": "BROAD",
+        "reason": "consumer brand"
+      },
+      {
+        "text": "small appliance",
+        "match": "BROAD",
+        "reason": "home appliance"
+      },
+      {
+        "text": "dishwasher",
+        "match": "BROAD",
+        "reason": "wrong trade"
+      },
+      {
+        "text": "refrigeration",
+        "match": "BROAD",
+        "reason": "wrong trade"
+      },
+      {
+        "text": "ice machine",
+        "match": "BROAD",
+        "reason": "wrong trade"
+      },
+      {
+        "text": "soda fountain",
+        "match": "BROAD",
+        "reason": "wrong trade"
+      },
+      {
+        "text": "oven repair",
+        "match": "BROAD",
+        "reason": "wrong trade"
+      },
+      {
+        "text": "hvac",
+        "match": "BROAD",
+        "reason": "wrong trade"
+      },
+      {
+        "text": "plumber",
+        "match": "BROAD",
+        "reason": "wrong trade"
+      },
+      {
+        "text": "electrician",
+        "match": "BROAD",
+        "reason": "wrong trade"
+      },
+      {
+        "text": "franchise opportunity",
+        "match": "BROAD",
+        "reason": "off-icp"
+      },
+      {
+        "text": "investor",
+        "match": "BROAD",
+        "reason": "off-icp"
+      },
+      {
+        "text": "stock price",
+        "match": "BROAD",
+        "reason": "off-icp"
+      },
+      {
+        "text": "wikipedia",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "images",
+        "match": "BROAD",
+        "reason": "media"
+      },
+      {
+        "text": "what is espresso",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "history of espresso",
+        "match": "BROAD",
+        "reason": "informational"
+      },
+      {
+        "text": "coffee shop for sale",
+        "match": "BROAD",
+        "reason": "business listing"
+      },
+      {
+        "text": "business for sale",
+        "match": "BROAD",
+        "reason": "business listing"
+      },
+      {
+        "text": "buy espresso machine",
+        "match": "BROAD",
+        "reason": "sales intent — pmax not search"
+      },
+      {
+        "text": "espresso machine for sale",
+        "match": "BROAD",
+        "reason": "sales intent"
+      },
+      {
+        "text": "commercial espresso machine price",
+        "match": "BROAD",
+        "reason": "sales research"
+      },
+      {
+        "text": "best commercial espresso machine",
+        "match": "BROAD",
+        "reason": "sales research"
+      },
+      {
+        "text": "espresso machine reviews",
+        "match": "BROAD",
+        "reason": "sales research"
+      },
+      {
+        "text": "compare espresso machines",
+        "match": "BROAD",
+        "reason": "sales research"
+      },
+      {
+        "text": "refurbished espresso",
+        "match": "BROAD",
+        "reason": "used equipment"
+      },
+      {
+        "text": "financing espresso machine",
+        "match": "BROAD",
+        "reason": "sales"
+      },
+      {
+        "text": "lease espresso machine",
+        "match": "BROAD",
+        "reason": "sales/lease"
+      },
+      {
+        "text": "espresso machine dealer",
+        "match": "BROAD",
+        "reason": "sales"
+      },
+      {
+        "text": "where to buy thermoplan",
+        "match": "BROAD",
+        "reason": "sales"
+      },
+      {
+        "text": "coffee beans",
+        "match": "BROAD",
+        "reason": "product"
+      },
+      {
+        "text": "syrup",
+        "match": "BROAD",
+        "reason": "product"
+      },
+      {
+        "text": "barista school",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "sca class",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "training class",
+        "match": "BROAD",
+        "reason": "education"
+      },
+      {
+        "text": "parts only",
+        "match": "BROAD",
+        "reason": "parts shopping"
+      },
+      {
+        "text": "oem parts online",
+        "match": "BROAD",
+        "reason": "parts shopping"
+      },
+      {
+        "text": "group gasket kit",
+        "match": "BROAD",
+        "reason": "diy parts"
+      },
+      {
+        "text": "shower screen",
+        "match": "BROAD",
+        "reason": "diy parts"
+      },
+      {
+        "text": "backflush",
+        "match": "BROAD",
+        "reason": "diy cleaning"
+      },
+      {
+        "text": "cafiza",
+        "match": "BROAD",
+        "reason": "cleaner product"
+      },
+      {
+        "text": "descale vinegar",
+        "match": "BROAD",
+        "reason": "diy"
+      },
+      {
+        "text": "warranty claim",
+        "match": "BROAD",
+        "reason": "oem warranty path"
+      },
+      {
+        "text": "owner manual",
+        "match": "BROAD",
+        "reason": "diy docs"
+      },
+      {
+        "text": "schematic",
+        "match": "BROAD",
+        "reason": "diy"
+      },
+      {
+        "text": "salary espresso technician",
+        "match": "BROAD",
+        "reason": "jobs"
+      },
+      {
+        "text": "indeed",
+        "match": "BROAD",
+        "reason": "jobs"
+      },
+      {
+        "text": "glassdoor",
+        "match": "BROAD",
+        "reason": "jobs"
+      },
+      {
+        "text": "ziprecruiter",
+        "match": "BROAD",
+        "reason": "jobs"
+      },
+      {
+        "text": "apprentice",
+        "match": "BROAD",
+        "reason": "jobs"
+      },
+      {
+        "text": "certification course",
+        "match": "BROAD",
+        "reason": "career education"
+      },
+      {
+        "text": "home repair",
+        "match": "BROAD",
+        "reason": "residential"
+      },
+      {
+        "text": "apartment",
+        "match": "BROAD",
+        "reason": "residential"
+      },
+      {
+        "text": "consumer reports",
+        "match": "BROAD",
+        "reason": "reviews"
+      },
+      {
+        "text": "coupon",
+        "match": "BROAD",
+        "reason": "deal hunting"
+      },
+      {
+        "text": "discount code",
+        "match": "BROAD",
+        "reason": "deal hunting"
+      },
+      {
+        "text": "used commercial espresso",
+        "match": "BROAD",
+        "reason": "used shopping"
+      },
+      {
+        "text": "facebook group",
+        "match": "BROAD",
+        "reason": "community"
+      },
+      {
+        "text": "forum",
+        "match": "BROAD",
+        "reason": "diy community"
+      },
+      {
+        "text": "meme",
+        "match": "BROAD",
+        "reason": "media"
+      }
+    ]
+  },
+  "pmax": {
+    "status": "ok",
+    "asset_groups": [
+      {
+        "name": "Independent Cafe Operators & Founders | Your Business",
+        "audience": "Independent Cafe Operators & Founders",
+        "theme": "Your Business",
+        "live_doc_tab": "PMax — Independent Cafe Operators & Founders",
+        "landing_page": "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/",
+        "search_themes": [
+          "commercial espresso machines",
+          "cafe espresso equipment",
+          "restaurant coffee equipment",
+          "office coffee service",
+          "hotel coffee service",
+          "bean to cup office coffee",
+          "thermoplan coffee machines",
+          "commercial coffee equipment dealer",
+          "new cafe espresso setup",
+          "coffee shop equipment package",
+          "workplace coffee program",
+          "hospitality coffee program",
+          "espresso machine installation",
+          "commercial espresso sales",
+          "office coffee systems",
+          "hotel espresso program",
+          "cafe equipment consultant",
+          "coffee equipment sizing",
+          "wholesale espresso coffee",
+          "barista training commercial",
+          "one stop coffee equipment",
+          "commercial coffee solutions",
+          "superautomatic espresso machines",
+          "traditional espresso machines",
+          "coffee shop startup equipment",
+          "restaurant espresso program",
+          "corporate coffee program",
+          "resort coffee service",
+          "espresso machine water filtration",
+          "commercial coffee supplier",
+          "cafe coffee program design",
+          "office breakroom espresso",
+          "hotel lobby espresso",
+          "banquet coffee service",
+          "venue coffee equipment",
+          "thermoplan black and white",
+          "wmf coffee machines commercial",
+          "schaerer coffee machines",
+          "jura commercial coffee",
+          "espresso machine for cafe",
+          "espresso machine for restaurant",
+          "espresso machine for office",
+          "espresso machine for hotel",
+          "commercial coffee service new jersey",
+          "commercial coffee service new york",
+          "commercial coffee service chicago",
+          "commercial coffee service massachusetts",
+          "commercial coffee service connecticut",
+          "commercial coffee service maine",
+          "commercial coffee service washington dc"
+        ]
+      },
+      {
+        "name": "Commercial & Facility Coffee Managers | Your Business",
+        "audience": "Commercial & Facility Coffee Managers",
+        "theme": "Your Business",
+        "live_doc_tab": "PMax — Commercial & Facility Coffee Managers",
+        "landing_page": "https://espressomio.co/office-corporate-coffee-services-nj-ny-pa-ct-ma/",
+        "search_themes": [
+          "commercial espresso machines",
+          "cafe espresso equipment",
+          "restaurant coffee equipment",
+          "office coffee service",
+          "hotel coffee service",
+          "bean to cup office coffee",
+          "thermoplan coffee machines",
+          "commercial coffee equipment dealer",
+          "new cafe espresso setup",
+          "coffee shop equipment package",
+          "workplace coffee program",
+          "hospitality coffee program",
+          "espresso machine installation",
+          "commercial espresso sales",
+          "office coffee systems",
+          "hotel espresso program",
+          "cafe equipment consultant",
+          "coffee equipment sizing",
+          "wholesale espresso coffee",
+          "barista training commercial",
+          "one stop coffee equipment",
+          "commercial coffee solutions",
+          "superautomatic espresso machines",
+          "traditional espresso machines",
+          "coffee shop startup equipment",
+          "restaurant espresso program",
+          "corporate coffee program",
+          "resort coffee service",
+          "espresso machine water filtration",
+          "commercial coffee supplier",
+          "cafe coffee program design",
+          "office breakroom espresso",
+          "hotel lobby espresso",
+          "banquet coffee service",
+          "venue coffee equipment",
+          "thermoplan black and white",
+          "wmf coffee machines commercial",
+          "schaerer coffee machines",
+          "jura commercial coffee",
+          "espresso machine for cafe",
+          "espresso machine for restaurant",
+          "espresso machine for office",
+          "espresso machine for hotel",
+          "commercial coffee service new jersey",
+          "commercial coffee service new york",
+          "commercial coffee service chicago",
+          "commercial coffee service massachusetts",
+          "commercial coffee service connecticut",
+          "commercial coffee service maine",
+          "commercial coffee service washington dc"
+        ]
+      }
+    ]
+  },
+  "search_themes": [
+    "commercial espresso machines",
+    "cafe espresso equipment",
+    "restaurant coffee equipment",
+    "office coffee service",
+    "hotel coffee service",
+    "bean to cup office coffee",
+    "thermoplan coffee machines",
+    "commercial coffee equipment dealer",
+    "new cafe espresso setup",
+    "coffee shop equipment package",
+    "workplace coffee program",
+    "hospitality coffee program",
+    "espresso machine installation",
+    "commercial espresso sales",
+    "office coffee systems",
+    "hotel espresso program",
+    "cafe equipment consultant",
+    "coffee equipment sizing",
+    "wholesale espresso coffee",
+    "barista training commercial",
+    "one stop coffee equipment",
+    "commercial coffee solutions",
+    "superautomatic espresso machines",
+    "traditional espresso machines",
+    "coffee shop startup equipment",
+    "restaurant espresso program",
+    "corporate coffee program",
+    "resort coffee service",
+    "espresso machine water filtration",
+    "commercial coffee supplier",
+    "cafe coffee program design",
+    "office breakroom espresso",
+    "hotel lobby espresso",
+    "banquet coffee service",
+    "venue coffee equipment",
+    "thermoplan black and white",
+    "wmf coffee machines commercial",
+    "schaerer coffee machines",
+    "jura commercial coffee",
+    "espresso machine for cafe",
+    "espresso machine for restaurant",
+    "espresso machine for office",
+    "espresso machine for hotel",
+    "commercial coffee service new jersey",
+    "commercial coffee service new york",
+    "commercial coffee service chicago",
+    "commercial coffee service massachusetts",
+    "commercial coffee service connecticut",
+    "commercial coffee service maine",
+    "commercial coffee service washington dc"
+  ],
+  "assets": {
+    "callouts": [
+      {
+        "text": "24/7 Emergency Repair"
+      },
+      {
+        "text": "12+ Service Vehicle Fleet"
+      },
+      {
+        "text": "50+ Years Family Owned"
+      },
+      {
+        "text": "OEM Parts On Every Van"
+      },
+      {
+        "text": "Factory-Certified Techs"
+      },
+      {
+        "text": "Same-Day Tech Dispatch"
+      },
+      {
+        "text": "One-Stop Lifecycle Care"
+      },
+      {
+        "text": "Scheduled PM Service"
+      }
+    ],
+    "sitelinks": [
+      {
+        "link_text": "Preventative Service",
+        "description1": "Scheduled commercial maintenance",
+        "description2": "Calibration and water-quality care",
+        "url": "https://espressomio.co/maintenance/"
+      },
+      {
+        "link_text": "Emergency Repair",
+        "description1": "24/7 commercial espresso repair",
+        "description2": "Stocked technician van dispatch",
+        "url": "https://espressomio.co/emergency-service/"
+      },
+      {
+        "link_text": "Cafe Equipment",
+        "description1": "Commercial espresso for cafes",
+        "description2": "Sales, install, and service",
+        "url": "https://espressomio.co/cafe-restaurant-coffee-equipment-espresso-service/"
+      },
+      {
+        "link_text": "Office Coffee",
+        "description1": "Bean-to-cup workplace systems",
+        "description2": "Hands-off breakroom programs",
+        "url": "https://espressomio.co/office-corporate-coffee-services-nj-ny-pa-ct-ma/"
+      },
+      {
+        "link_text": "Hotel & Resort Coffee",
+        "description1": "Hospitality coffee programs",
+        "description2": "Equipment, service, and beans",
+        "url": "https://espressomio.co/hotel-resort-coffee-service-nj-ny-pa-ct-ma/"
+      },
+      {
+        "link_text": "Contact Espresso Mio",
+        "description1": "Talk with a coffee specialist",
+        "description2": "Call or request a consult",
+        "url": "https://espressomio.co/contact/"
+      }
+    ],
+    "structured_snippets": [
+      {
+        "header": "Service catalog",
+        "values": [
+          "Emergency Repair",
+          "Preventative Maintenance",
+          "Machine Sales",
+          "Office Coffee Service",
+          "Barista Training"
+        ]
+      }
+    ],
+    "call_extension": {
+      "phone_number": "+1 (732) 426-3535",
+      "country_code": "US",
+      "schedule": "Mon–Fri 9:30 AM–5:30 PM; Sat–Sun upon request",
+      "source_url": "https://espressomio.co/contact/"
+    }
+  }
+}

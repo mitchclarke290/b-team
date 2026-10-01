@@ -29,6 +29,9 @@ def _cap_token(token: str, *, force: bool) -> str:
             else:
                 parts.append(piece)
             continue
+        if piece.isalpha() and piece.isupper() and 2 <= len(piece) <= 4:
+            parts.append(piece)
+            continue
         if not force and lower in SMALL:
             parts.append(lower)
             continue

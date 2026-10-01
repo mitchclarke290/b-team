@@ -1,0 +1,54 @@
+{
+  "slug": "love-prevails",
+  "client_name": "Love Prevails",
+  "campaign_goal": "Getting viable leads (paying customers) in the door",
+  "website_urls": [
+    "https://www.loveprevailsllc.com/",
+    "https://www.loveprevailsllc.com/about"
+  ],
+  "budget_range": {
+    "currency": "USD",
+    "period": "monthly",
+    "min": 1000,
+    "max": 1000,
+    "label": "Campaign Brief $1,000 / month"
+  },
+  "strategy_due_date": "",
+  "estimated_flight": {
+    "start": "",
+    "end": ""
+  },
+  "new_ad_accounts": "other",
+  "cx_notes": "Approvals: Tairah. Reports/meetings: Tairah and Devin. Goal: paying-customer leads. Top service: intervention; also wants sober transport and sober companion visible. Sober Peer cert needs renewal (October). Past marketing: tabling, chamber, rehabs, meetings. Competitors (ask Dani for list): locally Drug Whisperer, Orka, Todd Zokins?. Differentiator: works with families and with the person after treatment; helping over money. Revenue $0; close 10%; AOV $9000; buying cycle days. HubSpot. Busy: holidays/New Year. ICP: typically 50+, family of someone struggling with alcohol/drugs/abuse, hopeless, immediate help; spouse/child/parent/sibling. Clients from rehab referrals, website, WOM. Located Colorado and California; services throughout the US. Brand: you don't go through this alone; compassionate, confident; likes site blues/tans/greens; no brand guide. Site: need logo, contact hard to find, need a form; no form submissions today. Email: HubSpot, ~595 subscribers, not sending regularly. Social: FB business, IG, LinkedIn, TikTok, Pinterest, Reddit, X, YouTube. Successful content: long sobriety-interview videos. HATES https://www.instagram.com/dr._cali_estes/. CX PPC budget $1000 (use Brief). Internal year-goal math not Brief spend. Google Workspace not set up. Possible 501(c)(3) is an open CX question, not a claim.",
+  "am_notes": "Campaign Brief 1tcRFWdGlugs3BLnyVzkyg4lq4PXvoYGQgvCbIdB34ks. Mitchell 2026-09-28: build Meta, Google Search, YouTube (LinkedIn cover checkbox confirmed unchecked 2026-09-28). Skip TikTok, Reddit, Pinterest this flight (recommend only until added to cover plan). GAds = Search + YouTube. CID 778-474-2160. Second ICP: People Seeking Sober Support on Sober Companion only (first-person). Intervention and Sober Transport speak to families (Families Seeking Help) — Mitchell 2026-09-28. CTA: Get help today / Speak with someone who understands.",
+  "campaign_brief_url": "https://docs.google.com/document/d/1tcRFWdGlugs3BLnyVzkyg4lq4PXvoYGQgvCbIdB34ks/edit",
+  "geo": "Included: Colorado; California; services offered nationwide (cover). No zip list. Do not invent zips or towns.",
+  "geo_needs_confirmation": true,
+  "google_ads_customer_id": "7784742160",
+  "platforms": [
+    "meta",
+    "google_search",
+    "google_youtube"
+  ],
+  "google_campaign_types": {
+    "search": true,
+    "pmax": false,
+    "dgen": false,
+    "youtube": true
+  },
+  "offer": "Cover Offer cell empty. Promote Intervention, Sober Transport, and Sober Companion (cover notes + CX). No promo/discount on cover.",
+  "call_to_action": "Get help today / Speak with someone who understands",
+  "creative_assets_url": "",
+  "lead_follow_up": {
+    "retargeting_ad": true,
+    "email_automation": true,
+    "sms_automation": true
+  },
+  "landing_pages": [
+    "https://www.loveprevailsllc.com/",
+    "https://www.loveprevailsllc.com/about"
+  ],
+  "exclusions_notes": "Do not use Dr. Cali Estes as inspiration. Do not claim 501(c)(3) or Sober Peer as current cert without confirmation. Site currently has no working lead form.",
+  "special_ad_category": "NONE",
+  "notes": "Mitchell 2026-09-28: industry TOV Google searches including competitor sites. GAds Search + YouTube. CID 7784742160. Skip TikTok/Reddit/Pinterest until on plan. Recipient targeting only on personal-service ads (not intervention)."
+}

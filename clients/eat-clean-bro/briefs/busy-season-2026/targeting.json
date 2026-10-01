@@ -1,0 +1,1096 @@
+{
+  "client_slug": "eat-clean-bro",
+  "flight_slug": "busy-season-2026",
+  "status": "ok",
+  "special_ad_category": "NONE",
+  "geo_needs_confirmation": true,
+  "cta": "ORDER_NOW",
+  "client_description": "Health-conscious adults, fitness achievers, busy professionals, and active households (ages 25\u201354) across the Eastern United States seeking fresh, chef-prepared, macro-balanced meals delivered to the door \u2014 never frozen, with a 30% off introductory offer for new customers.",
+  "client_description_table": {
+    "age_range": "25\u201354",
+    "gender": "All (Men and Women)",
+    "income": "Middle-to-upper income (household top 10%\u201350%)",
+    "geo_targets": "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)",
+    "interests_behaviors": "High-protein nutrition, strength and fitness training, clean eating, convenient meal prep, healthy living, busy professional lifestyle, heat-and-eat convenience",
+    "exclusions": "Non-service areas outside the Eastern US delivery footprint",
+    "notes": "Fresh, chef-prepared, never-frozen meals delivered to homes and offices. Delivery windows vary by zone. Active 30% off introductory offer for new customers."
+  },
+  "audience_packages": [
+    {
+      "name": "High-Protein Achievers",
+      "rationale": "Gym-goers and macro counters shopping 40g+ protein meals without Sunday batch-cook."
+    },
+    {
+      "name": "Time-Starved Professionals",
+      "rationale": "Busy professionals replacing takeout with 2-minute chef meals."
+    },
+    {
+      "name": "Active Health-Conscious Households",
+      "rationale": "Couples and parents who want dietitian-approved weeknight dinners without cooking from scratch."
+    },
+    {
+      "name": "Best Sellers & Introductory Offer",
+      "rationale": "Intro 30% new-customer overlay on best-selling dishes (PMax/keywords brand + offer group)."
+    }
+  ],
+  "shared": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "High-Protein Achievers",
+        "age_range": [
+          "25\u201354"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Top 10%",
+          "11\u201320%",
+          "21\u201330%",
+          "31\u201340%",
+          "41\u201350%"
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "interests_behaviors": [
+          "Physical fitness",
+          "Weight training",
+          "Bodybuilding",
+          "Nutrition",
+          "Gyms"
+        ],
+        "exclusions": [
+          "Non-service areas outside the Eastern US delivery footprint"
+        ]
+      },
+      {
+        "name": "Time-Starved Professionals",
+        "age_range": [
+          "25\u201354"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Top 10%",
+          "11\u201320%",
+          "21\u201330%",
+          "31\u201340%",
+          "41\u201350%"
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "interests_behaviors": [
+          "Restaurants (Fast casual)",
+          "Nutrition",
+          "Cooking (Recipes)",
+          "Dieting"
+        ],
+        "exclusions": [
+          "Non-service areas outside the Eastern US delivery footprint"
+        ]
+      },
+      {
+        "name": "Active Health-Conscious Households",
+        "age_range": [
+          "25\u201354"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Top 10%",
+          "11\u201320%",
+          "21\u201330%",
+          "31\u201340%",
+          "41\u201350%"
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "interests_behaviors": [
+          "Nutrition",
+          "Physical fitness",
+          "Restaurants (Fast casual)",
+          "Cooking (Recipes)"
+        ],
+        "exclusions": [
+          "Non-service areas outside the Eastern US delivery footprint"
+        ]
+      },
+      {
+        "name": "Best Sellers & Introductory Offer",
+        "age_range": [
+          "25\u201354"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Top 10%",
+          "11\u201320%",
+          "21\u201330%",
+          "31\u201340%",
+          "41\u201350%"
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "interests_behaviors": [
+          "Restaurants (Fast casual)",
+          "Nutrition",
+          "Dieting",
+          "Cooking (Recipes)"
+        ],
+        "exclusions": [
+          "Non-service areas outside the Eastern US delivery footprint"
+        ]
+      }
+    ]
+  },
+  "google": {
+    "status": "ok",
+    "campaign_types": {
+      "search": false,
+      "pmax": true,
+      "dgen": false,
+      "youtube": false
+    },
+    "search": {
+      "status": "skipped",
+      "reason": "Search is not on this Brief."
+    },
+    "pmax": {
+      "status": "ok",
+      "note": "Four asset groups matching named packages. Signals are not a hard cap."
+    },
+    "dgen": {
+      "status": "skipped",
+      "reason": "Not on this Brief."
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YouTube is not a built campaign type on this Brief."
+    },
+    "audiences": [
+      {
+        "name": "High-Protein Achievers",
+        "campaign_types": [
+          "pmax"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          }
+        ],
+        "parental_status": [
+          {
+            "id": "PARENT",
+            "label": "Parent"
+          },
+          {
+            "id": "NOT_A_PARENT",
+            "label": "Not a parent"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41\u201350%"
+          }
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "custom_audiences": [
+          "Customer Match \u2014 past purchasers as PMax audience signal",
+          "Website visitors (30\u201390 day) as audience signal",
+          "Cart abandoners (30 day) as audience signal"
+        ],
+        "search_history_seed": [
+          "high protein meal delivery",
+          "high protein prepared meals",
+          "fresh high protein meals delivered",
+          "bodybuilder meal delivery",
+          "gym meal prep delivery",
+          "macro friendly meal delivery",
+          "high protein low carb meals delivered",
+          "40g protein meal delivery",
+          "bodybuilding meal prep service",
+          "fitness meal delivery service",
+          "pre cooked gym meals",
+          "high protein dinner delivery",
+          "muscle building meal delivery",
+          "macro counted meals delivered",
+          "ready to eat high protein meals",
+          "lean protein meal prep delivery",
+          "high protein lunch delivery",
+          "clean high protein meals",
+          "high protein meal delivery service",
+          "high protein fresh meals",
+          "fresh prepared gym meals",
+          "workout meal delivery",
+          "post workout meals delivered",
+          "clean bulking meal delivery",
+          "high protein chicken meal prep",
+          "steak and rice meal prep delivery",
+          "high protein clean meals delivered",
+          "weight training meal prep",
+          "athletic meal prep service",
+          "crossfit meal delivery",
+          "macro balanced meals delivered",
+          "ready made fitness meals",
+          "chef cooked high protein meals",
+          "healthy high protein food delivery",
+          "high protein heat and eat meals",
+          "fresh high protein food delivered",
+          "high protein ready meals",
+          "macro tracked meal prep",
+          "high protein diet delivery",
+          "clean eating high protein meals",
+          "gourmet high protein meals",
+          "high protein meal delivery eastern us",
+          "high protein meals delivered fresh",
+          "bodybuilding food delivery",
+          "high protein weekly meal delivery",
+          "fresh prepared protein meals",
+          "fitness food delivery service",
+          "high protein prepped meals",
+          "clean prepared fitness food",
+          "high protein meal prep subscription"
+        ],
+        "browsing_history_seed": [
+          "https://cleaneatzkitchen.com/collections/high-protein",
+          "https://mightymeals.com/menu",
+          "https://www.factor75.com/plans",
+          "https://www.trifectanutrition.com/meal-plans",
+          "https://megafitmeals.com/meals",
+          "https://www.iconmeals.com/collections/signature-menu",
+          "https://freshnlean.com/protein-plus",
+          "https://www.cookunity.com/explore-chefs",
+          "https://eatfrescousa.com/meals",
+          "https://cateredfit.com/meal-plans",
+          "https://www.bodybuilding.com/nutrition",
+          "https://www.muscleandfitness.com/nutrition",
+          "https://www.menshealth.com/nutrition",
+          "https://www.myfitnesspal.com",
+          "https://barbend.com/nutrition",
+          "https://generationiron.com/nutrition",
+          "https://www.fitmencook.com/recipes",
+          "https://simplyplated.com/menu",
+          "https://fit-flavors.com/collections/all-meals",
+          "https://kettlebellkitchen.com",
+          "https://iceagemeals.net",
+          "https://paleopro.com",
+          "https://www.t-nation.com/diet-fat-loss",
+          "https://athleteplate.com",
+          "https://primalfusionmeals.com",
+          "https://www.trifectanutrition.com"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "affinity/sports_fitness/health_fitness_buffs",
+            "label": "Health & Fitness Buffs"
+          },
+          {
+            "id": "in_market/sports_fitness/fitness_equipment_weights",
+            "label": "Fitness Equipment (Weights)"
+          },
+          {
+            "id": "affinity/food_dining/foodies",
+            "label": "Foodies"
+          },
+          {
+            "id": "affinity/food_dining/frequently_dines_out_dinner",
+            "label": "Frequently Dines Out (Dinner)"
+          }
+        ],
+        "exclusions": [
+          "Non-service areas outside the Eastern US delivery footprint"
+        ],
+        "first_party_audiences": [
+          "Customer Match",
+          "Site visitors",
+          "Checkout abandoners"
+        ]
+      },
+      {
+        "name": "Time-Starved Professionals",
+        "campaign_types": [
+          "pmax"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          }
+        ],
+        "parental_status": [
+          {
+            "id": "PARENT",
+            "label": "Parent"
+          },
+          {
+            "id": "NOT_A_PARENT",
+            "label": "Not a parent"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41\u201350%"
+          }
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "custom_audiences": [
+          "Customer Match \u2014 past purchasers as PMax audience signal",
+          "Website visitors (30\u201390 day) as audience signal",
+          "Cart abandoners (30 day) as audience signal"
+        ],
+        "search_history_seed": [
+          "healthy meal delivery for busy professionals",
+          "ready to eat healthy meals delivered",
+          "heat and eat clean meals",
+          "fresh prepared meals delivered to office",
+          "busy professional meal prep service",
+          "executive healthy meal delivery",
+          "chef prepared meals ready in 2 minutes",
+          "no cooking healthy meal delivery",
+          "fresh prepared dinners delivered",
+          "healthy corporate lunch delivery",
+          "weekly prepared meal delivery",
+          "fresh never frozen meal delivery",
+          "convenience meal prep delivery",
+          "clean prepared meals delivered weekly",
+          "nutritious ready meals for work",
+          "time saving healthy meal delivery",
+          "ready to heat gourmet meals",
+          "quick healthy dinners delivered",
+          "healthy heat and serve meals",
+          "pre made meals delivered fresh",
+          "work lunch meal prep delivery",
+          "healthy takeout alternative delivery",
+          "single serve healthy prepared meals",
+          "effortless healthy eating delivery",
+          "healthy meals delivered to home",
+          "skip the grocery store meal delivery",
+          "premium prepared meal delivery",
+          "fresh dinner delivery service",
+          "healthy meals ready in microwave",
+          "weekly clean meal delivery service",
+          "pre cooked healthy meals delivered",
+          "convenient clean food delivery",
+          "healthy meals delivered no cooking",
+          "chef made meals delivered fresh",
+          "nutritious prepared meals delivery",
+          "weekday meal delivery service",
+          "fresh healthy lunches delivered",
+          "ready to eat clean food delivery",
+          "healthy dinner prep delivered",
+          "microwave ready clean meals",
+          "fast healthy meals delivered",
+          "fresh meal delivery tri state",
+          "gourmet ready to eat meals delivered",
+          "clean eating prepared dinner delivery",
+          "premium ready meals delivery",
+          "fresh chef cooked meal service",
+          "healthy weekly food delivery",
+          "instant healthy meal delivery",
+          "fresh pre cooked meals for adults",
+          "reliable fresh meal delivery"
+        ],
+        "browsing_history_seed": [
+          "https://www.factor75.com",
+          "https://www.cookunity.com",
+          "https://mightymeals.com",
+          "https://cleaneatzkitchen.com",
+          "https://freshnlean.com",
+          "https://www.bistromd.com",
+          "https://www.sunbasket.com",
+          "https://www.greenchef.com",
+          "https://www.hellofresh.com",
+          "https://www.blueapron.com",
+          "https://www.homechef.com",
+          "https://www.daily-harvest.com",
+          "https://www.thistle.co",
+          "https://www.splendidspoon.com",
+          "https://www.sakara.com",
+          "https://www.epicured.com",
+          "https://cateredfit.com",
+          "https://eatfrescousa.com",
+          "https://www.bonappetit.com",
+          "https://www.eatingwell.com",
+          "https://www.cookinglight.com",
+          "https://www.wsj.com/lifestyle",
+          "https://www.fastcompany.com",
+          "https://www.forbes.com/lifestyle",
+          "https://time.com/collection/guide-to-healthy-eating",
+          "https://www.delish.com"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "affinity/lifestyles_hobbies/business_professionals",
+            "label": "Business Professionals"
+          },
+          {
+            "id": "affinity/food_dining/foodies",
+            "label": "Foodies"
+          },
+          {
+            "id": "affinity/food_dining/frequently_dines_out_lunch",
+            "label": "Frequently Dines Out (Lunch)"
+          },
+          {
+            "id": "affinity/food_dining/cooking_enthusiasts_30_minute_chefs",
+            "label": "Cooking Enthusiasts (30 Minute Chefs)"
+          }
+        ],
+        "exclusions": [
+          "Non-service areas outside the Eastern US delivery footprint"
+        ],
+        "first_party_audiences": [
+          "Customer Match",
+          "Site visitors",
+          "Checkout abandoners"
+        ]
+      },
+      {
+        "name": "Active Health-Conscious Households",
+        "campaign_types": [
+          "pmax"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          }
+        ],
+        "parental_status": [
+          {
+            "id": "PARENT",
+            "label": "Parent"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41\u201350%"
+          }
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "custom_audiences": [
+          "Customer Match \u2014 past purchasers as PMax audience signal",
+          "Website visitors (30\u201390 day) as audience signal",
+          "Cart abandoners (30 day) as audience signal"
+        ],
+        "search_history_seed": [
+          "clean eating meal delivery",
+          "clean food delivery service",
+          "fresh healthy meals delivered to door",
+          "dietitian approved meal delivery",
+          "preservative free meal delivery",
+          "wholesome prepared meal delivery",
+          "all natural fresh meal prep",
+          "healthy family dinner delivery",
+          "clean eating weekly delivery",
+          "clean prepared meals for couples",
+          "real food meal delivery service",
+          "healthy prepared meals no junk",
+          "clean ingredient meal delivery",
+          "fresh nutritious meals delivered",
+          "healthy weekly meal boxes delivered",
+          "clean food prepared meals",
+          "dietitian designed meals delivered",
+          "healthy dinner delivery service",
+          "wholesome heat and eat meals",
+          "clean eating food service",
+          "fresh wholesome meals delivered",
+          "healthy lifestyle meal delivery",
+          "balanced nutrition meal delivery",
+          "clean prepared lunches and dinners",
+          "chef prepared healthy meals delivered",
+          "fresh whole food meal delivery",
+          "guilt free meal delivery service",
+          "healthy ready made dinner delivery",
+          "clean eating fresh meal service",
+          "healthy food boxes delivered fresh",
+          "nutritious dinner delivery",
+          "fresh natural meal delivery",
+          "clean eating meal prep service",
+          "quality ingredient meal delivery",
+          "fresh prepared clean eating food",
+          "wholesome pre cooked food delivery",
+          "dietitian recommended meal delivery",
+          "clean healthy meals ready to heat",
+          "fresh prepared healthy dinner",
+          "real food ready to eat meals",
+          "healthy eating made easy delivery",
+          "nutritious pre cooked meals",
+          "clean eating dinner delivery service",
+          "healthy meal service eastern us",
+          "fresh clean food delivered",
+          "wholesome ready meals delivered",
+          "clean eating delivery tri state",
+          "balanced prepared meals delivered",
+          "fresh healthy lifestyle meals",
+          "clean meal delivery service"
+        ],
+        "browsing_history_seed": [
+          "https://www.factor75.com",
+          "https://cleaneatzkitchen.com",
+          "https://mightymeals.com",
+          "https://www.cookunity.com",
+          "https://www.greenchef.com",
+          "https://www.sunbasket.com",
+          "https://www.hellofresh.com",
+          "https://www.homechef.com",
+          "https://www.blueapron.com",
+          "https://freshnlean.com",
+          "https://www.bistromd.com",
+          "https://www.eatingwell.com",
+          "https://www.parents.com/recipes/healthy",
+          "https://www.thekitchn.com",
+          "https://www.realsimple.com/food-recipes",
+          "https://www.tasteofhome.com/healthy-recipes",
+          "https://www.goodhousekeeping.com/food-recipes",
+          "https://www.foodnetwork.com/healthy",
+          "https://www.allrecipes.com/recipes/84/healthy-recipes",
+          "https://www.skinnytaste.com",
+          "https://damndelicious.net",
+          "https://pinchofyum.com",
+          "https://cookieandkate.com",
+          "https://www.wellplated.com",
+          "https://www.epicurious.com",
+          "https://www.simplyrecipes.com"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "affinity/lifestyles_hobbies/family-focused",
+            "label": "Family-Focused"
+          },
+          {
+            "id": "affinity/food_dining/foodies",
+            "label": "Foodies"
+          },
+          {
+            "id": "affinity/sports_fitness/health_fitness_buffs",
+            "label": "Health & Fitness Buffs"
+          },
+          {
+            "id": "affinity/food_dining/frequently_dines_out_dinner",
+            "label": "Frequently Dines Out (Dinner)"
+          }
+        ],
+        "exclusions": [
+          "Non-service areas outside the Eastern US delivery footprint"
+        ],
+        "first_party_audiences": [
+          "Customer Match",
+          "Site visitors",
+          "Checkout abandoners"
+        ]
+      },
+      {
+        "name": "Best Sellers & Introductory Offer",
+        "campaign_types": [
+          "pmax"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          }
+        ],
+        "parental_status": [
+          {
+            "id": "PARENT",
+            "label": "Parent"
+          },
+          {
+            "id": "NOT_A_PARENT",
+            "label": "Not a parent"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41\u201350%"
+          }
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "custom_audiences": [
+          "Customer Match \u2014 past purchasers as PMax audience signal",
+          "Website visitors (30\u201390 day) as audience signal",
+          "Cart abandoners (30 day) as audience signal"
+        ],
+        "search_history_seed": [
+          "eat clean bro meal delivery",
+          "eat clean bro discount code",
+          "eat clean bro new customer offer",
+          "eat clean bro 30 percent off",
+          "eat clean bro menu",
+          "eat clean bro promo",
+          "eat clean bro best sellers",
+          "eat clean bro reviews",
+          "eat clean bro order online",
+          "eat clean bro delivery area",
+          "eat clean bro new jersey delivery",
+          "eat clean bro nyc delivery",
+          "eat clean bro eastern us delivery",
+          "eat clean bro prepared meals",
+          "eat clean bro chicken parm",
+          "eat clean bro bro bq crack",
+          "fresh prepared meal delivery offer",
+          "meal prep delivery 30 off",
+          "new customer meal prep discount",
+          "first time meal delivery discount",
+          "best prepared meal delivery service",
+          "top rated meal delivery service",
+          "best fresh meal delivery service",
+          "affordable fresh meal delivery",
+          "chef prepared meal delivery deals",
+          "weekly meal prep delivery promo",
+          "fresh meal delivery coupon code",
+          "healthy meal prep delivery deal",
+          "best healthy food delivery service",
+          "fresh dinner delivery promo",
+          "fresh prepared food delivery service",
+          "meal prep service special offer",
+          "healthy meal delivery intro discount",
+          "best tasting meal prep delivery",
+          "fresh meals delivered discount",
+          "ready to eat meal delivery trial",
+          "fresh healthy food delivery offer",
+          "meal prep delivery sale",
+          "high protein meal delivery discount",
+          "clean eating meal delivery coupon",
+          "prepared meals delivery promotion",
+          "top fresh meal prep service",
+          "gourmet meal delivery new customer",
+          "order fresh meals online delivery",
+          "weekly food delivery discount",
+          "ready meals delivery promo code",
+          "healthy food delivery eastern states",
+          "order healthy meals delivered",
+          "best fresh dinner delivery",
+          "fresh meal prep intro offer"
+        ],
+        "browsing_history_seed": [
+          "https://cleaneatzkitchen.com",
+          "https://www.factor75.com",
+          "https://mightymeals.com",
+          "https://www.cookunity.com",
+          "https://www.trifectanutrition.com",
+          "https://eatfrescousa.com",
+          "https://cateredfit.com",
+          "https://megafitmeals.com",
+          "https://freshnlean.com",
+          "https://www.bistromd.com",
+          "https://www.sunbasket.com",
+          "https://www.greenchef.com",
+          "https://www.hellofresh.com",
+          "https://www.blueapron.com",
+          "https://www.homechef.com",
+          "https://www.retailmenot.com/view/factor75.com",
+          "https://www.coupons.com",
+          "https://slickdeals.net",
+          "https://www.dealnews.com",
+          "https://www.foodandwine.com",
+          "https://www.eater.com",
+          "https://www.thrillist.com/eat",
+          "https://www.tastingtable.com",
+          "https://www.saveur.com",
+          "https://www.seriouseats.com",
+          "https://www.honey.com"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "affinity/shoppers/value_seekers",
+            "label": "Value Seekers"
+          },
+          {
+            "id": "affinity/shoppers/bargain_hunters",
+            "label": "Bargain Hunters"
+          },
+          {
+            "id": "affinity/food_dining/foodies",
+            "label": "Foodies"
+          },
+          {
+            "id": "affinity/food_dining/frequently_dines_out_dinner",
+            "label": "Frequently Dines Out (Dinner)"
+          }
+        ],
+        "exclusions": [
+          "Non-service areas outside the Eastern US delivery footprint"
+        ],
+        "first_party_audiences": [
+          "Customer Match",
+          "Site visitors",
+          "Checkout abandoners"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "status": "ok",
+    "special_ad_category": "NONE",
+    "audiences": [
+      {
+        "name": "High-Protein Achievers",
+        "age_range": [
+          "25\u201354"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Top 10%",
+          "11\u201320%",
+          "21\u201330%",
+          "31\u201340%",
+          "41\u201350%"
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "interests/fitness_and_wellness/physical_fitness",
+            "label": "Physical fitness"
+          },
+          {
+            "id": "interests/fitness_and_wellness/weight_training",
+            "label": "Weight training"
+          },
+          {
+            "id": "interests/fitness_and_wellness/bodybuilding",
+            "label": "Bodybuilding"
+          },
+          {
+            "id": "interests/fitness_and_wellness/nutrition",
+            "label": "Nutrition"
+          },
+          {
+            "id": "interests/fitness_and_wellness/gyms",
+            "label": "Gyms"
+          }
+        ],
+        "custom_audiences": [
+          "Website visitors (30\u201390 days)",
+          "Video viewers and Meta engagers (90 days)",
+          "Customer Match / lapsed purchasers"
+        ],
+        "exclusions": [
+          "Recent 7-day purchasers"
+        ],
+        "cta": "ORDER_NOW",
+        "landing_page": "https://eatcleanbro.com/collections/high-protein"
+      },
+      {
+        "name": "Time-Starved Professionals",
+        "age_range": [
+          "25\u201354"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Top 10%",
+          "11\u201320%",
+          "21\u201330%",
+          "31\u201340%",
+          "41\u201350%"
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "interests/food_and_drink/restaurants_fast_casual",
+            "label": "Restaurants (Fast casual)"
+          },
+          {
+            "id": "interests/fitness_and_wellness/nutrition",
+            "label": "Nutrition"
+          },
+          {
+            "id": "interests/food_and_drink/cooking_recipes",
+            "label": "Cooking (Recipes)"
+          },
+          {
+            "id": "interests/fitness_and_wellness/dieting",
+            "label": "Dieting"
+          }
+        ],
+        "custom_audiences": [
+          "Website visitors (30\u201390 days)",
+          "Video viewers and Meta engagers (90 days)",
+          "Customer Match / lapsed purchasers"
+        ],
+        "exclusions": [
+          "Recent 7-day purchasers"
+        ],
+        "cta": "ORDER_NOW",
+        "landing_page": "https://eatcleanbro.com/collections/best-sellers"
+      },
+      {
+        "name": "Active Health-Conscious Households",
+        "age_range": [
+          "25\u201354"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Top 10%",
+          "11\u201320%",
+          "21\u201330%",
+          "31\u201340%",
+          "41\u201350%"
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "interests/fitness_and_wellness/nutrition",
+            "label": "Nutrition"
+          },
+          {
+            "id": "interests/fitness_and_wellness/physical_fitness",
+            "label": "Physical fitness"
+          },
+          {
+            "id": "interests/food_and_drink/restaurants_fast_casual",
+            "label": "Restaurants (Fast casual)"
+          },
+          {
+            "id": "interests/food_and_drink/cooking_recipes",
+            "label": "Cooking (Recipes)"
+          }
+        ],
+        "custom_audiences": [
+          "Website visitors (30\u201390 days)",
+          "Video viewers and Meta engagers (90 days)",
+          "Customer Match / lapsed purchasers"
+        ],
+        "exclusions": [
+          "Recent 7-day purchasers"
+        ],
+        "cta": "ORDER_NOW",
+        "landing_page": "https://eatcleanbro.com/"
+      },
+      {
+        "name": "Best Sellers & Introductory Offer",
+        "age_range": [
+          "25\u201354"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Top 10%",
+          "11\u201320%",
+          "21\u201330%",
+          "31\u201340%",
+          "41\u201350%"
+        ],
+        "geo_targets": [
+          "Eastern half of the United States: Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Rhode Island, South Carolina, Tennessee, Vermont, Virginia, West Virginia, District of Columbia, Alabama, Mississippi, Illinois, Wisconsin (state labels only; zips pending logistics confirmation)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "interests/food_and_drink/restaurants_fast_casual",
+            "label": "Restaurants (Fast casual)"
+          },
+          {
+            "id": "interests/fitness_and_wellness/nutrition",
+            "label": "Nutrition"
+          },
+          {
+            "id": "interests/fitness_and_wellness/dieting",
+            "label": "Dieting"
+          },
+          {
+            "id": "interests/food_and_drink/cooking_recipes",
+            "label": "Cooking (Recipes)"
+          }
+        ],
+        "custom_audiences": [
+          "Website visitors (30\u201390 days)",
+          "Video viewers and Meta engagers (90 days)",
+          "Customer Match / lapsed purchasers"
+        ],
+        "exclusions": [
+          "Existing active customers (new-customer 30% acquisition)"
+        ],
+        "cta": "ORDER_NOW",
+        "landing_page": "https://eatcleanbro.com/collections/best-sellers"
+      }
+    ]
+  },
+  "google_search": {
+    "status": "skipped"
+  },
+  "google_youtube": {
+    "status": "skipped"
+  },
+  "google_demand_gen": {
+    "status": "skipped"
+  },
+  "linkedin": {
+    "status": "skipped",
+    "notes": "Recommendation only this flight."
+  },
+  "tiktok": {
+    "status": "skipped",
+    "notes": "Recommendation only this flight."
+  }
+}

@@ -3,7 +3,7 @@
   "doc_url": "https://docs.google.com/document/d/1IxPmVt1OoRmy2Q3s4Ma1qlwVMYoRrUWLJ10OD-glswQ/edit",
   "doc_id": "1IxPmVt1OoRmy2Q3s4Ma1qlwVMYoRrUWLJ10OD-glswQ",
   "notes": "Headings match the live Campaign Brief Doc. brief.md must use these heading strings. Live Doc copy+fill is still stretch.",
-  "v1_fill": ["cover", "budget", "targeting.shared", "targeting.google", "targeting.meta", "copy.fixed", "copy.mads", "copy.gads", "search", "ab_schedule"],
+  "v1_fill": ["cover", "budget", "targeting.shared", "targeting.google", "targeting.meta", "copy.fixed", "copy.mads", "copy.gads", "copy.youtube", "search", "ab_schedule"],
   "v1_skip_unless_requested": ["targeting.linkedin", "targeting.lsa", "targeting.tiktok", "cover.platforms extras beyond meta/google"],
   "never_fill": ["launch_checklist", "ad_previews"],
   "headings": [
@@ -35,11 +35,13 @@
     { "doc": "In-Platform | Meta", "json": "/targeting/meta", "owner": "targeting" },
     { "doc": "In-Platform | TikTok", "json": "/targeting/tiktok", "owner": "targeting" },
 
-    { "doc": "Fixed Ad Copy", "json": "/copy/fixed", "owner": "copy" },
-    { "doc": "MAds — {audience}", "json": "/copy/mads/ad_sets", "owner": "copy", "notes": "One live-Doc tab per Meta ad set. Template tab MAds - Ad Group stays unused." },
-    { "doc": "Search — {theme}", "json": "/copy/gads/search", "owner": "copy", "notes": "One tab per Search ad group. Keywords and negatives live on the same tab. Template tab GAds - Ad Group stays unused." },
-    { "doc": "DGen — {audience}", "json": "/copy/gads/dgen", "owner": "copy" },
-    { "doc": "PMax — {audience}", "json": "/copy/gads/pmax", "owner": "copy", "notes": "Only when PMax is on the Campaign Brief." },
+    { "doc": "MAds | {campaign} | {audience} [| topic]", "json": "/copy/mads/ad_sets", "owner": "copy", "notes": "Pipe names; shortest unique. Reuse live tab if present. Template MAds - Ad Group unused. Fixed Ad Copy is not a live tab." },
+    { "doc": "GAds | Search | {theme}", "json": "/copy/gads/search", "owner": "copy", "notes": "One tab per Search ad group. Keywords and negatives on the same tab." },
+    { "doc": "GAds | DGen | {audience}", "json": "/copy/gads/dgen", "owner": "copy" },
+    { "doc": "GAds | PMax | {audience}", "json": "/copy/gads/pmax", "owner": "copy", "notes": "Only when PMax is on the Campaign Brief." },
+    { "doc": "GAds | YouTube | {audience}", "json": "/copy/youtube", "owner": "copy", "notes": "Only when YouTube is on the Campaign Brief." },
+    { "doc": "TAds | Video | {audience} [| topic]", "json": "/copy/fixed", "owner": "copy", "notes": "TikTok. Adapt Creative Image + Ad Copy from the Fixed Ad Copy guideline." },
+    { "doc": "LAds | {type} | {audience}", "json": "/copy/fixed", "owner": "copy", "notes": "LinkedIn. Adapt Headline + Intro from the Fixed Ad Copy guideline." },
     { "doc": "GAds - Universal Keywords", "json": "/search/universal", "owner": "search" },
     { "doc": "GAds - Assets & Extensions", "json": "/search/assets", "owner": "search" },
 

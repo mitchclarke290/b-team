@@ -17,24 +17,13 @@
       }
     },
     "openclaw": {
-      "url": "http://127.0.0.1:63738/mcp",
+      "url": "http://127.0.0.1:63861/mcp",
       "alwaysLoad": true,
       "headers": {
-        "Authorization": "Bearer 491f9c19adbdf52a5b53a74d3632fc40e148205736f6f74b83ce7527d600bdd7",
-        "x-session-key": "agent:b-team:subagent:37606760-5b13-4bb8-8ed6-803541a8c50b",
-        "x-openclaw-session-id": "c762f176-18d3-4a83-8725-682122193b77",
-        "x-openclaw-agent-id": "b-team",
-        "x-openclaw-account-id": "default",
-        "x-openclaw-message-channel": "slack",
-        "x-openclaw-current-channel-id": "channel:C0BNAKHB29W",
-        "x-openclaw-current-thread-ts": "",
-        "x-openclaw-current-message-id": "",
-        "x-openclaw-current-inbound-audio": "",
-        "x-openclaw-inbound-event-kind": "",
-        "x-openclaw-source-reply-delivery-mode": "",
-        "x-openclaw-require-explicit-message-target": "true",
-        "x-openclaw-cli-capture-key": ""
-      }
+        "Authorization": "Bearer 99d89747816118f1b307a10ddf8d6563f046b9ce1765b55fedc41d36b628537a",
+        "x-openclaw-cli-capture-key": "9741551a-070c-49ef-a791-e8913329ee17"
+      },
+      "timeout": 3610000
     }
   }
 }
