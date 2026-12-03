@@ -1,0 +1,85 @@
+{
+  "client_name": "Auto Image",
+  "client_slug": "auto-image",
+  "flight_slug": "remote-start",
+  "campaign_goal": "Generate qualified website leads and scheduled appointments for remote car starter sales and professional installation across central/southern NJ locations.",
+  "budget_range": {
+    "daily_per_campaign": 40.0,
+    "total_campaigns": 6,
+    "total_daily": 240.0,
+    "total_monthly": 7200.0,
+    "label": "$40/day per campaign (6 campaigns = $240/day total, ~$7,200/month)"
+  },
+  "platforms": [
+    "meta",
+    "google_pmax"
+  ],
+  "locations": [
+    {
+      "name": "Egg Harbor City",
+      "address": "831 W White Horse Pike, Egg Harbor City, NJ 08215",
+      "phone": "(609) 804-9200",
+      "radius_miles": 7
+    },
+    {
+      "name": "Sea Girt",
+      "address": "519 Washington Blvd, Sea Girt, NJ 08750",
+      "phone": "(732) 449-0931",
+      "radius_miles": 7
+    },
+    {
+      "name": "Tinton Falls",
+      "address": "101 Stavbro Ln, Suite A, Tinton Falls, NJ 07724",
+      "phone": "(732) 454-3003",
+      "radius_miles": 7
+    }
+  ],
+  "landing_page_url": "https://www.autoimage.com/",
+  "campaign_brief_url": "https://docs.google.com/document/d/1l_-T9FIwin_ppg_D5IppNFD13ZwhuNltZhQQZwPEIHg/edit",
+  "campaign_brief_doc_id": "1l_-T9FIwin_ppg_D5IppNFD13ZwhuNltZhQQZwPEIHg",
+  "notes": "Mitchell instruction: Remote Start installs for Egg Harbor, Sea Girt, and Tinton Falls. Google and Meta. One campaign each: PMax for Google, website leads for Meta. $40/day per campaign ($80/day total). Shared ad copy between locations with specific 7mi radius distinctions. Full research for optimal targeting and ad copy.",
+  "campaign_architecture": {
+    "total_campaigns": 6,
+    "budget_per_campaign_daily": 40.0,
+    "total_daily_budget": 240.0,
+    "total_monthly_budget": 7200.0,
+    "campaigns": [
+      {
+        "platform": "meta",
+        "location": "Egg Harbor City",
+        "daily_budget": 40.0,
+        "radius_miles": 7
+      },
+      {
+        "platform": "meta",
+        "location": "Sea Girt",
+        "daily_budget": 40.0,
+        "radius_miles": 7
+      },
+      {
+        "platform": "meta",
+        "location": "Tinton Falls",
+        "daily_budget": 40.0,
+        "radius_miles": 7
+      },
+      {
+        "platform": "google_pmax",
+        "location": "Egg Harbor City",
+        "daily_budget": 40.0,
+        "radius_miles": 7
+      },
+      {
+        "platform": "google_pmax",
+        "location": "Sea Girt",
+        "daily_budget": 40.0,
+        "radius_miles": 7
+      },
+      {
+        "platform": "google_pmax",
+        "location": "Tinton Falls",
+        "daily_budget": 40.0,
+        "radius_miles": 7
+      }
+    ]
+  }
+}

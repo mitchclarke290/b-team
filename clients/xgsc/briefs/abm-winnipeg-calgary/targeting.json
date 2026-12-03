@@ -1,0 +1,576 @@
+{
+  "client_slug": "xgsc",
+  "flight_slug": "abm-winnipeg-calgary",
+  "geo_needs_confirmation": true,
+  "special_ad_category": "NONE",
+  "client_description": "Business owners and other people who decide on IT, age 40 and older, at companies of about 10 or more people in Winnipeg and Calgary. This flight is for businesses only. The lead is a request for a free IT security assessment, with 60 days of free IT support as the trial. Standard ads run Monday through Thursday. People who already visited the site, watched a video, or engaged with an ad can also be reached on the weekend.",
+  "client_description_table": {
+    "age_range": [
+      "40 and older"
+    ],
+    "gender": [
+      "All"
+    ],
+    "income": [
+      "Business owners who approve the company's IT spending"
+    ],
+    "geo_targets": [
+      "Winnipeg",
+      "Calgary"
+    ],
+    "interests_behaviors": [
+      "Owners and other decision-makers at companies of about 10 or more people",
+      "Businesses looking for an IT security assessment and day-to-day IT support"
+    ],
+    "exclusions": [
+      "Consumers and home technology buyers",
+      "Cities outside Winnipeg and Calgary"
+    ],
+    "notes": [
+      "Free IT security assessment and 60 days of free IT support.",
+      "Standard ads run Monday through Thursday. People who already visited the site, watched a video, or engaged with an ad can also be reached on the weekend.",
+      "Everyday language: an IT security assessment and a review of the company's IT security posture."
+    ]
+  },
+  "audience_packages": [
+    {
+      "name": "Winnipeg and Calgary Owners",
+      "platforms": [
+        "google_search",
+        "google_pmax"
+      ],
+      "rationale": "One prospecting package for Google Search and PMax. At $50 CAD a day the flight stays on one owner audience across both cities."
+    },
+    {
+      "name": "Assessment Retargeting",
+      "platforms": [
+        "meta"
+      ],
+      "rationale": "Meta only. People who already visited the site, watched a video, or engaged with an ad. This is the audience that may run on weekends."
+    }
+  ],
+  "shared": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "Winnipeg and Calgary Owners"
+      },
+      {
+        "name": "Assessment Retargeting"
+      }
+    ]
+  },
+  "google": {
+    "status": "ok",
+    "campaign_types": {
+      "search": true,
+      "pmax": true,
+      "dgen": false,
+      "youtube": false
+    },
+    "pmax_note": "Audience signals are guidance, not a hard cap.",
+    "search": {
+      "status": "ok",
+      "ad_groups": [
+        "Winnipeg and Calgary Owners"
+      ],
+      "mode": "observation"
+    },
+    "pmax": {
+      "status": "ok",
+      "asset_groups": [
+        {
+          "asset_group": "Winnipeg and Calgary Owners",
+          "audience_package": "Winnipeg and Calgary Owners"
+        }
+      ]
+    },
+    "audiences": [
+      {
+        "name": "Winnipeg and Calgary Owners",
+        "display_name": "Winnipeg and Calgary Owners",
+        "campaign_types": [
+          "search",
+          "pmax"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55\u201364"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          },
+          {
+            "id": "AGE_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41\u201350%"
+          },
+          {
+            "id": "INCOME_RANGE_0_50",
+            "label": "Lower 50%"
+          },
+          {
+            "id": "INCOME_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "geo_targets": [
+          {
+            "label": "Winnipeg, Manitoba",
+            "mode": "city",
+            "presence": "PRESENCE"
+          },
+          {
+            "label": "Calgary, Alberta",
+            "mode": "city",
+            "presence": "PRESENCE"
+          }
+        ],
+        "geo_needs_confirmation": true,
+        "interests_behaviors": [
+          {
+            "id": "detailed_demographics/employment_primarily_search_network/company_size_small_employer_1-249_employees",
+            "label": "Company Size: Small Employer (1-249 employees)"
+          },
+          {
+            "id": "in_market/business_services/business_technology_enterprise_software",
+            "label": "Business Technology (Enterprise Software)"
+          },
+          {
+            "id": "in_market/software/antivirus_security",
+            "label": "Antivirus & Security"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/business_professionals",
+            "label": "Business Professionals"
+          },
+          {
+            "id": "affinity/news_politics/avid_business_news_readers",
+            "label": "Avid Business News Readers"
+          }
+        ],
+        "custom_audiences": [
+          "Site visitors",
+          "Video viewers",
+          "People who engaged with the ads"
+        ],
+        "exclusions": [
+          "Consumers and home technology buyers",
+          "Cities outside Winnipeg and Calgary"
+        ],
+        "search_history_seed": [
+          "it security assessment winnipeg",
+          "it security assessment calgary",
+          "free it security assessment for business",
+          "it security posture review",
+          "small business cybersecurity assessment",
+          "cyber security review for a small company",
+          "managed it services winnipeg",
+          "managed it services calgary",
+          "managed it support winnipeg",
+          "business it support winnipeg",
+          "business it support calgary",
+          "outsourced it winnipeg",
+          "outsourced it calgary",
+          "it company for small business winnipeg",
+          "it company for small business calgary",
+          "microsoft 365 support for business",
+          "google workspace support for small business",
+          "business email security",
+          "email security for small business",
+          "network protection for a small office",
+          "small business backup and monitoring",
+          "cyber insurance requirements for small business",
+          "cyber insurance security questionnaire",
+          "it budget planning for small business",
+          "it support for a 10 person company",
+          "business owner it help",
+          "local it partner winnipeg",
+          "local it partner calgary",
+          "help desk for small business",
+          "co-managed it for small business",
+          "security review before insurance renewal",
+          "smb it security assessment",
+          "winnipeg it consultant for business",
+          "calgary it consultant for business",
+          "evident it winnipeg",
+          "hub technology solutions",
+          "exchange technology services winnipeg",
+          "constant c technology group",
+          "campfire managed it winnipeg",
+          "causmx calgary it",
+          "frontier solutions calgary",
+          "long view systems calgary",
+          "wbm technologies managed it",
+          "f12 managed it manitoba",
+          "xcalate managed it winnipeg",
+          "365 technologies winnipeg",
+          "prairie cyber security winnipeg",
+          "ispark it assessment calgary",
+          "teckpath managed it",
+          "solutions it manitoba",
+          "gam tech managed services",
+          "sirkit managed it winnipeg",
+          "nucleus networks calgary",
+          "fusion it solutions calgary",
+          "alt-tech western canada it",
+          "sysgen calgary it",
+          "free it support trial for business",
+          "ransomware protection for small business",
+          "business antivirus for the office",
+          "it downtime for a small business",
+          "canadian centre for cyber security small business",
+          "avenir it winnipeg",
+          "practical information management winnipeg",
+          "403tech calgary managed it"
+        ],
+        "browsing_history_seed": [
+          "https://techespresso.ca/business-tech-support-winnipeg-02.html",
+          "https://join.assiniboiachamber.ca/list/member/artful-it-services-707",
+          "https://evidentit.ca/about",
+          "https://www.hub.ca/about",
+          "https://www.exchangetech.ca/",
+          "https://www.constantc.com/",
+          "https://www.campfire.ca/locations/winnipeg",
+          "https://causmx.com/managed-it-services-calgary",
+          "https://frontiersolutions.ca/",
+          "https://www.longviewsystems.com/contact/",
+          "https://www.wbm.ca/",
+          "https://f12.net/locations/manitoba/",
+          "https://teckpath.com/about-us/",
+          "https://isparksolutions.com/assessment/",
+          "https://www.solutionsit.ca/",
+          "https://practicalinformationmanagement.com/",
+          "https://www.gamtech.ca/about",
+          "https://www.sirkit.ca/managed-it-services-winnipeg",
+          "https://www.403tech.com/",
+          "https://avenirit.com/",
+          "https://www.prairiecybersecurity.com/about",
+          "https://xcalate.com/",
+          "https://www.365tech.ca/",
+          "https://yournucleus.ca/calgary/",
+          "https://fusionitsolutions.net/",
+          "https://alt-tech.ca/",
+          "https://sysgen.ca/locations/",
+          "https://www.cyber.gc.ca/en/small-medium-businesses",
+          "https://www.ibc.ca/news-insights/in-focus/does-your-small-business-qualify-for-cyber-insurance"
+        ]
+      },
+      {
+        "name": "ABM \u2014 WestMat (Calgary HQ)",
+        "display_name": "ABM \u2014 WestMat (Calgary HQ)",
+        "campaign_types": [
+          "search",
+          "pmax"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55\u201364"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          },
+          {
+            "id": "AGE_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "geo_targets": [
+          {
+            "label": "1\u20133 km radius around 9115 52 Street SE, Calgary, AB (WestMat HQ)",
+            "mode": "radius"
+          },
+          {
+            "label": "Calgary, Alberta",
+            "mode": "city"
+          }
+        ],
+        "geo_needs_confirmation": false,
+        "interests_behaviors": [
+          {
+            "id": "detailed_demographics/employment_primarily_search_network/company_size_small_employer_1-249_employees",
+            "label": "Company Size: Small Employer (1-249 employees)"
+          },
+          {
+            "id": "detailed_demographics/employment_primarily_search_network/industry_construction",
+            "label": "Industry: Construction"
+          },
+          {
+            "id": "detailed_demographics/employment_primarily_search_network/industry_technology",
+            "label": "Industry: Technology"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/business_professionals",
+            "label": "Business Professionals"
+          },
+          {
+            "id": "affinity/news_politics/avid_business_news_readers",
+            "label": "Avid Business News Readers"
+          },
+          {
+            "id": "in_market/business_services/business_technology_enterprise_software",
+            "label": "Business Technology (Enterprise Software)"
+          },
+          {
+            "id": "in_market/business_services/business_technology_web_hosting",
+            "label": "Business Technology (Web Hosting)"
+          },
+          {
+            "id": "in_market/employment/it_technical_jobs",
+            "label": "IT & Technical Jobs"
+          }
+        ],
+        "custom_audiences": [
+          "Google Ads Website Visitors \u2014 Security Assessment LP (Past 90 Days)",
+          "Customer Match / ABM Account List \u2014 WestMat & 52 St SE Calgary Contacts"
+        ],
+        "exclusions": [
+          "Residential / consumer PC repair and home Wi-Fi shoppers",
+          "Forklift / equipment rental and parts shoppers",
+          "Job seekers / career & service inquiries",
+          "Regions outside Calgary, AB"
+        ],
+        "search_history_seed": [
+          "it security assessment winnipeg",
+          "it security assessment calgary",
+          "free it security assessment for business",
+          "it security posture review",
+          "small business cybersecurity assessment",
+          "cyber security review for a small company",
+          "managed it services winnipeg",
+          "managed it services calgary",
+          "managed it support winnipeg",
+          "business it support winnipeg",
+          "business it support calgary",
+          "outsourced it winnipeg",
+          "outsourced it calgary",
+          "it company for small business winnipeg",
+          "it company for small business calgary",
+          "microsoft 365 support for business",
+          "google workspace support for small business",
+          "business email security",
+          "email security for small business",
+          "network protection for a small office",
+          "small business backup and monitoring",
+          "cyber insurance requirements for small business",
+          "cyber insurance security questionnaire",
+          "it budget planning for small business",
+          "it support for a 10 person company",
+          "business owner it help",
+          "local it partner winnipeg",
+          "local it partner calgary",
+          "help desk for small business",
+          "co-managed it for small business",
+          "security review before insurance renewal",
+          "smb it security assessment",
+          "winnipeg it consultant for business",
+          "calgary it consultant for business",
+          "evident it winnipeg",
+          "hub technology solutions",
+          "exchange technology services winnipeg",
+          "constant c technology group",
+          "campfire managed it winnipeg",
+          "causmx calgary it",
+          "frontier solutions calgary",
+          "long view systems calgary",
+          "wbm technologies managed it",
+          "f12 managed it manitoba",
+          "xcalate managed it winnipeg",
+          "365 technologies winnipeg",
+          "prairie cyber security winnipeg",
+          "ispark it assessment calgary",
+          "teckpath managed it",
+          "solutions it manitoba",
+          "gam tech managed services",
+          "sirkit managed it winnipeg",
+          "nucleus networks calgary",
+          "fusion it solutions calgary",
+          "alt-tech western canada it"
+        ],
+        "browsing_history_seed": [
+          "https://www.westmat.com/",
+          "https://www.cyber.gc.ca/en/small-medium-businesses",
+          "https://techespresso.ca/business-tech-support-winnipeg-02.html",
+          "https://join.assiniboiachamber.ca/list/member/artful-it-services-707",
+          "https://evidentit.ca/about",
+          "https://www.hub.ca/about",
+          "https://www.exchangetech.ca/",
+          "https://www.constantc.com/",
+          "https://www.campfire.ca/locations/winnipeg",
+          "https://causmx.com/managed-it-services-calgary",
+          "https://frontiersolutions.ca/",
+          "https://www.longviewsystems.com/contact/",
+          "https://www.wbm.ca/",
+          "https://f12.net/locations/manitoba/",
+          "https://teckpath.com/about-us/",
+          "https://isparksolutions.com/assessment/",
+          "https://www.solutionsit.ca/",
+          "https://practicalinformationmanagement.com/",
+          "https://www.gamtech.ca/about",
+          "https://www.sirkit.ca/managed-it-services-winnipeg",
+          "https://www.403tech.com/",
+          "https://avenirit.com/",
+          "https://www.prairiecybersecurity.com/about",
+          "https://xcalate.com/",
+          "https://www.365tech.ca/",
+          "https://yournucleus.ca/calgary/",
+          "https://fusionitsolutions.net/",
+          "https://alt-tech.ca/",
+          "https://sysgen.ca/locations/",
+          "https://www.ibc.ca/news-insights/in-focus/does-your-small-business-qualify-for-cyber-insurance"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "status": "ok",
+    "build_mode": "retargeting_only",
+    "prospecting": "skipped",
+    "special_ad_category": "NONE",
+    "audiences": [
+      {
+        "name": "Assessment Retargeting",
+        "display_name": "Assessment Retargeting",
+        "age_min": 40,
+        "age_max": 65,
+        "age_range": [
+          {
+            "label": "40\u201365+"
+          }
+        ],
+        "gender": [
+          {
+            "id": 0,
+            "label": "All"
+          }
+        ],
+        "income": [
+          "All"
+        ],
+        "geo_targets": [
+          {
+            "label": "Winnipeg, Manitoba"
+          },
+          {
+            "label": "Calgary, Alberta"
+          }
+        ],
+        "interests_behaviors": [],
+        "custom_audiences": [
+          "Site visitors",
+          "Video viewers",
+          "People who engaged with the ads"
+        ],
+        "exclusions": [
+          "Consumers and home technology buyers",
+          "Cities outside Winnipeg and Calgary"
+        ],
+        "schedule": "May run on weekends. Standard ads stay Monday through Thursday."
+      }
+    ]
+  },
+  "youtube_content": {
+    "status": "skipped",
+    "topics": [],
+    "placements": [],
+    "video_keywords": [],
+    "nothing_else_found": false,
+    "flag": ""
+  },
+  "linkedin": {
+    "status": "skipped"
+  },
+  "lsa": {
+    "status": "skipped"
+  },
+  "tiktok": {
+    "status": "skipped"
+  }
+}

@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/uncle-mikes/briefs/heating-rewrite/BRIEF_MEMORY.md

@@ -1,0 +1,851 @@
+{
+  "vertical": "B2B managed IT and cybersecurity for small and mid-sized businesses",
+  "benchmark_vertical": "business_services",
+  "benchmark_note": "No cybersecurity row in benchmarks/cpc-cvr.json. Closest slug is business_services. Google historic CPC for this flight should still come from CID 283-822-8603; Meta has no account, so Meta falls back to the benchmark file.",
+  "offer": "Free IT security assessment (a plain-language review of the company's IT security posture), plus 60 days of free IT support. The confirmed site also sells day-to-day IT support, email and network protection, Microsoft 365, backup, and monitoring. Google Workspace was not found on the pages checked. A related site at xgsc.ca describes a Winnipeg data center, colocation, and internet exchange. This flight's customer-facing offer stays the assessment and the 60-day trial.",
+  "icp": "Owners and other decision-makers, generally 40+, at businesses with about 10 or more people in Winnipeg and Calgary. Strictly B2B. The buyer in CX notes is usually the owner. Preferred company size in CX is about 10-50 people (5 is acceptable). The security-assessment page says 1-50. Cover says 10+. Use the cover's 10+ until Mitchell says otherwise.",
+  "geo_from_site": "Published headquarters is the Grain Exchange Building, 560-167 Lombard Avenue, Winnipeg. xgsctech.ca footer postal code is R3B 3H8. xgsc.ca and its customer IT page print the same suite as R3B 0V3. xgsc.ca itself prints +1 (888) 276-2525, salesteam@xgsc.ca, and on the contact page also support@xgsc.ca. The Exchange District BIZ directory lists the same suite as R3B 0V3, links to xgsc.ca, and shows 18882762525 beside that block. That directory page was updated 2 Apr 2026. A different phone, 204-942-6716, appears later on the same directory page with the BIZ footer, so it is not recorded as XGSC's line. The thank-you page on xgsctech.ca prints 204-977-0170 and sales@xgsctech.ca. Marketing pages say Winnipeg and Calgary. No Calgary street address was found on the sites or in that directory. The contact page at /contact still shows a Wix placeholder (500 Terry Francine Street, San Francisco, info@mysite.com, and 123-456-7890). That is not a real office. PeeringDB's facility record for Global Server Center, organization The Exchange Group, lists 167 Lombard Ave, Suite 570, Winnipeg, MB R3B 0V3, and a website globalservercenter.ca that did not resolve on 23 Nov 2026. The live sites say Suite 560. Do not pick a suite number.",
+  "geo_needs_confirmation": true,
+  "recommended_geo_radius": {
+    "center": "Winnipeg and Calgary as two separate city targets",
+    "address": "Grain Exchange Building, 560-167 Lombard Ave, Winnipeg, MB. Postal code is published as R3B 3H8 on xgsctech.ca and as R3B 0V3 on xgsc.ca and the Exchange District BIZ directory. No Calgary street address is published.",
+    "miles": 0,
+    "rationale": "The brief already names Winnipeg and Calgary, so the included geo is those two cities, not a circle drawn around the Winnipeg office. The two cities are separate metros. A lead-list CSV for radii around specific business addresses was named on the cover and was not attached. Do not invent zips, business addresses, or a mileage ring to stand in for that list.",
+    "source": "packet.json geo; https://www.xgsctech.ca/ footer; https://www.xgsc.ca/customer/it-support; https://exchangedistrict.org/business-directory/the-exchange-global-server-centre/; cover note in BRIEF_MEMORY.md"
+  },
+  "competitive_radius": {
+    "label": "City and metro for local SMB IT, plus regional and national firms that sell into Winnipeg and Calgary. Not one mileage circle around the Grain Exchange.",
+    "source": "iSpark describes Calgary and the surrounding area (https://isparksolutions.com/). CAUSMX describes Calgary businesses (https://causmx.com/managed-it-services-calgary). Frontier Solutions is a Calgary firm since 1995 (https://frontiersolutions.ca/). Campfire says it serves Winnipeg, Calgary, and the GTHA (https://www.campfire.ca/locations/winnipeg). ETS, HUB, and Constant C describe Winnipeg or Manitoba. Long View, WBM, and F12 publish multi-city footprints."
+  },
+  "client_size_proxy": "Public footprint only. One published Winnipeg suite, a Wix marketing site, and a sister site for data center and Manitoba IT support. No public employee count was found. CX intake says revenue about $20,000 CAD; that figure is not on the website and is not used as a verified headcount. Rankings below use published offices, geographic footprint, and scale claims relative to that single-address footprint.",
+  "tone": {
+    "adjectives": [
+      "plain-spoken",
+      "reassuring",
+      "local",
+      "practical",
+      "dependable",
+      "owner-facing",
+      "calm"
+    ],
+    "example_phrases": [
+      "Want to stop worrying about IT for good?",
+      "They want their systems to work, their information to be protected, and someone dependable to call when help is needed.",
+      "We explain technology in straightforward language and keep you informed throughout the process."
+    ],
+    "sources": [
+      "https://www.xgsctech.ca/",
+      "https://www.xgsctech.ca/about",
+      "CX notes in packet.json"
+    ],
+    "industry_register": "Local SMB IT sites talk to the owner, not the engineer. They use worry, downtime, a person who answers, and one partner who takes the IT hat off the owner. HUB, Constant C, CAUSMX, Campfire, Frontier Solutions, Evident IT, and iSpark all do this. Larger firms (Long View, F12, Sirkit, WBM, GAM Tech) add awards, scale, and security programs. XGSC's own assessment and dark-web pages jump to fear and technical labels. The core site and the cover are the voice to follow. Do not import competitor slogans.",
+    "avoid_in_register": [
+      "penetration testing and attack-simulation language",
+      "devastating breach fear",
+      "award stacking the company has not published",
+      "calling XGSC an MSP in customer-facing lines",
+      "overseas-call-center attacks as a slogan"
+    ]
+  },
+  "proof_points": [
+    {
+      "claim": "Free IT security assessment with no system access required for the external domain check.",
+      "source": "https://www.xgsctech.ca/security-assessment"
+    },
+    {
+      "claim": "60 days of technology support at no cost and no obligation, stated on the assessment pages.",
+      "source": "https://www.xgsctech.ca/security-assessment"
+    },
+    {
+      "claim": "Homepage says guaranteed response in under one hour, with remote and onsite support.",
+      "source": "https://www.xgsctech.ca/"
+    },
+    {
+      "claim": "Plain-language services on the IT support page: assessments, endpoint protection, email security, network security, account protection, monitoring, awareness training, and dark-web exposure reviews.",
+      "source": "https://www.xgsctech.ca/it-support-winnipeg-calgary"
+    },
+    {
+      "claim": "Winnipeg phone 204-977-0170 and sales@xgsctech.ca on the thank-you page. Approver phone 305-337-7684 is Anup's contact in the packet, not the number printed as the business line.",
+      "source": "https://www.xgsctech.ca/thank-you"
+    },
+    {
+      "claim": "Sister site describes a Winnipeg data center, colocation, and internet exchange at the same Lombard Avenue suite. That differentiator is not on the cover landing page.",
+      "source": "https://www.xgsc.ca/data-center"
+    },
+    {
+      "claim": "xgsc.ca IT support page offers a 15-day free trial, which conflicts with the 60-day offer on xgsctech.ca. This flight uses 60 days.",
+      "source": "https://www.xgsc.ca/it-support-services-winnipeg-manitoba"
+    },
+    {
+      "claim": "xgsc.ca prints +1 (888) 276-2525 and salesteam@xgsc.ca. The contact page also prints support@xgsc.ca. xgsctech.ca thank-you page prints 204-977-0170 and sales@xgsctech.ca. The Exchange District directory repeats the 888 number beside the Lombard listing. Do not pick one phone or email for ads until Mitchell confirms.",
+      "source": "https://www.xgsc.ca/contact; https://www.xgsctech.ca/thank-you; https://exchangedistrict.org/business-directory/the-exchange-global-server-centre/"
+    },
+    {
+      "claim": "A third-party data-center page says XGSC lists Grain Exchange Building, 560-167 Lombard Avenue, Winnipeg, MB R3B 0V3. The same page header prints 167 Lombard Avenue, Winnipeg, Manitoba R3B 0T6 and 833-538-1100. That phone was not on the xgsc.ca pages checked. The page also names ISO 27001 and ISO 9001 and tells the reader to validate certifications with XGSC. Do not treat the ISO lines or R3B 0T6 as confirmed.",
+      "source": "https://www.datacenters.com/exchange-group-exchange-group-global-server-center-xgsc"
+    },
+    {
+      "claim": "PeeringDB facility 1558 is named Global Server Center, organization The Exchange Group, address 167 Lombard Ave, Suite 570, Winnipeg, MB R3B 0V3. The network AS21774 is named The Exchange Global Server Center, also known as XGSC. The record's website, globalservercenter.ca, did not resolve. Live XGSC pages say Suite 560. Wikipedia's Manitoba Internet Exchange page lists Global Server Centre, Suite 570, 167 Lombard Avenue, as one of four Winnipeg data centres. That sentence does not use the XGSC name. This is data-center identity, not the assessment offer.",
+      "source": "https://www.peeringdb.com/api/net?asn=21774; https://www.peeringdb.com/api/fac/1558; https://en.wikipedia.org/wiki/Manitoba_Internet_Exchange"
+    },
+    {
+      "claim": "xgsc.ca has a managed GPU hosting page for private AI workloads. It names Ollama, retrieval-augmented generation, and NVIDIA hardware. Not an offer for this flight.",
+      "source": "https://www.xgsc.ca/hosting-services"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Tech!Espresso",
+      "region": "Greater Winnipeg page; brand site also says on-site repair in Canada and the USA",
+      "size": "smaller",
+      "focus": "On-site repair for computers, servers, networks, printers, and POS. Narrower than a managed IT and security practice. Size proxy is service scope, not headcount.",
+      "source": "https://techespresso.ca/business-tech-support-winnipeg-02.html"
+    },
+    {
+      "name": "Artful IT Services",
+      "region": "Assiniboia / west Winnipeg chamber listing",
+      "size": "smaller",
+      "focus": "Chamber listing says fully managed IT for small businesses. It names Paul Thorkelson as technical manager. No company website resolved at artfulit.ca. Included only from the chamber page.",
+      "source": "https://join.assiniboiachamber.ca/list/member/artful-it-services-707"
+    },
+    {
+      "name": "Evident IT",
+      "region": "Winnipeg",
+      "size": "smaller",
+      "focus": "Local managed IT. About page names five roles: president (also titled CEO and janitor), service manager, system administrator, and two help-desk technicians. Homepage says the team is Winnipeg-based and not outsourced, with all-in pricing. One Canada Google text ad, last shown 1 Jun 2026, sells trusted managed IT in Winnipeg that keeps the business secure and running.",
+      "source": "https://evidentit.ca/about"
+    },
+    {
+      "name": "HUB Technology Solutions",
+      "region": "Winnipeg, Manitoba. Live ad also has a Brandon sitelink.",
+      "size": "same",
+      "focus": "Local IT partner since 1991 (homepage says 35 years). Plain-language, owner-worry positioning. About one active Google ad.",
+      "source": "https://www.hub.ca/about"
+    },
+    {
+      "name": "Exchange Technology Services",
+      "region": "Winnipeg",
+      "size": "same",
+      "focus": "Managed IT, help desk, backup, and a claim to be the only security operations centre in Manitoba. Offers a free IT assessment. No Google advertiser row found for the name.",
+      "source": "https://www.exchangetech.ca/"
+    },
+    {
+      "name": "Constant C Technology Group",
+      "region": "Winnipeg, Stonewall, and Steinbach",
+      "size": "same",
+      "focus": "Manitoba SMB managed IT for 40+ years. Says technicians speak human, not geek, and promises a callback within 60 minutes. More established than XGSC's public footprint, still a provincial SMB firm rather than a national one.",
+      "source": "https://www.constantc.com/"
+    },
+    {
+      "name": "Campfire",
+      "region": "Winnipeg, Calgary, and the GTHA",
+      "size": "same",
+      "focus": "Managed IT for Apple and Windows. The Winnipeg page says it serves Winnipeg, Calgary, and the GTHA, and that it is an Apple Premium Technical Partner. It offers stress-free support for businesses from about 10 people toward 100. Closest published geo overlap with this flight.",
+      "source": "https://www.campfire.ca/locations/winnipeg"
+    },
+    {
+      "name": "CAUSMX Technologies",
+      "region": "Calgary. A Google local-services ad lists 23 Sunpark Dr SE.",
+      "size": "same",
+      "focus": "Flat-rate managed IT with 24/7 monitoring and a plain-English review. The Calgary page shows a 4.9/5 end-user satisfaction rating. Its description also says a Canadian-owned team, 10+ years, and a 4.9-star Google rating. Google Ads Transparency shows 12 Canada ads. One local-services unit, last shown 23 Nov 2026, lists 23 Sunpark Dr SE and a free IT review. That street address was not on the Calgary service page fetched here. The same unit is printing empty rating, distance, and hours tokens.",
+      "source": "https://causmx.com/managed-it-services-calgary"
+    },
+    {
+      "name": "Frontier Solutions",
+      "region": "Calgary",
+      "size": "same",
+      "focus": "Calgary outsourced IT since 1995. Homepage says the team lives in Calgary, avoids geek speak, aims to handle everyday issues in under an hour and emergencies in 15 minutes, and offers a 90-day money-back guarantee. About page says they have helped hundreds of clients. Google shows about 6 Canada ads. One text ad, last shown 2 Feb 2026, says managed IT near Calgary and repeats the 90-day guarantee.",
+      "source": "https://frontiersolutions.ca/"
+    },
+    {
+      "name": "Long View Systems",
+      "region": "Calgary headquarters, plus Edmonton, Vancouver, Toronto, and US offices",
+      "size": "bigger",
+      "focus": "Multi-city technology firm. Contact page lists Calgary, Toronto, Denver, Edmonton, Vancouver, and other offices. Enterprise register: assessments, managed infrastructure, security and compliance. No Google advertiser row for the name in Canada.",
+      "source": "https://www.longviewsystems.com/contact/"
+    },
+    {
+      "name": "WBM Technologies",
+      "region": "Saskatoon, Vancouver, Calgary, Regina, Winnipeg, Edmonton, Fort McMurray, Victoria, and Las Vegas",
+      "size": "bigger",
+      "focus": "Managed IT across western Canada. Homepage says it was named an Elite 150 managed service provider for 2026 and cites more than 75 years.",
+      "source": "https://www.wbm.ca/"
+    },
+    {
+      "name": "F12",
+      "region": "Canada, including a Manitoba page. Founded 1992.",
+      "size": "bigger",
+      "focus": "National managed IT and cybersecurity. The Manitoba page says F12 was founded in 1992 and grew from a basement startup into a coast-to-coast MSP. About 33 Google ads in Canada.",
+      "source": "https://f12.net/locations/manitoba/"
+    }
+  ],
+  "competitors_reviewed_not_listed": [
+    {
+      "name": "TeckPath",
+      "note": "Calgary MSP founded in 2012, about page also says Toronto. Same-or-larger local peer. Left out of the capped same-size list.",
+      "source": "https://teckpath.com/about-us/"
+    },
+    {
+      "name": "iSpark Solutions",
+      "note": "Calgary and surrounding area. The assessment page offers a plain-English report in about two weeks and prices that review at $1,500, free for Calgary businesses. A Canada Google search for iSpark on 23 Nov 2026 returned unrelated Spark and Park advertisers, not isparksolutions.com.",
+      "source": "https://isparksolutions.com/assessment/"
+    },
+    {
+      "name": "SolutionsIT",
+      "note": "Manitoba managed IT, site says over 37 years. Established local peer.",
+      "source": "https://www.solutionsit.ca/"
+    },
+    {
+      "name": "Practical Information Management",
+      "note": "Winnipeg and Manitoba, 30+ years, local and independent SMB IT. Not smaller than XGSC on that longevity claim.",
+      "source": "https://practicalinformationmanagement.com/"
+    },
+    {
+      "name": "GAM Tech",
+      "note": "Canadian MSP since 2012, site says 8 offices across 4 provinces and clients of 20 to 500 users. Larger footprint.",
+      "source": "https://www.gamtech.ca/about"
+    },
+    {
+      "name": "Sirkit",
+      "note": "Western Canada managed IT and cybersecurity, MSP501 mentions on its Winnipeg page. Larger footprint. Google Ads Transparency shows about 4 Canada ads. Opened creative CR14294719070346412033 is an Edmonton local-services unit, 4.9 from 73 reviews, last shown 29 May 2026.",
+      "source": "https://www.sirkit.ca/managed-it-services-winnipeg"
+    },
+    {
+      "name": "403Tech",
+      "note": "Managed IT across Calgary, Edmonton, and Vancouver. Broader than a single city.",
+      "source": "https://www.403tech.com/"
+    },
+    {
+      "name": "Avenir IT",
+      "note": "Winnipeg MSP site says more than 100 local businesses have switched. Larger client-count claim than anything XGSC publishes.",
+      "source": "https://avenirit.com/"
+    },
+    {
+      "name": "BEONTRACK",
+      "note": "Checked and set aside. The site is SAP, ERP, and engineering consulting, not local SMB managed IT.",
+      "source": "https://www.beontrack.ca/"
+    },
+    {
+      "name": "Prairie Cyber Security",
+      "note": "Winnipeg security firm. About page says it serves organizations from 10 to 250 people, so it is not clearly smaller than XGSC. No Google advertiser row. Kept out of the same-size cap.",
+      "source": "https://www.prairiecybersecurity.com/about"
+    },
+    {
+      "name": "Xcalate Inc.",
+      "note": "Winnipeg address 100-605 Des Meurons Street, R2H 2R1. Homepage says enterprise-grade IT for teams of 1 to 100+ and that its people average 10+ years. Same local band as the six already listed, so left off the capped same-size set. Google Ads Transparency shows one Canada image ad, last shown 15 Jul 2026: Managed IT Services Winnipeg, with a request for a local service call or online request.",
+      "source": "https://xcalate.com/",
+      "ad": "https://adstransparency.google.com/advertiser/AR13023620475438235649/creative/CR15090341695843205121?region=CA"
+    },
+    {
+      "name": "365 Technologies",
+      "note": "Winnipeg, serving Manitoba and Saskatchewan SMBs. Worry-Free IT positioning for SMBs. Large active Google ad footprint (search showed about 200 ads; the advertiser page showed 99). Manitoba Inc. profiled the firm as a local provider focused on keeping businesses running. Moved out of the same-size cap so a Calgary peer could be listed. Still a live Google advertiser.",
+      "source": "https://www.365tech.ca/"
+    },
+    {
+      "name": "Nucleus Networks",
+      "note": "Calgary page lists Suite 500, 602 12 Avenue SW, and says 90+ Canadian pros, with operations in Victoria, Vancouver, Prince George, Calgary, and Toronto. Broader than this flight's same-size set.",
+      "source": "https://yournucleus.ca/calgary/"
+    },
+    {
+      "name": "Fusion IT Solutions",
+      "note": "Calgary managed IT for small businesses, including the surrounding area. Homepage prints Unit 1231, 3730 108 Ave NE, Calgary, AB T6N 1V9. No founding year or headcount on that page, so it was not ranked into the capped same-size set.",
+      "source": "https://fusionitsolutions.net/"
+    },
+    {
+      "name": "Alt-Tech",
+      "note": "Homepage leads with human-centered IT in Edmonton and across Western Canada, not a Calgary-only shop. Phone on the page is (587) 870-2674. Left out of the Calgary size ranking.",
+      "source": "https://alt-tech.ca/"
+    },
+    {
+      "name": "SysGen",
+      "note": "Locations page says Calgary, Edmonton, Red Deer, Salmon Arm, and the Okanagan. Homepage says 30+ years and a dedicated team rather than a call centre. Multi-city Alberta and BC footprint, so not added to the capped same-size or bigger sets.",
+      "source": "https://sysgen.ca/locations/"
+    }
+  ],
+  "ad_library_searches": [
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US",
+      "query": "XGSC Technology",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "US search returned advertiser-table headers and no XGSC row. A separate US query for managed IT services returned unrelated US companies."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/advertiser/AR08814133379499819009?region=CA",
+      "query": "XGSC",
+      "hits": 19,
+      "nothing_else_found": false,
+      "note": "Canada. XGSC Inc., verified, websites xgsc.ca and xgsctech.ca. Advertiser page showed 19 ads. Several creatives last shown 20-23 Nov 2026."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=CA",
+      "query": "365 Technologies",
+      "hits": 99,
+      "nothing_else_found": false,
+      "note": "365 Technologies Inc., Canada. Search snippet said about 200 ads. The advertiser page AR14828945253154684929 showed 99 ads, including a recheck on the evening of 23 Nov 2026."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/advertiser/AR08355472121152929793?region=CA",
+      "query": "F12",
+      "hits": 33,
+      "nothing_else_found": false,
+      "note": "F12.NET INC., Canada, about 33 ads. One text ad was marked funded by Cult Collective Ltd."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/advertiser/AR08096150276517396481?region=CA",
+      "query": "Constant C",
+      "hits": 8,
+      "nothing_else_found": false,
+      "note": "CONSTANT C INCORPORATED, Canada, about 8 ads."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/advertiser/AR16882840739141124097?region=CA",
+      "query": "HUB Technology",
+      "hits": 1,
+      "nothing_else_found": false,
+      "note": "HUB Technology Solutions, Canada, about 1 ad. Other HUB name collisions were ignored."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/advertiser/AR15813877753452691457?region=CA",
+      "query": "Sirkit",
+      "hits": 4,
+      "nothing_else_found": false,
+      "note": "SIRKit Ltd., Canada, about 4 ads."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=CA",
+      "query": "Exchange Technology Services",
+      "hits": 0,
+      "nothing_else_found": true
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=CA",
+      "query": "Avenir IT",
+      "hits": 0,
+      "nothing_else_found": true
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=CA",
+      "query": "Long View Systems",
+      "hits": 0,
+      "nothing_else_found": true
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=CA",
+      "query": "Prairie Cyber",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Rechecked 23 Nov 2026. The Canada advertiser table had no row."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=CA",
+      "query": "TeckPath",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Website teckpath.com appeared under websites. No advertiser row was in the result block."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=CA&q=XGSC%20Technology&search_type=keyword_unordered&media_type=all",
+      "query": "XGSC Technology",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Canada search. Rechecked the evening of 23 Nov 2026: No ads match your search criteria."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=CA&q=xgsctech&search_type=keyword_unordered&media_type=all",
+      "query": "xgsctech",
+      "hits": 0,
+      "nothing_else_found": true
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=CA&q=XGSC&search_type=keyword_unordered&media_type=all",
+      "query": "XGSC",
+      "hits": 2,
+      "nothing_else_found": true,
+      "note": "About 2 inactive ads. Both were unrelated baby-product ads, not XGSC Technology."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=%22managed%20IT%20support%22&search_type=keyword_exact_phrase&media_type=all",
+      "query": "\"managed IT support\"",
+      "hits": 23,
+      "nothing_else_found": false,
+      "note": "United States exact phrase. About 23 results. One active example is CATS Technology Solutions Group, Library ID 1334820835503482."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=free%20IT%20security%20assessment&search_type=keyword_unordered&media_type=all",
+      "query": "free IT security assessment",
+      "hits": 1,
+      "nothing_else_found": false,
+      "note": "Broad US keyword set. A relevant inactive example is eSudo Technology Solutions. An exact-phrase US search for IT security assessment returned about 1 result (Cybeneers), an inactive ad with a missing-disclaimer notice and no usable message."
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?keywords=XGSC",
+      "query": "XGSC",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Cloudflare blocked linkedin.com from this browser on 2026-11-23, including a retry for managed IT. The search field could not be used."
+    },
+    {
+      "library": "tiktok",
+      "url": "https://library.tiktok.com/ads?region=GB",
+      "query": "XGSC; cybersecurity; managed IT",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "The library's support-regions API does not include the US or Canada. It lists EU/EEA countries, the UK, Switzerland, Brazil, and Turkey. UK searches over roughly 180 days showed Total ads 0. One page also printed a shape-verification prompt. A later UK search for XGSC, dated about 23 Oct 2026 through 23 Nov 2026, also showed Total ads 0. Zero is not proof the vertical never advertises on TikTok, and Canada is not a supported library region."
+    },
+    {
+      "library": "pinterest",
+      "url": "https://ads.pinterest.com/ads-repository/",
+      "query": "XGSC",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Advertiser-name search for XGSC returned No results match your search criteria. On 23 Nov 2026 the country select had 30 options and no Canada or United States: Austria through Turkey, plus Brazil. France is the default. A search for Frontier Solutions, a verified Canadian Google advertiser, also returned no results on that default view. The default page itself did show ads from other advertisers, so the repository is working. It is not a Canada keyword library."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/advertiser/AR17690702432293617665?region=CA",
+      "query": "Evident IT",
+      "hits": 1,
+      "nothing_else_found": false,
+      "note": "Evident IT, verified, Canada, website evidentit.ca. One text ad. Last shown 1 Jun 2026."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/advertiser/AR13023620475438235649?region=CA",
+      "query": "Xcalate",
+      "hits": 1,
+      "nothing_else_found": false,
+      "note": "Xcalate Inc, verified, Canada, website xcalate.com. One image ad with 3 variations. Last shown 15 Jul 2026."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=CA&q=%22managed%20IT%20support%22&search_type=keyword_exact_phrase&media_type=all",
+      "query": "\"managed IT support\"",
+      "hits": 4,
+      "nothing_else_found": false,
+      "note": "Canada exact phrase, 23 Nov 2026. About 4 results. One active ad is DOIT Consultants, Library ID 4434050160178758, started 10 Nov 2026. The card does not name Winnipeg or Calgary. Two inactive cards are Prestige Dealer Alliance (a multi-vendor comparison pitch) and a generic IT Company page."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=CA&q=Xcalate&search_type=keyword_unordered&media_type=all",
+      "query": "Xcalate",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Canada keyword search on 23 Nov 2026: No ads match your search criteria."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/advertiser/AR10456142395153055745?region=CA",
+      "query": "Frontier Solutions",
+      "hits": 6,
+      "nothing_else_found": false,
+      "note": "Frontier Solutions, verified, Canada, about 6 ads. Opened creative uses frontiersolutions.ca/managed-it and is funded by Frontier Solutions Inc. Last shown 2 Feb 2026."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CA&q=%22IT%20security%20assessment%22&search_type=keyword_exact_phrase&media_type=all",
+      "query": "\"IT security assessment\"",
+      "hits": 1,
+      "nothing_else_found": false,
+      "note": "Canada, active ads only, 23 Nov 2026. One result: The IT Communication Group Inc., Library ID 1888451332528448, started 18 Sep 2026, destination NETCOTECH.COM. The card does not name Winnipeg or Calgary."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/advertiser/AR18138172165508300801?region=CA",
+      "query": "CAUSMX",
+      "hits": 12,
+      "nothing_else_found": false,
+      "note": "CAUSMX Technologies Corp., verified, Canada, website causmx.com. Advertiser page showed 12 ads."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=CA",
+      "query": "campfire.ca",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Query campfire.ca on 23 Nov 2026 returned other Campfire advertisers (Campfire Circle, Campfire Software, resorts, and Campfire Technology LLC). None of the visible rows listed campfire.ca. Those ads are not this IT company."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=CA&q=CAUSMX&search_type=keyword_unordered&media_type=all",
+      "query": "CAUSMX",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Canada keyword search on 23 Nov 2026: No ads match your search criteria."
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=CA&q=%22Frontier%20Solutions%22&search_type=keyword_exact_phrase&media_type=all",
+      "query": "\"Frontier Solutions\"",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Canada exact phrase on 23 Nov 2026: No ads match your search criteria. An unordered keyword search was too broad to count."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=CA",
+      "query": "iSpark",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Canada search on 23 Nov 2026 returned unrelated Spark and Park advertisers (voispark.com, parking, dental, hotels). isparksolutions.com was not in the visible rows."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=CA",
+      "query": "Tech Espresso",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Canada search on 23 Nov 2026 showed the advertiser table with no row."
+    }
+  ],
+  "successful_ad_examples": [
+    {
+      "advertiser": "XGSC Inc.",
+      "platform": "Google",
+      "what_worked": "Live Canada ads put the city in the line and sell outsourced IT as a way to lower overhead, not as a technical test. One image says IT support in Winnipeg and names Calgary and Winnipeg. A video says stop hiring in-house tech. A text ad asks why hire a full internal team and uses sitelinks for IT support, small business IT support, 24/7 support, and IT consulting. Another text ad talks about fraudulent email in plain language. Display units also push a free dark-web scan, a leaked-password fear line, a 60-day trial, and internet exchange. One local-services unit, last shown 23 Nov 2026, prints the broken token {LOCATION(City):Calgary} in the headline Cybersecurity in {LOCATION(City):Calgary}, while the distance line on the same unit says Winnipeg and the address line says Grain Exchange Building. The body is a plain fraudulent-email line. Treat the city-and-overhead pattern as evidence of what is running. Do not carry the dark-web fear line, the broken token, or any penetration-testing language forward as this flight's approved message.",
+      "source": "https://adstransparency.google.com/advertiser/AR08814133379499819009/creative/CR07151123786245341185?region=CA"
+    },
+    {
+      "advertiser": "365 Technologies Inc.",
+      "platform": "Google",
+      "what_worked": "Text ad puts the city in the headline and promises reliable local IT support so the business can focus on growth, with contact and services sitelinks. The opened example is a Saskatoon URL, last shown 23 Nov 2026, which shows the pattern of one local page per city.",
+      "source": "https://adstransparency.google.com/advertiser/AR14828945253154684929/creative/CR06691560129499758593?region=CA"
+    },
+    {
+      "advertiser": "F12.NET INC.",
+      "platform": "Google",
+      "what_worked": "Text ad leads with proactive IT security and managed services for Canadian businesses, then sitelinks into cybersecurity, careers, and industry pages. National proof and a broad Canadian frame, which is a bigger-company register.",
+      "source": "https://adstransparency.google.com/advertiser/AR08355472121152929793/creative/CR12876636180489175041?region=CA"
+    },
+    {
+      "advertiser": "CONSTANT C INCORPORATED",
+      "platform": "Google",
+      "what_worked": "Image ad asks if you are searching for reliable IT support in Winnipeg and offers a free quote. City plus a simple next step. Last shown 30 Jun 2026.",
+      "source": "https://adstransparency.google.com/advertiser/AR08096150276517396481/creative/CR00045683204895539201?region=CA"
+    },
+    {
+      "advertiser": "HUB Technology Solutions",
+      "platform": "Google",
+      "what_worked": "Text ad says onsite services are available and that IT runs from setup through support, then asks for a call. Sitelinks include reliable IT services and IT services in Brandon. Last shown 22 Nov 2026.",
+      "source": "https://adstransparency.google.com/advertiser/AR16882840739141124097/creative/CR11258773617002938369?region=CA"
+    },
+    {
+      "advertiser": "CATS Technology Solutions Group",
+      "platform": "Meta",
+      "what_worked": "Active US ad tells the owner not to let IT disruptions hold them back, names recurring issues, slow support, and security concerns, and offers proactive protection. Plain outcome language, no technical test jargon.",
+      "source": "https://www.facebook.com/ads/library/?id=1334820835503482"
+    },
+    {
+      "advertiser": "eSudo Technology Solutions",
+      "platform": "Meta",
+      "what_worked": "Inactive US ad aimed at law-firm managers of 5-30 person offices. It promises a more secure, less stressful office, a two-minute quiz, and no hard sell. Useful pattern for a short, low-pressure assessment. The vertical is legal, not a Winnipeg peer.",
+      "source": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=free%20IT%20security%20assessment&search_type=keyword_unordered&media_type=all"
+    },
+    {
+      "advertiser": "Evident IT",
+      "platform": "Google",
+      "what_worked": "Text ad is a city service line: Winnipeg IT support, then trusted managed IT services in Winnipeg keeping the business secure and running. Last shown 1 Jun 2026. Same city-plus-outcome pattern as the larger local advertisers, from a smaller firm.",
+      "source": "https://adstransparency.google.com/advertiser/AR17690702432293617665/creative/CR12485174581750923265?region=CA"
+    },
+    {
+      "advertiser": "Xcalate Inc",
+      "platform": "Google",
+      "what_worked": "Image ad says Managed IT Services Winnipeg and asks the owner to request a local service online or by phone. Last shown 15 Jul 2026. City, service name, and a simple contact step.",
+      "source": "https://adstransparency.google.com/advertiser/AR13023620475438235649/creative/CR15090341695843205121?region=CA"
+    },
+    {
+      "advertiser": "DOIT Consultants",
+      "platform": "Meta",
+      "what_worked": "Active Canada ad says technology should help the business grow, not slow it down, then lists managed IT support, cybersecurity, cloud and network, and AI readiness in plain words, and asks for a consultation. The library card does not place the advertiser in Winnipeg or Calgary.",
+      "source": "https://www.facebook.com/ads/library/?id=4434050160178758"
+    },
+    {
+      "advertiser": "Frontier Solutions Inc",
+      "platform": "Google",
+      "what_worked": "Text ad says managed IT provider near Calgary, reliable IT support since 1995, and a 90-day guarantee. Sitelinks are city IT support, managed IT, and 24/7 business IT support. Last shown 2 Feb 2026. Calgary owner language with a longevity proof and a simple promise.",
+      "source": "https://adstransparency.google.com/advertiser/AR10456142395153055745/creative/CR07825341361460084737?region=CA"
+    },
+    {
+      "advertiser": "The IT Communication Group Inc.",
+      "platform": "Meta",
+      "what_worked": "Active Canada video ad asks for 50 business owners and offers a free IT security assessment, then says the review will show where the business may be exposed. That is the same owner-and-assessment shape as this flight. Do not copy the $4,000 value, the 50-business cap, or the backup, endpoint, and firewall checklist. XGSC does not publish those.",
+      "source": "https://www.facebook.com/ads/library/?id=1888451332528448"
+    },
+    {
+      "advertiser": "CAUSMX Technologies Corp.",
+      "platform": "Google",
+      "what_worked": "Local-services unit for Calgary managed IT, last shown 23 Nov 2026. It offers 24/7 monitoring, flat monthly pricing, and a free IT review. Useful shape for this flight: city, a simple monitoring promise, and a free review. Do not copy the 97.8% satisfaction line or the unfinished rating, distance, and hours tokens.",
+      "source": "https://adstransparency.google.com/advertiser/AR18138172165508300801/creative/CR15520042213051465729?region=CA"
+    }
+  ],
+  "industry_copy_angles": [
+    {
+      "angle": "Plain language for the owner",
+      "why_it_works": "Owners say they do not want a technical lecture. Local competitors build the whole pitch around being understood. The Cyber Centre's own small-business page frames the job as practical advice for protecting the business from cyber crime, which is the same owner-level register.",
+      "application_notes": "Customer-facing lines stay in everyday words: IT security assessment, a review of where the business is exposed, someone to call. Do not say penetration testing, attack simulation, or other lab jargon. That term is still on the live assessment page and was the lead of the separate year-end flight. It is not the approved message here.",
+      "source": "https://www.xgsctech.ca/about; https://www.hub.ca/about; https://www.constantc.com/; https://causmx.com/managed-it-services-calgary; https://evidentit.ca/; https://frontiersolutions.ca/; https://www.xgsctech.ca/IT-Consulting-Winnipeg-Calgary; https://www.cyber.gc.ca/en/small-medium-businesses",
+      "durable": true
+    },
+    {
+      "angle": "One local partner instead of several vendors",
+      "why_it_works": "The owner is tired of guessing who to call. XGSC's about page and ETS both contrast a single accountable team with a pile of vendors.",
+      "application_notes": "Use for Search and PMax. Keep it local to Winnipeg and Calgary. Do not claim a Calgary street office. Only the Winnipeg suite is published.",
+      "source": "https://www.xgsctech.ca/about; https://www.exchangetech.ca/",
+      "durable": true
+    },
+    {
+      "angle": "See the gaps before the next IT budget is locked",
+      "why_it_works": "The assessment page and Prairie both frame a review as a way to decide what to fix first and what can wait, so money is not spent in the wrong place. CX says buying is tied to fiscal-year planning and a 2-3 month cycle. Get Cyber Safe's small-business guide starts the same way: make a list of the devices and accounts the business already uses, and who can log in, before spending on a bigger program. iSpark's Calgary assessment page makes the same promise in plain English: in about two weeks the owner knows where the business is exposed, what is slowing the team down, and what to fix first, with no cost and no sales pressure.",
+      "application_notes": "This flight can use planning season in plain language. Do not reuse the page's penetration-testing headline. Do not promise that insurance claims will never be denied. The page says that, and it is too absolute. A live Canada Meta ad also sells a free IT security assessment to business owners. Use the shape, not that ad's price or scarcity line. The official guide's first step is a list, not a technical test. Keep the ad at that level. Do not copy iSpark's $1,500 value line.",
+      "source": "https://www.xgsctech.ca/security-assessment; https://www.prairiecybersecurity.com/security-assessments; packet CX notes; https://www.facebook.com/ads/library/?id=1888451332528448; https://www.getcybersafe.gc.ca/en/get-cyber-safes-quick-guide-cyber-security-small-business; https://isparksolutions.com/assessment/",
+      "durable": true
+    },
+    {
+      "angle": "Be ready for the cyber-insurance questions",
+      "why_it_works": "Insurance Bureau of Canada tells small-business owners that most property policies do not really cover cyber events, and that insurers ask about basics such as employee cyber-safety training. Official Canadian guidance also says a full enterprise control set is beyond what most organizations under 500 people can staff or fund, so a practical review is the realistic first step.",
+      "application_notes": "Talk about being ready for the insurer's questions and knowing what to fix first. Do not name control frameworks in the ad. Do not say a claim can never be denied. The virtual-CISO page says the firm can support insurance applications. Do not name that role in the ad.",
+      "source": "https://www.ibc.ca/news-insights/in-focus/does-your-small-business-qualify-for-cyber-insurance; https://www.cyber.gc.ca/en/guidance/baseline-cyber-security-controls-small-and-medium-organizations; https://www.xgsctech.ca/IT-Consulting-Winnipeg-Calgary",
+      "durable": true
+    },
+    {
+      "angle": "Keep the workday moving",
+      "why_it_works": "Downtime is how owners experience security and IT failure: lost time, a team that cannot work, a bill they did not plan. Homepage, CAUSMX, Campfire, and HUB use that frame. Manitoba Inc.'s Fall 2026 cover story on 365 Technologies says the firm exists to give a company the ability to operate without interruption. The national threat assessment addresses small, medium, and large organizations in the same persistent cybercrime environment, which supports a calm risk point without a scare headline.",
+      "application_notes": "Lead with the business staying open and the staff being able to work. Skip ransomware theatre.",
+      "source": "https://www.xgsctech.ca/; https://causmx.com/managed-it-services-calgary; https://www.campfire.ca/locations/winnipeg; https://manitoba-inc.ca/365-technologies-local-for-the-long-run/; https://evidentit.ca/; https://www.cyber.gc.ca/en/guidance/national-cyber-threat-assessment-2025-2026",
+      "durable": true
+    },
+    {
+      "angle": "A look that does not require handing over the network",
+      "why_it_works": "The assessment and dark-web pages both say no system access is required. That lowers the owner's fear of letting a stranger in.",
+      "application_notes": "Safe in lay language: we can start from the company domain, without logging into your systems. Do not describe the method as a penetration test.",
+      "source": "https://www.xgsctech.ca/security-assessment",
+      "durable": true
+    },
+    {
+      "angle": "Try the partnership before you hire it",
+      "why_it_works": "Sixty days of free support is the offer that lets an owner compare an outside team with hiring one person. The cost-benefit page makes that comparison. The dollar figures on that page are the site's own claim, not an independent benchmark.",
+      "application_notes": "Flight-specific. Use the 60-day trial from xgsctech.ca, not the 15-day trial on xgsc.ca. Do not repeat the $70,000 in-house salary figure unless Mitchell approves it. Do not say stop hiring in-house tech as if that were a sourced fact. It is a live ad line, not a proof point.",
+      "source": "https://www.xgsctech.ca/security-assessment; https://www.xgsctech.ca/free-it-cost-benefit-security-assessment; https://www.xgsc.ca/it-support-services-winnipeg-manitoba",
+      "durable": false
+    }
+  ],
+  "claims_ok": [
+    "Free IT security assessment",
+    "No system access is required to start the external domain review",
+    "60 days of IT support at no cost, as stated on xgsctech.ca",
+    "Homepage says guaranteed response in under one hour, remote and onsite",
+    "Winnipeg and Calgary are the markets named on the marketing site",
+    "Published contacts exist, but they disagree: xgsctech.ca thank-you uses 204-977-0170 and sales@xgsctech.ca; xgsc.ca uses +1 (888) 276-2525, salesteam@xgsc.ca, and support@xgsc.ca. Confirm before putting one in an ad.",
+    "Services in plain language: IT support, email security, Microsoft 365, backup, monitoring"
+  ],
+  "claims_avoid": [
+    "Penetration testing, pentest, or simulating attacks in any customer-facing line",
+    "End-to-end cybersecurity or compliance services as the lead. Those words are on the homepage beside the response-time line. This flight leads with a plain IT security assessment.",
+    "The year-end flight's penetration-testing lead. That flight is a different brief.",
+    "Insurance claims will never be denied",
+    "Since 1972 as a founding date. It appears on the homepage and is not repeated on the about page or on xgsc.ca.",
+    "A star rating or review count. None is published on xgsctech.ca or xgsc.ca. Do not borrow a competitor's rating.",
+    "Google Workspace as a named service. It was not on the pages checked. Microsoft 365 was.",
+    "Enterprise-grade integration layer or limitless system capability. That sentence is on the IT support page and reads like leftover template copy.",
+    "Trusted By Forward Thinking Organizations as written in the footer. The live footer misspells it Tursted and it is template copy.",
+    "An AI-of-Rules product. That label is in the site menu and the earlier crawl sent it to the contact page. It is not a named offer.",
+    "Active Calgary offices. The cost-benefit page says that. Only a Winnipeg street address is published.",
+    "Either postal code as the only correct one until someone confirms R3B 3H8 versus R3B 0V3. A data-center directory header also prints R3B 0T6 for 167 Lombard while the same page says XGSC lists R3B 0V3. Do not add that third code to an ad.",
+    "San Francisco address, info@mysite.com, and 123-456-7890 on /contact",
+    "Placeholder achievements on /home-1",
+    "$70,000 to $100,000 in-house IT cost, and reallocating $70,000 a year, unless Mitchell approves the number",
+    "15-day trial from xgsc.ca mixed with the 60-day offer",
+    "Virtual CISO or incident response as the lead offer. They are on the site. CX says they are not the current push.",
+    "Calling the company an MSP in ads. CX does not want that label. The site leads with technology support.",
+    "Data center, GPU, or internet exchange as the ad offer. The hosting page is a private AI pitch (Ollama, RAG, NVIDIA hardware). That is not the cover landing page and it is jargon.",
+    "B2C, consumer repair, or Vancouver",
+    "A pixel ID. Assume a pixel exists and do not invent one.",
+    "A made-up dollar value for the free assessment. One active Canada ad prices a similar review at $4,000. XGSC's pages do not.",
+    "Either phone or sales inbox as the only public contact. xgsc.ca prints +1 (888) 276-2525, salesteam@xgsc.ca, and support@xgsc.ca. xgsctech.ca prints 204-977-0170 and sales@xgsctech.ca.",
+    "Suite 560 versus Suite 570. Marketing pages say 560. PeeringDB says 570. Do not print a suite number in ads until Mitchell confirms."
+  ],
+  "client_description": "Reach business owners and other people who decide on IT, generally age 40 and older, at companies of about 10 or more people in Winnipeg and Calgary. This is business only. The lead we want is a request for a free IT security assessment, with 60 days of free IT support available as the trial. Standard ads run Monday through Thursday. People who already visited the site, watched a video, or engaged with an ad can be reached on the weekend as well. A list of specific business addresses for tighter radii was named and was not provided, so the working geography is the two cities until that list is confirmed. Keep the language plain.",
+  "audience_targeting_details": "B2B owners and decision-makers, 40+, companies of about 10 or more people, Winnipeg and Calgary. No consumers. No invented zip list. Meta is retargeting only.",
+  "audience_packages": [
+    {
+      "name": "Winnipeg and Calgary Owners",
+      "rationale": "One prospecting package for Google Search and PMax. At $50 CAD a day the flight cannot learn separate city campaigns or a second job title. The buyer is the owner."
+    },
+    {
+      "name": "Assessment Retargeting",
+      "rationale": "Meta only, and only people who already visited the site, watched a video, or engaged. No Meta prospecting package. A pixel is assumed. The homepage, assessment page, and thank-you page each include a Google Tag Manager container and do not include a Facebook pixel snippet in the page source, so the pixel may be loaded from inside Tag Manager. No pixel ID. This is the package that may run on weekends."
+    }
+  ],
+  "channel_recommendations": [
+    {
+      "channel": "LinkedIn",
+      "suggested_budget": "Do not fund this from the $50 CAD/day. If Mitchell wants a test, give it a separate daily budget. Metadata's 2025 B2B sample, spend-weighted across 138 advertisers, was about $9.39 USD per click and about $202 USD per lead. The median advertiser in that sample paid about $376 USD per lead.",
+      "rationale": "The cover ICP is owners and executives at 10-plus-person companies, which is the audience LinkedIn can name by job. Search and PMax still have to carry this $50 flight. At the published click cost, LinkedIn would leave only a handful of clicks a day and would starve the Google campaigns. The LinkedIn ad library could not be searched from this session because Cloudflare blocked the site.",
+      "source": "https://www.digitalapplied.com/blog/linkedin-ads-benchmarks-2026-cpc-ctr-cvr-industry (Metadata 2025 benchmarks, page updated 21 Oct 2026); packet ICP"
+    }
+  ],
+  "non_catalog_targeting_clues": [
+    {
+      "platform": "meta",
+      "labels": [
+        "Site visitors",
+        "Video viewers",
+        "People who engaged with the ads"
+      ],
+      "source": "Mitchell 2026-11-23 in packet.json. Retargeting only. No interest catalog picks. No pixel ID. Homepage, assessment, and thank-you HTML on 23 Nov 2026 had a Tag Manager container and no Facebook pixel snippet in the source.",
+      "nothing_else_found": false
+    },
+    {
+      "platform": "google",
+      "labels": [
+        "Winnipeg",
+        "Calgary"
+      ],
+      "source": "Cover and packet. City targets only. No zip list and no address radii until the lead-list CSV arrives. Catalog in-market and affinity IDs were not selected in this research step.",
+      "nothing_else_found": false
+    }
+  ],
+  "landing_pages": [
+    {
+      "url": "https://www.xgsctech.ca/security-assessment",
+      "angle": "Cover landing page. Free assessment before 2027 IT planning, plus 60 days of support. Form asks for domain, full name, phone, and email.",
+      "form_quality": "strong",
+      "use_now": true,
+      "cpc_lp_suggested": true,
+      "note": "Use this URL because it is the cover page and the form is real. The page copy contradicts the brief: it leads with penetration testing and says insurance claims are never denied. The HTML title is XGSC - Security Assessmets, with Assessments misspelled. At $50 CAD/day do not add a second destination. Prefer a lay-language rewrite of this same URL before spend. The form does not ask for company name, which an ABM lead would want."
+    },
+    {
+      "url": "https://www.xgsctech.ca/Free-60-day-IT-Support",
+      "angle": "Intake form with lay service choices, including a free cybersecurity assessment and a free 60-day trial. Asks for name, phone, and company.",
+      "form_quality": "strong",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "Closer to the allowed language than the cover page, but a second URL is too many at this budget. Hold it unless the assessment page cannot be rewritten."
+    },
+    {
+      "url": "https://www.xgsctech.ca/free-it-cost-benefit-security-assessment",
+      "angle": "In-house hire versus an outside team, plus the 60-day trial.",
+      "form_quality": "strong",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "Also uses penetration-testing language and unsourced $70k figures, and it claims active Calgary offices."
+    },
+    {
+      "url": "https://www.xgsctech.ca/free-dark-web-scan-assessment",
+      "angle": "Leaked-password fear and a domain check.",
+      "form_quality": "strong",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "Fear-led. The headline is about one leaked password wiping out the business. A FAQ question still says penetration testing. Not a clean backup URL for this flight."
+    },
+    {
+      "url": "https://www.xgsctech.ca/it-support-winnipeg-calgary",
+      "angle": "Service menu in plain language. No form.",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://www.xgsctech.ca/contact",
+      "angle": "General contact.",
+      "form_quality": "weak",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "The HTML title is AI of Rules | My Site 5. The headquarters block is still the Wix placeholder: 500 Terry Francine Street, San Francisco, info@mysite.com, 123-456-7890, and a sentence that says click manage locations to add your own text. The footer on the same page has the Grain Exchange address, R3B 3H8, sales@xgsctech.ca, and 204-977-0170. Do not use the placeholder or the AI of Rules label."
+    },
+    {
+      "url": "https://www.xgsctech.ca/book-online",
+      "angle": "Booking.",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "Page says nothing is available to book."
+    },
+    {
+      "url": "https://www.xgsctech.ca/IT-Consulting-Winnipeg-Calgary",
+      "angle": "Virtual CISO leadership. The city URL does not open a Winnipeg and Calgary consulting landing page.",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "Page title is VCIO. It says business leaders need to understand cybersecurity without highly technical reports. CX says this is not the current push. One use at $50/day stays the assessment URL."
+    },
+    {
+      "url": "https://www.xgsctech.ca/Cyber-Incident-Response-Winnipeg-Calgary",
+      "angle": "Emergency response. Not the assessment offer.",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "City URL is the incident-response page. The HTML title is still the Wix placeholder My Site 5. Do not send this flight's ads here."
+    },
+    {
+      "url": "https://www.xgsctech.ca/booking-form",
+      "angle": "Booking form.",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "On 23 Nov 2026 the page said there was an issue booking the service and told the visitor to contact the company. Do not send ads here."
+    },
+    {
+      "url": "https://www.xgsctech.ca/thank-you-page",
+      "angle": "Wix commerce placeholder.",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "Not the real thank-you. On 23 Nov 2026 it said Thank you, Customer Name, order number 10000, and C$0.00. The real confirmation page is /thank-you."
+    }
+  ],
+  "site_pages_crawled": [
+    "https://www.xgsctech.ca/",
+    "https://www.xgsctech.ca/about",
+    "https://www.xgsctech.ca/contact",
+    "https://www.xgsctech.ca/security-assessment",
+    "https://www.xgsctech.ca/free-dark-web-scan-assessment",
+    "https://www.xgsctech.ca/free-it-cost-benefit-security-assessment",
+    "https://www.xgsctech.ca/IT-Consulting-Winnipeg-Calgary",
+    "https://www.xgsctech.ca/it-support-winnipeg-calgary",
+    "https://www.xgsctech.ca/Cyber-Incident-Response-Winnipeg-Calgary",
+    "https://www.xgsctech.ca/Free-60-day-IT-Support",
+    "https://www.xgsctech.ca/book-online",
+    "https://www.xgsctech.ca/booking-form",
+    "https://www.xgsctech.ca/home-1",
+    "https://www.xgsctech.ca/thank-you",
+    "https://www.xgsctech.ca/thank-you-page",
+    "https://www.xgsc.ca/",
+    "https://www.xgsc.ca/about",
+    "https://www.xgsc.ca/data-center",
+    "https://www.xgsc.ca/it-support-services-winnipeg-manitoba",
+    "https://www.xgsc.ca/internet-exchange",
+    "https://www.xgsc.ca/colocation",
+    "https://www.xgsc.ca/contact",
+    "https://www.xgsc.ca/gpu-hosting",
+    "https://www.xgsc.ca/customer/it-support",
+    "https://exchangedistrict.org/business-directory/the-exchange-global-server-centre/",
+    "https://www.datacenters.com/exchange-group-exchange-group-global-server-center-xgsc",
+    "https://www.xgsc.ca/hosting-services"
+  ],
+  "platform_docs": "catalogs/platforms/google.md, meta.md, and linkedin.md already exist. No new platform format doc was required.",
+  "build_scope": [
+    "google_search",
+    "google_pmax",
+    "meta_retargeting_only"
+  ],
+  "internal_service_note": "The live site still describes a technical security test and the older year-end flight led with that term. Keep that as internal context only. Customer-facing work on this flight uses IT security assessment or IT security posture review."
+}

@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/jenkinsons/briefs/holiday-sale/BRIEF_MEMORY.md

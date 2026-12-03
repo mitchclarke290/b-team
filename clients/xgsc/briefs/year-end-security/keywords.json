@@ -1,0 +1,2335 @@
+{
+  "status": "ok",
+  "client_slug": "xgsc",
+  "flight_slug": "year-end-security",
+  "keyword_planner": {
+    "status": "unavailable",
+    "reason": "Google Ads KeywordPlanIdeaService API not exposed in active MCP server tool catalog; completed via live Google SERP research.",
+    "customer_id_used": "3077854578",
+    "host_customer_id": "3077854578",
+    "login_customer_id": "5671434588",
+    "client_customer_id": "2838228603",
+    "asked_mitchell_for_client_id": false,
+    "notes": "Planner host 3077854578 under MCC 5671434588. Client account CID 283-822-8603 noted on CLIENT_MEMORY / packet. Research completed using live Google SERPs for Winnipeg and Calgary SMB cybersecurity queries."
+  },
+  "seeds": [
+    {
+      "query": "penetration testing services winnipeg",
+      "source": "research"
+    },
+    {
+      "query": "penetration testing calgary",
+      "source": "research"
+    },
+    {
+      "query": "cybersecurity risk assessment winnipeg",
+      "source": "research"
+    },
+    {
+      "query": "small business penetration testing canada",
+      "source": "research"
+    },
+    {
+      "query": "cyber insurance penetration testing requirements",
+      "source": "cx"
+    },
+    {
+      "query": "network vulnerability assessment calgary",
+      "source": "research"
+    },
+    {
+      "query": "cybersecurity audit winnipeg",
+      "source": "site"
+    },
+    {
+      "query": "it budget planning cybersecurity small business",
+      "source": "site"
+    },
+    {
+      "query": "external network penetration test smb",
+      "source": "research"
+    },
+    {
+      "query": "cyber risk assessment calgary",
+      "source": "research"
+    },
+    {
+      "query": "ethical hacking services winnipeg",
+      "source": "site"
+    },
+    {
+      "query": "cybersecurity compliance audit calgary",
+      "source": "research"
+    }
+  ],
+  "serp_notes": [
+    {
+      "query": "penetration testing services Winnipeg",
+      "source_url": "https://ctdefense.com/penetration-testing-services-in-winnipeg/",
+      "paa": [
+        "How much does a penetration test cost in Winnipeg?",
+        "What is the difference between a vulnerability assessment and a penetration test?",
+        "Does my small business need penetration testing for cyber insurance?",
+        "How often should a business perform penetration testing?"
+      ],
+      "related": [
+        "penetration testing companies manitoba",
+        "cybersecurity companies winnipeg",
+        "vulnerability assessment winnipeg",
+        "network penetration testing services canada",
+        "ethical hacking services winnipeg"
+      ],
+      "ads_seen": [
+        "Castellan Information Security - Certified Penetration Testing & Risk Management",
+        "Resolute Technology Solutions - Comprehensive IT & Cybersecurity Audits",
+        "GlitchSecure - Continuous Application & Network Pen Testing"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "penetration testing Calgary cybersecurity companies",
+      "source_url": "https://maverickstech.ca/services/calgary-penetration-testing/",
+      "paa": [
+        "Who provides certified penetration testing in Calgary?",
+        "What certifications should penetration testers hold?",
+        "What is manual penetration testing vs automated scanning?",
+        "How long does an external network penetration test take?"
+      ],
+      "related": [
+        "cyber security companies calgary alberta",
+        "calgary penetration testing firm",
+        "network security audit calgary",
+        "cyber insurance compliance audit calgary",
+        "ethical hacking consultants calgary"
+      ],
+      "ads_seen": [
+        "TeckPath - Penetration Testing & SOC 2 Compliance Calgary",
+        "F12.net - CISSP-Led Security Assessments & Managed IT Calgary",
+        "GuardsArm - Fixed-Price Network & Web Penetration Testing"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "cyber insurance penetration testing requirements Canada small business",
+      "source_url": "https://fusioncomputing.ca/cyber-insurance-requirements-canada/",
+      "paa": [
+        "Do Canadian insurers require penetration tests for small businesses?",
+        "What cybersecurity controls are required to get cyber insurance?",
+        "Can cyber insurance claims be denied without a recent security audit?",
+        "What is the difference between automated scanning and penetration testing for insurance?"
+      ],
+      "related": [
+        "cyber insurance checklist canada smb",
+        "cyber liability insurance audit requirements",
+        "canadian cyber security baseline controls small business",
+        "annual penetration testing insurance mandate canada"
+      ],
+      "ads_seen": [
+        "F12.net - Is Your Cyber Insurance Renewal at Risk of Denial?",
+        "Packetlabs - Meet Cyber Insurance Underwriter Mandates With CREST-Accredited Pentesting"
+      ],
+      "intent": "mixed"
+    },
+    {
+      "query": "cybersecurity assessment IT budget planning small business Canada",
+      "source_url": "https://canadiansme.ca/5-best-cybersecurity-solutions-for-canadian-small-businesses/",
+      "paa": [
+        "How much should a small business budget for cybersecurity in Canada?",
+        "What percentage of IT budget should be spent on security?",
+        "How do I conduct a cybersecurity gap assessment before budget planning?",
+        "What are CCCS baseline cybersecurity controls for Canadian SMBs?"
+      ],
+      "related": [
+        "small business it budget template canada",
+        "cybersecurity budget allocation benchmarks smb",
+        "it security roadmap 2027 planning",
+        "canadian cyber security gap analysis"
+      ],
+      "ads_seen": [
+        "365 Technologies - IT Strategy & Security Roadmap for Growing Businesses",
+        "ourCIO - Fractional CISO & IT Governance Advisory"
+      ],
+      "intent": "mixed"
+    },
+    {
+      "query": "small business cybersecurity assessment Winnipeg",
+      "source_url": "https://www.prairiecybersecurity.com/about",
+      "paa": [
+        "What is included in a small business cybersecurity assessment?",
+        "How much does a cybersecurity audit cost for a Winnipeg business?",
+        "How does a security audit help with PIPEDA compliance in Manitoba?"
+      ],
+      "related": [
+        "cyber security audit winnipeg",
+        "smb cybersecurity services manitoba",
+        "it security assessment winnipeg",
+        "local cybersecurity consultants winnipeg"
+      ],
+      "ads_seen": [
+        "POPP3R Cybersecurity - Posture Assessments & CyberSecure Canada Prep",
+        "ETS - Local Winnipeg Managed IT & Security Audits"
+      ],
+      "intent": "commercial"
+    }
+  ],
+  "ad_groups": [
+    {
+      "name": "SMB Business Owners & Founders (Winnipeg & Calgary) | Penetration Testing & Risk Assessment",
+      "audience": "SMB Business Owners & Founders (Winnipeg & Calgary)",
+      "theme": "Penetration Testing & Risk Assessment",
+      "keywords": [
+        {
+          "text": "penetration testing services winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "penetration testing services calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "penetration testing winnipeg",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "penetration testing calgary",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cybersecurity assessment winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cybersecurity assessment calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "network penetration testing winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "network penetration testing calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "small business penetration testing canada",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "smb penetration testing services",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "penetration testing companies winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "penetration testing companies calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "external penetration testing services",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "external network penetration testing",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber risk assessment winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber risk assessment calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "vulnerability assessment winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "vulnerability assessment calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ethical hacking services winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "ethical hacking services calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "business cybersecurity audit winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "business cybersecurity audit calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "network security audit winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "network security audit calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "smb cybersecurity assessment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "smb cyber risk evaluation",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "penetration testing firm winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "penetration testing firm calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "third party security assessment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "third party security audit business",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "external vulnerability scan business",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "external vulnerability audit canada",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "pen testing services manitoba",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "pen testing services alberta",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "commercial penetration testing calgary",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "commercial penetration testing winnipeg",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "external network security audit",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "perimeter security assessment smb",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "non intrusive penetration testing",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "zero intrusion security assessment",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "certified penetration testing canada",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "certified ethical hacking calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "certified ethical hacking winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "smb penetration test provider",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "free year end security assessment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "diy",
+          "match": "BROAD",
+          "reason": "Off-ICP: self-service or internal scripting"
+        },
+        {
+          "text": "open source",
+          "match": "BROAD",
+          "reason": "Off-ICP: looking for free open source tools"
+        },
+        {
+          "text": "free tool",
+          "match": "BROAD",
+          "reason": "Off-ICP: looking for freeware scanners"
+        },
+        {
+          "text": "kali linux",
+          "match": "BROAD",
+          "reason": "Off-ICP: student / home lab penetration testing distro"
+        },
+        {
+          "text": "metasploit",
+          "match": "BROAD",
+          "reason": "Off-ICP: technical exploit framework queries"
+        },
+        {
+          "text": "nmap",
+          "match": "BROAD",
+          "reason": "Off-ICP: network scanner tool lookups"
+        },
+        {
+          "text": "wireshark",
+          "match": "BROAD",
+          "reason": "Off-ICP: packet sniffer tool lookups"
+        },
+        {
+          "text": "burp suite",
+          "match": "BROAD",
+          "reason": "Off-ICP: web security tool lookups"
+        },
+        {
+          "text": "course",
+          "match": "BROAD",
+          "reason": "Educational: training seekers"
+        },
+        {
+          "text": "certification",
+          "match": "BROAD",
+          "reason": "Educational: credential seekers"
+        },
+        {
+          "text": "exam",
+          "match": "BROAD",
+          "reason": "Educational: test prep seekers"
+        },
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "Career: job seekers"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "Career: salary research"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD",
+          "reason": "Career: student seekers"
+        },
+        {
+          "text": "tutorial",
+          "match": "BROAD",
+          "reason": "Educational: how-to student guides"
+        },
+        {
+          "text": "how to hack",
+          "match": "BROAD",
+          "reason": "Blackhat/student malicious search intent"
+        },
+        {
+          "text": "crack",
+          "match": "BROAD",
+          "reason": "Piracy/student intent"
+        },
+        {
+          "text": "hack wifi",
+          "match": "BROAD",
+          "reason": "Consumer / malicious intent"
+        },
+        {
+          "text": "residential",
+          "match": "BROAD",
+          "reason": "Consumer: home network security"
+        },
+        {
+          "text": "home security",
+          "match": "BROAD",
+          "reason": "Consumer: physical home alarm / camera systems"
+        },
+        {
+          "text": "consumer",
+          "match": "BROAD",
+          "reason": "Consumer retail intent"
+        },
+        {
+          "text": "personal",
+          "match": "BROAD",
+          "reason": "Consumer: personal computer virus removal"
+        },
+        {
+          "text": "iphone",
+          "match": "BROAD",
+          "reason": "Consumer: mobile device queries"
+        },
+        {
+          "text": "android",
+          "match": "BROAD",
+          "reason": "Consumer: mobile malware queries"
+        },
+        {
+          "text": "antivirus",
+          "match": "BROAD",
+          "reason": "Commodity retail software"
+        },
+        {
+          "text": "best buy",
+          "match": "BROAD",
+          "reason": "Retail store lookups"
+        },
+        {
+          "text": "geek squad",
+          "match": "BROAD",
+          "reason": "Retail consumer IT support"
+        },
+        {
+          "text": "staples",
+          "match": "BROAD",
+          "reason": "Retail office store"
+        },
+        {
+          "text": "bug bounty",
+          "match": "BROAD",
+          "reason": "Crowdsourced researcher platforms"
+        },
+        {
+          "text": "hackerone",
+          "match": "BROAD",
+          "reason": "Bug bounty platform"
+        },
+        {
+          "text": "crowdsource",
+          "match": "BROAD",
+          "reason": "Bug bounty platforms"
+        },
+        {
+          "text": "github",
+          "match": "BROAD",
+          "reason": "Developer code repository queries"
+        },
+        {
+          "text": "exploit db",
+          "match": "BROAD",
+          "reason": "Adversary script repository"
+        },
+        {
+          "text": "payload",
+          "match": "BROAD",
+          "reason": "Technical malware development"
+        },
+        {
+          "text": "script kiddie",
+          "match": "BROAD",
+          "reason": "Amateur hacking references"
+        }
+      ]
+    },
+    {
+      "name": "IT & Operations Decision-Makers (SMB Tech Leads) | Cyber Insurance Compliance & IT Budget",
+      "audience": "IT & Operations Decision-Makers (SMB Tech Leads)",
+      "theme": "Cyber Insurance Compliance & IT Budget",
+      "keywords": [
+        {
+          "text": "cyber insurance penetration test",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber insurance penetration testing requirements",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber insurance security assessment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber insurance security audit",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber insurance compliance audit winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber insurance compliance audit calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber insurance underwriter requirements",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber insurance underwriter readiness scan",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "it budget cybersecurity assessment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "it budget security planning",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "it security budget planning 2027",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "2027 it budget security planning",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cybersecurity budget planning small business",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "smb it budget cybersecurity allocation",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber risk audit for insurance renewal",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber risk assessment for insurance policy",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cybersecurity gap analysis winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cybersecurity gap analysis calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "annual penetration test for insurance",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "annual security audit cyber insurance",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "underwriter cyber security audit",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "underwriter cybersecurity checklist canada",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber insurance audit checklist canada",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber insurance mandate compliance",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "pipeda compliance security audit",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "pipeda cybersecurity assessment manitoba",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "third party cyber audit insurance",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "independent third party security audit",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "external security assessment for insurance",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "external attack surface audit insurance",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber liability insurance security scan",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "cyber liability insurance penetration testing",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "business cyber insurance audit winnipeg",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "business cyber insurance audit calgary",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "it vulnerability assessment for insurance",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "vulnerability scan for cyber insurance renewal",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "it budget gap assessment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "it security roadmap assessment 2027",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "year end cybersecurity assessment",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "year end penetration testing assessment",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "year end it security audit",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "q4 cybersecurity assessment business",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "smb cyber risk compliance calgary",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "smb cyber risk compliance winnipeg",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "it security posture assessment canada",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "auto insurance",
+          "match": "BROAD",
+          "reason": "Irrelevant insurance line: vehicle"
+        },
+        {
+          "text": "car insurance",
+          "match": "BROAD",
+          "reason": "Irrelevant insurance line: vehicle"
+        },
+        {
+          "text": "home insurance",
+          "match": "BROAD",
+          "reason": "Irrelevant insurance line: residential property"
+        },
+        {
+          "text": "life insurance",
+          "match": "BROAD",
+          "reason": "Irrelevant insurance line: life"
+        },
+        {
+          "text": "health insurance",
+          "match": "BROAD",
+          "reason": "Irrelevant insurance line: health/medical"
+        },
+        {
+          "text": "travel insurance",
+          "match": "BROAD",
+          "reason": "Irrelevant insurance line: travel"
+        },
+        {
+          "text": "pet insurance",
+          "match": "BROAD",
+          "reason": "Irrelevant insurance line: pets"
+        },
+        {
+          "text": "broker career",
+          "match": "BROAD",
+          "reason": "Employment: insurance agent career"
+        },
+        {
+          "text": "agent exam",
+          "match": "BROAD",
+          "reason": "Educational: insurance licensing"
+        },
+        {
+          "text": "adjuster",
+          "match": "BROAD",
+          "reason": "Claims adjuster training / services"
+        },
+        {
+          "text": "claims adjuster",
+          "match": "BROAD",
+          "reason": "Claims adjuster queries"
+        },
+        {
+          "text": "sample policy",
+          "match": "BROAD",
+          "reason": "Document seekers looking for insurance forms"
+        },
+        {
+          "text": "template excel",
+          "match": "BROAD",
+          "reason": "Spreadsheet seekers"
+        },
+        {
+          "text": "free template",
+          "match": "BROAD",
+          "reason": "Free document downloads"
+        },
+        {
+          "text": "accounting software",
+          "match": "BROAD",
+          "reason": "General finance software: quickbooks, xero"
+        },
+        {
+          "text": "bookkeeping",
+          "match": "BROAD",
+          "reason": "General financial bookkeeping"
+        },
+        {
+          "text": "tax return",
+          "match": "BROAD",
+          "reason": "Corporate or personal tax filings"
+        },
+        {
+          "text": "cpa near me",
+          "match": "BROAD",
+          "reason": "Accountant queries"
+        },
+        {
+          "text": "payroll services",
+          "match": "BROAD",
+          "reason": "HR/payroll processing"
+        },
+        {
+          "text": "personal budget",
+          "match": "BROAD",
+          "reason": "Consumer budgeting"
+        },
+        {
+          "text": "household budget",
+          "match": "BROAD",
+          "reason": "Consumer personal finance"
+        },
+        {
+          "text": "student budget",
+          "match": "BROAD",
+          "reason": "College student finance"
+        },
+        {
+          "text": "family budget",
+          "match": "BROAD",
+          "reason": "Consumer household finance"
+        },
+        {
+          "text": "wedding budget",
+          "match": "BROAD",
+          "reason": "Event budgeting"
+        },
+        {
+          "text": "renovation budget",
+          "match": "BROAD",
+          "reason": "Home improvement budgeting"
+        },
+        {
+          "text": "insurance lawyer",
+          "match": "BROAD",
+          "reason": "Legal disputes / insurance litigation"
+        },
+        {
+          "text": "sue insurance",
+          "match": "BROAD",
+          "reason": "Litigation against carriers"
+        },
+        {
+          "text": "insurance fraud",
+          "match": "BROAD",
+          "reason": "Criminal investigation queries"
+        },
+        {
+          "text": "payout calculator",
+          "match": "BROAD",
+          "reason": "Consumer insurance claim calculator"
+        },
+        {
+          "text": "quote comparison",
+          "match": "BROAD",
+          "reason": "Retail insurance rate comparison aggregator"
+        },
+        {
+          "text": "cheapest insurance",
+          "match": "BROAD",
+          "reason": "Price-sensitive personal insurance seekers"
+        },
+        {
+          "text": "intact insurance login",
+          "match": "BROAD",
+          "reason": "Customer portal login navigation"
+        },
+        {
+          "text": "aviva login",
+          "match": "BROAD",
+          "reason": "Customer portal login navigation"
+        },
+        {
+          "text": "wawanesa login",
+          "match": "BROAD",
+          "reason": "Customer portal login navigation"
+        },
+        {
+          "text": "co-operators login",
+          "match": "BROAD",
+          "reason": "Customer portal login navigation"
+        }
+      ]
+    }
+  ],
+  "pmax_search_themes": [
+    "penetration testing services winnipeg",
+    "penetration testing calgary",
+    "cybersecurity risk assessment winnipeg",
+    "cybersecurity risk assessment calgary",
+    "small business penetration testing canada",
+    "cyber insurance penetration testing requirements",
+    "network vulnerability assessment calgary",
+    "network vulnerability assessment winnipeg",
+    "cybersecurity audit winnipeg",
+    "cybersecurity audit calgary",
+    "it budget planning cybersecurity small business",
+    "external network penetration test smb",
+    "ethical hacking services winnipeg",
+    "ethical hacking services calgary",
+    "cybersecurity compliance audit calgary",
+    "cybersecurity compliance audit winnipeg",
+    "cyber insurance compliance audit canada",
+    "smb cybersecurity gap assessment",
+    "third party security audit for small business",
+    "external attack surface evaluation",
+    "cyber liability insurance penetration test",
+    "2027 it budget security planning",
+    "year end network security audit",
+    "year end penetration testing assessment",
+    "certified penetration testers winnipeg",
+    "certified penetration testers calgary",
+    "non intrusive vulnerability assessment",
+    "external network penetration testing provider",
+    "commercial cybersecurity assessment manitoba",
+    "commercial cybersecurity assessment alberta",
+    "smb network security evaluation",
+    "corporate cyber risk assessment winnipeg",
+    "corporate cyber risk assessment calgary",
+    "underwriter cyber insurance audit readiness",
+    "pipeda security posture assessment",
+    "canadian smb cyber security controls review",
+    "business it technology support winnipeg",
+    "business it technology support calgary",
+    "managed cybersecurity solutions winnipeg",
+    "managed cybersecurity solutions calgary",
+    "executive cybersecurity evaluation for smb",
+    "network perimeter security audit",
+    "firewall vulnerability assessment business",
+    "email security audit for small business",
+    "it infrastructure risk assessment",
+    "cyber insurance policy audit compliance",
+    "winnipeg business it security consulting",
+    "calgary business it security consulting",
+    "outsourced technology support partnership trial",
+    "cyber attack simulation for business",
+    "confidential external vulnerability scan",
+    "audit ready cybersecurity reporting for insurance"
+  ],
+  "universal": {
+    "negative_keywords": [
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "Job seeker traffic"
+      },
+      {
+        "text": "career",
+        "match": "BROAD",
+        "reason": "Job seeker traffic"
+      },
+      {
+        "text": "careers",
+        "match": "BROAD",
+        "reason": "Job seeker traffic"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "Recruitment queries"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "Compensation research"
+      },
+      {
+        "text": "salaries",
+        "match": "BROAD",
+        "reason": "Compensation research"
+      },
+      {
+        "text": "resume",
+        "match": "BROAD",
+        "reason": "Job application documents"
+      },
+      {
+        "text": "cv",
+        "match": "BROAD",
+        "reason": "Job application documents"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD",
+        "reason": "Student internship queries"
+      },
+      {
+        "text": "intern",
+        "match": "BROAD",
+        "reason": "Student intern queries"
+      },
+      {
+        "text": "glassdoor",
+        "match": "BROAD",
+        "reason": "Employer review portal"
+      },
+      {
+        "text": "indeed",
+        "match": "BROAD",
+        "reason": "Job board navigation"
+      },
+      {
+        "text": "linkedin jobs",
+        "match": "BROAD",
+        "reason": "Job board navigation"
+      },
+      {
+        "text": "job description",
+        "match": "BROAD",
+        "reason": "HR recruitment template queries"
+      },
+      {
+        "text": "hourly wage",
+        "match": "BROAD",
+        "reason": "Compensation research"
+      },
+      {
+        "text": "employment",
+        "match": "BROAD",
+        "reason": "Employment seeker queries"
+      },
+      {
+        "text": "work from home",
+        "match": "BROAD",
+        "reason": "Remote job seeker queries"
+      },
+      {
+        "text": "remote job",
+        "match": "BROAD",
+        "reason": "Remote job seeker queries"
+      },
+      {
+        "text": "entry level",
+        "match": "BROAD",
+        "reason": "Student/entry level job queries"
+      },
+      {
+        "text": "apprentice",
+        "match": "BROAD",
+        "reason": "Apprenticeship queries"
+      },
+      {
+        "text": "course",
+        "match": "BROAD",
+        "reason": "Training course seekers"
+      },
+      {
+        "text": "courses",
+        "match": "BROAD",
+        "reason": "Training course seekers"
+      },
+      {
+        "text": "degree",
+        "match": "BROAD",
+        "reason": "Academic degree programs"
+      },
+      {
+        "text": "diploma",
+        "match": "BROAD",
+        "reason": "College diploma programs"
+      },
+      {
+        "text": "university",
+        "match": "BROAD",
+        "reason": "Academic institutions"
+      },
+      {
+        "text": "college",
+        "match": "BROAD",
+        "reason": "Academic institutions"
+      },
+      {
+        "text": "school",
+        "match": "BROAD",
+        "reason": "Academic institutions"
+      },
+      {
+        "text": "syllabus",
+        "match": "BROAD",
+        "reason": "Course syllabus queries"
+      },
+      {
+        "text": "textbook",
+        "match": "BROAD",
+        "reason": "Academic textbook queries"
+      },
+      {
+        "text": "tutorial",
+        "match": "BROAD",
+        "reason": "How-to tutorial seekers"
+      },
+      {
+        "text": "training",
+        "match": "BROAD",
+        "reason": "Training seekers"
+      },
+      {
+        "text": "certification",
+        "match": "BROAD",
+        "reason": "Certification seekers"
+      },
+      {
+        "text": "exam prep",
+        "match": "BROAD",
+        "reason": "Exam preparation materials"
+      },
+      {
+        "text": "quizlet",
+        "match": "BROAD",
+        "reason": "Study card website"
+      },
+      {
+        "text": "udemy",
+        "match": "BROAD",
+        "reason": "Online consumer learning platform"
+      },
+      {
+        "text": "coursera",
+        "match": "BROAD",
+        "reason": "Online learning platform"
+      },
+      {
+        "text": "ceh exam",
+        "match": "BROAD",
+        "reason": "Certified ethical hacker exam study"
+      },
+      {
+        "text": "oscp certification",
+        "match": "BROAD",
+        "reason": "Offensive security cert study"
+      },
+      {
+        "text": "cissp training",
+        "match": "BROAD",
+        "reason": "Certification training"
+      },
+      {
+        "text": "comptia security+",
+        "match": "BROAD",
+        "reason": "Entry level IT certification study"
+      },
+      {
+        "text": "diy",
+        "match": "BROAD",
+        "reason": "Do it yourself hobbyist queries"
+      },
+      {
+        "text": "kali linux",
+        "match": "BROAD",
+        "reason": "Hobbyist / student OS"
+      },
+      {
+        "text": "metasploit",
+        "match": "BROAD",
+        "reason": "Exploit framework documentation"
+      },
+      {
+        "text": "nmap",
+        "match": "BROAD",
+        "reason": "Open source scanner manual"
+      },
+      {
+        "text": "wireshark",
+        "match": "BROAD",
+        "reason": "Packet sniffer download/manual"
+      },
+      {
+        "text": "burp suite",
+        "match": "BROAD",
+        "reason": "Web scanner tool lookups"
+      },
+      {
+        "text": "aircrack",
+        "match": "BROAD",
+        "reason": "Wi-Fi cracking tool"
+      },
+      {
+        "text": "hydra",
+        "match": "BROAD",
+        "reason": "Password cracking tool"
+      },
+      {
+        "text": "john the ripper",
+        "match": "BROAD",
+        "reason": "Password cracking tool"
+      },
+      {
+        "text": "how to hack",
+        "match": "BROAD",
+        "reason": "Amateur malicious intent"
+      },
+      {
+        "text": "hack wifi",
+        "match": "BROAD",
+        "reason": "Consumer / malicious intent"
+      },
+      {
+        "text": "hack instagram",
+        "match": "BROAD",
+        "reason": "Social media account hacking"
+      },
+      {
+        "text": "hack facebook",
+        "match": "BROAD",
+        "reason": "Social media account hacking"
+      },
+      {
+        "text": "hack email",
+        "match": "BROAD",
+        "reason": "Malicious email hacking"
+      },
+      {
+        "text": "crack",
+        "match": "BROAD",
+        "reason": "Software cracking / piracy"
+      },
+      {
+        "text": "keygen",
+        "match": "BROAD",
+        "reason": "Piracy software key generation"
+      },
+      {
+        "text": "torrent",
+        "match": "BROAD",
+        "reason": "Torrent downloading sites"
+      },
+      {
+        "text": "warez",
+        "match": "BROAD",
+        "reason": "Piracy software distribution"
+      },
+      {
+        "text": "exploit db",
+        "match": "BROAD",
+        "reason": "Public exploit script repository"
+      },
+      {
+        "text": "payload generator",
+        "match": "BROAD",
+        "reason": "Malware payload construction"
+      },
+      {
+        "text": "dark web links",
+        "match": "BROAD",
+        "reason": "Tor hidden service lookups"
+      },
+      {
+        "text": "onion links",
+        "match": "BROAD",
+        "reason": "Dark web directory queries"
+      },
+      {
+        "text": "stolen credit cards",
+        "match": "BROAD",
+        "reason": "Fraudulent / criminal queries"
+      },
+      {
+        "text": "carding",
+        "match": "BROAD",
+        "reason": "Credit card fraud forums"
+      },
+      {
+        "text": "script kiddie",
+        "match": "BROAD",
+        "reason": "Amateur hacking slang"
+      },
+      {
+        "text": "residential",
+        "match": "BROAD",
+        "reason": "Residential property services"
+      },
+      {
+        "text": "home security",
+        "match": "BROAD",
+        "reason": "Home alarm & camera systems"
+      },
+      {
+        "text": "adt",
+        "match": "BROAD",
+        "reason": "Residential alarm provider"
+      },
+      {
+        "text": "ring camera",
+        "match": "BROAD",
+        "reason": "Consumer doorbell camera"
+      },
+      {
+        "text": "baby monitor",
+        "match": "BROAD",
+        "reason": "Consumer nursery camera"
+      },
+      {
+        "text": "personal vpn",
+        "match": "BROAD",
+        "reason": "Consumer VPN for streaming"
+      },
+      {
+        "text": "nordvpn",
+        "match": "BROAD",
+        "reason": "Consumer VPN service"
+      },
+      {
+        "text": "expressvpn",
+        "match": "BROAD",
+        "reason": "Consumer VPN service"
+      },
+      {
+        "text": "clean my mac",
+        "match": "BROAD",
+        "reason": "Consumer utility software"
+      },
+      {
+        "text": "iphone virus",
+        "match": "BROAD",
+        "reason": "Consumer smartphone troubleshooting"
+      },
+      {
+        "text": "android malware",
+        "match": "BROAD",
+        "reason": "Consumer smartphone troubleshooting"
+      },
+      {
+        "text": "screen repair",
+        "match": "BROAD",
+        "reason": "Hardware phone/screen repair"
+      },
+      {
+        "text": "computer repair near me",
+        "match": "BROAD",
+        "reason": "Consumer PC repair shop"
+      },
+      {
+        "text": "laptop repair",
+        "match": "BROAD",
+        "reason": "Consumer hardware repair"
+      },
+      {
+        "text": "printer repair",
+        "match": "BROAD",
+        "reason": "Consumer hardware repair"
+      },
+      {
+        "text": "used laptops",
+        "match": "BROAD",
+        "reason": "Consumer second hand hardware"
+      },
+      {
+        "text": "gaming pc",
+        "match": "BROAD",
+        "reason": "Consumer gaming hardware"
+      },
+      {
+        "text": "best buy",
+        "match": "BROAD",
+        "reason": "Retail electronics store"
+      },
+      {
+        "text": "geek squad",
+        "match": "BROAD",
+        "reason": "Retail consumer technical support"
+      },
+      {
+        "text": "staples tech support",
+        "match": "BROAD",
+        "reason": "Retail consumer technical support"
+      },
+      {
+        "text": "rfp",
+        "match": "BROAD",
+        "reason": "Formal public procurement tender"
+      },
+      {
+        "text": "tender",
+        "match": "BROAD",
+        "reason": "Government procurement tender"
+      },
+      {
+        "text": "procurement portal",
+        "match": "BROAD",
+        "reason": "Institutional vendor procurement"
+      },
+      {
+        "text": "merx",
+        "match": "BROAD",
+        "reason": "Canadian public tender portal"
+      },
+      {
+        "text": "buyandsell gc ca",
+        "match": "BROAD",
+        "reason": "Federal government procurement site"
+      },
+      {
+        "text": "public tender",
+        "match": "BROAD",
+        "reason": "Municipal/provincial tender filings"
+      },
+      {
+        "text": "military grade",
+        "match": "BROAD",
+        "reason": "Defense / military contract queries"
+      },
+      {
+        "text": "nato",
+        "match": "BROAD",
+        "reason": "Military alliance security standards"
+      },
+      {
+        "text": "defense contractor",
+        "match": "BROAD",
+        "reason": "Defense industry supplier search"
+      },
+      {
+        "text": "classified clearance",
+        "match": "BROAD",
+        "reason": "Government secret security clearances"
+      },
+      {
+        "text": "top secret clearance",
+        "match": "BROAD",
+        "reason": "Government intelligence clearances"
+      },
+      {
+        "text": "government grant",
+        "match": "BROAD",
+        "reason": "Subsidy & government funding seekers"
+      },
+      {
+        "text": "free government grant",
+        "match": "BROAD",
+        "reason": "Subsidy seekers"
+      },
+      {
+        "text": "bid solicitation",
+        "match": "BROAD",
+        "reason": "Formal government tender bids"
+      },
+      {
+        "text": "standing offer",
+        "match": "BROAD",
+        "reason": "Federal standing offer contracts"
+      },
+      {
+        "text": "toronto",
+        "match": "BROAD",
+        "reason": "Non-target geography (Ontario)"
+      },
+      {
+        "text": "vancouver",
+        "match": "BROAD",
+        "reason": "Non-target geography (BC)"
+      },
+      {
+        "text": "montreal",
+        "match": "BROAD",
+        "reason": "Non-target geography (Quebec)"
+      },
+      {
+        "text": "ottawa",
+        "match": "BROAD",
+        "reason": "Non-target geography (Ontario)"
+      },
+      {
+        "text": "edmonton",
+        "match": "BROAD",
+        "reason": "Non-target geography (Northern Alberta)"
+      },
+      {
+        "text": "halifax",
+        "match": "BROAD",
+        "reason": "Non-target geography (Nova Scotia)"
+      },
+      {
+        "text": "quebec city",
+        "match": "BROAD",
+        "reason": "Non-target geography (Quebec)"
+      },
+      {
+        "text": "london ontario",
+        "match": "BROAD",
+        "reason": "Non-target geography (Ontario)"
+      },
+      {
+        "text": "hamilton ontario",
+        "match": "BROAD",
+        "reason": "Non-target geography (Ontario)"
+      },
+      {
+        "text": "victoria bc",
+        "match": "BROAD",
+        "reason": "Non-target geography (BC)"
+      }
+    ]
+  },
+  "pmax_negative_keywords": [
+    {
+      "text": "jobs",
+      "match": "BROAD",
+      "reason": "Job seeker traffic"
+    },
+    {
+      "text": "career",
+      "match": "BROAD",
+      "reason": "Job seeker traffic"
+    },
+    {
+      "text": "careers",
+      "match": "BROAD",
+      "reason": "Job seeker traffic"
+    },
+    {
+      "text": "hiring",
+      "match": "BROAD",
+      "reason": "Recruitment queries"
+    },
+    {
+      "text": "salary",
+      "match": "BROAD",
+      "reason": "Compensation research"
+    },
+    {
+      "text": "salaries",
+      "match": "BROAD",
+      "reason": "Compensation research"
+    },
+    {
+      "text": "resume",
+      "match": "BROAD",
+      "reason": "Job application documents"
+    },
+    {
+      "text": "cv",
+      "match": "BROAD",
+      "reason": "Job application documents"
+    },
+    {
+      "text": "internship",
+      "match": "BROAD",
+      "reason": "Student internship queries"
+    },
+    {
+      "text": "intern",
+      "match": "BROAD",
+      "reason": "Student intern queries"
+    },
+    {
+      "text": "glassdoor",
+      "match": "BROAD",
+      "reason": "Employer review portal"
+    },
+    {
+      "text": "indeed",
+      "match": "BROAD",
+      "reason": "Job board navigation"
+    },
+    {
+      "text": "linkedin jobs",
+      "match": "BROAD",
+      "reason": "Job board navigation"
+    },
+    {
+      "text": "job description",
+      "match": "BROAD",
+      "reason": "HR recruitment template queries"
+    },
+    {
+      "text": "hourly wage",
+      "match": "BROAD",
+      "reason": "Compensation research"
+    },
+    {
+      "text": "employment",
+      "match": "BROAD",
+      "reason": "Employment seeker queries"
+    },
+    {
+      "text": "work from home",
+      "match": "BROAD",
+      "reason": "Remote job seeker queries"
+    },
+    {
+      "text": "remote job",
+      "match": "BROAD",
+      "reason": "Remote job seeker queries"
+    },
+    {
+      "text": "entry level",
+      "match": "BROAD",
+      "reason": "Student/entry level job queries"
+    },
+    {
+      "text": "apprentice",
+      "match": "BROAD",
+      "reason": "Apprenticeship queries"
+    },
+    {
+      "text": "course",
+      "match": "BROAD",
+      "reason": "Training course seekers"
+    },
+    {
+      "text": "courses",
+      "match": "BROAD",
+      "reason": "Training course seekers"
+    },
+    {
+      "text": "degree",
+      "match": "BROAD",
+      "reason": "Academic degree programs"
+    },
+    {
+      "text": "diploma",
+      "match": "BROAD",
+      "reason": "College diploma programs"
+    },
+    {
+      "text": "university",
+      "match": "BROAD",
+      "reason": "Academic institutions"
+    },
+    {
+      "text": "college",
+      "match": "BROAD",
+      "reason": "Academic institutions"
+    },
+    {
+      "text": "school",
+      "match": "BROAD",
+      "reason": "Academic institutions"
+    },
+    {
+      "text": "syllabus",
+      "match": "BROAD",
+      "reason": "Course syllabus queries"
+    },
+    {
+      "text": "textbook",
+      "match": "BROAD",
+      "reason": "Academic textbook queries"
+    },
+    {
+      "text": "tutorial",
+      "match": "BROAD",
+      "reason": "How-to tutorial seekers"
+    },
+    {
+      "text": "training",
+      "match": "BROAD",
+      "reason": "Training seekers"
+    },
+    {
+      "text": "certification",
+      "match": "BROAD",
+      "reason": "Certification seekers"
+    },
+    {
+      "text": "exam prep",
+      "match": "BROAD",
+      "reason": "Exam preparation materials"
+    },
+    {
+      "text": "quizlet",
+      "match": "BROAD",
+      "reason": "Study card website"
+    },
+    {
+      "text": "udemy",
+      "match": "BROAD",
+      "reason": "Online consumer learning platform"
+    },
+    {
+      "text": "coursera",
+      "match": "BROAD",
+      "reason": "Online learning platform"
+    },
+    {
+      "text": "ceh exam",
+      "match": "BROAD",
+      "reason": "Certified ethical hacker exam study"
+    },
+    {
+      "text": "oscp certification",
+      "match": "BROAD",
+      "reason": "Offensive security cert study"
+    },
+    {
+      "text": "cissp training",
+      "match": "BROAD",
+      "reason": "Certification training"
+    },
+    {
+      "text": "comptia security+",
+      "match": "BROAD",
+      "reason": "Entry level IT certification study"
+    },
+    {
+      "text": "diy",
+      "match": "BROAD",
+      "reason": "Do it yourself hobbyist queries"
+    },
+    {
+      "text": "kali linux",
+      "match": "BROAD",
+      "reason": "Hobbyist / student OS"
+    },
+    {
+      "text": "metasploit",
+      "match": "BROAD",
+      "reason": "Exploit framework documentation"
+    },
+    {
+      "text": "nmap",
+      "match": "BROAD",
+      "reason": "Open source scanner manual"
+    },
+    {
+      "text": "wireshark",
+      "match": "BROAD",
+      "reason": "Packet sniffer download/manual"
+    },
+    {
+      "text": "burp suite",
+      "match": "BROAD",
+      "reason": "Web scanner tool lookups"
+    },
+    {
+      "text": "aircrack",
+      "match": "BROAD",
+      "reason": "Wi-Fi cracking tool"
+    },
+    {
+      "text": "hydra",
+      "match": "BROAD",
+      "reason": "Password cracking tool"
+    },
+    {
+      "text": "john the ripper",
+      "match": "BROAD",
+      "reason": "Password cracking tool"
+    },
+    {
+      "text": "how to hack",
+      "match": "BROAD",
+      "reason": "Amateur malicious intent"
+    },
+    {
+      "text": "hack wifi",
+      "match": "BROAD",
+      "reason": "Consumer / malicious intent"
+    },
+    {
+      "text": "hack instagram",
+      "match": "BROAD",
+      "reason": "Social media account hacking"
+    },
+    {
+      "text": "hack facebook",
+      "match": "BROAD",
+      "reason": "Social media account hacking"
+    },
+    {
+      "text": "hack email",
+      "match": "BROAD",
+      "reason": "Malicious email hacking"
+    },
+    {
+      "text": "crack",
+      "match": "BROAD",
+      "reason": "Software cracking / piracy"
+    },
+    {
+      "text": "keygen",
+      "match": "BROAD",
+      "reason": "Piracy software key generation"
+    },
+    {
+      "text": "torrent",
+      "match": "BROAD",
+      "reason": "Torrent downloading sites"
+    },
+    {
+      "text": "warez",
+      "match": "BROAD",
+      "reason": "Piracy software distribution"
+    },
+    {
+      "text": "exploit db",
+      "match": "BROAD",
+      "reason": "Public exploit script repository"
+    },
+    {
+      "text": "payload generator",
+      "match": "BROAD",
+      "reason": "Malware payload construction"
+    },
+    {
+      "text": "dark web links",
+      "match": "BROAD",
+      "reason": "Tor hidden service lookups"
+    },
+    {
+      "text": "onion links",
+      "match": "BROAD",
+      "reason": "Dark web directory queries"
+    },
+    {
+      "text": "stolen credit cards",
+      "match": "BROAD",
+      "reason": "Fraudulent / criminal queries"
+    },
+    {
+      "text": "carding",
+      "match": "BROAD",
+      "reason": "Credit card fraud forums"
+    },
+    {
+      "text": "script kiddie",
+      "match": "BROAD",
+      "reason": "Amateur hacking slang"
+    },
+    {
+      "text": "residential",
+      "match": "BROAD",
+      "reason": "Residential property services"
+    },
+    {
+      "text": "home security",
+      "match": "BROAD",
+      "reason": "Home alarm & camera systems"
+    },
+    {
+      "text": "adt",
+      "match": "BROAD",
+      "reason": "Residential alarm provider"
+    },
+    {
+      "text": "ring camera",
+      "match": "BROAD",
+      "reason": "Consumer doorbell camera"
+    },
+    {
+      "text": "baby monitor",
+      "match": "BROAD",
+      "reason": "Consumer nursery camera"
+    },
+    {
+      "text": "personal vpn",
+      "match": "BROAD",
+      "reason": "Consumer VPN for streaming"
+    },
+    {
+      "text": "nordvpn",
+      "match": "BROAD",
+      "reason": "Consumer VPN service"
+    },
+    {
+      "text": "expressvpn",
+      "match": "BROAD",
+      "reason": "Consumer VPN service"
+    },
+    {
+      "text": "clean my mac",
+      "match": "BROAD",
+      "reason": "Consumer utility software"
+    },
+    {
+      "text": "iphone virus",
+      "match": "BROAD",
+      "reason": "Consumer smartphone troubleshooting"
+    },
+    {
+      "text": "android malware",
+      "match": "BROAD",
+      "reason": "Consumer smartphone troubleshooting"
+    },
+    {
+      "text": "screen repair",
+      "match": "BROAD",
+      "reason": "Hardware phone/screen repair"
+    },
+    {
+      "text": "computer repair near me",
+      "match": "BROAD",
+      "reason": "Consumer PC repair shop"
+    },
+    {
+      "text": "laptop repair",
+      "match": "BROAD",
+      "reason": "Consumer hardware repair"
+    },
+    {
+      "text": "printer repair",
+      "match": "BROAD",
+      "reason": "Consumer hardware repair"
+    },
+    {
+      "text": "used laptops",
+      "match": "BROAD",
+      "reason": "Consumer second hand hardware"
+    },
+    {
+      "text": "gaming pc",
+      "match": "BROAD",
+      "reason": "Consumer gaming hardware"
+    },
+    {
+      "text": "best buy",
+      "match": "BROAD",
+      "reason": "Retail electronics store"
+    },
+    {
+      "text": "geek squad",
+      "match": "BROAD",
+      "reason": "Retail consumer technical support"
+    },
+    {
+      "text": "staples tech support",
+      "match": "BROAD",
+      "reason": "Retail consumer technical support"
+    },
+    {
+      "text": "rfp",
+      "match": "BROAD",
+      "reason": "Formal public procurement tender"
+    },
+    {
+      "text": "tender",
+      "match": "BROAD",
+      "reason": "Government procurement tender"
+    },
+    {
+      "text": "procurement portal",
+      "match": "BROAD",
+      "reason": "Institutional vendor procurement"
+    },
+    {
+      "text": "merx",
+      "match": "BROAD",
+      "reason": "Canadian public tender portal"
+    },
+    {
+      "text": "buyandsell gc ca",
+      "match": "BROAD",
+      "reason": "Federal government procurement site"
+    },
+    {
+      "text": "public tender",
+      "match": "BROAD",
+      "reason": "Municipal/provincial tender filings"
+    },
+    {
+      "text": "military grade",
+      "match": "BROAD",
+      "reason": "Defense / military contract queries"
+    },
+    {
+      "text": "nato",
+      "match": "BROAD",
+      "reason": "Military alliance security standards"
+    },
+    {
+      "text": "defense contractor",
+      "match": "BROAD",
+      "reason": "Defense industry supplier search"
+    },
+    {
+      "text": "classified clearance",
+      "match": "BROAD",
+      "reason": "Government secret security clearances"
+    },
+    {
+      "text": "top secret clearance",
+      "match": "BROAD",
+      "reason": "Government intelligence clearances"
+    },
+    {
+      "text": "government grant",
+      "match": "BROAD",
+      "reason": "Subsidy & government funding seekers"
+    },
+    {
+      "text": "free government grant",
+      "match": "BROAD",
+      "reason": "Subsidy seekers"
+    },
+    {
+      "text": "bid solicitation",
+      "match": "BROAD",
+      "reason": "Formal government tender bids"
+    },
+    {
+      "text": "standing offer",
+      "match": "BROAD",
+      "reason": "Federal standing offer contracts"
+    },
+    {
+      "text": "toronto",
+      "match": "BROAD",
+      "reason": "Non-target geography (Ontario)"
+    },
+    {
+      "text": "vancouver",
+      "match": "BROAD",
+      "reason": "Non-target geography (BC)"
+    },
+    {
+      "text": "montreal",
+      "match": "BROAD",
+      "reason": "Non-target geography (Quebec)"
+    },
+    {
+      "text": "ottawa",
+      "match": "BROAD",
+      "reason": "Non-target geography (Ontario)"
+    },
+    {
+      "text": "edmonton",
+      "match": "BROAD",
+      "reason": "Non-target geography (Northern Alberta)"
+    },
+    {
+      "text": "halifax",
+      "match": "BROAD",
+      "reason": "Non-target geography (Nova Scotia)"
+    },
+    {
+      "text": "quebec city",
+      "match": "BROAD",
+      "reason": "Non-target geography (Quebec)"
+    },
+    {
+      "text": "london ontario",
+      "match": "BROAD",
+      "reason": "Non-target geography (Ontario)"
+    },
+    {
+      "text": "hamilton ontario",
+      "match": "BROAD",
+      "reason": "Non-target geography (Ontario)"
+    },
+    {
+      "text": "victoria bc",
+      "match": "BROAD",
+      "reason": "Non-target geography (BC)"
+    }
+  ]
+}

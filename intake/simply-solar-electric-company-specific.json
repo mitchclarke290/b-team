@@ -1,0 +1,49 @@
+{
+  "slug": "simply-solar",
+  "flight_slug": "electric-company-specific",
+  "client_name": "Simply Solar",
+  "campaign_goal": "Form submissions & Phone calls (Meta Leads: Instant Form + Website Landing Page A/B test; target $30-$40 CPL, 3 leads ≈ 1 sale, >4x ROAS)",
+  "website_urls": [
+    "https://mysimplysolar.com/"
+  ],
+  "campaign_brief_url": "https://docs.google.com/document/d/1_7kQz4zpnZtE62dAwxglfYJ2LvWkoxt80rz8iT5keGU/edit?tab=t.o2uaeycolt1b",
+  "platforms": [
+    "meta"
+  ],
+  "meta_campaign_type": "Leads (Instant Form + Website A/B Test)",
+  "meta_ad_account_id": "1150042562669852",
+  "google_campaign_types": {
+    "search": false,
+    "pmax": false,
+    "dgen": false,
+    "youtube": false
+  },
+  "budget_range": {
+    "currency": "USD",
+    "period": "daily",
+    "min": 300,
+    "max": 350,
+    "label": "$300-$350/day ($300/day utility split: PSE&G 50% $150/day [$75 Instant Form / $75 LP], JCP&L 25% $75/day [$37.50 / $37.50], Atlantic City Electric 25% $75/day [$37.50 / $37.50])"
+  },
+  "new_ad_accounts": "no",
+  "whatconverts": "other",
+  "geo": "New Jersey utility territories (zip lists pending from client): PSE&G (50% budget), JCP&L (25% budget), Atlantic City Electric (25% budget). Note: Atlantic City Electric was broad before; client requested zip codes.",
+  "geo_needs_confirmation": true,
+  "offer": "Free roof replacement and solar panels; Roof reimbursement and solar panels (if roof is under 10 years); $0 out-of-pocket when approved.",
+  "call_to_action": "Contact Us Now",
+  "lead_follow_up": {
+    "retargeting_ad": true,
+    "email_automation": true,
+    "sms_automation": true
+  },
+  "landing_pages": [
+    "https://mysimplysolar.com/new-jersey-homeowner-programs/"
+  ],
+  "exclusions_notes": "No renters / non-homeowners. Credit score under 650 cannot qualify (do not mention credit score in ad copy). Exclude areas where PSE&G/utilities cannot install solar once zip lists arrive. Exclude past 30d purchasers / recent leads.",
+  "special_ad_category": "NONE",
+  "cx_notes": "Tinh farms leads to Sunny Mac solar. Current ROAS 4x, target $30-$40 CPL, 3 leads = 1 sale ($7,500 AOV). Calls ~70% / forms ~30%. ActiveCampaign CRM + SalesMessage SMS (9am-9pm, missed-call + 5-day no-convert). Top competitor: EMT Solar. Offer: Free roof replacement + solar or roof reimbursement check ($300k in incentive checks last year). Target: NJ homeowners 25+, middle to lower-middle income, need roof repair/replacement, >650 credit. Utilities: PSE&G, JCP&L, Atlantic City Electric (zip lists pending).",
+  "am_notes": "Doc 1_7kQz4zpnZtE62dAwxglfYJ2LvWkoxt80rz8iT5keGU. Strategy due 12/3/26 (ASAP). Launch Mon-Thu for QA. Meta Leads: Instant Form + Website A/B test (50/50 split per utility, all new assets for Instant Form). Include a tab with text for a new Meta Lead Form for each targeted electric company (PSE&G, JCP&L, Atlantic City Electric). Creative folders: https://drive.google.com/drive/folders/17JSVVTrjyIpkqeUFHgWa8rLNWsNqeX3z and https://drive.google.com/drive/folders/1Flc8-26n3Y010geBWdO-QlmO3atttA5S",
+  "custom_tabs_requested": [
+    "Meta Lead Forms (PSE&G, JCP&L, Atlantic City Electric)"
+  ]
+}

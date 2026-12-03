@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/s-mendez-construction/CLIENT_MEMORY.md

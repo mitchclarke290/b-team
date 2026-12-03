@@ -1,0 +1,60 @@
+{
+  "client_slug": "jenkinsons",
+  "flight_slug": "open-all-year-pmax",
+  "currency": "USD",
+  "budget_source": "packet.budget_range",
+  "benchmark_vertical": "arts_entertainment",
+  "benchmark_citations": [
+    "WordStream 2026 US Arts & Entertainment Benchmark: CPC $3.45, CVR 8.23%"
+  ],
+  "tiers": [
+    {
+      "tier": "Good",
+      "name": "Good",
+      "ad_spend": 1500,
+      "suggested_ad_spend": "$1,500/mo",
+      "estimated_cpc": 3.45,
+      "estimated_clicks": 434.8,
+      "estimated_conversions": 35.8,
+      "daily_budget": 49.32,
+      "percentage_split": {
+        "core_local_families": "40%",
+        "first_party_data": "25%",
+        "digital_retargeting": "20%",
+        "emerging_markets": "15%"
+      }
+    },
+    {
+      "tier": "Better",
+      "name": "Better",
+      "ad_spend": 2250,
+      "suggested_ad_spend": "$2,250/mo",
+      "estimated_cpc": 3.45,
+      "estimated_clicks": 652.2,
+      "estimated_conversions": 53.7,
+      "daily_budget": 73.97,
+      "percentage_split": {
+        "core_local_families": "40%",
+        "first_party_data": "25%",
+        "digital_retargeting": "20%",
+        "emerging_markets": "15%"
+      }
+    },
+    {
+      "tier": "Best",
+      "name": "Best",
+      "ad_spend": 3000,
+      "suggested_ad_spend": "$3,000/mo",
+      "estimated_cpc": 3.45,
+      "estimated_clicks": 869.6,
+      "estimated_conversions": 71.6,
+      "daily_budget": 98.63,
+      "percentage_split": {
+        "core_local_families": "40%",
+        "first_party_data": "25%",
+        "digital_retargeting": "20%",
+        "emerging_markets": "15%"
+      }
+    }
+  ]
+}

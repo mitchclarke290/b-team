@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/dream-house-mortgage/CLIENT_MEMORY.md

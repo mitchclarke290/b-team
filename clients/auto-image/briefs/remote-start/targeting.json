@@ -1,0 +1,192 @@
+{
+  "client_slug": "auto-image",
+  "flight_slug": "remote-start",
+  "special_ad_category": null,
+  "geo_needs_confirmation": false,
+  "client_description": "Commuters, daily drivers, and vehicle owners in New Jersey seeking professional remote car starter installation ahead of freezing winter weather to defrost windows and pre-warm vehicle cabins. Targeted within 7-mile service radii around Auto Image's brick-and-mortar facilities in Egg Harbor City, Sea Girt, and Tinton Falls.",
+  "client_description_table": {
+    "age_range": "25\u201365+",
+    "gender": "All",
+    "income": "Vehicle owners across middle and high-income tiers ($60k+ HHI)",
+    "geo_targets": "Egg Harbor City (7mi radius around 831 W White Horse Pike), Sea Girt (7mi radius around 519 Washington Blvd), Tinton Falls (7mi radius around 101 Stavbro Ln), Brick Township (7mi radius around 10 Chambers Bridge Rd), East Brunswick (7mi radius around 437 NJ-18)",
+    "interests_behaviors": "Commuters, vehicle owners, automotive enthusiasts, winter weather interest, premium automotive customization",
+    "exclusions": "Non-vehicle owners, long-distance interstate searches, commercial diesel fleet maintenance",
+    "notes": "Full MECP-style professional installation, 3X Lock factory remote integration, 1-way & 2-way long range (up to 1 mile), smartphone app control (DroneMobile)."
+  },
+  "audience_packages": [
+    {
+      "name": "Local Winter Remote-Start Intenders",
+      "display_name": "Local Winter Remote-Start Intenders",
+      "description": "Cold vehicle owners and commuters living within 7 miles of Auto Image locations preparing for winter freezing temperatures."
+    }
+  ],
+  "shared": {
+    "age_range": "25\u201365+",
+    "gender": "All",
+    "income": "All household income levels",
+    "geo_targets": "7-mile radii around Egg Harbor City, Sea Girt, Tinton Falls, Brick Township, and East Brunswick locations",
+    "exclusions": "Commercial industrial transport, non-car owners"
+  },
+  "meta": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "Local Winter Remote-Start Intenders",
+        "display_name": "Local Winter Remote-Start Intenders",
+        "age_range": "25\u201365+",
+        "gender": "All",
+        "income": "All",
+        "geo_targets": "7-mile radius around Auto Image locations (Egg Harbor City 08215, Sea Girt 08750, Tinton Falls 07724, Brick Township 08723, East Brunswick 08816)",
+        "interests_behaviors": [
+          "Commuting",
+          "Car accessories",
+          "Vehicles",
+          "Auto detailing",
+          "Winter weather",
+          "Automotive aftermarket"
+        ],
+        "custom_audiences": [
+          "Website visitors past 90 days",
+          "Remote start service page viewers",
+          "Engaged social leads past 60 days"
+        ],
+        "exclusions": [
+          "Public transit commuters",
+          "Unemployed"
+        ]
+      }
+    ]
+  },
+  "google": {
+    "status": "ok",
+    "campaign_types": [
+      "pmax"
+    ],
+    "audiences": [
+      {
+        "name": "Local Winter Remote-Start Intenders",
+        "display_name": "Local Winter Remote-Start Intenders",
+        "age_range": [
+          "AGE_RANGE_25_34",
+          "AGE_RANGE_35_44",
+          "AGE_RANGE_45_54",
+          "AGE_RANGE_55_64",
+          "AGE_RANGE_65_UP",
+          "AGE_RANGE_UNDETERMINED"
+        ],
+        "gender": [
+          "MALE",
+          "FEMALE",
+          "UNDETERMINED"
+        ],
+        "income": [
+          "Top 10%",
+          "11\u201320%",
+          "21\u201330%",
+          "31\u201340%",
+          "41\u201350%",
+          "Lower 50%",
+          "Undetermined"
+        ],
+        "geo_targets": "7-mile radius around Auto Image locations (Egg Harbor City 08215, Sea Girt 08750, Tinton Falls 07724, Brick Township 08723, East Brunswick 08816)",
+        "interests_behaviors": [
+          "Auto Parts & Accessories",
+          "Motor Vehicles",
+          "Vehicle Maintenance & Repair",
+          "Automotive Enthusiasts"
+        ],
+        "custom_audiences": [
+          "Auto Image website visitors (past 90 days)",
+          "Quote request page visitors"
+        ],
+        "exclusions": [
+          "Public Transportation"
+        ],
+        "search_history_seed": [
+          "remote car starter installation",
+          "remote start installers near me",
+          "car remote starter new jersey",
+          "compustar remote starter dealers",
+          "dronemobile app remote start",
+          "smartphone remote car starter",
+          "push to start remote starter",
+          "factory key fob remote start",
+          "remote start egg harbor city",
+          "remote start sea girt nj",
+          "remote start tinton falls",
+          "remote car starter cost installed",
+          "best remote car starter for winter",
+          "warm car remote start nj",
+          "car electronics installer near me",
+          "auto image remote start",
+          "2 way remote starter with confirmation",
+          "1 mile range remote car starter",
+          "remote start for subaru nj",
+          "remote start for toyota rav4",
+          "remote start for jeep wrangler",
+          "remote start for honda crv",
+          "remote start for ford f150",
+          "keyless remote car starter",
+          "defrost windows remote start",
+          "professional remote car installation",
+          "aftermarket remote car starter nj",
+          "remote starter installation shop",
+          "winter car accessories new jersey",
+          "remote start key fob replacement",
+          "car pre heater remote start",
+          "vehicle remote starter installation monmouth county",
+          "vehicle remote starter atlantic county",
+          "compustar pro installer nj",
+          "drone mobile remote starter installer",
+          "heated seats remote start activation",
+          "winter morning car defrost starter",
+          "car starter installation specials",
+          "certified remote start technicians",
+          "remote start for push button start cars",
+          "remote start for key turn ignition",
+          "remote start without carrying second key fob",
+          "3x lock remote start factory remote",
+          "remote car starter quotes online",
+          "auto image egg harbor remote start",
+          "auto image sea girt remote start",
+          "auto image tinton falls remote start",
+          "car electrical accessories nj",
+          "remote engine starter installation",
+          "winter prep remote start appointment",
+          "car remote start holiday gift",
+          "remote starter for cold weather nj",
+          "reliable remote car starter installers"
+        ],
+        "browsing_history_seed": [
+          "https://www.compustar.com/",
+          "https://www.dronemobile.com/",
+          "https://www.viper.com/",
+          "https://www.bestbuy.com/site/services/car-electronics-professional-installation/pcmcat59600050005.c",
+          "https://www.crutchfield.com/S-car/remote-start.html",
+          "https://www.cartoys.com/",
+          "https://soundwaves.com/",
+          "https://www.idatalink.com/",
+          "https://www.voxxintl.com/",
+          "https://www.directed.com/",
+          "https://www.remotestart.com/",
+          "https://www.weathertech.com/",
+          "https://www.kbb.com/",
+          "https://www.edmunds.com/",
+          "https://www.caranddriver.com/",
+          "https://www.motortrend.com/",
+          "https://www.autotrader.com/",
+          "https://www.cars.com/",
+          "https://www.subaru.com/",
+          "https://www.toyota.com/",
+          "https://www.ford.com/",
+          "https://www.jeep.com/",
+          "https://www.chevrolet.com/",
+          "https://www.honda.com/",
+          "https://www.nissanusa.com/",
+          "https://www.hyundaiusa.com/",
+          "https://www.kia.com/"
+        ]
+      }
+    ]
+  }
+}

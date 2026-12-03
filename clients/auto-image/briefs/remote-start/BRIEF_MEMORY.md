@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/auto-image/briefs/remote-start/BRIEF_MEMORY.md

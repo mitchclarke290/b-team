@@ -5,7 +5,7 @@ description: Fill the Budget Breakdown Good/Better/Best table from the Campaign 
 
 # Plan budget
 
-Read packet `budget_range` + `research.json` + `BRIEF_MEMORY.md` (under `clients/<client-slug>/briefs/<flight-slug>/` or `briefs/<slug>/`). Consult `clients/<client-slug>/CLIENT_MEMORY.md` as well. Write `budget.json` in the active brief directory as the Doc **Budget Breakdown** table.
+Read packet `budget_range` + `research.json` + `~/.openclaw/workspaces/clients/<client-slug>/briefs/<flight-slug>/BRIEF_MEMORY.md` and `~/.openclaw/workspaces/clients/<client-slug>/CLIENT_MEMORY.md`. Write `budget.json` in the active brief directory as the Doc **Budget Breakdown** table.
 
 ## Law
 

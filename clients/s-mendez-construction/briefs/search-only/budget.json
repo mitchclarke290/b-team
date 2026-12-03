@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "client_slug": "s-mendez-construction",
+  "flight_slug": "search-only",
+  "currency": "USD",
+  "period": "monthly",
+  "spend_source": {
+    "packet_field": "budget_range",
+    "min": 1000,
+    "max": 5000,
+    "label": "Recommendations ($1,000–$5,000/month)",
+    "note": "Campaign Brief number from packet budget_range ($1,000 to $5,000/month recommendations). Tiers follow min–midpoint–max: Good = $1,000, Better = $3,000, Best = $5,000."
+  },
+  "built_platforms": [
+    "google_search"
+  ],
+  "campaigns": [
+    "Campaign - Interior",
+    "Campaign - Exterior"
+  ],
+  "vertical": "home_home_improvement",
+  "benchmark_used": {
+    "benchmark_ref": "google_search/home_home_improvement/2026",
+    "platform": "google_search",
+    "vertical": "home_home_improvement",
+    "vertical_label": "Home & Home Improvement",
+    "cpc": 8.33,
+    "cvr": 0.0805,
+    "source_ref": "wordstream_search_2026",
+    "file": "benchmarks/cpc-cvr.json",
+    "note": "WordStream 2026 Google Ads search benchmarks for Home & Home Improvement in the US. Median CPC is $8.33, median CVR is 0.0805 (8.05%)."
+  },
+  "allocation": {
+    "campaign_split": {
+      "Campaign - Interior": 0.5,
+      "Campaign - Exterior": 0.5
+    },
+    "rationale": "Even 50/50 allocation across the two Search campaigns (Campaign - Interior and Campaign - Exterior) targeting the In-Market Remodeling Homeowners audience package in Monmouth and northern Ocean County, NJ."
+  },
+  "formulas": {
+    "tier_spend": "Good = $1,000 (min), Better = $3,000 (midpoint), Best = $5,000 (max)",
+    "clicks": "clicks = spend / cpc",
+    "conversions": "conversions = clicks * cvr",
+    "estimated_cpc": "blended CPC across requested platforms; 100% Google Search Home & Home Improvement so estimated_cpc = $8.33"
+  },
+  "tiers": [
+    {
+      "name": "Good",
+      "suggested_ad_spend": 1000,
+      "estimated_cpc": 8.33,
+      "estimated_clicks": 120.0,
+      "estimated_conversions": 9.7,
+      "benchmark_ref": "google_search/home_home_improvement/2026",
+      "tier_note": "Lower boundary of recommendation range ($1,000/mo). Provides foundational Search visibility (~4 clicks/day) across core interior and exterior remodeling terms.",
+      "lines": [
+        {
+          "platform": "google_search",
+          "audience_package": "In-Market Remodeling Homeowners",
+          "campaign_name": "Campaign - Interior",
+          "spend": 500.0,
+          "spend_share": 0.5,
+          "cpc": 8.33,
+          "cvr": 0.0805,
+          "clicks": 60.0,
+          "conversions": 4.8,
+          "formula": "spend=0.50*1000=500.00; clicks=500.00/8.33=60.02; conversions=60.02*0.0805=4.83",
+          "benchmark_ref": "google_search/home_home_improvement/2026"
+        },
+        {
+          "platform": "google_search",
+          "audience_package": "In-Market Remodeling Homeowners",
+          "campaign_name": "Campaign - Exterior",
+          "spend": 500.0,
+          "spend_share": 0.5,
+          "cpc": 8.33,
+          "cvr": 0.0805,
+          "clicks": 60.0,
+          "conversions": 4.8,
+          "formula": "spend=0.50*1000=500.00; clicks=500.00/8.33=60.02; conversions=60.02*0.0805=4.83",
+          "benchmark_ref": "google_search/home_home_improvement/2026"
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "suggested_ad_spend": 3000,
+      "estimated_cpc": 8.33,
+      "estimated_clicks": 360.1,
+      "estimated_conversions": 29.0,
+      "benchmark_ref": "google_search/home_home_improvement/2026",
+      "tier_note": "Midpoint of recommendation range ($3,000/mo). Recommended starting flight budget (~12 clicks/day, ~$100/day daily cap across campaigns) to capture high-intent kitchen, bath, roofing, and siding queries consistently.",
+      "lines": [
+        {
+          "platform": "google_search",
+          "audience_package": "In-Market Remodeling Homeowners",
+          "campaign_name": "Campaign - Interior",
+          "spend": 1500.0,
+          "spend_share": 0.5,
+          "cpc": 8.33,
+          "cvr": 0.0805,
+          "clicks": 180.1,
+          "conversions": 14.5,
+          "formula": "spend=0.50*3000=1500.00; clicks=1500.00/8.33=180.07; conversions=180.07*0.0805=14.50",
+          "benchmark_ref": "google_search/home_home_improvement/2026"
+        },
+        {
+          "platform": "google_search",
+          "audience_package": "In-Market Remodeling Homeowners",
+          "campaign_name": "Campaign - Exterior",
+          "spend": 1500.0,
+          "spend_share": 0.5,
+          "cpc": 8.33,
+          "cvr": 0.0805,
+          "clicks": 180.1,
+          "conversions": 14.5,
+          "formula": "spend=0.50*3000=1500.00; clicks=1500.00/8.33=180.07; conversions=180.07*0.0805=14.50",
+          "benchmark_ref": "google_search/home_home_improvement/2026"
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "suggested_ad_spend": 5000,
+      "estimated_cpc": 8.33,
+      "estimated_clicks": 600.2,
+      "estimated_conversions": 48.3,
+      "benchmark_ref": "google_search/home_home_improvement/2026",
+      "tier_note": "Upper recommendation tier ($5,000/mo). Maximizes high-intent search impression share across central NJ (~20 clicks/day) to fully replace Angi volume with exclusive direct contractor leads.",
+      "lines": [
+        {
+          "platform": "google_search",
+          "audience_package": "In-Market Remodeling Homeowners",
+          "campaign_name": "Campaign - Interior",
+          "spend": 2500.0,
+          "spend_share": 0.5,
+          "cpc": 8.33,
+          "cvr": 0.0805,
+          "clicks": 300.1,
+          "conversions": 24.2,
+          "formula": "spend=0.50*5000=2500.00; clicks=2500.00/8.33=300.12; conversions=300.12*0.0805=24.16",
+          "benchmark_ref": "google_search/home_home_improvement/2026"
+        },
+        {
+          "platform": "google_search",
+          "audience_package": "In-Market Remodeling Homeowners",
+          "campaign_name": "Campaign - Exterior",
+          "spend": 2500.0,
+          "spend_share": 0.5,
+          "cpc": 8.33,
+          "cvr": 0.0805,
+          "clicks": 300.1,
+          "conversions": 24.2,
+          "formula": "spend=0.50*5000=2500.00; clicks=2500.00/8.33=300.12; conversions=300.12*0.0805=24.16",
+          "benchmark_ref": "google_search/home_home_improvement/2026"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Spend source is the Campaign Brief packet budget_range recommendations ($1,000 to $5,000/month). Tiers represent min ($1,000), midpoint ($3,000), and max ($5,000).",
+    "100% Google Search allocation across two campaigns: Campaign - Interior (50%) and Campaign - Exterior (50%), supporting the In-Market Remodeling Homeowners audience package.",
+    "Benchmark row used: google_search/home_home_improvement/2026 from benchmarks/cpc-cvr.json (WordStream 2026 US search ad benchmarks for Home & Home Improvement; median CPC $8.33, median CVR 0.0805 / 8.05%).",
+    "Conversions are estimated web consultation form submissions and direct calls from search ads, based on industry median conversion rates. Actual lead volume will vary with seasonal demand, site conversion rate, and geographic concentration.",
+    "Do not print a Math section in brief.md or on the live Doc Budget Breakdown tab (Doc table contains Good/Better/Best summary rows only)."
+  ]
+}

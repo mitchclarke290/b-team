@@ -1,0 +1,363 @@
+{
+  "client_description": "New Jersey homeowners (no renters), age 25+, located in PSE&G (50% budget), JCP&L (25% budget), and Atlantic City Electric (25% budget) service territories who are dealing with rising electric bills and aging roofs. Reach them with utility-specific messaging for Simply Solar's $0 out-of-pocket solar + free roof replacement (or under-10-year roof reimbursement) offer when approved. Utility zip-code lists are pending from the client.",
+  "client_description_table": {
+    "age_range": [
+      "25+"
+    ],
+    "gender": [
+      "All"
+    ],
+    "income": [
+      "Middle to upper-middle income homeowners (Top 10–50% US zip-code income tiers)"
+    ],
+    "geo_targets": [
+      "New Jersey — PSE&G service territory (zip list pending)",
+      "New Jersey — JCP&L service territory (zip list pending)",
+      "New Jersey — Atlantic City Electric service territory (zip list pending)"
+    ],
+    "interests_behaviors": [
+      "Homeowners",
+      "Home improvement & DIY",
+      "Home appliances & residential real estate",
+      "Family & household decision-makers"
+    ],
+    "exclusions": [
+      "Renters / non-homeowners",
+      "Out-of-territory New Jersey zip codes / excluded service areas (list pending)",
+      "Recent leads / converters (30 days)"
+    ],
+    "notes": [
+      "Utility-specific budget split: PSE&G (50%), JCP&L (25%), Atlantic City Electric (25%).",
+      "Utility zip-code lists are pending confirmation to finalize territory boundaries.",
+      "A/B testing Meta Instant Forms against Website Landing Page conversions across each utility territory."
+    ]
+  },
+  "geo_needs_confirmation": true,
+  "audience_packages": [
+    {
+      "name": "PSE&G Homeowners",
+      "rationale": "50% of daily budget ($150/day: $75 Instant Form / $75 Website LP); largest NJ urban/suburban utility territory with +17.2% 2025 BGS rate hike."
+    },
+    {
+      "name": "JCP&L Homeowners",
+      "rationale": "25% of daily budget ($75/day: $37.50 Instant Form / $37.50 Website LP); Central/North/Shore NJ territory with +20.2% 2025 BGS rate hike."
+    },
+    {
+      "name": "Atlantic City Electric Homeowners",
+      "rationale": "25% of daily budget ($75/day: $37.50 Instant Form / $37.50 Website LP); South Jersey territory with +17.2% 2025 BGS rate hike and prior Meta creative history."
+    }
+  ],
+  "shared": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "PSE&G Homeowners",
+        "age_range": [
+          "25+"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Top 10–50% US zip-code income tiers"
+        ],
+        "geo_targets": [
+          "New Jersey — PSE&G service territory (urban & suburban North and Central NJ; zip list pending)"
+        ],
+        "interests_behaviors": [
+          "Homeowners",
+          "Home improvement & DIY",
+          "Home appliances & real estate",
+          "Parents / household decision-makers"
+        ],
+        "custom_audiences": [
+          "Website Visitors — NJ Homeowner Programs LP (90 days)",
+          "Facebook & Instagram Page Engagers (90 days)",
+          "Video Viewers 50%+ (90 days)",
+          "Exclude: Past Leads / Converters (30 days)"
+        ],
+        "exclusions": [
+          "Renters / non-homeowners",
+          "Out-of-territory NJ zip codes (list pending)",
+          "Past leads / converters (30 days)"
+        ]
+      },
+      {
+        "name": "JCP&L Homeowners",
+        "age_range": [
+          "25+"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Top 10–50% US zip-code income tiers"
+        ],
+        "geo_targets": [
+          "New Jersey — JCP&L service territory (suburban & rural North, Central, and Shore NJ; zip list pending)"
+        ],
+        "interests_behaviors": [
+          "Homeowners",
+          "Home improvement & DIY",
+          "Home appliances & real estate",
+          "Parents / household decision-makers"
+        ],
+        "custom_audiences": [
+          "Website Visitors — NJ Homeowner Programs LP (90 days)",
+          "Facebook & Instagram Page Engagers (90 days)",
+          "Video Viewers 50%+ (90 days)",
+          "Exclude: Past Leads / Converters (30 days)"
+        ],
+        "exclusions": [
+          "Renters / non-homeowners",
+          "Out-of-territory NJ zip codes (list pending)",
+          "Past leads / converters (30 days)"
+        ]
+      },
+      {
+        "name": "Atlantic City Electric Homeowners",
+        "age_range": [
+          "25+"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Top 10–50% US zip-code income tiers"
+        ],
+        "geo_targets": [
+          "New Jersey — Atlantic City Electric service territory (Southern NJ; zip list pending)"
+        ],
+        "interests_behaviors": [
+          "Homeowners",
+          "Home improvement & DIY",
+          "Home appliances & real estate",
+          "Parents / household decision-makers"
+        ],
+        "custom_audiences": [
+          "Website Visitors — NJ Homeowner Programs LP (90 days)",
+          "Facebook & Instagram Page Engagers (90 days)",
+          "Video Viewers 50%+ (90 days)",
+          "Exclude: Past Leads / Converters (30 days)"
+        ],
+        "exclusions": [
+          "Renters / non-homeowners",
+          "Out-of-territory NJ zip codes (list pending)",
+          "Past leads / converters (30 days)"
+        ]
+      }
+    ]
+  },
+  "google": {
+    "status": "skipped"
+  },
+  "meta": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "PSE&G Homeowners",
+        "age_range": [
+          {
+            "min": 25,
+            "max": 65,
+            "label": "25–65+"
+          }
+        ],
+        "gender": [
+          {
+            "id": 0,
+            "label": "All"
+          }
+        ],
+        "income": [
+          {
+            "id": "demographics/financial/income_top_10-25",
+            "label": "Income (Top 10-25%)"
+          },
+          {
+            "id": "demographics/financial/income_top_25-50",
+            "label": "Income (Top 25-50%)"
+          }
+        ],
+        "geo_targets": [
+          "New Jersey — PSE&G service territory (zip list pending)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "interests/hobbies_and_activities/home_and_garden_home_improvement",
+            "label": "Home and garden (Home improvement)"
+          },
+          {
+            "id": "interests/hobbies_and_activities/home_and_garden_diy",
+            "label": "Home and garden (DIY)"
+          },
+          {
+            "id": "interests/hobbies_and_activities/home_and_garden_home_appliances",
+            "label": "Home and garden (Home appliances)"
+          },
+          {
+            "id": "interests/business_and_industry/real_estate",
+            "label": "Real estate"
+          },
+          {
+            "id": "demographics/parents/all_parents",
+            "label": "All Parents"
+          }
+        ],
+        "custom_audiences": [
+          "Website Visitors — NJ Homeowner Programs LP (90 days)",
+          "Facebook & Instagram Page Engagers (90 days)",
+          "Video Viewers 50%+ (90 days)",
+          "Exclude: Past Leads / Converters (30 days)"
+        ],
+        "exclusions": [
+          "Meta detailed-targeting exclusions removed (2025). Narrative: no renters; exclude non-PSE&G NJ zip codes once utility zip list is confirmed; exclude 30-day leads/purchasers via Custom Audience exclusion."
+        ],
+        "suggestions_not_in_catalog": [
+          "Solar / renewable energy as a Meta interest is not in the team pick-list — using Home improvement + DIY + Home appliances + Real estate + All Parents",
+          "Meta homeownership demographic is not in the catalog — do not free-type a homeowner ID"
+        ]
+      },
+      {
+        "name": "JCP&L Homeowners",
+        "age_range": [
+          {
+            "min": 25,
+            "max": 65,
+            "label": "25–65+"
+          }
+        ],
+        "gender": [
+          {
+            "id": 0,
+            "label": "All"
+          }
+        ],
+        "income": [
+          {
+            "id": "demographics/financial/income_top_10-25",
+            "label": "Income (Top 10-25%)"
+          },
+          {
+            "id": "demographics/financial/income_top_25-50",
+            "label": "Income (Top 25-50%)"
+          }
+        ],
+        "geo_targets": [
+          "New Jersey — JCP&L service territory (zip list pending)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "interests/hobbies_and_activities/home_and_garden_home_improvement",
+            "label": "Home and garden (Home improvement)"
+          },
+          {
+            "id": "interests/hobbies_and_activities/home_and_garden_diy",
+            "label": "Home and garden (DIY)"
+          },
+          {
+            "id": "interests/hobbies_and_activities/home_and_garden_home_appliances",
+            "label": "Home and garden (Home appliances)"
+          },
+          {
+            "id": "interests/business_and_industry/real_estate",
+            "label": "Real estate"
+          },
+          {
+            "id": "demographics/parents/all_parents",
+            "label": "All Parents"
+          }
+        ],
+        "custom_audiences": [
+          "Website Visitors — NJ Homeowner Programs LP (90 days)",
+          "Facebook & Instagram Page Engagers (90 days)",
+          "Video Viewers 50%+ (90 days)",
+          "Exclude: Past Leads / Converters (30 days)"
+        ],
+        "exclusions": [
+          "Meta detailed-targeting exclusions removed (2025). Narrative: no renters; exclude non-JCP&L NJ zip codes once utility zip list is confirmed; exclude 30-day leads/purchasers via Custom Audience exclusion."
+        ],
+        "suggestions_not_in_catalog": [
+          "Solar / renewable energy as a Meta interest is not in the team pick-list — using Home improvement + DIY + Home appliances + Real estate + All Parents",
+          "Meta homeownership demographic is not in the catalog — do not free-type a homeowner ID"
+        ]
+      },
+      {
+        "name": "Atlantic City Electric Homeowners",
+        "age_range": [
+          {
+            "min": 25,
+            "max": 65,
+            "label": "25–65+"
+          }
+        ],
+        "gender": [
+          {
+            "id": 0,
+            "label": "All"
+          }
+        ],
+        "income": [
+          {
+            "id": "demographics/financial/income_top_10-25",
+            "label": "Income (Top 10-25%)"
+          },
+          {
+            "id": "demographics/financial/income_top_25-50",
+            "label": "Income (Top 25-50%)"
+          }
+        ],
+        "geo_targets": [
+          "New Jersey — Atlantic City Electric service territory (zip list pending)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "interests/hobbies_and_activities/home_and_garden_home_improvement",
+            "label": "Home and garden (Home improvement)"
+          },
+          {
+            "id": "interests/hobbies_and_activities/home_and_garden_diy",
+            "label": "Home and garden (DIY)"
+          },
+          {
+            "id": "interests/hobbies_and_activities/home_and_garden_home_appliances",
+            "label": "Home and garden (Home appliances)"
+          },
+          {
+            "id": "interests/business_and_industry/real_estate",
+            "label": "Real estate"
+          },
+          {
+            "id": "demographics/parents/all_parents",
+            "label": "All Parents"
+          }
+        ],
+        "custom_audiences": [
+          "Website Visitors — NJ Homeowner Programs LP (90 days)",
+          "Facebook & Instagram Page Engagers (90 days)",
+          "Video Viewers 50%+ (90 days)",
+          "Exclude: Past Leads / Converters (30 days)"
+        ],
+        "exclusions": [
+          "Meta detailed-targeting exclusions removed (2025). Narrative: no renters; exclude non-Atlantic City Electric NJ zip codes once utility zip list is confirmed; exclude 30-day leads/purchasers via Custom Audience exclusion."
+        ],
+        "suggestions_not_in_catalog": [
+          "Solar / renewable energy as a Meta interest is not in the team pick-list — using Home improvement + DIY + Home appliances + Real estate + All Parents",
+          "Meta homeownership demographic is not in the catalog — do not free-type a homeowner ID"
+        ]
+      }
+    ]
+  },
+  "youtube_content": {
+    "status": "skipped"
+  },
+  "linkedin": {
+    "status": "skipped"
+  },
+  "lsa": {
+    "status": "skipped"
+  },
+  "tiktok": {
+    "status": "skipped"
+  }
+}

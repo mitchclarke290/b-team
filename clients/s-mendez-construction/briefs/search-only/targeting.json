@@ -1,0 +1,375 @@
+{
+  "client_slug": "s-mendez-construction",
+  "flight_slug": "search-only",
+  "special_ad_category": "NONE",
+  "geo_needs_confirmation": true,
+  "client_description": "Homeowners in central New Jersey (predominantly affluent Monmouth County communities such as Middletown, Rumson, Fair Haven, Red Bank, Holmdel, Colts Neck, and Wall Township, as well as northern Ocean County) seeking dependable, licensed general contracting for high-value interior transformations (kitchen remodels, luxury bathroom renovations, flooring, additions) and exterior improvements (roofing, siding, custom decks, Azek trim, masonry). Target audience values direct owner accountability, high-end craftsmanship, in-house trade expertise (GC, plumbing, electrical), and fair pricing protected by a Price Match Guarantee and free consultation.",
+  "client_description_table": {
+    "age_range": [
+      "30+"
+    ],
+    "gender": [
+      "All"
+    ],
+    "income": [
+      "Middle to high-income homeowners with disposable budget for substantial residential remodeling and exterior renovations"
+    ],
+    "geo_targets": [
+      "25-mile radius around Middletown, NJ 07748 (Central Monmouth County HQ; covers Monmouth County affluent townships including Middletown, Rumson, Fair Haven, Red Bank, Holmdel, Colts Neck, Marlboro, Manalapan, Freehold, Wall Township, plus northern/central Ocean County communities including Brick, Point Pleasant, Jackson)"
+    ],
+    "interests_behaviors": [
+      "Homeowners seeking turnkey kitchen remodeling, luxury bathroom renovations, home additions, custom decks, roofing replacement, siding installation, masonry, and interior/exterior residential contracting"
+    ],
+    "exclusions": [
+      "Commercial industrial facilities and commercial property managers",
+      "Renters and apartment tenants seeking landlord repairs",
+      "Low-budget handyman micro-tasks (minor furniture assembly, small drywall patches)",
+      "New construction developments outside service footprint"
+    ],
+    "notes": [
+      "Price Match Guarantee on comparable contractor estimates",
+      "Free in-home consultations and detailed written estimates",
+      "Owner-operated with direct owner supervision on all jobsites (Silvino Mendez on-site; no subcontractor runaround)",
+      "In-house licensed general contractor, master electrician, and master plumber"
+    ]
+  },
+  "audience_packages": [
+    {
+      "name": "In-Market Remodeling Homeowners",
+      "rationale": "Single focused ICP for Google Search: residential homeowners actively searching for high-intent interior remodeling (kitchens, bathrooms, additions, flooring) and exterior home renovations (roofing, siding, decks) within S Mendez's central NJ service footprint."
+    }
+  ],
+  "shared": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "In-Market Remodeling Homeowners",
+        "age_range": [
+          "30+"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "Middle to high-income homeowners with budget for home renovations"
+        ],
+        "geo_targets": [
+          "25-mile radius around Middletown, NJ 07748"
+        ],
+        "interests_behaviors": [
+          "Homeowners",
+          "Home Improvement (Roofing)",
+          "Home Improvement (Flooring)",
+          "Home Improvement (Doors & Windows)",
+          "Home Improvement (Plumbing)",
+          "Outdoor & Garden (Garden & Outdoor Furniture)",
+          "Outdoor & Garden (Pools & Spas)",
+          "Outdoor & Garden (BBQs & Grills)",
+          "Residential Properties (Pre-owned Homes)",
+          "Insurance (Home)",
+          "Loans (Home Loans/Mortgages)",
+          "Home Decor Enthusiasts"
+        ],
+        "custom_audiences": [
+          "Website visitors, past 30 days",
+          "Website visitors, past 90 days",
+          "High-intent interior/exterior service page visitors, past 60 days",
+          "Contact and quote form viewers / past engagers"
+        ],
+        "exclusions": [
+          "Commercial industrial facilities and commercial property managers",
+          "Renters and apartment tenants",
+          "Low-budget handyman micro-tasks"
+        ]
+      }
+    ]
+  },
+  "google": {
+    "status": "ok",
+    "special_ad_category": "NONE",
+    "location_presence": "PRESENCE",
+    "campaign_types": {
+      "search": true,
+      "pmax": false,
+      "dgen": false,
+      "youtube": false
+    },
+    "search": {
+      "status": "ok",
+      "audience_mode": "observation",
+      "campaigns": [
+        "Campaign - Interior",
+        "Campaign - Exterior"
+      ]
+    },
+    "pmax": {
+      "status": "skipped",
+      "reason": "Performance Max is off for this flight."
+    },
+    "dgen": {
+      "status": "skipped",
+      "reason": "Demand Gen is off for this flight."
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YouTube is off for this flight."
+    },
+    "audiences": [
+      {
+        "name": "In-Market Remodeling Homeowners",
+        "campaign_types": [
+          "search"
+        ],
+        "campaign_names": [
+          "Campaign - Interior",
+          "Campaign - Exterior"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35–44"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45–54"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55–64"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          },
+          {
+            "id": "AGE_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11–20%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21–30%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31–40%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41–50%"
+          },
+          {
+            "id": "INCOME_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "geo_targets": [
+          "25-mile radius around Middletown, NJ 07748"
+        ],
+        "custom_audiences": [
+          "Website visitors, past 30 days",
+          "Website visitors, past 90 days",
+          "Interior and exterior service page visitors, past 60 days",
+          "Contact form abandoners / engagers"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "detailed_demographics/homeownership_status/homeowners",
+            "label": "Homeowners"
+          },
+          {
+            "id": "in_market/home_garden/home_improvement_roofing",
+            "label": "Home Improvement (Roofing)"
+          },
+          {
+            "id": "in_market/home_garden/home_improvement_flooring",
+            "label": "Home Improvement (Flooring)"
+          },
+          {
+            "id": "in_market/home_garden/home_improvement_doors_windows",
+            "label": "Home Improvement (Doors & Windows)"
+          },
+          {
+            "id": "in_market/home_garden/home_improvement_plumbing",
+            "label": "Home Improvement (Plumbing)"
+          },
+          {
+            "id": "in_market/home_garden/outdoor_garden_garden_outdoor_furniture",
+            "label": "Outdoor & Garden (Garden & Outdoor Furniture)"
+          },
+          {
+            "id": "in_market/home_garden/outdoor_garden_pools_spas",
+            "label": "Outdoor & Garden (Pools & Spas)"
+          },
+          {
+            "id": "in_market/home_garden/outdoor_garden_bbqs_grills",
+            "label": "Outdoor & Garden (BBQs & Grills)"
+          },
+          {
+            "id": "in_market/real_estate/residential_properties_pre-owned_homes",
+            "label": "Residential Properties (Pre-owned Homes)"
+          },
+          {
+            "id": "in_market/financial_services/insurance_home",
+            "label": "Insurance (Home)"
+          },
+          {
+            "id": "in_market/financial_services/loans_home_loansmortgages",
+            "label": "Loans (Home Loans/Mortgages)"
+          },
+          {
+            "id": "affinity/home_garden/home_decor_enthusiasts",
+            "label": "Home Decor Enthusiasts"
+          }
+        ],
+        "search_history_seed": [
+          "general contractor near me",
+          "general contractor middletown nj",
+          "general contractor monmouth county nj",
+          "licensed residential builder near me",
+          "home remodeling contractor monmouth county",
+          "home renovation contractors near me",
+          "home remodeling red bank nj",
+          "general contractor rumson nj",
+          "licensed general contractor central nj",
+          "custom home renovations monmouth county",
+          "kitchen remodel contractor near me",
+          "kitchen remodeling monmouth county nj",
+          "kitchen renovation cost nj",
+          "kitchen design and build contractor",
+          "custom kitchen cabinets and countertops nj",
+          "kitchen remodeler middletown nj",
+          "luxury kitchen renovation contractors",
+          "open concept kitchen remodel contractor",
+          "local kitchen remodeling company",
+          "kitchen contractor holmdel nj",
+          "bathroom remodel contractor near me",
+          "bathroom remodeling monmouth county nj",
+          "master bath renovation cost nj",
+          "custom tile bathroom remodeler",
+          "walk in shower remodel contractor",
+          "bathroom renovation red bank nj",
+          "licensed bathroom remodeler near me",
+          "full bathroom remodel contractors nj",
+          "luxury bathroom renovation monmouth county",
+          "bathroom contractor colts neck nj",
+          "home addition contractors near me",
+          "room addition cost new jersey",
+          "second story addition contractors monmouth county",
+          "flooring installation contractors near me",
+          "interior home renovation contractors",
+          "roof replacement contractor near me",
+          "roofing contractor monmouth county nj",
+          "roofing and siding contractor central nj",
+          "residential roof replacement middletown nj",
+          "gaf certified roofing contractor near me",
+          "siding replacement contractor monmouth county",
+          "james hardie siding installers nj",
+          "vinyl siding replacement near me",
+          "azek trim installation contractors",
+          "exterior home remodeling contractors nj",
+          "custom deck builder monmouth county nj",
+          "composite deck builders near me",
+          "trex deck installer monmouth county",
+          "azek deck contractors central nj",
+          "deck replacement contractor middletown nj",
+          "patio and walkway masonry contractor",
+          "residential masonry contractor monmouth county",
+          "t&k contractors reviews",
+          "alfano renovations reviews",
+          "angi general contractors monmouth county nj",
+          "price match contractor home remodeling",
+          "licensed and insured contractor red bank nj",
+          "free home remodel estimate monmouth county",
+          "owner operated general contractor nj"
+        ],
+        "browsing_history_seed": [
+          "https://www.tandkcontractors.com/",
+          "https://www.alfanorenovations.com/",
+          "https://www.jlrbuilders.com/",
+          "https://truecolorconstruction.com/monmouth-county/general-contractor-middletown-township/",
+          "https://renewalsolutionsinc.com/",
+          "https://holzhauerconstruction.com/",
+          "https://www.oneillconstructionllc.com/general-contractor/middletown-nj",
+          "https://www.pneconstructionllc.com/",
+          "https://leandroconstruction.com/locations/middletown/",
+          "https://www.kraftmasterrenovations.com/",
+          "https://www.trademarkbuildersnj.com/",
+          "https://www.monmouthdesignbuild.com/",
+          "https://www.clarkecustombuilders.com/",
+          "https://www.shorebuildersnj.com/",
+          "https://www.shorelineconstructionnj.com/",
+          "https://www.houzz.com/professionals/general-contractor/c/monmouth-county-nj",
+          "https://www.houzz.com/photos/kitchen-ideas-phbr0-bp~t_709",
+          "https://www.houzz.com/photos/bathroom-design-ideas-phbr0-bp~t_712",
+          "https://www.architecturaldigest.com/story/kitchen-remodel-ideas",
+          "https://www.thisoldhouse.com/kitchens",
+          "https://www.thisoldhouse.com/bathrooms",
+          "https://www.remodelingcalculator.org/",
+          "https://www.trex.com/find-a-contractor/",
+          "https://www.timbertech.com/contractor-locator/",
+          "https://azek.com/",
+          "https://www.gaf.com/en-us/roofing-contractors/residential",
+          "https://www.certainteed.com/find-a-pro/",
+          "https://www.jameshardie.com/find-a-contractor",
+          "https://www.angi.com/companylist/new-jersey/middletown/general-contractors.htm",
+          "https://www.angi.com/companylist/new-jersey/middletown/kitchen-remodeling.htm",
+          "https://www.angi.com/companylist/new-jersey/middletown/roofing.htm",
+          "https://www.homeadvisor.com/c.General-Contractors.Middletown.NJ.html",
+          "https://www.zillow.com/middletown-nj/",
+          "https://www.realtor.com/realestateandhomes-search/Monmouth-County_NJ"
+        ],
+        "exclusions": [
+          "Commercial industrial facilities and commercial property managers",
+          "Renters and apartment tenants",
+          "Low-budget handyman micro-tasks"
+        ],
+        "suggestions_not_in_catalog": []
+      }
+    ]
+  },
+  "meta": {
+    "status": "skipped",
+    "reason": "Meta is off for this flight per packet and Mitchell instructions."
+  },
+  "youtube_content": {
+    "status": "skipped",
+    "topics": [],
+    "placements": [],
+    "video_keywords": [],
+    "nothing_else_found": false,
+    "flag": "YouTube is off for this flight."
+  },
+  "linkedin": {
+    "status": "skipped"
+  },
+  "lsa": {
+    "status": "skipped"
+  },
+  "tiktok": {
+    "status": "skipped"
+  }
+}

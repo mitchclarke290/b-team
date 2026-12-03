@@ -1,0 +1,34 @@
+{
+  "client_name": "Higgins Hauling",
+  "client_slug": "higgins-hauling",
+  "flight_slug": "small-biz-promo-nov-2026",
+  "website": "https://higginshauling.com/",
+  "landing_page_url": "https://higginshauling.com/",
+  "campaign_brief_doc_id": "1LgTvIcsgBBObOlFlG4XZ6tLhSqECe4bDRHoLMLJeK8E",
+  "campaign_brief_url": "https://docs.google.com/document/d/1LgTvIcsgBBObOlFlG4XZ6tLhSqECe4bDRHoLMLJeK8E/edit?usp=sharing",
+  "creative_drive_folder": "https://drive.google.com/drive/folders/1vOjIaAx5DLfDJvl0I2croRZtweHQDphB?usp=drive_link",
+  "platforms_to_build": {
+    "google_ads": {
+      "search": false,
+      "pmax": true,
+      "dgen": false,
+      "youtube": false
+    },
+    "meta": true,
+    "linkedin": false,
+    "tiktok": false
+  },
+  "budget": {
+    "status": "deleted_per_instruction",
+    "notes": "Mitchell confirmed: 'You can delete the budget breakdown tab'. This is a temporary holiday promotion (11/25-11/30) replacing the active campaign."
+  },
+  "target_audience": {
+    "geo": "Monmouth County, Ocean County, Mercer County, and Middlesex County, New Jersey",
+    "icp": "Homeowners, residential cleanout intenders, residential contractors, remodelers, roofers, landscaping renovators, and property managers in Central NJ requiring roll-off dumpster rentals and hauling."
+  },
+  "offer": {
+    "promo": "$25 off with code SMALLBIZ25",
+    "cta": "Schedule your dumpster",
+    "notes": "Small Business Promo / Black Friday event (11/25 - 11/30). Save $25 on roll-off dumpster rental using coupon code SMALLBIZ25."
+  }
+}

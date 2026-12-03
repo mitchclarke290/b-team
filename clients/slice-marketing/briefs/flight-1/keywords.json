@@ -1,0 +1,280 @@
+{
+  "client_slug": "slice-marketing",
+  "flight_slug": "flight-1",
+  "account_customer_id": "pending",
+  "target_locations": [
+    "New Jersey, United States"
+  ],
+  "campaigns": [
+    {
+      "name": "Google Ads - Search",
+      "ad_group": "GAds | Search | NJ Business Owners",
+      "audience": "NJ Business Owners",
+      "keywords": [
+        {
+          "text": "credit card processing nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "credit card processing new jersey",
+          "match": "PHRASE"
+        },
+        {
+          "text": "merchant services nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "merchant services new jersey",
+          "match": "PHRASE"
+        },
+        {
+          "text": "pos system new jersey",
+          "match": "PHRASE"
+        },
+        {
+          "text": "pos systems nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "restaurant pos systems nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "restaurant credit card processing",
+          "match": "PHRASE"
+        },
+        {
+          "text": "zero fee credit card processing",
+          "match": "PHRASE"
+        },
+        {
+          "text": "0 processing fee credit card",
+          "match": "PHRASE"
+        },
+        {
+          "text": "credit card machine for small business",
+          "match": "PHRASE"
+        },
+        {
+          "text": "credit card processing company near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "merchant account providers nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "small business payment processing",
+          "match": "PHRASE"
+        },
+        {
+          "text": "pizzeria pos system",
+          "match": "PHRASE"
+        },
+        {
+          "text": "retail pos system new jersey",
+          "match": "PHRASE"
+        },
+        {
+          "text": "dual pricing credit card processing",
+          "match": "PHRASE"
+        },
+        {
+          "text": "cash discount merchant processing",
+          "match": "PHRASE"
+        },
+        {
+          "text": "toast pos alternative",
+          "match": "PHRASE"
+        },
+        {
+          "text": "square alternative for small business",
+          "match": "PHRASE"
+        },
+        {
+          "text": "credit card processing nj",
+          "match": "EXACT"
+        },
+        {
+          "text": "merchant services nj",
+          "match": "EXACT"
+        },
+        {
+          "text": "pos systems nj",
+          "match": "EXACT"
+        },
+        {
+          "text": "zero fee credit card processing",
+          "match": "EXACT"
+        },
+        {
+          "text": "0 processing fees",
+          "match": "EXACT"
+        },
+        {
+          "text": "credit card processing companies",
+          "match": "EXACT"
+        },
+        {
+          "text": "restaurant pos system",
+          "match": "EXACT"
+        },
+        {
+          "text": "clover alternative nj",
+          "match": "PHRASE"
+        },
+        {
+          "text": "best credit card processing for restaurants",
+          "match": "PHRASE"
+        },
+        {
+          "text": "point of sale system new jersey",
+          "match": "PHRASE"
+        },
+        {
+          "text": "local merchant services provider",
+          "match": "PHRASE"
+        },
+        {
+          "text": "free credit card terminal small business",
+          "match": "PHRASE"
+        }
+      ],
+      "negative_keywords": [
+        "jobs",
+        "careers",
+        "salary",
+        "hiring",
+        "internship",
+        "apply for credit card",
+        "chase credit card login",
+        "capital one login",
+        "personal credit card",
+        "credit score",
+        "credit repair",
+        "student credit cards",
+        "cash back credit cards",
+        "free pizza",
+        "slice pizza app",
+        "pizza delivery app",
+        "order pizza online",
+        "slice life customer service",
+        "consumer card login",
+        "bank login",
+        "atm machine",
+        "cryptocurrency processing",
+        "bitcoin payment",
+        "lawsuit",
+        "scam",
+        "reviews complaints",
+        "bbb rating",
+        "diy pos raspberry pi",
+        "open source pos free",
+        "github pos software"
+      ]
+    }
+  ],
+  "universal_negative_keywords": [
+    "diy",
+    "how to",
+    "tutorial",
+    "class",
+    "classes",
+    "course",
+    "courses",
+    "school",
+    "training",
+    "certification",
+    "resume",
+    "salary",
+    "jobs",
+    "hiring",
+    "career",
+    "intern",
+    "internship",
+    "apprenticeship",
+    "cheap",
+    "discount",
+    "free",
+    "craigslist",
+    "ebay",
+    "amazon",
+    "parts",
+    "manual",
+    "instructions",
+    "diagram",
+    "rent",
+    "rental",
+    "auto",
+    "car",
+    "vehicle",
+    "boat",
+    "rv",
+    "motorcycle",
+    "cleaning",
+    "maid",
+    "janitor",
+    "supplies",
+    "tools",
+    "equipment",
+    "software crack",
+    "app store",
+    "calculator",
+    "estimator",
+    "template",
+    "design tool",
+    "reviews",
+    "complaints",
+    "lawsuit",
+    "history",
+    "meaning",
+    "definition",
+    "what is",
+    "why does",
+    "pictures of",
+    "wallpaper",
+    "toy",
+    "model",
+    "miniature",
+    "lego",
+    "simulator",
+    "game",
+    "video",
+    "youtube",
+    "podcast",
+    "blog",
+    "forum",
+    "reddit",
+    "quora",
+    "pinterest",
+    "instagram",
+    "tiktok",
+    "facebook group",
+    "scam",
+    "fraud",
+    "diy kit",
+    "wholesale",
+    "manufacturer",
+    "distributor",
+    "import",
+    "export",
+    "factory",
+    "warehouse",
+    "union",
+    "strike",
+    "law",
+    "regulation",
+    "grant",
+    "personal credit card",
+    "credit repair",
+    "credit karma",
+    "credit score check",
+    "free pizza delivery",
+    "slice pizza coupons",
+    "slice customer support consumer",
+    "order pizza slice",
+    "dominos",
+    "pizza hut"
+  ],
+  "status": "ok"
+}

@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/xgsc/briefs/year-end-security/BRIEF_MEMORY.md

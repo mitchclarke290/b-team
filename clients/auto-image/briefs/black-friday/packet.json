@@ -1,0 +1,78 @@
+{
+  "client_name": "Auto Image",
+  "client_slug": "auto-image",
+  "flight_slug": "black-friday",
+  "website": "https://www.autoimage.com/",
+  "landing_page_url": "https://www.autoimage.com/",
+  "campaign_brief_doc_id": "14sLo2KUVHdErDWgmUdnapVTnrhktpP5lv_7V28j7IGg",
+  "campaign_brief_url": "https://docs.google.com/document/d/14sLo2KUVHdErDWgmUdnapVTnrhktpP5lv_7V28j7IGg/edit?usp=sharing",
+  "creative_drive_folder": "https://drive.google.com/drive/folders/1Jj27Qk-taP0KWn22kwmuEQNXpNNadcao?usp=sharing",
+  "platforms_to_build": {
+    "google_ads": {
+      "search": false,
+      "pmax": true,
+      "dgen": false,
+      "youtube": false
+    },
+    "meta": true,
+    "linkedin": false,
+    "tiktok": false
+  },
+  "budget": {
+    "daily_spend": 300.0,
+    "monthly_spend": 9000.0,
+    "budget_range": "$240/day - $360/day ($300/day midpoint)",
+    "flight_duration_days": 10,
+    "notes": "Google Ads PMax ($300/day, $9,000/mo pacing) + Meta Ads Leads ($150/day, $4,500/mo pacing). Total midpoint: $450/day ($13,500/mo pacing, $4,500 for 10-day flight)."
+  },
+  "flight_dates": {
+    "sale_run": "Mon 11/23 - Fri 11/27",
+    "payment_rule": "Pay in full by Fri 11/27 \u2022 Install any time after",
+    "closure": "Closed Thu 11/26 (Thanksgiving)"
+  },
+  "exact_offers": [
+    {
+      "service": "Remote Start",
+      "deal": "$299 Installed",
+      "headline": "REMOTE START $299 INSTALLED",
+      "details": "Start it from the kitchen. The heat's running and the windshield's clearing before you walk outside. $299 installed on most vehicles. Some vehicles need extra parts at additional cost. Ask for a quote on yours."
+    },
+    {
+      "service": "Paint Protection Film (PPF)",
+      "deal": "$500 Off Full Body / $200 Off Front End",
+      "headline": "PPF: $500 OFF FULL BODY \u2022 $200 OFF FRONT END",
+      "details": "Clear film that takes the rock chips and scratches instead of your paint. Do the whole car, or just the front where most chips happen. Regular PPF prices."
+    },
+    {
+      "service": "Ceramic Window Tint",
+      "deal": "20% Off",
+      "headline": "CERAMIC WINDOW TINT: 20% OFF",
+      "details": "Ceramic film rejects heat and UV without having to go dark. Cooler cabin, less glare. 20% off regular ceramic tint price."
+    },
+    {
+      "service": "Car Audio",
+      "deal": "10% Off Parts + Installation",
+      "headline": "CAR AUDIO: 10% OFF PARTS & INSTALL",
+      "details": "Speakers, subs, amps and head units, plus the install. Better sound and a better screen before the holidays."
+    },
+    {
+      "service": "Car & Truck Accessories",
+      "deal": "10% Off Parts + Installation",
+      "headline": "CAR & TRUCK ACCESSORIES: 10% OFF PARTS & INSTALL",
+      "details": "Running boards, racks, grille guards and more, installed right."
+    }
+  ],
+  "locations": [
+    "Brick",
+    "East Brunswick",
+    "Sea Girt",
+    "Tinton Falls",
+    "Egg Harbor"
+  ],
+  "target_audience": {
+    "geo": "Central and South New Jersey (Ocean, Monmouth, Middlesex, and Atlantic Counties around Brick, East Brunswick, Sea Girt, Tinton Falls, and Egg Harbor City)",
+    "icp": "New Jersey vehicle owners, holiday shoppers, Black Friday deal seekers, automotive enthusiasts looking for winter protection, remote start heating comfort, ceramic tint heat/glare rejection, and accessory upgrades."
+  },
+  "cta": "Get Quote",
+  "disclaimers": "Paid in full by Fri 11/27 to lock in the deal. Install can be scheduled any time after. Remote start $299 on most vehicles; some need extra parts. PPF and tint discounts off regular price. 10% off audio and accessories includes installation. Not combinable with other offers. Closed Thursday 11/26."
+}

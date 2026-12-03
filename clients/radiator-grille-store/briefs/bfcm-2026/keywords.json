@@ -1,0 +1,1856 @@
+{
+  "status": "ok",
+  "client_slug": "radiator-grille-store",
+  "flight_slug": "bfcm-2026",
+  "audience_package": "BFCM Sale Shoppers",
+  "platforms": [
+    "google_pmax",
+    "meta"
+  ],
+  "search_campaign": {
+    "status": "skipped",
+    "notes": "Search is off. No Search ad groups and no Search ad-group keyword counts. Meta Sales has no search themes."
+  },
+  "keyword_planner": {
+    "status": "ok",
+    "reason": "",
+    "customer_id_used": "3077854578",
+    "host_customer_id": "3077854578",
+    "login_customer_id": "5671434588",
+    "client_customer_id": "4034708842",
+    "asked_mitchell_for_client_id": false,
+    "method": "KeywordPlanIdeaService.GenerateKeywordIdeas and GenerateKeywordHistoricalMetrics",
+    "geo_targets": [
+      "geoTargetConstants/2840 (United States)"
+    ],
+    "geo_note": "Volumes are national United States, matching the research geo recommendation. geo_needs_confirmation is still true. No radius, city list, or zip list was sent.",
+    "language": "languageConstants/1000",
+    "network": "GOOGLE_SEARCH",
+    "url_seeds": [
+      "https://www.radiatorgrillstore.com/black-friday-cyber-monday-sale",
+      "https://www.radiatorgrillstore.com/"
+    ],
+    "ideas_returned": {
+      "keyword_seed_product": 14,
+      "keyword_seed_fitment_and_sale": 15,
+      "url_sale_collection": 511,
+      "url_homepage": 903
+    },
+    "historical_metrics_keywords": 164,
+    "notes": "Planner host 3077854578 under MCC 5671434588. Client CID 4034708842 was a read of campaign_search_term_view and asset_group_signal for the last 30 days. It was not the Planner customer. No campaigns, ads, assets, budgets, bids, or serving negatives were created or edited. A 0 search volume is the API value for the United States. Top-of-page bids of 0 micros are null. The URL idea sets were dominated by Black Friday navigation and whole-car model queries; those were not used as themes. Brand head terms stay with the separate branded Search campaign. corvette t shirt is 2,900 and was left out because it is general apparel. c8 corvette accessories is 590 and was left out because it is broader than this sale. Competitor brand queries were not used as themes. Sale-date phrases were not used as themes while the cover and the live pages disagree.",
+    "head_terms_not_used_as_themes": [
+      {
+        "text": "corvette t shirt",
+        "avg_monthly_searches": 2900,
+        "competition": "HIGH",
+        "low_top_of_page_bid": 0.29,
+        "high_top_of_page_bid": 1.31,
+        "reason": "General Corvette apparel, wider than the C8 shirt offer"
+      },
+      {
+        "text": "radiator grill store",
+        "avg_monthly_searches": 590,
+        "competition": "HIGH",
+        "low_top_of_page_bid": 3.69,
+        "high_top_of_page_bid": 18.36,
+        "reason": "Brand navigation owned by the branded Search campaign"
+      },
+      {
+        "text": "radiator grille store",
+        "avg_monthly_searches": 210,
+        "competition": "HIGH",
+        "low_top_of_page_bid": 3.9,
+        "high_top_of_page_bid": 21.97,
+        "reason": "Brand navigation owned by the branded Search campaign"
+      },
+      {
+        "text": "c8 corvette accessories",
+        "avg_monthly_searches": 590,
+        "competition": "HIGH",
+        "low_top_of_page_bid": 0.35,
+        "high_top_of_page_bid": 1.72,
+        "reason": "Broader than the sale SKUs"
+      },
+      {
+        "text": "zunsport grills",
+        "avg_monthly_searches": 320,
+        "competition": "HIGH",
+        "low_top_of_page_bid": 0.04,
+        "high_top_of_page_bid": 2.66,
+        "reason": "Competitor brand"
+      },
+      {
+        "text": "scrape armor radiator guards",
+        "avg_monthly_searches": 10,
+        "competition": "HIGH",
+        "low_top_of_page_bid": 1.01,
+        "high_top_of_page_bid": 13.96,
+        "reason": "Competitor brand"
+      },
+      {
+        "text": "black friday corvette parts",
+        "avg_monthly_searches": 10,
+        "competition": null,
+        "low_top_of_page_bid": null,
+        "high_top_of_page_bid": null,
+        "reason": "Sale-date query held back while the start and end dates conflict"
+      },
+      {
+        "text": "corvette black friday",
+        "avg_monthly_searches": 10,
+        "competition": null,
+        "low_top_of_page_bid": null,
+        "high_top_of_page_bid": null,
+        "reason": "Sale-date query held back while the start and end dates conflict"
+      },
+      {
+        "text": "radiator black friday sale",
+        "avg_monthly_searches": 10,
+        "competition": null,
+        "low_top_of_page_bid": null,
+        "high_top_of_page_bid": null,
+        "reason": "Mixed with home-radiator sale queries in the URL idea set"
+      }
+    ]
+  },
+  "client_search_read": {
+    "customer_id": "4034708842",
+    "login_customer_id": "5671434588",
+    "window": "LAST_30_DAYS",
+    "resource": "campaign_search_term_view",
+    "note": "Read only. The promo PMax campaign did not appear in the top 200 terms with at least 5 impressions. The product queries below are from the evergreen Corvette, Porsche, and BMW PMax campaigns. keyword_view for Search returned no rows with impressions in this window. Figures are delivery, not Planner volume.",
+    "product_terms": [
+      {
+        "text": "c8 radiator guards",
+        "impressions": 493,
+        "clicks": 9,
+        "conversions": 0,
+        "campaign": "CL - Performance Max - Corvette"
+      },
+      {
+        "text": "c8 engine cover",
+        "impressions": 298,
+        "clicks": 7,
+        "conversions": 0,
+        "campaign": "CL - Performance Max - Corvette"
+      },
+      {
+        "text": "c8 z06 radiator guards",
+        "impressions": 190,
+        "clicks": 5,
+        "conversions": 0.96,
+        "campaign": "CL - Performance Max - Corvette"
+      },
+      {
+        "text": "c8 grill guards",
+        "impressions": 178,
+        "clicks": 4,
+        "conversions": 0,
+        "campaign": "CL - Performance Max - Corvette"
+      },
+      {
+        "text": "c8 corvette radiator guards",
+        "impressions": 172,
+        "clicks": 4,
+        "conversions": 0,
+        "campaign": "CL - Performance Max - Corvette"
+      },
+      {
+        "text": "c8 corvette engine cover",
+        "impressions": 146,
+        "clicks": 3,
+        "conversions": 0,
+        "campaign": "CL - Performance Max - Corvette"
+      },
+      {
+        "text": "c8 z06 engine cover",
+        "impressions": 92,
+        "clicks": 1,
+        "conversions": 0,
+        "campaign": "CL - Performance Max - Corvette"
+      },
+      {
+        "text": "c8 side intake grills",
+        "impressions": 88,
+        "clicks": 3,
+        "conversions": 0,
+        "campaign": "CL - Performance Max - Corvette"
+      },
+      {
+        "text": "porsche grill screens",
+        "impressions": 73,
+        "clicks": 1,
+        "conversions": 0,
+        "campaign": "AS | Porsche | PMax"
+      },
+      {
+        "text": "porsche 911 grill mesh",
+        "impressions": 60,
+        "clicks": 0,
+        "conversions": 0,
+        "campaign": "AS | Porsche | PMax"
+      },
+      {
+        "text": "992.2 radiator grill",
+        "impressions": 60,
+        "clicks": 1,
+        "conversions": 1,
+        "campaign": "AS | Porsche | PMax"
+      },
+      {
+        "text": "porsche 992 radiator grill",
+        "impressions": 58,
+        "clicks": 3,
+        "conversions": 0.5,
+        "campaign": "AS | Porsche | PMax"
+      },
+      {
+        "text": "g87 radiator guard",
+        "impressions": 59,
+        "clicks": 4,
+        "conversions": 0,
+        "campaign": "CL - Performance Max - BMW"
+      },
+      {
+        "text": "bmw m2 radiator guard",
+        "impressions": 49,
+        "clicks": 7,
+        "conversions": 0,
+        "campaign": "CL - Performance Max - BMW"
+      },
+      {
+        "text": "c8 z06 carbon fiber",
+        "impressions": 48,
+        "clicks": 0,
+        "conversions": 0,
+        "campaign": "CL - Performance Max - Corvette",
+        "note": "Too broad for a theme. The carbon engine-cover phrase is themed instead."
+      }
+    ],
+    "existing_promo_search_themes_read": "88 search themes already sit on AS | RGS | Google | PMax | Promos, split across asset groups named 20 and 10. This file does not edit that campaign."
+  },
+  "seeds": [
+    {
+      "query": "c8 corvette radiator grille",
+      "source": "research"
+    },
+    {
+      "query": "c8 z06 radiator screen",
+      "source": "research"
+    },
+    {
+      "query": "corvette radiator protection",
+      "source": "research"
+    },
+    {
+      "query": "porsche 911 radiator guard",
+      "source": "research"
+    },
+    {
+      "query": "porsche 992 radiator mesh",
+      "source": "site"
+    },
+    {
+      "query": "c8 corvette wind diffuser",
+      "source": "site"
+    },
+    {
+      "query": "c8 z06 carbon fiber engine cover",
+      "source": "site"
+    },
+    {
+      "query": "porsche 992 rear diffuser fins",
+      "source": "site"
+    },
+    {
+      "query": "bmw m2 radiator guard",
+      "source": "research"
+    },
+    {
+      "query": "c8 corvette t shirt",
+      "source": "site"
+    },
+    {
+      "query": "porsche 718 radiator guard",
+      "source": "research"
+    },
+    {
+      "query": "c8 corvette anti buffeting",
+      "source": "site"
+    },
+    {
+      "query": "g87 radiator guard",
+      "source": "research"
+    },
+    {
+      "query": "corvette black friday accessories",
+      "source": "research"
+    }
+  ],
+  "serp_notes": [
+    {
+      "query": "c8 corvette radiator grille",
+      "source_url": "https://html.duckduckgo.com/html/?q=c8%20corvette%20radiator%20grille",
+      "engine": "duckduckgo_html",
+      "google_html_note": "https://www.google.com/search?q=c8+corvette+radiator+grille&hl=en&gl=us&gbv=1 returned a JavaScript interstitial, not titles.",
+      "paa": [],
+      "related": [
+        "c8 grill guards",
+        "c8 radiator grill guards",
+        "c8 grille mesh set",
+        "aluminum radiator grilles",
+        "stingray radiator grill guards"
+      ],
+      "ads_seen": [
+        "Most-Loved C8 Grill Guards - Shop C8 Grill Guards",
+        "C8 Corvette Radiator Grille on eBay"
+      ],
+      "organic_titles": [
+        "Amazon.com: C8 Corvette Radiator Grill Guards",
+        "Premium Corvette C8 Parts | Radiator Grille Store",
+        "Corvette Radiator Guards | Radiator Grille Store",
+        "2020-2026 C8 Corvette Aluminum Radiator Grilles - rpidesigns.com",
+        "2020 - 2027 Chevy Corvette C8 Grille Mesh Set by customcargrills",
+        "C8 Corvette Stingray Radiator Grill Guards | Radiator Protection"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "c8 z06 radiator screen",
+      "source_url": "https://html.duckduckgo.com/html/?q=c8%20z06%20radiator%20screen",
+      "engine": "duckduckgo_html",
+      "paa": [],
+      "related": [
+        "corvette radiator protective screen z06",
+        "c8 z06 e-ray radiator guards",
+        "front grille screens",
+        "scrape armor radiator guard"
+      ],
+      "ads_seen": [
+        "Shop C8 Radiator Screen - Most-Loved C8 Radiator Screen",
+        "Your #1 Source for C8 Parts - Shop C8 Performance Parts"
+      ],
+      "organic_titles": [
+        "Amazon.com: Corvette Radiator Protective Screen Z06",
+        "C8 GRAND SPORT, Z06, E-Ray, ZR-1 Corvette Radiator Grille Screens",
+        "Corvette C8 Z06 Radiator Guard | Scrape Armor",
+        "C8 Z06 E-Ray GS Front Radiator Guards - ACS Composite",
+        "Paragon Performance C8 Corvette Z06 & E-Ray Radiator / Grill Guards"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "corvette radiator protection",
+      "source_url": "https://html.duckduckgo.com/html/?q=corvette%20radiator%20protection",
+      "engine": "duckduckgo_html",
+      "paa": [],
+      "related": [
+        "c8 stingray radiator guards",
+        "c8 e-ray radiator guards",
+        "grand sport radiator guards",
+        "oem style grill guards"
+      ],
+      "ads_seen": [
+        "Buy Automotive Parts - Amazon.com Official Site",
+        "Corvette Radiator Protection Screens"
+      ],
+      "organic_titles": [
+        "Corvette C8 Radiator Guard - Scrape Armor",
+        "Corvette Radiator Guards | Radiator Grille Store",
+        "C8 Corvette Stingray Radiator Grill Guards | Radiator Protection",
+        "GM Approved C8 Stingray Radiator Guards | Scrape Armor",
+        "Paragon Performance C8 Corvette OEM Style Grill / Radiator Guards",
+        "ACS Composite Grand Sport Radiator Guards | C8 Corvette"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "c8 z06 carbon fiber engine cover",
+      "source_url": "https://www.radiatorgrillstore.com/product-page/carbon-fiber-corvette-z06-c8-2023-2025-custom-engine-cover",
+      "engine": "web_search",
+      "paa": [],
+      "related": [
+        "lt6 carbon fiber engine cover",
+        "z06 engine cover",
+        "gm factory style engine cover"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "Corvette C8 Z06 GM Factory Style Engine Cover - Extreme Online Store",
+        "C8 Z06 LT6 Carbon Fiber Engine Cover - ACS Composite",
+        "CCS C8 Corvette Z06 LT6 Carbon Fiber Engine Cover - Paragon",
+        "Carbon Fiber Corvette Z06 C8 Engine Cover - Radiator Grille Store"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "c8 corvette wind diffuser anti buffeting",
+      "source_url": "https://www.radiatorgrillstore.com/product-page/c8-corvette-2020-2023-carbon-fiber-wind-diffuser-anti-buffeting",
+      "engine": "web_search",
+      "paa": [],
+      "related": [
+        "c8 wind deflector",
+        "anti buffeting",
+        "a pillar trim",
+        "wind buffeting cover"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "C8 Corvette Carbon Fiber Wind Diffuser Anti Buffeting - Radiator Grille Store",
+        "Fabspeed black anti wind kit - Corvette Central",
+        "Mini review carbon fiber wind diffuser anti buffeting from RGS - CorvetteForum",
+        "Paragon C8 Corvette carbon flash anti-buffeting A-pillar trim"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "porsche 992 radiator mesh guard",
+      "source_url": "https://www.radiatorgrillstore.com/product-page/porsche-911-992-gts-aero-kit-front-side-and-center-radiator-grilles",
+      "engine": "web_search",
+      "paa": [],
+      "related": [
+        "porsche 992 radiator grill",
+        "porsche grille mesh",
+        "992 carrera grille set",
+        "stone guards"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "Porsche radiator protection grille guide - Zunsport",
+        "Zunsport grille set 2020 Porsche 992 Carrera - Mach V",
+        "Best radiator grill - Rennlist 992",
+        "Porsche 911 992 GTS Aero Kit radiator grilles - Radiator Grille Store"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "porsche 992.1 rear diffuser fins",
+      "source_url": "https://www.radiatorgrillstore.com/product-page/porsche-992-1-911-sports-design-gts-and-aero-kit-rear-bumper-diffuser-fins",
+      "engine": "web_search",
+      "paa": [],
+      "related": [
+        "porsche 992 rear diffuser",
+        "992.1 diffuser fins",
+        "sports design rear bumper fins"
+      ],
+      "ads_seen": [],
+      "organic_titles": [
+        "Porsche 992.1 911 Sports Design GTS and Aero Kit rear bumper diffuser fins - Radiator Grille Store",
+        "992 Carrera rear diffuser - Moshammer",
+        "TA style carbon fiber rear diffuser Porsche 992.1 - Bimmer Plug"
+      ],
+      "intent": "commercial",
+      "note": "The RGS product page ranks for this query and says pre-order, late July production. The theme is the product phrase."
+    }
+  ],
+  "ad_groups": [],
+  "pmax_search_themes": [
+    {
+      "text": "c8 engine cover",
+      "source": "planner",
+      "avg_monthly_searches": 390,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.42,
+      "high_top_of_page_bid": 1.45
+    },
+    {
+      "text": "c8 corvette engine cover",
+      "source": "planner",
+      "avg_monthly_searches": 210,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.4,
+      "high_top_of_page_bid": 2.11
+    },
+    {
+      "text": "corvette engine cover",
+      "source": "planner",
+      "avg_monthly_searches": 110,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.32,
+      "high_top_of_page_bid": 2.19
+    },
+    {
+      "text": "c8 radiator guards",
+      "source": "both",
+      "avg_monthly_searches": 90,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.9,
+      "high_top_of_page_bid": 4.62
+    },
+    {
+      "text": "c8 grill guards",
+      "source": "both",
+      "avg_monthly_searches": 70,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.72,
+      "high_top_of_page_bid": 3.91
+    },
+    {
+      "text": "c8 z06 engine cover",
+      "source": "planner",
+      "avg_monthly_searches": 70,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.96,
+      "high_top_of_page_bid": 2.56
+    },
+    {
+      "text": "c8 corvette shirt",
+      "source": "planner",
+      "avg_monthly_searches": 70,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.26,
+      "high_top_of_page_bid": 0.88
+    },
+    {
+      "text": "c8 corvette radiator guards",
+      "source": "planner",
+      "avg_monthly_searches": 50,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.44,
+      "high_top_of_page_bid": 2.74
+    },
+    {
+      "text": "c8 corvette t shirt",
+      "source": "planner",
+      "avg_monthly_searches": 50,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.22,
+      "high_top_of_page_bid": 0.8
+    },
+    {
+      "text": "c8 z06 radiator guards",
+      "source": "both",
+      "avg_monthly_searches": 40,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 1.84,
+      "high_top_of_page_bid": 6.64
+    },
+    {
+      "text": "c8 radiator grill guards",
+      "source": "both",
+      "avg_monthly_searches": 40,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.86,
+      "high_top_of_page_bid": 4.03
+    },
+    {
+      "text": "porsche 992 rear diffuser",
+      "source": "both",
+      "avg_monthly_searches": 40,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "corvette c8 shirt",
+      "source": "planner",
+      "avg_monthly_searches": 40,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.23,
+      "high_top_of_page_bid": 1.07
+    },
+    {
+      "text": "c8 corvette grill guards",
+      "source": "planner",
+      "avg_monthly_searches": 30,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.68,
+      "high_top_of_page_bid": 3.97
+    },
+    {
+      "text": "c8 side intake grills",
+      "source": "planner",
+      "avg_monthly_searches": 30,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.47,
+      "high_top_of_page_bid": 2.5
+    },
+    {
+      "text": "c8 rock guards",
+      "source": "planner",
+      "avg_monthly_searches": 30,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.98,
+      "high_top_of_page_bid": 3.17
+    },
+    {
+      "text": "c8 z06 rock guards",
+      "source": "planner",
+      "avg_monthly_searches": 30,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 1.46,
+      "high_top_of_page_bid": 4.0
+    },
+    {
+      "text": "corvette c8 t shirt",
+      "source": "planner",
+      "avg_monthly_searches": 30,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "porsche radiator grills",
+      "source": "planner",
+      "avg_monthly_searches": 20,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.54,
+      "high_top_of_page_bid": 3.79
+    },
+    {
+      "text": "porsche 911 stone guards",
+      "source": "both",
+      "avg_monthly_searches": 20,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.32,
+      "high_top_of_page_bid": 3.02
+    },
+    {
+      "text": "corvette radiator guards",
+      "source": "both",
+      "avg_monthly_searches": 20,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.71,
+      "high_top_of_page_bid": 3.25
+    },
+    {
+      "text": "c8 z06 grill guards",
+      "source": "planner",
+      "avg_monthly_searches": 20,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 1.39,
+      "high_top_of_page_bid": 4.96
+    },
+    {
+      "text": "z06 engine cover",
+      "source": "both",
+      "avg_monthly_searches": 20,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.73,
+      "high_top_of_page_bid": 3.3
+    },
+    {
+      "text": "c8 wind deflector",
+      "source": "both",
+      "avg_monthly_searches": 20,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 1.17,
+      "high_top_of_page_bid": 8.3
+    },
+    {
+      "text": "g87 radiator guard",
+      "source": "planner",
+      "avg_monthly_searches": 20,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.99,
+      "high_top_of_page_bid": 7.54
+    },
+    {
+      "text": "g87 m2 radiator protection",
+      "source": "planner",
+      "avg_monthly_searches": 20,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "g80 radiator guard",
+      "source": "planner",
+      "avg_monthly_searches": 20,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "c8 front grill screens",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.51,
+      "high_top_of_page_bid": 2.94
+    },
+    {
+      "text": "porsche 992 radiator grill",
+      "source": "both",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.59,
+      "high_top_of_page_bid": 2.47
+    },
+    {
+      "text": "porsche 911 grill mesh",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.35,
+      "high_top_of_page_bid": 1.62
+    },
+    {
+      "text": "992.2 radiator grill",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.84,
+      "high_top_of_page_bid": 5.41
+    },
+    {
+      "text": "porsche grille mesh",
+      "source": "both",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "porsche grill screens",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "porsche 981 grille guards",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "bmw m2 radiator guard",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.66,
+      "high_top_of_page_bid": 2.98
+    },
+    {
+      "text": "bmw m2 grill mesh",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": 0.54,
+      "high_top_of_page_bid": 6.8
+    },
+    {
+      "text": "g80 m3 radiator guard",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "bmw radiator grille",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "c8 front radiator screens",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "c8 radiator protector",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "c8 radiator grill protection",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "c8 side vent grills",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "c8 z06 side intake grills",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "HIGH",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "radiator mesh guard",
+      "source": "planner",
+      "avg_monthly_searches": 10,
+      "competition": "MEDIUM",
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "c8 z06 carbon fiber engine cover",
+      "source": "serp",
+      "avg_monthly_searches": 0,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "992.1 rear diffuser fins",
+      "source": "serp",
+      "avg_monthly_searches": 0,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "c8 corvette wind diffuser",
+      "source": "serp",
+      "avg_monthly_searches": 0,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "corvette anti buffeting",
+      "source": "serp",
+      "avg_monthly_searches": 0,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "c8 corvette radiator grille",
+      "source": "serp",
+      "avg_monthly_searches": 0,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    },
+    {
+      "text": "c8 radiator screen",
+      "source": "serp",
+      "avg_monthly_searches": 0,
+      "competition": null,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null
+    }
+  ],
+  "pmax_negative_keywords": [
+    {
+      "text": "steam",
+      "match": "BROAD",
+      "reason": "Home steam radiators, not car mesh"
+    },
+    {
+      "text": "cast iron",
+      "match": "BROAD",
+      "reason": "Home radiator material"
+    },
+    {
+      "text": "baseboard",
+      "match": "BROAD",
+      "reason": "Home heating"
+    },
+    {
+      "text": "furnace",
+      "match": "BROAD",
+      "reason": "HVAC"
+    },
+    {
+      "text": "hvac",
+      "match": "BROAD",
+      "reason": "Home heating and cooling service"
+    },
+    {
+      "text": "boiler",
+      "match": "BROAD",
+      "reason": "Home heating"
+    },
+    {
+      "text": "bleed key",
+      "match": "BROAD",
+      "reason": "Steam radiator maintenance"
+    },
+    {
+      "text": "heat reflector",
+      "match": "BROAD",
+      "reason": "Home radiator accessory"
+    },
+    {
+      "text": "air vent",
+      "match": "BROAD",
+      "reason": "Home radiator part"
+    },
+    {
+      "text": "radiator cover",
+      "match": "BROAD",
+      "reason": "Furniture cover for home radiators"
+    },
+    {
+      "text": "radiator cabinet",
+      "match": "BROAD",
+      "reason": "Home radiator furniture"
+    },
+    {
+      "text": "radiator enclosure",
+      "match": "BROAD",
+      "reason": "Home radiator furniture"
+    },
+    {
+      "text": "wooden",
+      "match": "BROAD",
+      "reason": "Home radiator covers"
+    },
+    {
+      "text": "heating",
+      "match": "BROAD",
+      "reason": "Home heating queries"
+    },
+    {
+      "text": "bbq",
+      "match": "BROAD",
+      "reason": "Cooking grills"
+    },
+    {
+      "text": "barbecue",
+      "match": "BROAD",
+      "reason": "Cooking grills"
+    },
+    {
+      "text": "weber",
+      "match": "BROAD",
+      "reason": "BBQ brand"
+    },
+    {
+      "text": "traeger",
+      "match": "BROAD",
+      "reason": "Pellet grill brand"
+    },
+    {
+      "text": "pellet grill",
+      "match": "BROAD",
+      "reason": "Cooking grills"
+    },
+    {
+      "text": "charcoal",
+      "match": "BROAD",
+      "reason": "Cooking grills"
+    },
+    {
+      "text": "smoker",
+      "match": "BROAD",
+      "reason": "Cooking grills"
+    },
+    {
+      "text": "griddle",
+      "match": "BROAD",
+      "reason": "Cooking grills"
+    },
+    {
+      "text": "george foreman",
+      "match": "BROAD",
+      "reason": "Kitchen grill"
+    },
+    {
+      "text": "cooking grate",
+      "match": "BROAD",
+      "reason": "BBQ parts"
+    },
+    {
+      "text": "water pump",
+      "match": "BROAD",
+      "reason": "Cooling-system repair"
+    },
+    {
+      "text": "thermostat",
+      "match": "BROAD",
+      "reason": "Cooling-system repair"
+    },
+    {
+      "text": "antifreeze",
+      "match": "BROAD",
+      "reason": "Cooling-system fluid"
+    },
+    {
+      "text": "coolant",
+      "match": "BROAD",
+      "reason": "Cooling-system fluid"
+    },
+    {
+      "text": "stop leak",
+      "match": "BROAD",
+      "reason": "Radiator repair product"
+    },
+    {
+      "text": "petcock",
+      "match": "BROAD",
+      "reason": "Radiator drain repair"
+    },
+    {
+      "text": "radiator hose",
+      "match": "BROAD",
+      "reason": "Cooling-system hose"
+    },
+    {
+      "text": "fan motor",
+      "match": "BROAD",
+      "reason": "Cooling fan repair"
+    },
+    {
+      "text": "overheating",
+      "match": "BROAD",
+      "reason": "Repair symptom, not a grille purchase"
+    },
+    {
+      "text": "coolant flush",
+      "match": "BROAD",
+      "reason": "Cooling-system service"
+    },
+    {
+      "text": "pressure test",
+      "match": "BROAD",
+      "reason": "Radiator shop service"
+    },
+    {
+      "text": "radiator replacement",
+      "match": "BROAD",
+      "reason": "Replacement of the cooling radiator"
+    },
+    {
+      "text": "radiator repair",
+      "match": "BROAD",
+      "reason": "Cooling-system repair"
+    },
+    {
+      "text": "radiator leak",
+      "match": "BROAD",
+      "reason": "Cooling-system repair"
+    },
+    {
+      "text": "radiator crack",
+      "match": "BROAD",
+      "reason": "Cooling-system repair"
+    },
+    {
+      "text": "radiator fin comb",
+      "match": "BROAD",
+      "reason": "Tool for bent cooling fins, seen on the account"
+    },
+    {
+      "text": "home depot",
+      "match": "BROAD",
+      "reason": "Retail, not the DTC store"
+    },
+    {
+      "text": "lowes",
+      "match": "BROAD",
+      "reason": "Retail, not the DTC store"
+    },
+    {
+      "text": "mcmaster",
+      "match": "BROAD",
+      "reason": "Industrial supply"
+    },
+    {
+      "text": "autozone",
+      "match": "BROAD",
+      "reason": "General auto parts retail"
+    },
+    {
+      "text": "advance auto",
+      "match": "BROAD",
+      "reason": "General auto parts retail"
+    },
+    {
+      "text": "pep boys",
+      "match": "BROAD",
+      "reason": "General auto parts retail"
+    },
+    {
+      "text": "walmart",
+      "match": "BROAD",
+      "reason": "General retail"
+    },
+    {
+      "text": "amazon",
+      "match": "BROAD",
+      "reason": "Marketplace navigation"
+    },
+    {
+      "text": "ebay",
+      "match": "BROAD",
+      "reason": "Marketplace navigation"
+    },
+    {
+      "text": "wrangler",
+      "match": "BROAD",
+      "reason": "Off-ICP vehicle"
+    },
+    {
+      "text": "f150",
+      "match": "BROAD",
+      "reason": "Off-ICP truck"
+    },
+    {
+      "text": "silverado",
+      "match": "BROAD",
+      "reason": "Off-ICP truck"
+    },
+    {
+      "text": "tacoma",
+      "match": "BROAD",
+      "reason": "Off-ICP truck"
+    },
+    {
+      "text": "4runner",
+      "match": "BROAD",
+      "reason": "Off-ICP SUV"
+    },
+    {
+      "text": "civic",
+      "match": "BROAD",
+      "reason": "Off-ICP commuter car"
+    },
+    {
+      "text": "camry",
+      "match": "BROAD",
+      "reason": "Off-ICP commuter car"
+    },
+    {
+      "text": "altima",
+      "match": "BROAD",
+      "reason": "Off-ICP commuter car"
+    },
+    {
+      "text": "ram 1500",
+      "match": "BROAD",
+      "reason": "Off-ICP truck"
+    },
+    {
+      "text": "jeep",
+      "match": "BROAD",
+      "reason": "Off-ICP vehicle"
+    },
+    {
+      "text": "bull bar",
+      "match": "BROAD",
+      "reason": "Truck armor"
+    },
+    {
+      "text": "brush guard",
+      "match": "BROAD",
+      "reason": "Truck armor"
+    },
+    {
+      "text": "angry eyes",
+      "match": "BROAD",
+      "reason": "Truck grille decal"
+    },
+    {
+      "text": "junkyard",
+      "match": "BROAD",
+      "reason": "Salvage parts"
+    },
+    {
+      "text": "salvage",
+      "match": "BROAD",
+      "reason": "Salvage parts"
+    },
+    {
+      "text": "pick and pull",
+      "match": "BROAD",
+      "reason": "Salvage yard"
+    },
+    {
+      "text": "craigslist",
+      "match": "BROAD",
+      "reason": "Classifieds"
+    },
+    {
+      "text": "scrap metal",
+      "match": "BROAD",
+      "reason": "Salvage"
+    },
+    {
+      "text": "temu",
+      "match": "BROAD",
+      "reason": "Marketplace"
+    },
+    {
+      "text": "aliexpress",
+      "match": "BROAD",
+      "reason": "Marketplace"
+    },
+    {
+      "text": "replica",
+      "match": "BROAD",
+      "reason": "Counterfeit parts"
+    },
+    {
+      "text": "fake",
+      "match": "BROAD",
+      "reason": "Counterfeit parts"
+    },
+    {
+      "text": "teeth",
+      "match": "BROAD",
+      "reason": "Dental grillz"
+    },
+    {
+      "text": "tooth",
+      "match": "BROAD",
+      "reason": "Dental grillz"
+    },
+    {
+      "text": "grillz",
+      "match": "BROAD",
+      "reason": "Dental grillz"
+    },
+    {
+      "text": "gold teeth",
+      "match": "BROAD",
+      "reason": "Dental grillz"
+    },
+    {
+      "text": "dental",
+      "match": "BROAD",
+      "reason": "Dental grillz"
+    },
+    {
+      "text": "jobs",
+      "match": "BROAD",
+      "reason": "Careers"
+    },
+    {
+      "text": "careers",
+      "match": "BROAD",
+      "reason": "Careers"
+    },
+    {
+      "text": "hiring",
+      "match": "BROAD",
+      "reason": "Careers"
+    },
+    {
+      "text": "salary",
+      "match": "BROAD",
+      "reason": "Careers"
+    },
+    {
+      "text": "glassdoor",
+      "match": "BROAD",
+      "reason": "Careers"
+    },
+    {
+      "text": "indeed",
+      "match": "BROAD",
+      "reason": "Careers"
+    },
+    {
+      "text": "wholesale",
+      "match": "BROAD",
+      "reason": "Trade buyers"
+    },
+    {
+      "text": "reseller",
+      "match": "BROAD",
+      "reason": "Trade buyers"
+    },
+    {
+      "text": "diy",
+      "match": "BROAD",
+      "reason": "Cut-your-own mesh, off the finished-product ICP"
+    },
+    {
+      "text": "template",
+      "match": "BROAD",
+      "reason": "Printable DIY mesh patterns"
+    },
+    {
+      "text": "printable",
+      "match": "BROAD",
+      "reason": "Printable DIY mesh patterns"
+    },
+    {
+      "text": "how to",
+      "match": "BROAD",
+      "reason": "Informational install research"
+    },
+    {
+      "text": "wikipedia",
+      "match": "BROAD",
+      "reason": "Informational"
+    },
+    {
+      "text": "pdf",
+      "match": "BROAD",
+      "reason": "Manuals and documents"
+    },
+    {
+      "text": "wiring diagram",
+      "match": "BROAD",
+      "reason": "Service information"
+    },
+    {
+      "text": "service manual",
+      "match": "BROAD",
+      "reason": "Service information"
+    },
+    {
+      "text": "hat",
+      "match": "BROAD",
+      "reason": "Cover offer is T-shirts, not hats"
+    },
+    {
+      "text": "beanie",
+      "match": "BROAD",
+      "reason": "Apparel outside the T-shirt offer"
+    },
+    {
+      "text": "hoodie",
+      "match": "BROAD",
+      "reason": "Apparel outside the T-shirt offer"
+    },
+    {
+      "text": "flexfit",
+      "match": "BROAD",
+      "reason": "Hats outside the T-shirt offer"
+    },
+    {
+      "text": "lego",
+      "match": "BROAD",
+      "reason": "Toys and models"
+    },
+    {
+      "text": "hot wheels",
+      "match": "BROAD",
+      "reason": "Toys and models"
+    },
+    {
+      "text": "diecast",
+      "match": "BROAD",
+      "reason": "Toys and models"
+    },
+    {
+      "text": "rental",
+      "match": "BROAD",
+      "reason": "Vehicle rental, not parts"
+    }
+  ],
+  "universal": {
+    "negative_keywords": [
+      {
+        "text": "steam",
+        "match": "BROAD",
+        "reason": "Home steam radiators, not car mesh"
+      },
+      {
+        "text": "cast iron",
+        "match": "BROAD",
+        "reason": "Home radiator material"
+      },
+      {
+        "text": "baseboard",
+        "match": "BROAD",
+        "reason": "Home heating"
+      },
+      {
+        "text": "furnace",
+        "match": "BROAD",
+        "reason": "HVAC"
+      },
+      {
+        "text": "hvac",
+        "match": "BROAD",
+        "reason": "Home heating and cooling service"
+      },
+      {
+        "text": "boiler",
+        "match": "BROAD",
+        "reason": "Home heating"
+      },
+      {
+        "text": "bleed key",
+        "match": "BROAD",
+        "reason": "Steam radiator maintenance"
+      },
+      {
+        "text": "heat reflector",
+        "match": "BROAD",
+        "reason": "Home radiator accessory"
+      },
+      {
+        "text": "air vent",
+        "match": "BROAD",
+        "reason": "Home radiator part"
+      },
+      {
+        "text": "radiator cover",
+        "match": "BROAD",
+        "reason": "Furniture cover for home radiators"
+      },
+      {
+        "text": "radiator cabinet",
+        "match": "BROAD",
+        "reason": "Home radiator furniture"
+      },
+      {
+        "text": "radiator enclosure",
+        "match": "BROAD",
+        "reason": "Home radiator furniture"
+      },
+      {
+        "text": "wooden",
+        "match": "BROAD",
+        "reason": "Home radiator covers"
+      },
+      {
+        "text": "heating",
+        "match": "BROAD",
+        "reason": "Home heating queries"
+      },
+      {
+        "text": "bbq",
+        "match": "BROAD",
+        "reason": "Cooking grills"
+      },
+      {
+        "text": "barbecue",
+        "match": "BROAD",
+        "reason": "Cooking grills"
+      },
+      {
+        "text": "weber",
+        "match": "BROAD",
+        "reason": "BBQ brand"
+      },
+      {
+        "text": "traeger",
+        "match": "BROAD",
+        "reason": "Pellet grill brand"
+      },
+      {
+        "text": "pellet grill",
+        "match": "BROAD",
+        "reason": "Cooking grills"
+      },
+      {
+        "text": "charcoal",
+        "match": "BROAD",
+        "reason": "Cooking grills"
+      },
+      {
+        "text": "smoker",
+        "match": "BROAD",
+        "reason": "Cooking grills"
+      },
+      {
+        "text": "griddle",
+        "match": "BROAD",
+        "reason": "Cooking grills"
+      },
+      {
+        "text": "george foreman",
+        "match": "BROAD",
+        "reason": "Kitchen grill"
+      },
+      {
+        "text": "cooking grate",
+        "match": "BROAD",
+        "reason": "BBQ parts"
+      },
+      {
+        "text": "water pump",
+        "match": "BROAD",
+        "reason": "Cooling-system repair"
+      },
+      {
+        "text": "thermostat",
+        "match": "BROAD",
+        "reason": "Cooling-system repair"
+      },
+      {
+        "text": "antifreeze",
+        "match": "BROAD",
+        "reason": "Cooling-system fluid"
+      },
+      {
+        "text": "coolant",
+        "match": "BROAD",
+        "reason": "Cooling-system fluid"
+      },
+      {
+        "text": "stop leak",
+        "match": "BROAD",
+        "reason": "Radiator repair product"
+      },
+      {
+        "text": "petcock",
+        "match": "BROAD",
+        "reason": "Radiator drain repair"
+      },
+      {
+        "text": "radiator hose",
+        "match": "BROAD",
+        "reason": "Cooling-system hose"
+      },
+      {
+        "text": "fan motor",
+        "match": "BROAD",
+        "reason": "Cooling fan repair"
+      },
+      {
+        "text": "overheating",
+        "match": "BROAD",
+        "reason": "Repair symptom, not a grille purchase"
+      },
+      {
+        "text": "coolant flush",
+        "match": "BROAD",
+        "reason": "Cooling-system service"
+      },
+      {
+        "text": "pressure test",
+        "match": "BROAD",
+        "reason": "Radiator shop service"
+      },
+      {
+        "text": "radiator replacement",
+        "match": "BROAD",
+        "reason": "Replacement of the cooling radiator"
+      },
+      {
+        "text": "radiator repair",
+        "match": "BROAD",
+        "reason": "Cooling-system repair"
+      },
+      {
+        "text": "radiator leak",
+        "match": "BROAD",
+        "reason": "Cooling-system repair"
+      },
+      {
+        "text": "radiator crack",
+        "match": "BROAD",
+        "reason": "Cooling-system repair"
+      },
+      {
+        "text": "radiator fin comb",
+        "match": "BROAD",
+        "reason": "Tool for bent cooling fins, seen on the account"
+      },
+      {
+        "text": "home depot",
+        "match": "BROAD",
+        "reason": "Retail, not the DTC store"
+      },
+      {
+        "text": "lowes",
+        "match": "BROAD",
+        "reason": "Retail, not the DTC store"
+      },
+      {
+        "text": "mcmaster",
+        "match": "BROAD",
+        "reason": "Industrial supply"
+      },
+      {
+        "text": "autozone",
+        "match": "BROAD",
+        "reason": "General auto parts retail"
+      },
+      {
+        "text": "advance auto",
+        "match": "BROAD",
+        "reason": "General auto parts retail"
+      },
+      {
+        "text": "pep boys",
+        "match": "BROAD",
+        "reason": "General auto parts retail"
+      },
+      {
+        "text": "walmart",
+        "match": "BROAD",
+        "reason": "General retail"
+      },
+      {
+        "text": "amazon",
+        "match": "BROAD",
+        "reason": "Marketplace navigation"
+      },
+      {
+        "text": "ebay",
+        "match": "BROAD",
+        "reason": "Marketplace navigation"
+      },
+      {
+        "text": "wrangler",
+        "match": "BROAD",
+        "reason": "Off-ICP vehicle"
+      },
+      {
+        "text": "f150",
+        "match": "BROAD",
+        "reason": "Off-ICP truck"
+      },
+      {
+        "text": "silverado",
+        "match": "BROAD",
+        "reason": "Off-ICP truck"
+      },
+      {
+        "text": "tacoma",
+        "match": "BROAD",
+        "reason": "Off-ICP truck"
+      },
+      {
+        "text": "4runner",
+        "match": "BROAD",
+        "reason": "Off-ICP SUV"
+      },
+      {
+        "text": "civic",
+        "match": "BROAD",
+        "reason": "Off-ICP commuter car"
+      },
+      {
+        "text": "camry",
+        "match": "BROAD",
+        "reason": "Off-ICP commuter car"
+      },
+      {
+        "text": "altima",
+        "match": "BROAD",
+        "reason": "Off-ICP commuter car"
+      },
+      {
+        "text": "ram 1500",
+        "match": "BROAD",
+        "reason": "Off-ICP truck"
+      },
+      {
+        "text": "jeep",
+        "match": "BROAD",
+        "reason": "Off-ICP vehicle"
+      },
+      {
+        "text": "bull bar",
+        "match": "BROAD",
+        "reason": "Truck armor"
+      },
+      {
+        "text": "brush guard",
+        "match": "BROAD",
+        "reason": "Truck armor"
+      },
+      {
+        "text": "angry eyes",
+        "match": "BROAD",
+        "reason": "Truck grille decal"
+      },
+      {
+        "text": "junkyard",
+        "match": "BROAD",
+        "reason": "Salvage parts"
+      },
+      {
+        "text": "salvage",
+        "match": "BROAD",
+        "reason": "Salvage parts"
+      },
+      {
+        "text": "pick and pull",
+        "match": "BROAD",
+        "reason": "Salvage yard"
+      },
+      {
+        "text": "craigslist",
+        "match": "BROAD",
+        "reason": "Classifieds"
+      },
+      {
+        "text": "scrap metal",
+        "match": "BROAD",
+        "reason": "Salvage"
+      },
+      {
+        "text": "temu",
+        "match": "BROAD",
+        "reason": "Marketplace"
+      },
+      {
+        "text": "aliexpress",
+        "match": "BROAD",
+        "reason": "Marketplace"
+      },
+      {
+        "text": "replica",
+        "match": "BROAD",
+        "reason": "Counterfeit parts"
+      },
+      {
+        "text": "fake",
+        "match": "BROAD",
+        "reason": "Counterfeit parts"
+      },
+      {
+        "text": "teeth",
+        "match": "BROAD",
+        "reason": "Dental grillz"
+      },
+      {
+        "text": "tooth",
+        "match": "BROAD",
+        "reason": "Dental grillz"
+      },
+      {
+        "text": "grillz",
+        "match": "BROAD",
+        "reason": "Dental grillz"
+      },
+      {
+        "text": "gold teeth",
+        "match": "BROAD",
+        "reason": "Dental grillz"
+      },
+      {
+        "text": "dental",
+        "match": "BROAD",
+        "reason": "Dental grillz"
+      },
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "Careers"
+      },
+      {
+        "text": "careers",
+        "match": "BROAD",
+        "reason": "Careers"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "Careers"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "Careers"
+      },
+      {
+        "text": "glassdoor",
+        "match": "BROAD",
+        "reason": "Careers"
+      },
+      {
+        "text": "indeed",
+        "match": "BROAD",
+        "reason": "Careers"
+      },
+      {
+        "text": "wholesale",
+        "match": "BROAD",
+        "reason": "Trade buyers"
+      },
+      {
+        "text": "reseller",
+        "match": "BROAD",
+        "reason": "Trade buyers"
+      },
+      {
+        "text": "diy",
+        "match": "BROAD",
+        "reason": "Cut-your-own mesh, off the finished-product ICP"
+      },
+      {
+        "text": "template",
+        "match": "BROAD",
+        "reason": "Printable DIY mesh patterns"
+      },
+      {
+        "text": "printable",
+        "match": "BROAD",
+        "reason": "Printable DIY mesh patterns"
+      },
+      {
+        "text": "how to",
+        "match": "BROAD",
+        "reason": "Informational install research"
+      },
+      {
+        "text": "wikipedia",
+        "match": "BROAD",
+        "reason": "Informational"
+      },
+      {
+        "text": "pdf",
+        "match": "BROAD",
+        "reason": "Manuals and documents"
+      },
+      {
+        "text": "wiring diagram",
+        "match": "BROAD",
+        "reason": "Service information"
+      },
+      {
+        "text": "service manual",
+        "match": "BROAD",
+        "reason": "Service information"
+      },
+      {
+        "text": "hat",
+        "match": "BROAD",
+        "reason": "Cover offer is T-shirts, not hats"
+      },
+      {
+        "text": "beanie",
+        "match": "BROAD",
+        "reason": "Apparel outside the T-shirt offer"
+      },
+      {
+        "text": "hoodie",
+        "match": "BROAD",
+        "reason": "Apparel outside the T-shirt offer"
+      },
+      {
+        "text": "flexfit",
+        "match": "BROAD",
+        "reason": "Hats outside the T-shirt offer"
+      },
+      {
+        "text": "lego",
+        "match": "BROAD",
+        "reason": "Toys and models"
+      },
+      {
+        "text": "hot wheels",
+        "match": "BROAD",
+        "reason": "Toys and models"
+      },
+      {
+        "text": "diecast",
+        "match": "BROAD",
+        "reason": "Toys and models"
+      },
+      {
+        "text": "rental",
+        "match": "BROAD",
+        "reason": "Vehicle rental, not parts"
+      }
+    ]
+  },
+  "notes": "One audience package, BFCM Sale Shoppers. Fifty search themes, the PMax asset-group count in catalogs/platforms/google.md. Phrases only. The 992.1 rear diffuser fin theme is a pre-order on the product page. Engine-cover head terms also match convertible clear covers; the Z06 carbon fiber phrase is included beside them. Grille themes use the guard, screen, mesh, and stone-guard wording that showed up in Planner, on the live result pages, and in the client account. Included geo for the volume request was the United States. Sale start and end dates were not turned into themes."
+}

@@ -5,7 +5,7 @@ description: SERP- and Keyword Planner-backed keyword research for Search and PM
 
 # Research keywords
 
-Read packet (or `intake/<slug>.json`), `research.json`, and `BRIEF_MEMORY.md` (under `clients/<client-slug>/briefs/<flight-slug>/` or `briefs/<slug>/`). Consult `clients/<client-slug>/CLIENT_MEMORY.md` as well. Write only `keywords.json` in the active brief directory.
+Read packet (or `intake/<slug>.json`), `research.json`, `~/.openclaw/workspaces/clients/<client-slug>/briefs/<flight-slug>/BRIEF_MEMORY.md`, and `~/.openclaw/workspaces/clients/<client-slug>/CLIENT_MEMORY.md`. Write only `keywords.json` in the active brief directory.
 
 Skip (write `"status": "skipped"` and stop) if the packet has neither `google_search` nor `google_pmax`.
 

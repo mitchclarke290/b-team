@@ -1,0 +1,4879 @@
+{
+  "slug": "xgsc-abm-winnipeg-calgary",
+  "client_name": "XGSC Technology",
+  "client_slug": "xgsc",
+  "flight_slug": "abm-winnipeg-calgary",
+  "strategy_due_date": "2026-11-24",
+  "campaign_brief_url": "https://docs.google.com/document/d/1JCXE3TGZmBpGKN_CLJ1o-4u94dC1hBvDJ5GtT38fXHA/edit",
+  "campaign_brief_doc_id": "1JCXE3TGZmBpGKN_CLJ1o-4u94dC1hBvDJ5GtT38fXHA",
+  "cover": {
+    "client_name": "XGSC Technology",
+    "campaign_goal": "Shift from broad B2C/B2B to account-based marketing. Generate qualified B2B leads from decision-makers and executives at businesses in Winnipeg and Calgary. Cover KPI is qualified B2B leads. CX stated a longer-term aim of 3\u20134 leads a month across Canadian cities; this flight\u2019s build geo is Winnipeg and Calgary only.",
+    "ad_budget": "$50 CAD/day",
+    "budget_range": "$50 CAD/day",
+    "strategy_due_date": "2026-11-24",
+    "estimated_flight": {
+      "start": "",
+      "end": "",
+      "schedule": "Run standard ads Monday\u2013Thursday. Pause standard ads on weekends. ABM retargeting may run on weekends."
+    },
+    "platforms": {
+      "google_ads": {
+        "enabled": true,
+        "search": true,
+        "pmax": true,
+        "dgen": false,
+        "youtube": false
+      },
+      "meta": true,
+      "linkedin": false,
+      "tiktok": false
+    },
+    "new_ad_accounts": "other",
+    "new_ad_accounts_other": "Google Ads CID 283-822-8603 is on file. Meta does not have an ad account yet.",
+    "audience_targeting_details": "Business owners and other people who decide on IT, age 40 and older, at companies of about 10 or more people in Winnipeg and Calgary. This flight is for businesses only. The lead is a request for a free IT security assessment, with 60 days of free IT support as the trial. Standard ads run Monday through Thursday. People who already visited the site, watched a video, or engaged with an ad can also be reached on the weekend.",
+    "offer_or_promo": "Free IT Security Assessment / IT Security Posture review. Also 60 days of free IT service. Do not use technical jargon such as penetration testing in customer-facing copy. Use lay language such as IT security assessment.",
+    "call_to_action": "Request Your Free Assessment / Schedule a Security Review",
+    "creative_assets_url": "https://drive.google.com/drive/folders/1A7BIdLkd17QMryYYF7XZzO2pwtEr6f7Y?usp=drive_link",
+    "lead_follow_up": {
+      "retargeting_ad": true,
+      "email_automation": true,
+      "sms_automation": true
+    },
+    "notes_or_requests": "No B2C. No complex technical terms such as penetration testing in copy. Pause standard ads on weekends. Weekend exception is ABM retargeting only."
+  },
+  "budget": {
+    "status": "ok",
+    "client_slug": "xgsc",
+    "flight_slug": "abm-winnipeg-calgary",
+    "currency": "CAD",
+    "period": "daily",
+    "budget_source": "Campaign Brief budget_range $50 CAD/day (min 50, max 50). CX pitch figures ($900\u20131000/month) and the year-end-security flight budget are ignored.",
+    "tier_assumption": "One Brief number. Good = 80% ($40/day), Better = 100% ($50/day), Best = 125% ($62.50/day).",
+    "split": {
+      "google_search": 0.5,
+      "google_pmax": 0.4,
+      "meta_retargeting": 0.1,
+      "linkedin": 0,
+      "rationale": "Search takes half of the daily budget because the live account queries are high-intent IT support terms near $9 a click. PMax takes 40% so the built PMax campaign is not a token shell. Meta retargeting takes 10% because it is site visitors, video viewers, and engagers only and there is no Meta account. LinkedIn stays a recommendation and is not funded from this $50."
+    },
+    "historic_cpc_sources": {
+      "google_search": {
+        "account": "XGSC (CID 2838228603)",
+        "window": "LAST_30_DAYS",
+        "channel": "SEARCH",
+        "source_file": "clients/xgsc/briefs/abm-winnipeg-calgary/keywords.json",
+        "source_path": "client_search_read.top_keywords_by_impressions",
+        "clicks_with_cost": 63,
+        "implied_cost": 557.75,
+        "cpc": 8.85,
+        "cpc_raw": 8.853174603174603,
+        "formula": "cpc = sum(clicks \u00d7 average_cpc) / sum(clicks) for SEARCH keyword_view rows with clicks > 0 = 557.75 / 63 = 8.85317, planned at $8.85",
+        "currency_note": "keyword_view average_cpc is the Google Ads customer currency. This account is planned in CAD. The file did not print a separate currency code.",
+        "cvr": null,
+        "cvr_note": "The keyword read has clicks and average CPC only. No conversion count, so Google CVR is the benchmark row, not account history."
+      },
+      "google_pmax": {
+        "cpc": 8.85,
+        "note": "The LAST_30_DAYS read is SEARCH only. No PMax cost or click total was stored. PMax uses the same Search CPC."
+      },
+      "meta": {
+        "account": null,
+        "note": "No Meta ad account. CPC and CVR fall back to benchmarks/cpc-cvr.json. Those rows are USD. They are used as published, with no FX conversion."
+      }
+    },
+    "tiers": [
+      {
+        "name": "Good",
+        "suggested_ad_spend": 40,
+        "daily_spend_display": "$40/day",
+        "estimated_cpc": 6.36,
+        "estimated_clicks": 6.29,
+        "estimated_conversions": 0.41,
+        "benchmark_ref": "google_ads_account/cid_2838228603/last_30_days_search_keyword_view; cvr:google_search/business_services/2026; meta_leads/industrial_commercial/2025",
+        "lines": [
+          {
+            "platform": "Google Ads Search",
+            "daily_spend": 20,
+            "cpc": 8.85,
+            "cvr": 0.0485,
+            "benchmark_ref": "google_ads_account/cid_2838228603/last_30_days_search_keyword_view; cvr:google_search/business_services/2026",
+            "formula": "clicks = spend / cpc ($20 / $8.85) = 2.26; conversions = clicks * cvr (2.26 * 0.0485) = 0.11",
+            "estimated_clicks": 2.26,
+            "estimated_conversions": 0.11
+          },
+          {
+            "platform": "Google Ads Performance Max",
+            "daily_spend": 16,
+            "cpc": 8.85,
+            "cvr": 0.0485,
+            "benchmark_ref": "google_ads_account/cid_2838228603/last_30_days_search_keyword_view; cvr:google_search/business_services/2026",
+            "formula": "clicks = spend / cpc ($16 / $8.85) = 1.81; conversions = clicks * cvr (1.81 * 0.0485) = 0.09",
+            "estimated_clicks": 1.81,
+            "estimated_conversions": 0.09
+          },
+          {
+            "platform": "Meta Ads Retargeting",
+            "daily_spend": 4,
+            "cpc": 1.8,
+            "cvr": 0.0934,
+            "benchmark_ref": "meta_leads/industrial_commercial/2025",
+            "formula": "clicks = spend / cpc ($4 / $1.80) = 2.22; conversions = clicks * cvr (2.22 * 0.0934) = 0.21",
+            "estimated_clicks": 2.22,
+            "estimated_conversions": 0.21
+          }
+        ]
+      },
+      {
+        "name": "Better",
+        "suggested_ad_spend": 50,
+        "daily_spend_display": "$50/day",
+        "estimated_cpc": 6.36,
+        "estimated_clicks": 7.86,
+        "estimated_conversions": 0.51,
+        "benchmark_ref": "google_ads_account/cid_2838228603/last_30_days_search_keyword_view; cvr:google_search/business_services/2026; meta_leads/industrial_commercial/2025",
+        "lines": [
+          {
+            "platform": "Google Ads Search",
+            "daily_spend": 25,
+            "cpc": 8.85,
+            "cvr": 0.0485,
+            "benchmark_ref": "google_ads_account/cid_2838228603/last_30_days_search_keyword_view; cvr:google_search/business_services/2026",
+            "formula": "clicks = spend / cpc ($25 / $8.85) = 2.82; conversions = clicks * cvr (2.82 * 0.0485) = 0.14",
+            "estimated_clicks": 2.82,
+            "estimated_conversions": 0.14
+          },
+          {
+            "platform": "Google Ads Performance Max",
+            "daily_spend": 20,
+            "cpc": 8.85,
+            "cvr": 0.0485,
+            "benchmark_ref": "google_ads_account/cid_2838228603/last_30_days_search_keyword_view; cvr:google_search/business_services/2026",
+            "formula": "clicks = spend / cpc ($20 / $8.85) = 2.26; conversions = clicks * cvr (2.26 * 0.0485) = 0.11",
+            "estimated_clicks": 2.26,
+            "estimated_conversions": 0.11
+          },
+          {
+            "platform": "Meta Ads Retargeting",
+            "daily_spend": 5,
+            "cpc": 1.8,
+            "cvr": 0.0934,
+            "benchmark_ref": "meta_leads/industrial_commercial/2025",
+            "formula": "clicks = spend / cpc ($5 / $1.80) = 2.78; conversions = clicks * cvr (2.78 * 0.0934) = 0.26",
+            "estimated_clicks": 2.78,
+            "estimated_conversions": 0.26
+          }
+        ]
+      },
+      {
+        "name": "Best",
+        "suggested_ad_spend": 62.5,
+        "daily_spend_display": "$62.50/day",
+        "estimated_cpc": 6.36,
+        "estimated_clicks": 9.82,
+        "estimated_conversions": 0.63,
+        "benchmark_ref": "google_ads_account/cid_2838228603/last_30_days_search_keyword_view; cvr:google_search/business_services/2026; meta_leads/industrial_commercial/2025",
+        "lines": [
+          {
+            "platform": "Google Ads Search",
+            "daily_spend": 31.25,
+            "cpc": 8.85,
+            "cvr": 0.0485,
+            "benchmark_ref": "google_ads_account/cid_2838228603/last_30_days_search_keyword_view; cvr:google_search/business_services/2026",
+            "formula": "clicks = spend / cpc ($31.25 / $8.85) = 3.53; conversions = clicks * cvr (3.53 * 0.0485) = 0.17",
+            "estimated_clicks": 3.53,
+            "estimated_conversions": 0.17
+          },
+          {
+            "platform": "Google Ads Performance Max",
+            "daily_spend": 25,
+            "cpc": 8.85,
+            "cvr": 0.0485,
+            "benchmark_ref": "google_ads_account/cid_2838228603/last_30_days_search_keyword_view; cvr:google_search/business_services/2026",
+            "formula": "clicks = spend / cpc ($25 / $8.85) = 2.82; conversions = clicks * cvr (2.82 * 0.0485) = 0.14",
+            "estimated_clicks": 2.82,
+            "estimated_conversions": 0.14
+          },
+          {
+            "platform": "Meta Ads Retargeting",
+            "daily_spend": 6.25,
+            "cpc": 1.8,
+            "cvr": 0.0934,
+            "benchmark_ref": "meta_leads/industrial_commercial/2025",
+            "formula": "clicks = spend / cpc ($6.25 / $1.80) = 3.47; conversions = clicks * cvr (3.47 * 0.0934) = 0.32",
+            "estimated_clicks": 3.47,
+            "estimated_conversions": 0.32
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Spend source is the Campaign Brief: $50 CAD/day. Good $40/day, Better $50/day, Best $62.50/day. Best is the one-number 125% planning tier, not a CX pitch.",
+      "Better split: Google Search $25/day, Google PMax $20/day, Meta retargeting $5/day. LinkedIn is not a line.",
+      "Google CPC $8.85 is the click-weighted Search CPC on CID 2838228603 for LAST_30_DAYS, from keywords.json client_search_read (63 clicks, implied cost $557.75). Nine keyword rows had clicks. Zero-click rows were left out. This is not a stored campaign-level cost total; the file has no account rollup beyond those keyword rows. PMax reuses this Search CPC because the read was SEARCH only.",
+      "Google CVR 4.85% is google_search/business_services/2026 (CPC $5.87 USD, CVR 0.0485) in benchmarks/cpc-cvr.json. No cybersecurity row exists. The account read has no conversions, so the benchmark CVR is used and the benchmark CPC is not.",
+      "Meta CPC $1.80 and CVR 9.34% are meta_leads/industrial_commercial/2025, the closest B2B commercial leads row. Crosscheck meta_leads/all_industries/2025 is $1.92 CPC and 7.72% CVR. Both are USD medians. No CAD conversion was applied.",
+      "Blended estimated CPC is tier spend / sum of line clicks. Good 40 / 6.29 = 6.36; Better 50 / 7.86 = 6.36; Best 62.50 / 9.82 = 6.36. The blend mixes a CAD Search CPC with a USD Meta CPC.",
+      "At the Better tier the math is about 0.51 conversions a day, about 15 in 30 days if the CVR holds. That is planning math, not a lead guarantee. It does not change the $50/day Brief.",
+      "Daily figures are the campaign daily budget. Search and PMax are paused Friday\u2013Sunday. Meta retargeting may run on weekends. This table does not convert the $50 into a four-day weekly cap.",
+      "$20/day is a thin PMax budget. It stays in the split because PMax is on the build list and the $50 cap leaves no separate learning budget."
+    ]
+  },
+  "targeting": {
+    "client_slug": "xgsc",
+    "flight_slug": "abm-winnipeg-calgary",
+    "geo_needs_confirmation": true,
+    "special_ad_category": "NONE",
+    "client_description": "Business owners and other people who decide on IT, age 40 and older, at companies of about 10 or more people in Winnipeg and Calgary. This flight is for businesses only. The lead is a request for a free IT security assessment, with 60 days of free IT support as the trial. Standard ads run Monday through Thursday. People who already visited the site, watched a video, or engaged with an ad can also be reached on the weekend.",
+    "client_description_table": {
+      "age_range": [
+        "40 and older"
+      ],
+      "gender": [
+        "All"
+      ],
+      "income": [
+        "Business owners who approve the company's IT spending"
+      ],
+      "geo_targets": [
+        "Winnipeg",
+        "Calgary"
+      ],
+      "interests_behaviors": [
+        "Owners and other decision-makers at companies of about 10 or more people",
+        "Businesses looking for an IT security assessment and day-to-day IT support"
+      ],
+      "exclusions": [
+        "Consumers and home technology buyers",
+        "Cities outside Winnipeg and Calgary"
+      ],
+      "notes": [
+        "Free IT security assessment and 60 days of free IT support.",
+        "Standard ads run Monday through Thursday. People who already visited the site, watched a video, or engaged with an ad can also be reached on the weekend.",
+        "Everyday language: an IT security assessment and a review of the company's IT security posture."
+      ]
+    },
+    "audience_packages": [
+      {
+        "name": "Winnipeg and Calgary Owners",
+        "platforms": [
+          "google_search",
+          "google_pmax"
+        ],
+        "rationale": "One prospecting package for Google Search and PMax. At $50 CAD a day the flight stays on one owner audience across both cities."
+      },
+      {
+        "name": "Assessment Retargeting",
+        "platforms": [
+          "meta"
+        ],
+        "rationale": "Meta only. People who already visited the site, watched a video, or engaged with an ad. This is the audience that may run on weekends."
+      }
+    ],
+    "shared": {
+      "status": "ok",
+      "audiences": [
+        {
+          "name": "Winnipeg and Calgary Owners"
+        },
+        {
+          "name": "Assessment Retargeting"
+        }
+      ]
+    },
+    "google": {
+      "status": "ok",
+      "campaign_types": {
+        "search": true,
+        "pmax": true,
+        "dgen": false,
+        "youtube": false
+      },
+      "pmax_note": "Audience signals are guidance, not a hard cap.",
+      "search": {
+        "status": "ok",
+        "ad_groups": [
+          "Winnipeg and Calgary Owners"
+        ],
+        "mode": "observation"
+      },
+      "pmax": {
+        "status": "ok",
+        "asset_groups": [
+          {
+            "asset_group": "Winnipeg and Calgary Owners",
+            "audience_package": "Winnipeg and Calgary Owners"
+          }
+        ]
+      },
+      "audiences": [
+        {
+          "name": "Winnipeg and Calgary Owners",
+          "display_name": "Winnipeg and Calgary Owners",
+          "campaign_types": [
+            "search",
+            "pmax"
+          ],
+          "age_range": [
+            {
+              "id": "AGE_RANGE_35_44",
+              "label": "35\u201344"
+            },
+            {
+              "id": "AGE_RANGE_45_54",
+              "label": "45\u201354"
+            },
+            {
+              "id": "AGE_RANGE_55_64",
+              "label": "55\u201364"
+            },
+            {
+              "id": "AGE_RANGE_65_UP",
+              "label": "65+"
+            },
+            {
+              "id": "AGE_RANGE_UNDETERMINED",
+              "label": "Undetermined"
+            }
+          ],
+          "gender": [
+            {
+              "id": "MALE",
+              "label": "Male"
+            },
+            {
+              "id": "FEMALE",
+              "label": "Female"
+            },
+            {
+              "id": "UNDETERMINED",
+              "label": "Undetermined"
+            }
+          ],
+          "income": [
+            {
+              "id": "INCOME_RANGE_90_UP",
+              "label": "Top 10%"
+            },
+            {
+              "id": "INCOME_RANGE_80_90",
+              "label": "11\u201320%"
+            },
+            {
+              "id": "INCOME_RANGE_70_80",
+              "label": "21\u201330%"
+            },
+            {
+              "id": "INCOME_RANGE_60_70",
+              "label": "31\u201340%"
+            },
+            {
+              "id": "INCOME_RANGE_50_60",
+              "label": "41\u201350%"
+            },
+            {
+              "id": "INCOME_RANGE_0_50",
+              "label": "Lower 50%"
+            },
+            {
+              "id": "INCOME_RANGE_UNDETERMINED",
+              "label": "Undetermined"
+            }
+          ],
+          "geo_targets": [
+            {
+              "label": "Winnipeg, Manitoba",
+              "mode": "city",
+              "presence": "PRESENCE"
+            },
+            {
+              "label": "Calgary, Alberta",
+              "mode": "city",
+              "presence": "PRESENCE"
+            }
+          ],
+          "geo_needs_confirmation": true,
+          "interests_behaviors": [
+            {
+              "id": "detailed_demographics/employment_primarily_search_network/company_size_small_employer_1-249_employees",
+              "label": "Company Size: Small Employer (1-249 employees)"
+            },
+            {
+              "id": "in_market/business_services/business_technology_enterprise_software",
+              "label": "Business Technology (Enterprise Software)"
+            },
+            {
+              "id": "in_market/software/antivirus_security",
+              "label": "Antivirus & Security"
+            },
+            {
+              "id": "affinity/lifestyles_hobbies/business_professionals",
+              "label": "Business Professionals"
+            },
+            {
+              "id": "affinity/news_politics/avid_business_news_readers",
+              "label": "Avid Business News Readers"
+            }
+          ],
+          "custom_audiences": [
+            "Site visitors",
+            "Video viewers",
+            "People who engaged with the ads"
+          ],
+          "exclusions": [
+            "Consumers and home technology buyers",
+            "Cities outside Winnipeg and Calgary"
+          ],
+          "search_history_seed": [
+            "it security assessment winnipeg",
+            "it security assessment calgary",
+            "free it security assessment for business",
+            "it security posture review",
+            "small business cybersecurity assessment",
+            "cyber security review for a small company",
+            "managed it services winnipeg",
+            "managed it services calgary",
+            "managed it support winnipeg",
+            "business it support winnipeg",
+            "business it support calgary",
+            "outsourced it winnipeg",
+            "outsourced it calgary",
+            "it company for small business winnipeg",
+            "it company for small business calgary",
+            "microsoft 365 support for business",
+            "google workspace support for small business",
+            "business email security",
+            "email security for small business",
+            "network protection for a small office",
+            "small business backup and monitoring",
+            "cyber insurance requirements for small business",
+            "cyber insurance security questionnaire",
+            "it budget planning for small business",
+            "it support for a 10 person company",
+            "business owner it help",
+            "local it partner winnipeg",
+            "local it partner calgary",
+            "help desk for small business",
+            "co-managed it for small business",
+            "security review before insurance renewal",
+            "smb it security assessment",
+            "winnipeg it consultant for business",
+            "calgary it consultant for business",
+            "evident it winnipeg",
+            "hub technology solutions",
+            "exchange technology services winnipeg",
+            "constant c technology group",
+            "campfire managed it winnipeg",
+            "causmx calgary it",
+            "frontier solutions calgary",
+            "long view systems calgary",
+            "wbm technologies managed it",
+            "f12 managed it manitoba",
+            "xcalate managed it winnipeg",
+            "365 technologies winnipeg",
+            "prairie cyber security winnipeg",
+            "ispark it assessment calgary",
+            "teckpath managed it",
+            "solutions it manitoba",
+            "gam tech managed services",
+            "sirkit managed it winnipeg",
+            "nucleus networks calgary",
+            "fusion it solutions calgary",
+            "alt-tech western canada it",
+            "sysgen calgary it",
+            "free it support trial for business",
+            "ransomware protection for small business",
+            "business antivirus for the office",
+            "it downtime for a small business",
+            "canadian centre for cyber security small business",
+            "avenir it winnipeg",
+            "practical information management winnipeg",
+            "403tech calgary managed it"
+          ],
+          "browsing_history_seed": [
+            "https://techespresso.ca/business-tech-support-winnipeg-02.html",
+            "https://join.assiniboiachamber.ca/list/member/artful-it-services-707",
+            "https://evidentit.ca/about",
+            "https://www.hub.ca/about",
+            "https://www.exchangetech.ca/",
+            "https://www.constantc.com/",
+            "https://www.campfire.ca/locations/winnipeg",
+            "https://causmx.com/managed-it-services-calgary",
+            "https://frontiersolutions.ca/",
+            "https://www.longviewsystems.com/contact/",
+            "https://www.wbm.ca/",
+            "https://f12.net/locations/manitoba/",
+            "https://teckpath.com/about-us/",
+            "https://isparksolutions.com/assessment/",
+            "https://www.solutionsit.ca/",
+            "https://practicalinformationmanagement.com/",
+            "https://www.gamtech.ca/about",
+            "https://www.sirkit.ca/managed-it-services-winnipeg",
+            "https://www.403tech.com/",
+            "https://avenirit.com/",
+            "https://www.prairiecybersecurity.com/about",
+            "https://xcalate.com/",
+            "https://www.365tech.ca/",
+            "https://yournucleus.ca/calgary/",
+            "https://fusionitsolutions.net/",
+            "https://alt-tech.ca/",
+            "https://sysgen.ca/locations/",
+            "https://www.cyber.gc.ca/en/small-medium-businesses",
+            "https://www.ibc.ca/news-insights/in-focus/does-your-small-business-qualify-for-cyber-insurance"
+          ]
+        },
+        {
+          "name": "ABM \u2014 WestMat (Calgary HQ)",
+          "display_name": "ABM \u2014 WestMat (Calgary HQ)",
+          "campaign_types": [
+            "search",
+            "pmax"
+          ],
+          "age_range": [
+            {
+              "id": "AGE_RANGE_35_44",
+              "label": "35\u201344"
+            },
+            {
+              "id": "AGE_RANGE_45_54",
+              "label": "45\u201354"
+            },
+            {
+              "id": "AGE_RANGE_55_64",
+              "label": "55\u201364"
+            },
+            {
+              "id": "AGE_RANGE_65_UP",
+              "label": "65+"
+            },
+            {
+              "id": "AGE_RANGE_UNDETERMINED",
+              "label": "Undetermined"
+            }
+          ],
+          "gender": [
+            {
+              "id": "MALE",
+              "label": "Male"
+            },
+            {
+              "id": "FEMALE",
+              "label": "Female"
+            },
+            {
+              "id": "UNDETERMINED",
+              "label": "Undetermined"
+            }
+          ],
+          "income": [
+            {
+              "id": "INCOME_RANGE_90_UP",
+              "label": "Top 10%"
+            },
+            {
+              "id": "INCOME_RANGE_80_90",
+              "label": "11\u201320%"
+            },
+            {
+              "id": "INCOME_RANGE_70_80",
+              "label": "21\u201330%"
+            },
+            {
+              "id": "INCOME_RANGE_UNDETERMINED",
+              "label": "Undetermined"
+            }
+          ],
+          "geo_targets": [
+            {
+              "label": "1\u20133 km radius around 9115 52 Street SE, Calgary, AB (WestMat HQ)",
+              "mode": "radius"
+            },
+            {
+              "label": "Calgary, Alberta",
+              "mode": "city"
+            }
+          ],
+          "geo_needs_confirmation": false,
+          "interests_behaviors": [
+            {
+              "id": "detailed_demographics/employment_primarily_search_network/company_size_small_employer_1-249_employees",
+              "label": "Company Size: Small Employer (1-249 employees)"
+            },
+            {
+              "id": "detailed_demographics/employment_primarily_search_network/industry_construction",
+              "label": "Industry: Construction"
+            },
+            {
+              "id": "detailed_demographics/employment_primarily_search_network/industry_technology",
+              "label": "Industry: Technology"
+            },
+            {
+              "id": "affinity/lifestyles_hobbies/business_professionals",
+              "label": "Business Professionals"
+            },
+            {
+              "id": "affinity/news_politics/avid_business_news_readers",
+              "label": "Avid Business News Readers"
+            },
+            {
+              "id": "in_market/business_services/business_technology_enterprise_software",
+              "label": "Business Technology (Enterprise Software)"
+            },
+            {
+              "id": "in_market/business_services/business_technology_web_hosting",
+              "label": "Business Technology (Web Hosting)"
+            },
+            {
+              "id": "in_market/employment/it_technical_jobs",
+              "label": "IT & Technical Jobs"
+            }
+          ],
+          "custom_audiences": [
+            "Google Ads Website Visitors \u2014 Security Assessment LP (Past 90 Days)",
+            "Customer Match / ABM Account List \u2014 WestMat & 52 St SE Calgary Contacts"
+          ],
+          "exclusions": [
+            "Residential / consumer PC repair and home Wi-Fi shoppers",
+            "Forklift / equipment rental and parts shoppers",
+            "Job seekers / career & service inquiries",
+            "Regions outside Calgary, AB"
+          ],
+          "search_history_seed": [
+            "it security assessment winnipeg",
+            "it security assessment calgary",
+            "free it security assessment for business",
+            "it security posture review",
+            "small business cybersecurity assessment",
+            "cyber security review for a small company",
+            "managed it services winnipeg",
+            "managed it services calgary",
+            "managed it support winnipeg",
+            "business it support winnipeg",
+            "business it support calgary",
+            "outsourced it winnipeg",
+            "outsourced it calgary",
+            "it company for small business winnipeg",
+            "it company for small business calgary",
+            "microsoft 365 support for business",
+            "google workspace support for small business",
+            "business email security",
+            "email security for small business",
+            "network protection for a small office",
+            "small business backup and monitoring",
+            "cyber insurance requirements for small business",
+            "cyber insurance security questionnaire",
+            "it budget planning for small business",
+            "it support for a 10 person company",
+            "business owner it help",
+            "local it partner winnipeg",
+            "local it partner calgary",
+            "help desk for small business",
+            "co-managed it for small business",
+            "security review before insurance renewal",
+            "smb it security assessment",
+            "winnipeg it consultant for business",
+            "calgary it consultant for business",
+            "evident it winnipeg",
+            "hub technology solutions",
+            "exchange technology services winnipeg",
+            "constant c technology group",
+            "campfire managed it winnipeg",
+            "causmx calgary it",
+            "frontier solutions calgary",
+            "long view systems calgary",
+            "wbm technologies managed it",
+            "f12 managed it manitoba",
+            "xcalate managed it winnipeg",
+            "365 technologies winnipeg",
+            "prairie cyber security winnipeg",
+            "ispark it assessment calgary",
+            "teckpath managed it",
+            "solutions it manitoba",
+            "gam tech managed services",
+            "sirkit managed it winnipeg",
+            "nucleus networks calgary",
+            "fusion it solutions calgary",
+            "alt-tech western canada it"
+          ],
+          "browsing_history_seed": [
+            "https://www.westmat.com/",
+            "https://www.cyber.gc.ca/en/small-medium-businesses",
+            "https://techespresso.ca/business-tech-support-winnipeg-02.html",
+            "https://join.assiniboiachamber.ca/list/member/artful-it-services-707",
+            "https://evidentit.ca/about",
+            "https://www.hub.ca/about",
+            "https://www.exchangetech.ca/",
+            "https://www.constantc.com/",
+            "https://www.campfire.ca/locations/winnipeg",
+            "https://causmx.com/managed-it-services-calgary",
+            "https://frontiersolutions.ca/",
+            "https://www.longviewsystems.com/contact/",
+            "https://www.wbm.ca/",
+            "https://f12.net/locations/manitoba/",
+            "https://teckpath.com/about-us/",
+            "https://isparksolutions.com/assessment/",
+            "https://www.solutionsit.ca/",
+            "https://practicalinformationmanagement.com/",
+            "https://www.gamtech.ca/about",
+            "https://www.sirkit.ca/managed-it-services-winnipeg",
+            "https://www.403tech.com/",
+            "https://avenirit.com/",
+            "https://www.prairiecybersecurity.com/about",
+            "https://xcalate.com/",
+            "https://www.365tech.ca/",
+            "https://yournucleus.ca/calgary/",
+            "https://fusionitsolutions.net/",
+            "https://alt-tech.ca/",
+            "https://sysgen.ca/locations/",
+            "https://www.ibc.ca/news-insights/in-focus/does-your-small-business-qualify-for-cyber-insurance"
+          ]
+        }
+      ]
+    },
+    "meta": {
+      "status": "ok",
+      "build_mode": "retargeting_only",
+      "prospecting": "skipped",
+      "special_ad_category": "NONE",
+      "audiences": [
+        {
+          "name": "Assessment Retargeting",
+          "display_name": "Assessment Retargeting",
+          "age_min": 40,
+          "age_max": 65,
+          "age_range": [
+            {
+              "label": "40\u201365+"
+            }
+          ],
+          "gender": [
+            {
+              "id": 0,
+              "label": "All"
+            }
+          ],
+          "income": [
+            "All"
+          ],
+          "geo_targets": [
+            {
+              "label": "Winnipeg, Manitoba"
+            },
+            {
+              "label": "Calgary, Alberta"
+            }
+          ],
+          "interests_behaviors": [],
+          "custom_audiences": [
+            "Site visitors",
+            "Video viewers",
+            "People who engaged with the ads"
+          ],
+          "exclusions": [
+            "Consumers and home technology buyers",
+            "Cities outside Winnipeg and Calgary"
+          ],
+          "schedule": "May run on weekends. Standard ads stay Monday through Thursday."
+        }
+      ]
+    },
+    "youtube_content": {
+      "status": "skipped",
+      "topics": [],
+      "placements": [],
+      "video_keywords": [],
+      "nothing_else_found": false,
+      "flag": ""
+    },
+    "linkedin": {
+      "status": "skipped"
+    },
+    "lsa": {
+      "status": "skipped"
+    },
+    "tiktok": {
+      "status": "skipped"
+    }
+  },
+  "copy": {
+    "status": "ok",
+    "fixed": {
+      "status": "skipped",
+      "linkedin": "skipped",
+      "tiktok": "skipped",
+      "variants": []
+    },
+    "gads": {
+      "status": "ok",
+      "search": {
+        "status": "ok",
+        "ad_groups": [
+          {
+            "name": "Winnipeg and Calgary Owners | IT Security Assessment",
+            "audience_package": "Winnipeg and Calgary Owners",
+            "unit_heading": "GAds | Search | Owners | IT Security Assessment",
+            "live_doc_tab": "GAds | Search | Owners | IT Security Assessment",
+            "landing_page": "https://www.xgsctech.ca/security-assessment",
+            "headlines": [
+              "Free IT Security Assessment",
+              "Winnipeg Security Review",
+              "Calgary Security Review",
+              "Know Your IT Security Gaps",
+              "Review Before You Budget",
+              "A Clearer Security Picture",
+              "60 Days of Free IT Support",
+              "Start With a Free Review",
+              "Business IT Security Check",
+              "Understand What Needs Fixing",
+              "Check Your Business Security",
+              "Plan IT With More Clarity",
+              "No System Login to Start",
+              "Security Review for Owners",
+              "Protect Your Workday",
+              "IT Review for Small Business",
+              "Your Next IT Step Starts Here",
+              "Ready for Insurer Questions",
+              "Winnipeg Business IT Review",
+              "Calgary Business IT Review"
+            ],
+            "descriptions": [
+              "Get a free IT security assessment and see where your business needs attention.",
+              "Plan your next IT budget with a clearer view of what to fix first.",
+              "Start a security review without giving anyone access to your systems.",
+              "Ask about 60 days of free IT support after your assessment. No obligation.",
+              "Help your team keep working. Review business IT security before issues slow you down.",
+              "Winnipeg and Calgary owners: request a free, plain-language security review."
+            ]
+          },
+          {
+            "name": "Winnipeg and Calgary Owners | Managed IT Support",
+            "audience_package": "Winnipeg and Calgary Owners",
+            "unit_heading": "GAds | Search | Owners | IT Support",
+            "live_doc_tab": "GAds | Search | Owners | IT Support",
+            "landing_page": "https://www.xgsctech.ca/security-assessment",
+            "headlines": [
+              "IT Support for Winnipeg",
+              "IT Support for Calgary",
+              "60 Days of Free IT Support",
+              "Free IT Security Assessment",
+              "One Team for Your Business",
+              "Help Keep Work Moving",
+              "Talk to a Local IT Team",
+              "Support for Growing Teams",
+              "Business IT Made Clear",
+              "Review Your IT Before You Plan",
+              "Get Help With Microsoft 365",
+              "Backups and IT Support",
+              "Keep Your Team Connected",
+              "Take IT Off Your To-Do List",
+              "Business Email Protection",
+              "Support Without the Jargon",
+              "See What Your IT Needs",
+              "Start With a Free Assessment",
+              "Remote and Onsite IT Help",
+              "Make Your Next IT Plan"
+            ],
+            "descriptions": [
+              "Keep business moving with dependable IT help in Winnipeg and Calgary.",
+              "Start with a free IT security assessment, then try 60 days of free IT support.",
+              "Get day-to-day IT support without guessing who to call when something goes wrong.",
+              "Need help with Microsoft 365, business email or backups? Start with a free review.",
+              "Give your team someone dependable to call and more time to focus on work.",
+              "See what needs attention before committing to a longer IT support plan."
+            ]
+          },
+          {
+            "name": "GAds | Search | WestMat ABM",
+            "audience_package": "ABM \u2014 WestMat (Calgary HQ)",
+            "unit_heading": "GAds | Search | WestMat ABM",
+            "live_doc_tab": "GAds | Search | WestMat ABM",
+            "landing_page": "https://www.xgsctech.ca/westmat-security-assessment",
+            "headlines": [
+              {
+                "text": "WestMat Cyber Risk Audit"
+              },
+              {
+                "text": "Security Built for WestMat"
+              },
+              {
+                "text": "WestMat: Better Than MSPs"
+              },
+              {
+                "text": "External Audit for WestMat"
+              },
+              {
+                "text": "No Internal Access Needed"
+              },
+              {
+                "text": "Protect WestMat ERP & Fleet"
+              },
+              {
+                "text": "WestMat Insurance Readiness"
+              },
+              {
+                "text": "XGSC vs. Legacy IT Vendors"
+              },
+              {
+                "text": "Calgary Security for WestMat"
+              },
+              {
+                "text": "6-Branch Risk Audit: WestMat"
+              },
+              {
+                "text": "Stop BEC Fraud at WestMat"
+              },
+              {
+                "text": "Non-Intrusive WestMat Audit"
+              },
+              {
+                "text": "WestMat Domain Exposure Check"
+              },
+              {
+                "text": "Built Beyond Generic MSPs"
+              },
+              {
+                "text": "Fast Executive Risk Report"
+              },
+              {
+                "text": "WestMat Field Device Audit"
+              },
+              {
+                "text": "Zero Lock-In Cyber Review"
+              },
+              {
+                "text": "WestMat 2027 IT Planning"
+              },
+              {
+                "text": "Penetration Testing Calgary"
+              },
+              {
+                "text": "Book WestMat's Risk Review"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Built for WestMat: external security testing with zero internal access or MSP lock-in."
+              },
+              {
+                "text": "XGSC finds branch, ERP, and email risks generic IT vendors miss across 6 AB sites."
+              },
+              {
+                "text": "Help WestMat satisfy cyber insurance underwriting and protect parts & billing data."
+              },
+              {
+                "text": "Non-intrusive domain and field-tech exposure audit with local Calgary support."
+              },
+              {
+                "text": "Independent pentesting for WestMat\u2014objective findings without selling legacy MSP tools."
+              },
+              {
+                "text": "Test WestMat's public endpoints and BEC risk fast, with zero operational downtime."
+              }
+            ]
+          }
+        ]
+      },
+      "pmax": {
+        "status": "ok",
+        "asset_groups": [
+          {
+            "name": "Winnipeg and Calgary Owners",
+            "asset_group": "Winnipeg and Calgary Owners",
+            "audience_package": "Winnipeg and Calgary Owners",
+            "unit_heading": "GAds | PMax | Winnipeg and Calgary Owners",
+            "live_doc_tab": "GAds | PMax | Winnipeg and Calgary Owners",
+            "landing_page": "https://www.xgsctech.ca/security-assessment",
+            "headlines": [
+              "Start With a Free IT Review",
+              "Know Where Your IT Stands",
+              "60 Days of Free IT Support",
+              "Winnipeg Business IT Help",
+              "Calgary Business IT Help",
+              "Your IT Security, Made Clear",
+              "Free IT Security Assessment",
+              "See What Needs Attention",
+              "Support That Keeps You Moving",
+              "One Team to Call for IT",
+              "Plan Your Next IT Budget",
+              "No System Login to Start",
+              "Try Support Before You Commit",
+              "Keep Your Business Working",
+              "Check Your Business Email",
+              "Microsoft 365 Support",
+              "Review Your Security Posture",
+              "An IT Partner for Owners",
+              "Ask for a Free Assessment",
+              "Take the Guesswork Out of IT"
+            ],
+            "long_headlines": [
+              "Know Where Your Business Stands With a Free IT Security Assessment and 60 Days of Support",
+              "Plan Your Next IT Budget With a Free IT Security Review and 60 Days of IT Support",
+              "Help Your Team Keep Working With a Free IT Security Assessment and 60 Days of Support",
+              "Get a Clearer View of Your IT Security Before You Commit to Another Year of Support",
+              "Start Your Free IT Security Assessment Without Logging Into Your Business Systems",
+              "Try 60 Days of Free IT Support After a Security Assessment for Your Business",
+              "Get Local IT Help for Winnipeg and Calgary Businesses With a Free Security Review"
+            ],
+            "descriptions": [
+              "Start with a free IT security assessment and see what your business should address first.",
+              "Try 60 days of free IT support after your review, with no obligation to continue.",
+              "Keep your team working with practical support for business technology.",
+              "See where your IT security stands before you decide on next year's budget.",
+              "A free external review can start without anyone logging into your systems.",
+              "One team to call for business IT support in Winnipeg and Calgary.",
+              "Get help with Microsoft 365, email security and backup. Request your free review."
+            ]
+          },
+          {
+            "name": "GAds | PMax | WestMat ABM",
+            "asset_group": "GAds | PMax | WestMat ABM",
+            "audience_package": "ABM \u2014 WestMat (Calgary HQ)",
+            "unit_heading": "GAds | PMax | WestMat ABM",
+            "live_doc_tab": "GAds | PMax | WestMat ABM",
+            "landing_page": "https://www.xgsctech.ca/westmat-security-assessment",
+            "headlines": [
+              {
+                "text": "WestMat Cyber Risk Audit"
+              },
+              {
+                "text": "Security Built for WestMat"
+              },
+              {
+                "text": "WestMat: Better Than MSPs"
+              },
+              {
+                "text": "External Audit for WestMat"
+              },
+              {
+                "text": "No Internal Access Needed"
+              },
+              {
+                "text": "Protect WestMat ERP & Fleet"
+              },
+              {
+                "text": "WestMat Insurance Readiness"
+              },
+              {
+                "text": "XGSC vs. Legacy IT Vendors"
+              },
+              {
+                "text": "Calgary Security for WestMat"
+              },
+              {
+                "text": "6-Branch Risk Audit: WestMat"
+              },
+              {
+                "text": "Stop BEC Fraud at WestMat"
+              },
+              {
+                "text": "Non-Intrusive WestMat Audit"
+              },
+              {
+                "text": "WestMat Domain Exposure Check"
+              },
+              {
+                "text": "Built Beyond Generic MSPs"
+              },
+              {
+                "text": "Fast Executive Risk Report"
+              },
+              {
+                "text": "WestMat Field Device Audit"
+              },
+              {
+                "text": "Zero Lock-In Cyber Review"
+              },
+              {
+                "text": "WestMat 2027 IT Planning"
+              },
+              {
+                "text": "Penetration Testing Calgary"
+              },
+              {
+                "text": "Book WestMat's Risk Review"
+              }
+            ],
+            "long_headlines": [
+              {
+                "text": "Custom External Security Assessment Built for Westmat's Six Alberta Branches"
+              },
+              {
+                "text": "Why Westmat Gets Better Cyber Risk Clarity With XGSC Than Legacy MSP Vendors"
+              },
+              {
+                "text": "Protect Westmat ERP, Parts & Billing Systems Without Granting System Access"
+              },
+              {
+                "text": "Audit Westmat's Domain, Email & Field-Tech Exposure Before Insurance Renewal"
+              },
+              {
+                "text": "Non-Intrusive Penetration Testing for Westmat With Zero Operational Downtime"
+              },
+              {
+                "text": "Identify Westmat Branch & Email Spoofing Gaps Before 2027 IT Budgets Lock In"
+              },
+              {
+                "text": "Independent Calgary Cyber Assessment Built Around Westmat's Multi-Site Fleet"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Built for WestMat: external security testing with zero internal access or MSP lock-in."
+              },
+              {
+                "text": "XGSC finds branch, ERP, and email risks generic IT vendors miss across 6 AB sites."
+              },
+              {
+                "text": "Help WestMat satisfy cyber insurance underwriting and protect parts & billing data."
+              },
+              {
+                "text": "Non-intrusive domain and field-tech exposure audit with local Calgary support."
+              },
+              {
+                "text": "Independent pentesting for WestMat\u2014objective findings without selling legacy MSP tools."
+              },
+              {
+                "text": "Test WestMat's public endpoints and BEC risk fast, with zero operational downtime."
+              },
+              {
+                "text": "Book WestMat's 30-minute Calgary review and get a clear executive risk roadmap."
+              }
+            ]
+          }
+        ]
+      },
+      "dgen": {
+        "status": "skipped"
+      }
+    },
+    "mads": {
+      "status": "ok",
+      "build_mode": "retargeting_only",
+      "prospecting": "skipped",
+      "ad_sets": [
+        {
+          "name": "Assessment Retargeting",
+          "audience_package": "Assessment Retargeting",
+          "unit_heading": "MAds | RT | Assessment Retargeting",
+          "live_doc_tab": "MAds | RT | Assessment Retargeting",
+          "landing_page": "https://www.xgsctech.ca/security-assessment",
+          "primary_text": [
+            "Still deciding what to do about business IT security? Start with a free IT security assessment. You'll see what deserves attention first, and you can try 60 days of free IT support afterward.",
+            "Your team has work to do, and IT worries shouldn't interrupt it. Ask for a free IT security assessment to see what needs care, then find out how 60 days of free IT support could help you keep moving.",
+            "Before you set the next IT budget, get a clearer picture of where your business stands. Our free IT security assessment helps you decide what to address first, with 60 days of free IT support to try.",
+            "You don't have to hand over access to your systems to start a review. Our free IT security assessment can begin with a look at your company domain. Ask about 60 days of free IT support, too.",
+            "When the insurer asks about your business security, it helps to know what needs attention. Request a free IT security assessment for a clearer starting point, then try 60 days of free IT support.",
+            "Tired of wondering which IT provider to call? Start with a free IT security assessment and get a practical next step for your business. You can also try 60 days of free IT support without an obligation to continue.",
+            "If you visited us while weighing your IT options, here's an easy way forward. Request a free IT security assessment in plain language and see whether 60 days of free IT support are right for your team."
+          ],
+          "headlines": [
+            "See Where Your IT Stands",
+            "Keep the Workday Moving",
+            "Plan IT With More Clarity",
+            "Start Without System Access",
+            "Ready for Insurance Questions?",
+            "One Team to Call for IT",
+            "Try 60 Days of Free Support"
+          ],
+          "descriptions": [
+            "Request a free security review",
+            "Help your team stay on track",
+            "Know what to fix first",
+            "A simpler way to begin",
+            "Understand your IT security",
+            "Ask about the free assessment",
+            "Explore the 60-day offer"
+          ],
+          "cta": "LEARN_MORE"
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped"
+    },
+    "linkedin": {
+      "status": "skipped"
+    },
+    "tiktok": {
+      "status": "skipped"
+    },
+    "ab_schedule": [
+      {
+        "week": "Week 0",
+        "title": "Assessment intent: clarity versus offer",
+        "description": "In Search ad group Winnipeg and Calgary Owners | IT Security Assessment, compare control headline 'Know Your IT Security Gaps' with variant 'Free IT Security Assessment'. Hold the landing page, keyword set, and ad-group budget fixed; compare qualified assessment-form leads per spend after a comparable delivery window, using click-through rate only as a diagnostic. Keep the headline with more qualified leads at an acceptable cost."
+      },
+      {
+        "week": "Week 2",
+        "title": "Support intent: continuity versus free trial",
+        "description": "Keep the Week 0 winning assessment headline in its original ad group. In Search ad group Winnipeg and Calgary Owners | Managed IT Support, compare control headline 'Help Keep Work Moving' with variant '60 Days of Free IT Support'. Hold the landing page, keyword set, and ad-group budget fixed. Pick the support headline producing more qualified business assessment leads per spend after comparable delivery; use click-through rate only to explain the result."
+      },
+      {
+        "week": "Week 4",
+        "title": "PMax planning versus support, and retargeting reassurance versus next step",
+        "description": "Keep the Week 0 assessment winner and Week 2 support winner in their Search ad groups. In PMax asset group Winnipeg and Calgary Owners, compare control long headline 'Plan Your Next IT Budget With a Free IT Security Review and 60 Days of IT Support' with variant 'Help Your Team Keep Working With a Free IT Security Assessment and 60 Days of Support'. Keep the landing page, search themes, asset-group budget, and other assets fixed. In Meta ad set Assessment Retargeting, compare control headline 'See Where Your IT Stands' with variant 'Try 60 Days of Free Support'. Keep that landing page, audience, creative, CTA, and retargeting budget fixed. Search keywords and Search budgets stay unchanged. For each test, keep the line that produces more qualified business assessment leads per spend after a comparable delivery window."
+      }
+    ]
+  },
+  "search": {
+    "status": "ok",
+    "client_slug": "xgsc",
+    "flight_slug": "abm-winnipeg-calgary",
+    "source": "clients/xgsc/briefs/abm-winnipeg-calgary/keywords.json",
+    "scope": {
+      "google_search": true,
+      "google_pmax": true,
+      "skipped": [
+        {
+          "name": "Assessment Retargeting",
+          "reason": "Meta retargeting only. No Search or PMax keywords."
+        }
+      ]
+    },
+    "notes": [
+      "Search ad groups copied from keywords.json for Winnipeg and Calgary Owners: IT Security Assessment and Managed IT Support.",
+      "Positive keywords are PHRASE or EXACT only and were not invented. Counts sit above the 40-keyword floor because keywords.json supplied more valid terms.",
+      "Each Search ad group keeps its negatives from keywords.json. None of those terms are in the 100 account-level negatives.",
+      "100 account-level negatives go on GAds - Universal Keywords. The same 100 go on the PMax tab.",
+      "PMax search themes are the phrase list from keywords.json. No questions.",
+      "Assets use lay language. Penetration testing is not used in headlines, descriptions, callouts, sitelinks, or snippet values.",
+      "At $50 CAD/day there are four sitelinks and they all use https://www.xgsctech.ca/security-assessment."
+    ],
+    "ad_groups": [
+      {
+        "name": "Winnipeg and Calgary Owners | IT Security Assessment",
+        "audience": "Winnipeg and Calgary Owners",
+        "theme": "IT Security Assessment",
+        "live_doc_tab": "GAds | Search | IT Security Assessment",
+        "landing_page": "https://www.xgsctech.ca/security-assessment",
+        "landing_page_note": "Final URL is the cover assessment page. The form is real. At $50 CAD/day every sitelink uses this same URL. Page copy still says penetration testing and that insurance claims are never denied. Ads and extensions stay in lay language. Prefer a rewrite of this URL before spend.",
+        "path1": "Security",
+        "path2": "Review",
+        "headlines": [
+          {
+            "text": "Free IT Security Review"
+          },
+          {
+            "text": "See Your Security Gaps"
+          },
+          {
+            "text": "IT Security Assessment"
+          },
+          {
+            "text": "Winnipeg and Calgary"
+          },
+          {
+            "text": "A Local IT Partner"
+          },
+          {
+            "text": "60 Days of Free IT"
+          },
+          {
+            "text": "Request a Free Review"
+          },
+          {
+            "text": "Before You Set IT Spend"
+          },
+          {
+            "text": "Ready for Insurance Questions"
+          },
+          {
+            "text": "Keep the Workday Moving"
+          },
+          {
+            "text": "No Network Handover"
+          },
+          {
+            "text": "Plain-Language Review"
+          },
+          {
+            "text": "For Business Owners"
+          },
+          {
+            "text": "Security Posture Review"
+          },
+          {
+            "text": "Schedule a Security Review"
+          },
+          {
+            "text": "One Partner, Two Cities"
+          },
+          {
+            "text": "Find Gaps Before Budget"
+          },
+          {
+            "text": "Free Assessment for Owners"
+          },
+          {
+            "text": "Local Support You Can Call"
+          },
+          {
+            "text": "XGSC IT Security Review"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Get a free IT security assessment for your Winnipeg or Calgary company. Request it today."
+          },
+          {
+            "text": "See the gaps before the next IT budget is set. A local partner explains them plainly."
+          },
+          {
+            "text": "Be ready for the cyber-insurance questions an insurer will ask. Book a plain review."
+          },
+          {
+            "text": "This review does not need you to hand over the network. Keep the workday moving."
+          },
+          {
+            "text": "Add 60 days of free IT support after the assessment. Local help in Winnipeg and Calgary."
+          },
+          {
+            "text": "For owners who want one partner, not a stack of technical reports. Schedule your review."
+          }
+        ],
+        "keywords": [
+          {
+            "text": "it security assessment",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cybersecurity assessment",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber security assessment",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "security assessment",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber risk assessment",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cybersecurity risk assessment",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it security risk assessment",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "security risk assessment",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it risk assessment",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber security risk assessment",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "information security risk assessment",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it security audit",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber security audit",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "security audit",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "network security assessment",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "network security risk assessment",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "free security assessment",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "free it assessment",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 0,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber insurance risk assessment",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "information technology security assessment",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "security threat assessment",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber threat assessment",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber security threat assessment",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "small business it security",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cybersecurity for small business",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber security services for small business",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "small business cybersecurity",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "security for small business",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "business it security",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cybersecurity services",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 40,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber security companies",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 90,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": 6.16,
+            "top_of_page_bid_high": 21.33
+          },
+          {
+            "text": "computer security companies",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 90,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": 6.16,
+            "top_of_page_bid_high": 21.33
+          },
+          {
+            "text": "cybersecurity services calgary",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 30,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cybersecurity companies calgary",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "network security winnipeg",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cybersecurity services winnipeg",
+            "match": "EXACT",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "managed cybersecurity",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "managed cyber security services",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "managed security services",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "managed security service provider",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 50,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber security consultant",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 20,
+            "competition": "LOW",
+            "top_of_page_bid_low": 4.21,
+            "top_of_page_bid_high": 32.63
+          },
+          {
+            "text": "cybersecurity consulting firms",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it security company",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "security companies for businesses",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber security companies for small businesses",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "email security",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "email security services",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "email security solutions",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "HIGH",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "microsoft 365 security",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cyber insurance requirements",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "small business cyber insurance",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "security posture assessment",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "ransomware protection",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "network security services",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "security posture",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "printer",
+            "match": "BROAD",
+            "reason": "Break-fix hardware, not an assessment lead"
+          },
+          {
+            "text": "password reset",
+            "match": "BROAD",
+            "reason": "Help-desk ticket, not an assessment"
+          },
+          {
+            "text": "wifi password",
+            "match": "BROAD",
+            "reason": "Consumer connectivity fix"
+          },
+          {
+            "text": "slow computer",
+            "match": "BROAD",
+            "reason": "Break-fix symptom"
+          },
+          {
+            "text": "laptop screen",
+            "match": "BROAD",
+            "reason": "Hardware repair"
+          },
+          {
+            "text": "desktop repair",
+            "match": "BROAD",
+            "reason": "Break-fix repair"
+          },
+          {
+            "text": "break fix",
+            "match": "BROAD",
+            "reason": "Reactive repair, not a security review"
+          },
+          {
+            "text": "phone system",
+            "match": "BROAD",
+            "reason": "Voice hardware, not the assessment offer"
+          },
+          {
+            "text": "voip",
+            "match": "BROAD",
+            "reason": "Phone-system shopping"
+          },
+          {
+            "text": "blue screen",
+            "match": "BROAD",
+            "reason": "Break-fix symptom"
+          },
+          {
+            "text": "printer jam",
+            "match": "BROAD",
+            "reason": "Office-supply and hardware ticket"
+          },
+          {
+            "text": "spyware removal",
+            "match": "BROAD",
+            "reason": "One-off cleanup"
+          },
+          {
+            "text": "itunes",
+            "match": "BROAD",
+            "reason": "Consumer device support"
+          },
+          {
+            "text": "chromebook",
+            "match": "BROAD",
+            "reason": "Consumer device support"
+          },
+          {
+            "text": "hard drive recovery",
+            "match": "BROAD",
+            "reason": "Consumer file recovery"
+          },
+          {
+            "text": "photo recovery",
+            "match": "BROAD",
+            "reason": "Consumer file recovery"
+          },
+          {
+            "text": "router login",
+            "match": "BROAD",
+            "reason": "Home-network DIY"
+          },
+          {
+            "text": "modem",
+            "match": "BROAD",
+            "reason": "ISP equipment"
+          },
+          {
+            "text": "toner",
+            "match": "BROAD",
+            "reason": "Office-supply shopping"
+          },
+          {
+            "text": "keyboard replacement",
+            "match": "BROAD",
+            "reason": "Parts repair"
+          },
+          {
+            "text": "screen replacement",
+            "match": "BROAD",
+            "reason": "Parts repair"
+          },
+          {
+            "text": "data recovery software",
+            "match": "BROAD",
+            "reason": "DIY recovery tool"
+          },
+          {
+            "text": "password manager app",
+            "match": "BROAD",
+            "reason": "Consumer app shopping"
+          },
+          {
+            "text": "outlook not opening",
+            "match": "BROAD",
+            "reason": "Break-fix ticket"
+          },
+          {
+            "text": "email not working",
+            "match": "BROAD",
+            "reason": "Break-fix ticket"
+          },
+          {
+            "text": "wifi not working",
+            "match": "BROAD",
+            "reason": "Break-fix connectivity"
+          },
+          {
+            "text": "computer running slow",
+            "match": "BROAD",
+            "reason": "Break-fix symptom"
+          },
+          {
+            "text": "laptop repair",
+            "match": "BROAD",
+            "reason": "Hardware repair shop"
+          },
+          {
+            "text": "pc repair",
+            "match": "BROAD",
+            "reason": "Repair shop"
+          },
+          {
+            "text": "computer repair shop",
+            "match": "BROAD",
+            "reason": "Repair shop"
+          },
+          {
+            "text": "onsite computer repair",
+            "match": "BROAD",
+            "reason": "Repair shop"
+          }
+        ]
+      },
+      {
+        "name": "Winnipeg and Calgary Owners | Managed IT Support",
+        "audience": "Winnipeg and Calgary Owners",
+        "theme": "Managed IT Support",
+        "live_doc_tab": "GAds | Search | Managed IT Support",
+        "landing_page": "https://www.xgsctech.ca/security-assessment",
+        "landing_page_note": "Final URL is the cover assessment page. The form is real. At $50 CAD/day every sitelink uses this same URL. Page copy still says penetration testing and that insurance claims are never denied. Ads and extensions stay in lay language. Prefer a rewrite of this URL before spend.",
+        "path1": "IT-Support",
+        "path2": "Free-Trial",
+        "headlines": [
+          {
+            "text": "Managed IT Support"
+          },
+          {
+            "text": "IT Support You Can Call"
+          },
+          {
+            "text": "Winnipeg IT Support"
+          },
+          {
+            "text": "Calgary IT Support"
+          },
+          {
+            "text": "60 Days Free IT Help"
+          },
+          {
+            "text": "One Local IT Partner"
+          },
+          {
+            "text": "Keep Work Moving"
+          },
+          {
+            "text": "Help for Business Owners"
+          },
+          {
+            "text": "Small Business IT Help"
+          },
+          {
+            "text": "Microsoft 365 Support"
+          },
+          {
+            "text": "Email and Network Help"
+          },
+          {
+            "text": "Someone to Call for IT"
+          },
+          {
+            "text": "Free IT Support Trial"
+          },
+          {
+            "text": "Local IT, Two Cities"
+          },
+          {
+            "text": "Outsourced IT Support"
+          },
+          {
+            "text": "IT Help Without Jargon"
+          },
+          {
+            "text": "Support That Stays Local"
+          },
+          {
+            "text": "Request IT Support"
+          },
+          {
+            "text": "Day-to-Day IT Covered"
+          },
+          {
+            "text": "A Partner for Your IT"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Day-to-day IT support from a local Winnipeg and Calgary partner. Request a conversation."
+          },
+          {
+            "text": "Start with 60 days of free IT support and see the workday run with someone on call."
+          },
+          {
+            "text": "Email, network, and Microsoft 365 support in everyday language for the business owner."
+          },
+          {
+            "text": "One team for the IT you already have. Local help keeps the workday moving."
+          },
+          {
+            "text": "Pair support with a free IT security assessment so the next budget goes to real gaps."
+          },
+          {
+            "text": "For owners who want a person to call, not another portal. Share your domain to start."
+          }
+        ],
+        "keywords": [
+          {
+            "text": "managed it services calgary",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 260,
+            "competition": "LOW",
+            "top_of_page_bid_low": 15.26,
+            "top_of_page_bid_high": 35.76
+          },
+          {
+            "text": "it support calgary",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 170,
+            "competition": "LOW",
+            "top_of_page_bid_low": 11.31,
+            "top_of_page_bid_high": 35.6
+          },
+          {
+            "text": "it services calgary",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 170,
+            "competition": "LOW",
+            "top_of_page_bid_low": 9.99,
+            "top_of_page_bid_high": 51.71
+          },
+          {
+            "text": "it company calgary",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 320,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": 5.45,
+            "top_of_page_bid_high": 24.55
+          },
+          {
+            "text": "it companies in calgary alberta",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 320,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": 5.45,
+            "top_of_page_bid_high": 24.55
+          },
+          {
+            "text": "it company winnipeg",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 140,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": 4.17,
+            "top_of_page_bid_high": 20.06
+          },
+          {
+            "text": "it support winnipeg",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 110,
+            "competition": "LOW",
+            "top_of_page_bid_low": 5.56,
+            "top_of_page_bid_high": 21.27
+          },
+          {
+            "text": "it services winnipeg",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 40,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": 4.18,
+            "top_of_page_bid_high": 28.19
+          },
+          {
+            "text": "managed it services winnipeg",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 30,
+            "competition": "LOW",
+            "top_of_page_bid_low": 5.56,
+            "top_of_page_bid_high": 44.93
+          },
+          {
+            "text": "winnipeg managed it services",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 30,
+            "competition": "LOW",
+            "top_of_page_bid_low": 5.56,
+            "top_of_page_bid_high": 44.93
+          },
+          {
+            "text": "it consulting calgary",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 90,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "managed it calgary",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 30,
+            "competition": "LOW",
+            "top_of_page_bid_low": 15.85,
+            "top_of_page_bid_high": 35.6
+          },
+          {
+            "text": "calgary managed it services",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 260,
+            "competition": "LOW",
+            "top_of_page_bid_low": 15.26,
+            "top_of_page_bid_high": 35.76
+          },
+          {
+            "text": "it consulting companies calgary",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": 6.43,
+            "top_of_page_bid_high": 34.97
+          },
+          {
+            "text": "it consulting firms calgary",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": 6.43,
+            "top_of_page_bid_high": 34.97
+          },
+          {
+            "text": "managed it support calgary",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it support services calgary",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "calgary it support services",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "outsourced it services calgary",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it consulting winnipeg",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "managed it services for small businesses",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 90,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "managed it services near me",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 90,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it help desk",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 70,
+            "competition": "LOW",
+            "top_of_page_bid_low": 6.16,
+            "top_of_page_bid_high": 32.06
+          },
+          {
+            "text": "managed service provider",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 70,
+            "competition": "LOW",
+            "top_of_page_bid_low": 12.81,
+            "top_of_page_bid_high": 35.55
+          },
+          {
+            "text": "it consulting",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 70,
+            "competition": "LOW",
+            "top_of_page_bid_low": 3.35,
+            "top_of_page_bid_high": 26.28
+          },
+          {
+            "text": "it consulting services",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 30,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it support services",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 20,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "small business it support",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it support for small business",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it support services for small business",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "msp for small business",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 110,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "outsourced it support",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "outsource it support services",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "co managed it",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "on site it support",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "flat rate it support",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "microsoft 365 support",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 20,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "microsoft 365 management",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "microsoft 365 it support",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 20,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "office 365 support",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "backup and disaster recovery",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "business backup",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "cloud backup for business",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "network monitoring",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "local it support",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it support for business",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it helpdesk support",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "remote it support",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it desktop support",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "managed it service",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "LOW",
+            "top_of_page_bid_low": 10.71,
+            "top_of_page_bid_high": 28.29
+          },
+          {
+            "text": "it services provider",
+            "match": "PHRASE",
+            "source": "planner",
+            "avg_monthly_searches": 10,
+            "competition": "HIGH",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "managed it support",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": 20,
+            "competition": "LOW",
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "help desk support",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 20,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": 5.11,
+            "top_of_page_bid_high": 15.81
+          },
+          {
+            "text": "it service desk",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 90,
+            "competition": "LOW",
+            "top_of_page_bid_low": 15.16,
+            "top_of_page_bid_high": 28.02
+          },
+          {
+            "text": "on demand it support",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": 10,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "business it support winnipeg",
+            "match": "EXACT",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "small business it support calgary",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null,
+            "top_of_page_bid_low": null,
+            "top_of_page_bid_high": null
+          },
+          {
+            "text": "it support companies",
+            "match": "EXACT",
+            "source": "planner",
+            "avg_monthly_searches": 20,
+            "competition": "MEDIUM",
+            "top_of_page_bid_low": 6.52,
+            "top_of_page_bid_high": 33.0
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "iso 27001",
+            "match": "BROAD",
+            "reason": "Enterprise certification project"
+          },
+          {
+            "text": "pci dss",
+            "match": "BROAD",
+            "reason": "Card-brand assessment, not day-to-day IT support"
+          },
+          {
+            "text": "qsa",
+            "match": "BROAD",
+            "reason": "PCI assessor shopping"
+          },
+          {
+            "text": "soc analyst",
+            "match": "BROAD",
+            "reason": "Staffing for a security operations role"
+          },
+          {
+            "text": "sase",
+            "match": "BROAD",
+            "reason": "Product-category research"
+          },
+          {
+            "text": "ot security",
+            "match": "BROAD",
+            "reason": "Industrial control specialty"
+          },
+          {
+            "text": "barracuda",
+            "match": "BROAD",
+            "reason": "Named email-security product"
+          },
+          {
+            "text": "mimecast",
+            "match": "BROAD",
+            "reason": "Named email-security product"
+          },
+          {
+            "text": "proofpoint",
+            "match": "BROAD",
+            "reason": "Named email-security product"
+          },
+          {
+            "text": "knowbe4",
+            "match": "BROAD",
+            "reason": "Named training product"
+          },
+          {
+            "text": "gartner",
+            "match": "BROAD",
+            "reason": "Analyst-report research"
+          },
+          {
+            "text": "dark web",
+            "match": "BROAD",
+            "reason": "Fear-led scan offer this flight does not use"
+          },
+          {
+            "text": "insurance broker",
+            "match": "BROAD",
+            "reason": "Insurance shopping, not IT support"
+          },
+          {
+            "text": "underwriter",
+            "match": "BROAD",
+            "reason": "Insurance shopping"
+          },
+          {
+            "text": "policy quote",
+            "match": "BROAD",
+            "reason": "Insurance quote"
+          },
+          {
+            "text": "vciso",
+            "match": "BROAD",
+            "reason": "CX says virtual CISO is not this push"
+          },
+          {
+            "text": "tabletop",
+            "match": "BROAD",
+            "reason": "Incident-exercise project"
+          },
+          {
+            "text": "forensics",
+            "match": "BROAD",
+            "reason": "Incident investigation"
+          },
+          {
+            "text": "threat intelligence",
+            "match": "BROAD",
+            "reason": "Specialist feed, not managed IT"
+          },
+          {
+            "text": "siem software",
+            "match": "BROAD",
+            "reason": "Security-product shopping"
+          },
+          {
+            "text": "splunk",
+            "match": "BROAD",
+            "reason": "Named security product"
+          },
+          {
+            "text": "crowdstrike",
+            "match": "BROAD",
+            "reason": "Named security product"
+          },
+          {
+            "text": "sentinelone",
+            "match": "BROAD",
+            "reason": "Named security product"
+          },
+          {
+            "text": "compliance certification",
+            "match": "BROAD",
+            "reason": "Certification project"
+          },
+          {
+            "text": "purple team",
+            "match": "BROAD",
+            "reason": "Offensive-security exercise"
+          },
+          {
+            "text": "zero trust product",
+            "match": "BROAD",
+            "reason": "Product research"
+          },
+          {
+            "text": "dark web scan",
+            "match": "BROAD",
+            "reason": "Not the cover offer"
+          },
+          {
+            "text": "insurance application",
+            "match": "BROAD",
+            "reason": "Carrier paperwork, not IT support"
+          },
+          {
+            "text": "penetration test quote",
+            "match": "BROAD",
+            "reason": "Technical test language is off this flight"
+          },
+          {
+            "text": "ethical hacker quote",
+            "match": "BROAD",
+            "reason": "Technical test language is off this flight"
+          },
+          {
+            "text": "bug bounty program",
+            "match": "BROAD",
+            "reason": "Offensive-security program"
+          }
+        ]
+      },
+      {
+        "name": "ABM \u2014 WestMat (Calgary HQ) | Multi-Branch Security Assessment",
+        "audience": "ABM \u2014 WestMat (Calgary HQ)",
+        "theme": "Midsize Multi-Branch Industrial & Equipment Cybersecurity Assessment (Calgary)",
+        "live_doc_tab": "GAds | Search | WestMat ABM",
+        "landing_page": "https://www.xgsctech.ca/westmat-security-assessment",
+        "landing_page_note": "Proposed custom ABM LP concept (see Suggested LP Concepts tab).",
+        "path1": "Calgary-ABM",
+        "path2": "Security-Audit",
+        "headlines": [
+          {
+            "text": "WestMat Cyber Risk Audit"
+          },
+          {
+            "text": "Security Built for WestMat"
+          },
+          {
+            "text": "WestMat: Better Than MSPs"
+          },
+          {
+            "text": "External Audit for WestMat"
+          },
+          {
+            "text": "No Internal Access Needed"
+          },
+          {
+            "text": "Protect WestMat ERP & Fleet"
+          },
+          {
+            "text": "WestMat Insurance Readiness"
+          },
+          {
+            "text": "XGSC vs. Legacy IT Vendors"
+          },
+          {
+            "text": "Calgary Security for WestMat"
+          },
+          {
+            "text": "6-Branch Risk Audit: WestMat"
+          },
+          {
+            "text": "Stop BEC Fraud at WestMat"
+          },
+          {
+            "text": "Non-Intrusive WestMat Audit"
+          },
+          {
+            "text": "WestMat Domain Exposure Check"
+          },
+          {
+            "text": "Built Beyond Generic MSPs"
+          },
+          {
+            "text": "Fast Executive Risk Report"
+          },
+          {
+            "text": "WestMat Field Device Audit"
+          },
+          {
+            "text": "Zero Lock-In Cyber Review"
+          },
+          {
+            "text": "WestMat 2027 IT Planning"
+          },
+          {
+            "text": "Penetration Testing Calgary"
+          },
+          {
+            "text": "Book WestMat's Risk Review"
+          }
+        ],
+        "descriptions": [
+          {
+            "text": "Built for WestMat: external security testing with zero internal access or MSP lock-in."
+          },
+          {
+            "text": "XGSC finds branch, ERP, and email risks generic IT vendors miss across 6 AB sites."
+          },
+          {
+            "text": "Help WestMat satisfy cyber insurance underwriting and protect parts & billing data."
+          },
+          {
+            "text": "Non-intrusive domain and field-tech exposure audit with local Calgary support."
+          },
+          {
+            "text": "Independent pentesting for WestMat\u2014objective findings without selling legacy MSP tools."
+          },
+          {
+            "text": "Test WestMat's public endpoints and BEC risk fast, with zero operational downtime."
+          }
+        ],
+        "keywords": [
+          {
+            "text": "midsize business cybersecurity assessment calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "penetration testing calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "multi branch cybersecurity audit alberta",
+            "match": "PHRASE"
+          },
+          {
+            "text": "cyber insurance security assessment calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "external vulnerability assessment calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "network penetration test calgary",
+            "match": "EXACT"
+          },
+          {
+            "text": "it security audit calgary",
+            "match": "EXACT"
+          },
+          {
+            "text": "business email compromise protection calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "industrial equipment company cybersecurity",
+            "match": "PHRASE"
+          },
+          {
+            "text": "corporate cyber risk review calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "erp cybersecurity assessment calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "multi site business network security",
+            "match": "PHRASE"
+          },
+          {
+            "text": "invoice fraud prevention for b2b",
+            "match": "PHRASE"
+          },
+          {
+            "text": "external penetration testing services calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "certified ethical hacking calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "vulnerability scanning for midsize business",
+            "match": "PHRASE"
+          },
+          {
+            "text": "cyber risk assessment for distributors",
+            "match": "PHRASE"
+          },
+          {
+            "text": "b2b it security consulting calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "cybersecurity compliance audit calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "domain security assessment canada",
+            "match": "PHRASE"
+          },
+          {
+            "text": "phishing and bec risk assessment",
+            "match": "PHRASE"
+          },
+          {
+            "text": "executive cybersecurity briefing calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "virtual ciso consulting calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "incident response readiness calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "cyber insurance underwriting audit",
+            "match": "PHRASE"
+          },
+          {
+            "text": "email authentication dmarc audit",
+            "match": "PHRASE"
+          },
+          {
+            "text": "remote field team cybersecurity audit",
+            "match": "PHRASE"
+          },
+          {
+            "text": "commercial distributor it security",
+            "match": "PHRASE"
+          },
+          {
+            "text": "calgary penetration testing company",
+            "match": "EXACT"
+          },
+          {
+            "text": "external attack surface assessment",
+            "match": "PHRASE"
+          },
+          {
+            "text": "business network security audit alberta",
+            "match": "PHRASE"
+          },
+          {
+            "text": "b2b cybersecurity firm calgary",
+            "match": "EXACT"
+          },
+          {
+            "text": "managed security assessment calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "cloud and domain security audit",
+            "match": "PHRASE"
+          },
+          {
+            "text": "ransomware readiness assessment calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "multi location alberta network security",
+            "match": "PHRASE"
+          },
+          {
+            "text": "alberta midmarket cyber risk audit",
+            "match": "PHRASE"
+          },
+          {
+            "text": "pre renewal cyber insurance assessment",
+            "match": "PHRASE"
+          },
+          {
+            "text": "non intrusive penetration test",
+            "match": "PHRASE"
+          },
+          {
+            "text": "calgary corporate vulnerability test",
+            "match": "PHRASE"
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "home computer repair",
+            "match": "PHRASE"
+          },
+          {
+            "text": "free antivirus",
+            "match": "PHRASE"
+          },
+          {
+            "text": "forklift rental",
+            "match": "PHRASE"
+          },
+          {
+            "text": "forklift parts",
+            "match": "PHRASE"
+          },
+          {
+            "text": "westmat careers",
+            "match": "PHRASE"
+          },
+          {
+            "text": "used forklifts calgary",
+            "match": "PHRASE"
+          },
+          {
+            "text": "jobs",
+            "match": "BROAD"
+          },
+          {
+            "text": "salary",
+            "match": "BROAD"
+          },
+          {
+            "text": "internship",
+            "match": "BROAD"
+          },
+          {
+            "text": "course",
+            "match": "BROAD"
+          },
+          {
+            "text": "certification",
+            "match": "BROAD"
+          },
+          {
+            "text": "tutorial",
+            "match": "BROAD"
+          },
+          {
+            "text": "diy",
+            "match": "BROAD"
+          },
+          {
+            "text": "free",
+            "match": "BROAD"
+          },
+          {
+            "text": "residential wifi",
+            "match": "PHRASE"
+          },
+          {
+            "text": "geek squad",
+            "match": "PHRASE"
+          },
+          {
+            "text": "laptop screen repair",
+            "match": "PHRASE"
+          },
+          {
+            "text": "phone repair",
+            "match": "PHRASE"
+          },
+          {
+            "text": "msp",
+            "match": "EXACT"
+          },
+          {
+            "text": "home security cameras",
+            "match": "PHRASE"
+          },
+          {
+            "text": "adt",
+            "match": "EXACT"
+          },
+          {
+            "text": "vivint",
+            "match": "EXACT"
+          },
+          {
+            "text": "ring doorbell",
+            "match": "PHRASE"
+          },
+          {
+            "text": "burglar alarm",
+            "match": "PHRASE"
+          },
+          {
+            "text": "physical security guard",
+            "match": "PHRASE"
+          },
+          {
+            "text": "degree",
+            "match": "BROAD"
+          },
+          {
+            "text": "bootcamp",
+            "match": "BROAD"
+          },
+          {
+            "text": "youtube",
+            "match": "BROAD"
+          },
+          {
+            "text": "reddit",
+            "match": "BROAD"
+          },
+          {
+            "text": "template",
+            "match": "BROAD"
+          }
+        ]
+      }
+    ],
+    "universal": {
+      "negative_keywords": [
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "career",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "careers",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "wage",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "resume",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "glassdoor",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "indeed",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "workopolis",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "recruiter",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "staffing",
+          "match": "BROAD",
+          "reason": "Employment"
+        },
+        {
+          "text": "bootcamp",
+          "match": "BROAD",
+          "reason": "Training"
+        },
+        {
+          "text": "udemy",
+          "match": "BROAD",
+          "reason": "Training"
+        },
+        {
+          "text": "coursera",
+          "match": "BROAD",
+          "reason": "Training"
+        },
+        {
+          "text": "course",
+          "match": "BROAD",
+          "reason": "Training"
+        },
+        {
+          "text": "certification",
+          "match": "BROAD",
+          "reason": "Training"
+        },
+        {
+          "text": "exam",
+          "match": "BROAD",
+          "reason": "Training"
+        },
+        {
+          "text": "tutorial",
+          "match": "BROAD",
+          "reason": "DIY learning"
+        },
+        {
+          "text": "diy",
+          "match": "BROAD",
+          "reason": "DIY"
+        },
+        {
+          "text": "wikipedia",
+          "match": "BROAD",
+          "reason": "Informational"
+        },
+        {
+          "text": "pdf",
+          "match": "BROAD",
+          "reason": "Document download"
+        },
+        {
+          "text": "template",
+          "match": "BROAD",
+          "reason": "Document download"
+        },
+        {
+          "text": "github",
+          "match": "BROAD",
+          "reason": "Developer tooling"
+        },
+        {
+          "text": "torrent",
+          "match": "BROAD",
+          "reason": "Piracy"
+        },
+        {
+          "text": "crack",
+          "match": "BROAD",
+          "reason": "Piracy"
+        },
+        {
+          "text": "serial key",
+          "match": "BROAD",
+          "reason": "Piracy"
+        },
+        {
+          "text": "student",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "college",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "university",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "textbook",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "homework",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "school",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "grant",
+          "match": "BROAD",
+          "reason": "Funding research"
+        },
+        {
+          "text": "subsidy",
+          "match": "BROAD",
+          "reason": "Funding research"
+        },
+        {
+          "text": "penetration",
+          "match": "BROAD",
+          "reason": "Technical test language is off this flight"
+        },
+        {
+          "text": "pentest",
+          "match": "BROAD",
+          "reason": "Technical test language is off this flight"
+        },
+        {
+          "text": "pentesting",
+          "match": "BROAD",
+          "reason": "Technical test language is off this flight"
+        },
+        {
+          "text": "ethical hacker",
+          "match": "BROAD",
+          "reason": "Technical test language is off this flight"
+        },
+        {
+          "text": "bug bounty",
+          "match": "BROAD",
+          "reason": "Offensive-security program"
+        },
+        {
+          "text": "kali linux",
+          "match": "BROAD",
+          "reason": "Offensive toolkit"
+        },
+        {
+          "text": "metasploit",
+          "match": "BROAD",
+          "reason": "Offensive toolkit"
+        },
+        {
+          "text": "oscp",
+          "match": "BROAD",
+          "reason": "Certification"
+        },
+        {
+          "text": "ceh",
+          "match": "BROAD",
+          "reason": "Certification"
+        },
+        {
+          "text": "comptia",
+          "match": "BROAD",
+          "reason": "Certification"
+        },
+        {
+          "text": "red team",
+          "match": "BROAD",
+          "reason": "Offensive exercise"
+        },
+        {
+          "text": "vancouver",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "toronto",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "edmonton",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "ottawa",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "montreal",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "regina",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "saskatoon",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "brandon",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "victoria",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "halifax",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "hamilton",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "mississauga",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "kelowna",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "lethbridge",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "red deer",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "quebec",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "sudbury",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "kijiji",
+          "match": "BROAD",
+          "reason": "Classifieds"
+        },
+        {
+          "text": "craigslist",
+          "match": "BROAD",
+          "reason": "Classifieds"
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD",
+          "reason": "Forum research"
+        },
+        {
+          "text": "forum",
+          "match": "BROAD",
+          "reason": "Forum research"
+        },
+        {
+          "text": "refurbished",
+          "match": "BROAD",
+          "reason": "Used hardware"
+        },
+        {
+          "text": "wholesale",
+          "match": "BROAD",
+          "reason": "Resale"
+        },
+        {
+          "text": "iphone",
+          "match": "BROAD",
+          "reason": "Consumer device"
+        },
+        {
+          "text": "ipad",
+          "match": "BROAD",
+          "reason": "Consumer device"
+        },
+        {
+          "text": "macbook",
+          "match": "BROAD",
+          "reason": "Consumer device"
+        },
+        {
+          "text": "gaming pc",
+          "match": "BROAD",
+          "reason": "Consumer device"
+        },
+        {
+          "text": "minecraft",
+          "match": "BROAD",
+          "reason": "Consumer"
+        },
+        {
+          "text": "playstation",
+          "match": "BROAD",
+          "reason": "Consumer"
+        },
+        {
+          "text": "xbox",
+          "match": "BROAD",
+          "reason": "Consumer"
+        },
+        {
+          "text": "bitcoin",
+          "match": "BROAD",
+          "reason": "Unrelated finance"
+        },
+        {
+          "text": "cryptocurrency",
+          "match": "BROAD",
+          "reason": "Unrelated finance"
+        },
+        {
+          "text": "data center",
+          "match": "BROAD",
+          "reason": "Sister-site hosting, not this offer"
+        },
+        {
+          "text": "colocation",
+          "match": "BROAD",
+          "reason": "Sister-site hosting, not this offer"
+        },
+        {
+          "text": "gpu hosting",
+          "match": "BROAD",
+          "reason": "Sister-site hosting, not this offer"
+        },
+        {
+          "text": "virtual ciso",
+          "match": "BROAD",
+          "reason": "CX says this is not the current push"
+        },
+        {
+          "text": "incident response",
+          "match": "BROAD",
+          "reason": "CX says this is not the current push"
+        },
+        {
+          "text": "coupon",
+          "match": "BROAD",
+          "reason": "Discount shopping"
+        },
+        {
+          "text": "promo code",
+          "match": "BROAD",
+          "reason": "Discount shopping"
+        },
+        {
+          "text": "free software",
+          "match": "BROAD",
+          "reason": "Software download"
+        },
+        {
+          "text": "open source",
+          "match": "BROAD",
+          "reason": "DIY software"
+        },
+        {
+          "text": "residential",
+          "match": "BROAD",
+          "reason": "B2C"
+        },
+        {
+          "text": "home user",
+          "match": "BROAD",
+          "reason": "B2C"
+        },
+        {
+          "text": "geek squad",
+          "match": "BROAD",
+          "reason": "Consumer repair brand"
+        },
+        {
+          "text": "best buy",
+          "match": "BROAD",
+          "reason": "Consumer retail"
+        },
+        {
+          "text": "staples",
+          "match": "BROAD",
+          "reason": "Consumer retail"
+        },
+        {
+          "text": "virus removal",
+          "match": "BROAD",
+          "reason": "One-off consumer cleanup"
+        },
+        {
+          "text": "screen repair",
+          "match": "BROAD",
+          "reason": "Consumer repair"
+        },
+        {
+          "text": "iphone repair",
+          "match": "BROAD",
+          "reason": "Consumer repair"
+        },
+        {
+          "text": "family computer",
+          "match": "BROAD",
+          "reason": "B2C"
+        },
+        {
+          "text": "london ontario",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "thunder bay",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        },
+        {
+          "text": "medicine hat",
+          "match": "BROAD",
+          "reason": "Outside Winnipeg and Calgary"
+        }
+      ]
+    },
+    "pmax_negative_keywords": [
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "career",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "careers",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "wage",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "resume",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "glassdoor",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "indeed",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "workopolis",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "recruiter",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "staffing",
+        "match": "BROAD",
+        "reason": "Employment"
+      },
+      {
+        "text": "bootcamp",
+        "match": "BROAD",
+        "reason": "Training"
+      },
+      {
+        "text": "udemy",
+        "match": "BROAD",
+        "reason": "Training"
+      },
+      {
+        "text": "coursera",
+        "match": "BROAD",
+        "reason": "Training"
+      },
+      {
+        "text": "course",
+        "match": "BROAD",
+        "reason": "Training"
+      },
+      {
+        "text": "certification",
+        "match": "BROAD",
+        "reason": "Training"
+      },
+      {
+        "text": "exam",
+        "match": "BROAD",
+        "reason": "Training"
+      },
+      {
+        "text": "tutorial",
+        "match": "BROAD",
+        "reason": "DIY learning"
+      },
+      {
+        "text": "diy",
+        "match": "BROAD",
+        "reason": "DIY"
+      },
+      {
+        "text": "wikipedia",
+        "match": "BROAD",
+        "reason": "Informational"
+      },
+      {
+        "text": "pdf",
+        "match": "BROAD",
+        "reason": "Document download"
+      },
+      {
+        "text": "template",
+        "match": "BROAD",
+        "reason": "Document download"
+      },
+      {
+        "text": "github",
+        "match": "BROAD",
+        "reason": "Developer tooling"
+      },
+      {
+        "text": "torrent",
+        "match": "BROAD",
+        "reason": "Piracy"
+      },
+      {
+        "text": "crack",
+        "match": "BROAD",
+        "reason": "Piracy"
+      },
+      {
+        "text": "serial key",
+        "match": "BROAD",
+        "reason": "Piracy"
+      },
+      {
+        "text": "student",
+        "match": "BROAD",
+        "reason": "Education"
+      },
+      {
+        "text": "college",
+        "match": "BROAD",
+        "reason": "Education"
+      },
+      {
+        "text": "university",
+        "match": "BROAD",
+        "reason": "Education"
+      },
+      {
+        "text": "textbook",
+        "match": "BROAD",
+        "reason": "Education"
+      },
+      {
+        "text": "homework",
+        "match": "BROAD",
+        "reason": "Education"
+      },
+      {
+        "text": "school",
+        "match": "BROAD",
+        "reason": "Education"
+      },
+      {
+        "text": "grant",
+        "match": "BROAD",
+        "reason": "Funding research"
+      },
+      {
+        "text": "subsidy",
+        "match": "BROAD",
+        "reason": "Funding research"
+      },
+      {
+        "text": "penetration",
+        "match": "BROAD",
+        "reason": "Technical test language is off this flight"
+      },
+      {
+        "text": "pentest",
+        "match": "BROAD",
+        "reason": "Technical test language is off this flight"
+      },
+      {
+        "text": "pentesting",
+        "match": "BROAD",
+        "reason": "Technical test language is off this flight"
+      },
+      {
+        "text": "ethical hacker",
+        "match": "BROAD",
+        "reason": "Technical test language is off this flight"
+      },
+      {
+        "text": "bug bounty",
+        "match": "BROAD",
+        "reason": "Offensive-security program"
+      },
+      {
+        "text": "kali linux",
+        "match": "BROAD",
+        "reason": "Offensive toolkit"
+      },
+      {
+        "text": "metasploit",
+        "match": "BROAD",
+        "reason": "Offensive toolkit"
+      },
+      {
+        "text": "oscp",
+        "match": "BROAD",
+        "reason": "Certification"
+      },
+      {
+        "text": "ceh",
+        "match": "BROAD",
+        "reason": "Certification"
+      },
+      {
+        "text": "comptia",
+        "match": "BROAD",
+        "reason": "Certification"
+      },
+      {
+        "text": "red team",
+        "match": "BROAD",
+        "reason": "Offensive exercise"
+      },
+      {
+        "text": "vancouver",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "toronto",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "edmonton",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "ottawa",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "montreal",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "regina",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "saskatoon",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "brandon",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "victoria",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "halifax",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "hamilton",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "mississauga",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "kelowna",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "lethbridge",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "red deer",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "quebec",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "sudbury",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "kijiji",
+        "match": "BROAD",
+        "reason": "Classifieds"
+      },
+      {
+        "text": "craigslist",
+        "match": "BROAD",
+        "reason": "Classifieds"
+      },
+      {
+        "text": "reddit",
+        "match": "BROAD",
+        "reason": "Forum research"
+      },
+      {
+        "text": "forum",
+        "match": "BROAD",
+        "reason": "Forum research"
+      },
+      {
+        "text": "refurbished",
+        "match": "BROAD",
+        "reason": "Used hardware"
+      },
+      {
+        "text": "wholesale",
+        "match": "BROAD",
+        "reason": "Resale"
+      },
+      {
+        "text": "iphone",
+        "match": "BROAD",
+        "reason": "Consumer device"
+      },
+      {
+        "text": "ipad",
+        "match": "BROAD",
+        "reason": "Consumer device"
+      },
+      {
+        "text": "macbook",
+        "match": "BROAD",
+        "reason": "Consumer device"
+      },
+      {
+        "text": "gaming pc",
+        "match": "BROAD",
+        "reason": "Consumer device"
+      },
+      {
+        "text": "minecraft",
+        "match": "BROAD",
+        "reason": "Consumer"
+      },
+      {
+        "text": "playstation",
+        "match": "BROAD",
+        "reason": "Consumer"
+      },
+      {
+        "text": "xbox",
+        "match": "BROAD",
+        "reason": "Consumer"
+      },
+      {
+        "text": "bitcoin",
+        "match": "BROAD",
+        "reason": "Unrelated finance"
+      },
+      {
+        "text": "cryptocurrency",
+        "match": "BROAD",
+        "reason": "Unrelated finance"
+      },
+      {
+        "text": "data center",
+        "match": "BROAD",
+        "reason": "Sister-site hosting, not this offer"
+      },
+      {
+        "text": "colocation",
+        "match": "BROAD",
+        "reason": "Sister-site hosting, not this offer"
+      },
+      {
+        "text": "gpu hosting",
+        "match": "BROAD",
+        "reason": "Sister-site hosting, not this offer"
+      },
+      {
+        "text": "virtual ciso",
+        "match": "BROAD",
+        "reason": "CX says this is not the current push"
+      },
+      {
+        "text": "incident response",
+        "match": "BROAD",
+        "reason": "CX says this is not the current push"
+      },
+      {
+        "text": "coupon",
+        "match": "BROAD",
+        "reason": "Discount shopping"
+      },
+      {
+        "text": "promo code",
+        "match": "BROAD",
+        "reason": "Discount shopping"
+      },
+      {
+        "text": "free software",
+        "match": "BROAD",
+        "reason": "Software download"
+      },
+      {
+        "text": "open source",
+        "match": "BROAD",
+        "reason": "DIY software"
+      },
+      {
+        "text": "residential",
+        "match": "BROAD",
+        "reason": "B2C"
+      },
+      {
+        "text": "home user",
+        "match": "BROAD",
+        "reason": "B2C"
+      },
+      {
+        "text": "geek squad",
+        "match": "BROAD",
+        "reason": "Consumer repair brand"
+      },
+      {
+        "text": "best buy",
+        "match": "BROAD",
+        "reason": "Consumer retail"
+      },
+      {
+        "text": "staples",
+        "match": "BROAD",
+        "reason": "Consumer retail"
+      },
+      {
+        "text": "virus removal",
+        "match": "BROAD",
+        "reason": "One-off consumer cleanup"
+      },
+      {
+        "text": "screen repair",
+        "match": "BROAD",
+        "reason": "Consumer repair"
+      },
+      {
+        "text": "iphone repair",
+        "match": "BROAD",
+        "reason": "Consumer repair"
+      },
+      {
+        "text": "family computer",
+        "match": "BROAD",
+        "reason": "B2C"
+      },
+      {
+        "text": "london ontario",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "thunder bay",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      },
+      {
+        "text": "medicine hat",
+        "match": "BROAD",
+        "reason": "Outside Winnipeg and Calgary"
+      }
+    ],
+    "search_themes": [
+      "managed it services winnipeg",
+      "managed it services calgary",
+      "it support winnipeg",
+      "it support calgary",
+      "it company winnipeg",
+      "it company calgary",
+      "it services winnipeg",
+      "it services calgary",
+      "it security assessment",
+      "cybersecurity assessment",
+      "cyber security assessment",
+      "cyber risk assessment",
+      "free security assessment",
+      "small business it support",
+      "managed it services for small businesses",
+      "outsourced it support",
+      "microsoft 365 support",
+      "microsoft 365 management",
+      "email security services",
+      "cybersecurity services calgary",
+      "cybersecurity companies calgary",
+      "network security winnipeg",
+      "managed cybersecurity",
+      "it consulting calgary",
+      "it consulting winnipeg",
+      "it help desk",
+      "managed service provider",
+      "backup and disaster recovery",
+      "business backup",
+      "flat rate it support",
+      "on site it support",
+      "co managed it",
+      "it security audit",
+      "security risk assessment",
+      "small business cybersecurity",
+      "managed security services",
+      "email security",
+      "ransomware protection",
+      "network security services",
+      "it support services",
+      "local it support",
+      "it support for small business",
+      "cyber insurance requirements",
+      "security posture assessment",
+      "managed it support calgary",
+      "it support services calgary",
+      "business it security",
+      "cybersecurity for small business",
+      "microsoft 365 security",
+      "cloud backup for business",
+      "help desk support",
+      "remote it support",
+      "it consulting services",
+      "on demand it support"
+    ],
+    "pmax_asset_groups": [
+      {
+        "name": "Winnipeg and Calgary Owners | IT Security and Support",
+        "audience": "Winnipeg and Calgary Owners",
+        "theme": "IT Security and Support",
+        "topic": "IT Security and Support",
+        "live_doc_tab": "GAds | PMax | Winnipeg and Calgary Owners",
+        "landing_page": "https://www.xgsctech.ca/security-assessment",
+        "landing_page_note": "Final URL is the cover assessment page. The form is real. At $50 CAD/day every sitelink uses this same URL. Page copy still says penetration testing and that insurance claims are never denied. Ads and extensions stay in lay language. Prefer a rewrite of this URL before spend.",
+        "search_themes": [
+          "managed it services winnipeg",
+          "managed it services calgary",
+          "it support winnipeg",
+          "it support calgary",
+          "it company winnipeg",
+          "it company calgary",
+          "it services winnipeg",
+          "it services calgary",
+          "it security assessment",
+          "cybersecurity assessment",
+          "cyber security assessment",
+          "cyber risk assessment",
+          "free security assessment",
+          "small business it support",
+          "managed it services for small businesses",
+          "outsourced it support",
+          "microsoft 365 support",
+          "microsoft 365 management",
+          "email security services",
+          "cybersecurity services calgary",
+          "cybersecurity companies calgary",
+          "network security winnipeg",
+          "managed cybersecurity",
+          "it consulting calgary",
+          "it consulting winnipeg",
+          "it help desk",
+          "managed service provider",
+          "backup and disaster recovery",
+          "business backup",
+          "flat rate it support",
+          "on site it support",
+          "co managed it",
+          "it security audit",
+          "security risk assessment",
+          "small business cybersecurity",
+          "managed security services",
+          "email security",
+          "ransomware protection",
+          "network security services",
+          "it support services",
+          "local it support",
+          "it support for small business",
+          "cyber insurance requirements",
+          "security posture assessment",
+          "managed it support calgary",
+          "it support services calgary",
+          "business it security",
+          "cybersecurity for small business",
+          "microsoft 365 security",
+          "cloud backup for business",
+          "help desk support",
+          "remote it support",
+          "it consulting services",
+          "on demand it support"
+        ],
+        "negative_keywords": [
+          {
+            "text": "jobs",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "hiring",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "career",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "careers",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "salary",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "wage",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "internship",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "resume",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "glassdoor",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "indeed",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "workopolis",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "recruiter",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "staffing",
+            "match": "BROAD",
+            "reason": "Employment"
+          },
+          {
+            "text": "bootcamp",
+            "match": "BROAD",
+            "reason": "Training"
+          },
+          {
+            "text": "udemy",
+            "match": "BROAD",
+            "reason": "Training"
+          },
+          {
+            "text": "coursera",
+            "match": "BROAD",
+            "reason": "Training"
+          },
+          {
+            "text": "course",
+            "match": "BROAD",
+            "reason": "Training"
+          },
+          {
+            "text": "certification",
+            "match": "BROAD",
+            "reason": "Training"
+          },
+          {
+            "text": "exam",
+            "match": "BROAD",
+            "reason": "Training"
+          },
+          {
+            "text": "tutorial",
+            "match": "BROAD",
+            "reason": "DIY learning"
+          },
+          {
+            "text": "diy",
+            "match": "BROAD",
+            "reason": "DIY"
+          },
+          {
+            "text": "wikipedia",
+            "match": "BROAD",
+            "reason": "Informational"
+          },
+          {
+            "text": "pdf",
+            "match": "BROAD",
+            "reason": "Document download"
+          },
+          {
+            "text": "template",
+            "match": "BROAD",
+            "reason": "Document download"
+          },
+          {
+            "text": "github",
+            "match": "BROAD",
+            "reason": "Developer tooling"
+          },
+          {
+            "text": "torrent",
+            "match": "BROAD",
+            "reason": "Piracy"
+          },
+          {
+            "text": "crack",
+            "match": "BROAD",
+            "reason": "Piracy"
+          },
+          {
+            "text": "serial key",
+            "match": "BROAD",
+            "reason": "Piracy"
+          },
+          {
+            "text": "student",
+            "match": "BROAD",
+            "reason": "Education"
+          },
+          {
+            "text": "college",
+            "match": "BROAD",
+            "reason": "Education"
+          },
+          {
+            "text": "university",
+            "match": "BROAD",
+            "reason": "Education"
+          },
+          {
+            "text": "textbook",
+            "match": "BROAD",
+            "reason": "Education"
+          },
+          {
+            "text": "homework",
+            "match": "BROAD",
+            "reason": "Education"
+          },
+          {
+            "text": "school",
+            "match": "BROAD",
+            "reason": "Education"
+          },
+          {
+            "text": "grant",
+            "match": "BROAD",
+            "reason": "Funding research"
+          },
+          {
+            "text": "subsidy",
+            "match": "BROAD",
+            "reason": "Funding research"
+          },
+          {
+            "text": "penetration",
+            "match": "BROAD",
+            "reason": "Technical test language is off this flight"
+          },
+          {
+            "text": "pentest",
+            "match": "BROAD",
+            "reason": "Technical test language is off this flight"
+          },
+          {
+            "text": "pentesting",
+            "match": "BROAD",
+            "reason": "Technical test language is off this flight"
+          },
+          {
+            "text": "ethical hacker",
+            "match": "BROAD",
+            "reason": "Technical test language is off this flight"
+          },
+          {
+            "text": "bug bounty",
+            "match": "BROAD",
+            "reason": "Offensive-security program"
+          },
+          {
+            "text": "kali linux",
+            "match": "BROAD",
+            "reason": "Offensive toolkit"
+          },
+          {
+            "text": "metasploit",
+            "match": "BROAD",
+            "reason": "Offensive toolkit"
+          },
+          {
+            "text": "oscp",
+            "match": "BROAD",
+            "reason": "Certification"
+          },
+          {
+            "text": "ceh",
+            "match": "BROAD",
+            "reason": "Certification"
+          },
+          {
+            "text": "comptia",
+            "match": "BROAD",
+            "reason": "Certification"
+          },
+          {
+            "text": "red team",
+            "match": "BROAD",
+            "reason": "Offensive exercise"
+          },
+          {
+            "text": "vancouver",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "toronto",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "edmonton",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "ottawa",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "montreal",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "regina",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "saskatoon",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "brandon",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "victoria",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "halifax",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "hamilton",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "mississauga",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "kelowna",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "lethbridge",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "red deer",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "quebec",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "sudbury",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "kijiji",
+            "match": "BROAD",
+            "reason": "Classifieds"
+          },
+          {
+            "text": "craigslist",
+            "match": "BROAD",
+            "reason": "Classifieds"
+          },
+          {
+            "text": "reddit",
+            "match": "BROAD",
+            "reason": "Forum research"
+          },
+          {
+            "text": "forum",
+            "match": "BROAD",
+            "reason": "Forum research"
+          },
+          {
+            "text": "refurbished",
+            "match": "BROAD",
+            "reason": "Used hardware"
+          },
+          {
+            "text": "wholesale",
+            "match": "BROAD",
+            "reason": "Resale"
+          },
+          {
+            "text": "iphone",
+            "match": "BROAD",
+            "reason": "Consumer device"
+          },
+          {
+            "text": "ipad",
+            "match": "BROAD",
+            "reason": "Consumer device"
+          },
+          {
+            "text": "macbook",
+            "match": "BROAD",
+            "reason": "Consumer device"
+          },
+          {
+            "text": "gaming pc",
+            "match": "BROAD",
+            "reason": "Consumer device"
+          },
+          {
+            "text": "minecraft",
+            "match": "BROAD",
+            "reason": "Consumer"
+          },
+          {
+            "text": "playstation",
+            "match": "BROAD",
+            "reason": "Consumer"
+          },
+          {
+            "text": "xbox",
+            "match": "BROAD",
+            "reason": "Consumer"
+          },
+          {
+            "text": "bitcoin",
+            "match": "BROAD",
+            "reason": "Unrelated finance"
+          },
+          {
+            "text": "cryptocurrency",
+            "match": "BROAD",
+            "reason": "Unrelated finance"
+          },
+          {
+            "text": "data center",
+            "match": "BROAD",
+            "reason": "Sister-site hosting, not this offer"
+          },
+          {
+            "text": "colocation",
+            "match": "BROAD",
+            "reason": "Sister-site hosting, not this offer"
+          },
+          {
+            "text": "gpu hosting",
+            "match": "BROAD",
+            "reason": "Sister-site hosting, not this offer"
+          },
+          {
+            "text": "virtual ciso",
+            "match": "BROAD",
+            "reason": "CX says this is not the current push"
+          },
+          {
+            "text": "incident response",
+            "match": "BROAD",
+            "reason": "CX says this is not the current push"
+          },
+          {
+            "text": "coupon",
+            "match": "BROAD",
+            "reason": "Discount shopping"
+          },
+          {
+            "text": "promo code",
+            "match": "BROAD",
+            "reason": "Discount shopping"
+          },
+          {
+            "text": "free software",
+            "match": "BROAD",
+            "reason": "Software download"
+          },
+          {
+            "text": "open source",
+            "match": "BROAD",
+            "reason": "DIY software"
+          },
+          {
+            "text": "residential",
+            "match": "BROAD",
+            "reason": "B2C"
+          },
+          {
+            "text": "home user",
+            "match": "BROAD",
+            "reason": "B2C"
+          },
+          {
+            "text": "geek squad",
+            "match": "BROAD",
+            "reason": "Consumer repair brand"
+          },
+          {
+            "text": "best buy",
+            "match": "BROAD",
+            "reason": "Consumer retail"
+          },
+          {
+            "text": "staples",
+            "match": "BROAD",
+            "reason": "Consumer retail"
+          },
+          {
+            "text": "virus removal",
+            "match": "BROAD",
+            "reason": "One-off consumer cleanup"
+          },
+          {
+            "text": "screen repair",
+            "match": "BROAD",
+            "reason": "Consumer repair"
+          },
+          {
+            "text": "iphone repair",
+            "match": "BROAD",
+            "reason": "Consumer repair"
+          },
+          {
+            "text": "family computer",
+            "match": "BROAD",
+            "reason": "B2C"
+          },
+          {
+            "text": "london ontario",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "thunder bay",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          },
+          {
+            "text": "medicine hat",
+            "match": "BROAD",
+            "reason": "Outside Winnipeg and Calgary"
+          }
+        ]
+      }
+    ],
+    "assets": {
+      "callouts": [
+        {
+          "text": "Free Security Review"
+        },
+        {
+          "text": "60-Day IT Trial"
+        },
+        {
+          "text": "Winnipeg and Calgary"
+        },
+        {
+          "text": "For Business Owners"
+        },
+        {
+          "text": "Everyday Language"
+        },
+        {
+          "text": "Local IT Partner"
+        },
+        {
+          "text": "No Network Handover"
+        },
+        {
+          "text": "Keep Work Moving"
+        }
+      ],
+      "structured_snippets": [
+        {
+          "header": "Service catalog",
+          "values": [
+            "IT Security Review",
+            "Managed IT Support",
+            "Email Protection",
+            "Network Protection",
+            "Microsoft 365 Help",
+            "Business Backup"
+          ]
+        }
+      ],
+      "sitelinks": [
+        {
+          "link_text": "Free Security Review",
+          "description1": "See the gaps in plain words",
+          "description2": "Before the next IT budget",
+          "url": "https://www.xgsctech.ca/security-assessment"
+        },
+        {
+          "link_text": "60-Day IT Trial",
+          "description1": "Try local support on call",
+          "description2": "No obligation to continue",
+          "url": "https://www.xgsctech.ca/security-assessment"
+        },
+        {
+          "link_text": "For Business Owners",
+          "description1": "Written for the owner",
+          "description2": "Winnipeg and Calgary help",
+          "url": "https://www.xgsctech.ca/security-assessment"
+        },
+        {
+          "link_text": "Request the Review",
+          "description1": "Share your company domain",
+          "description2": "A local partner follows up",
+          "url": "https://www.xgsctech.ca/security-assessment"
+        }
+      ]
+    }
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Assessment intent: clarity versus offer",
+      "description": "In Search ad group Winnipeg and Calgary Owners | IT Security Assessment, compare control headline 'Know Your IT Security Gaps' with variant 'Free IT Security Assessment'. Hold the landing page, keyword set, and ad-group budget fixed; compare qualified assessment-form leads per spend after a comparable delivery window, using click-through rate only as a diagnostic. Keep the headline with more qualified leads at an acceptable cost."
+    },
+    {
+      "week": "Week 2",
+      "title": "Support intent: continuity versus free trial",
+      "description": "Keep the Week 0 winning assessment headline in its original ad group. In Search ad group Winnipeg and Calgary Owners | Managed IT Support, compare control headline 'Help Keep Work Moving' with variant '60 Days of Free IT Support'. Hold the landing page, keyword set, and ad-group budget fixed. Pick the support headline producing more qualified business assessment leads per spend after comparable delivery; use click-through rate only to explain the result."
+    },
+    {
+      "week": "Week 4",
+      "title": "PMax planning versus support, and retargeting reassurance versus next step",
+      "description": "Keep the Week 0 assessment winner and Week 2 support winner in their Search ad groups. In PMax asset group Winnipeg and Calgary Owners, compare control long headline 'Plan Your Next IT Budget With a Free IT Security Review and 60 Days of IT Support' with variant 'Help Your Team Keep Working With a Free IT Security Assessment and 60 Days of Support'. Keep the landing page, search themes, asset-group budget, and other assets fixed. In Meta ad set Assessment Retargeting, compare control headline 'See Where Your IT Stands' with variant 'Try 60 Days of Free Support'. Keep that landing page, audience, creative, CTA, and retargeting budget fixed. Search keywords and Search budgets stay unchanged. For each test, keep the line that produces more qualified business assessment leads per spend after a comparable delivery window."
+    }
+  ],
+  "recommendations": {
+    "channels": [
+      {
+        "channel": "LinkedIn",
+        "suggested_budget": "Do not fund this from the $50 CAD/day. If Mitchell wants a test, give it a separate daily budget. Metadata's 2025 B2B sample, spend-weighted across 138 advertisers, was about $9.39 USD per click and about $202 USD per lead. The median advertiser in that sample paid about $376 USD per lead.",
+        "rationale": "The cover ICP is owners and executives at 10-plus-person companies, which is the audience LinkedIn can name by job. Search and PMax still have to carry this $50 flight. At the published click cost, LinkedIn would leave only a handful of clicks a day and would starve the Google campaigns. The LinkedIn ad library could not be searched from this session because Cloudflare blocked the site.",
+        "source": "https://www.digitalapplied.com/blog/linkedin-ads-benchmarks-2026-cpc-ctr-cvr-industry (Metadata 2025 benchmarks, page updated 21 Oct 2026); packet ICP"
+      }
+    ],
+    "posted_to_slack": true
+  },
+  "qa": {
+    "passed": true,
+    "failures": [],
+    "warnings": []
+  },
+  "landing_page_concepts": [
+    {
+      "name": "Custom ABM LP \u2014 Multi-Branch Calgary Industrial & Equipment Security (WestMat)",
+      "audience": "ABM \u2014 WestMat (Calgary HQ) | Executive, Operations, Finance & IT Leaders (50\u2013150 staff, 6 AB branches)",
+      "purpose": "Convert 50\u2013150 employee Calgary industrial/equipment decision-makers with a non-intrusive external domain security assessment before cyber insurance renewal or 2027 IT budget lock.",
+      "notes": "URL: https://www.xgsctech.ca/westmat-security-assessment | HERO: 'External Security Assessment Built for WestMat's 6 Alberta Branches' / Subhead: 'Independent, non-intrusive risk clarity across ERP, parts, billing & mobile field techs \u2014 with zero internal system access and zero legacy MSP lock-in.' | WHY XGSC OVER OTHERS: Generic MSPs bundle bloated tools and require deep system access; XGSC tests WestMat's real external attack surface independently so leadership gets objective, insurer-ready findings fast. | OFFER: Non-intrusive External Domain & Risk Assessment + Executive Report + 30-min Calgary Security Review for WestMat. | FORM: Name, Work Email, Role/Branch, Phone, Primary Goal (Cyber Insurance / Pentest / Multi-Branch Risk)."
+    }
+  ]
+}

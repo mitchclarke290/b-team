@@ -1,0 +1,10 @@
+{
+  "passed": false,
+  "failures": [
+    "Launch Checklist must be the last root tab; last tab is 'Ad Previews'"
+  ],
+  "warnings": [
+    "keywords.keyword_planner.status should be ok or unavailable",
+    "keywords.serp_notes has 0, expected several live SERP reviews"
+  ]
+}

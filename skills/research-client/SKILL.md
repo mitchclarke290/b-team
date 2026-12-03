@@ -5,7 +5,7 @@ description: Research a client's site, vertical, tone of voice, size-ranked comp
 
 # Research client
 
-Read `packet.json` (or `intake/<slug>.json`). Consult `clients/<client-slug>/CLIENT_MEMORY.md` and the flight's `BRIEF_MEMORY.md` if available. Write `research.json` (under `clients/<client-slug>/briefs/<flight-slug>/` or `briefs/<slug>/`). The parent will summarize findings into the two memory files after research; do not write them directly.
+Read `packet.json` (or `intake/<slug>.json`). Consult `~/.openclaw/workspaces/clients/<client-slug>/CLIENT_MEMORY.md` and `~/.openclaw/workspaces/clients/<client-slug>/briefs/<flight-slug>/BRIEF_MEMORY.md` if available. Write `research.json` (under `clients/<client-slug>/briefs/<flight-slug>/` or `briefs/<slug>/`). The parent will summarize findings into the two memory files after research; do not write them directly.
 
 ## Time
 

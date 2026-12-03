@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/s-mendez-construction/briefs/search-only/BRIEF_MEMORY.md

@@ -85,3 +85,35 @@ Headlines 30 (1–5); long headline 90 (1); descriptions 90 (1–5); business na
 - Build only campaign types on the Campaign Brief.
 - Targeting IDs from `catalogs/google/` only.
 - No live campaign/ad/budget writes. Keyword Planner research writes OK.
+
+## Dynamic Insertion & Customizer Rules
+
+### 1. Dynamic Keyword Insertion (DKI)
+Dynamic Keyword Insertion automatically updates your RSA headlines or descriptions with one of the keywords from your ad group that matches a user’s search query.
+- **Syntax:** `{KEYWORD:Default Text}`
+- **Capitalization options:**
+  - `{keyword:default text}` — all lowercase
+  - `{Keyword:default text}` — capitalizes the first letter
+  - `{KeyWord:default text}` — capitalizes the first letter of each word (Title Case)
+  - `{KEYWORD:default text}` — all uppercase
+- **Default text:** Appears if the inserted keyword exceeds the character limit (30 characters for headlines) or is otherwise invalid.
+
+### 2. Location Insertion
+Location Insertion dynamically displays the city, state, or country of the user who is searching, or a location of interest relative to your campaign targets.
+- **Syntax:** `{LOCATION(City):Default Text}` (or state/country options)
+- **Example:** Setting `{LOCATION(City):Local} Plumber` shows "Miami Plumber" to a user searching from Miami, or "Local Plumber" as a fallback.
+
+### 3. Countdown Functions
+Countdown functions display a live ticking countdown to a specific date, time, or sale end.
+- **Syntax:** Inserted using the bracket menu in the Google Ads editor interface when building a headline or description.
+- **Example:** `"Sale ends in {=COUNTDOWN(\"2026/12/31 23:59:59\")}!"`
+
+### 4. Ad Customizers
+Ad customizers let you pass dynamic attributes (such as prices, inventory counts, or product types) into your RSAs using parameters linked at the campaign, ad group, or account level.
+- **Syntax:** `{CUSTOMIZER.AttributeName:Default Value}`
+- **Rule:** Dynamic replacements work inside headlines and descriptions, not in final URLs or display paths.
+
+### Best Practices
+- **Always provide a fallback:** Never omit the default text. If the dynamic value is too long or breaks policy, the default text saves the ad layout.
+- **Check character counts:** Default headline text with dynamic insertion must still respect the 30-character limit, and descriptions must respect the 90-character limit.
+- **Keep ad groups tightly themed:** DKI works best when all keywords in an ad group share a close semantic theme.

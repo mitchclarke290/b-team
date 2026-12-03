@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "failures": [],
+  "warnings": [
+    "keywords.keyword_planner.status should be ok or unavailable",
+    "keywords.serp_notes has 0, expected several live SERP reviews"
+  ]
+}

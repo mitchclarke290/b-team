@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/slice-marketing/CLIENT_MEMORY.md

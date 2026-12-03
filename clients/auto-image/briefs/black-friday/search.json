@@ -1,0 +1,2350 @@
+{
+  "client_slug": "auto-image",
+  "flight_slug": "black-friday",
+  "status": "ok",
+  "campaign_type": "pmax",
+  "ad_groups": [],
+  "search_themes": [
+    "remote start installation deals black friday",
+    "remote car starter installed near me",
+    "compustar remote start installation new jersey",
+    "car remote starter 299 installed deal",
+    "remote starter installation brick nj",
+    "remote start installation east brunswick nj",
+    "remote starter installer tinton falls nj",
+    "remote starter installation sea girt nj",
+    "remote car starter installation egg harbor nj",
+    "2 way remote start installation deals",
+    "dronemobile smartphone remote start install",
+    "push to start remote starter installation nj",
+    "factory key fob remote start install 3x lock",
+    "car remote starter winter deals new jersey",
+    "compustar 1wg18 remote start install",
+    "compustar pro r5 remote start installer",
+    "winter car defrost remote starter installation",
+    "remote start quote central south jersey",
+    "professional remote starter installation ocean county",
+    "mobile electronics remote starter monmouth county",
+    "paint protection film black friday specials",
+    "ppf clear bra deals new jersey",
+    "500 off full body ppf installation",
+    "200 off front end clear bra deal",
+    "clear bra paint protection film installer nj",
+    "xpel prime clear bra installer new jersey",
+    "full front paint protection film ocean county",
+    "full vehicle ppf wrap installation monmouth county",
+    "rock chip protection film installer middlesex county",
+    "winter road salt paint protection film nj",
+    "self healing paint protection film installation",
+    "ceramic window tint black friday deals",
+    "20 percent off ceramic window tint deal",
+    "nano ceramic window tint installer new jersey",
+    "heat uv rejection ceramic window tinting",
+    "xpel ceramic window tint installer brick nj",
+    "car window tinting east brunswick nj",
+    "ceramic window tinting tinton falls nj",
+    "window tinting sea girt nj",
+    "ceramic window tint egg harbor city nj",
+    "car audio installation black friday deals nj",
+    "10 percent off car audio parts installation",
+    "apple carplay head unit installation new jersey",
+    "car subwoofer amplifier installation deals",
+    "custom car audio shop ocean county nj",
+    "truck accessories installation black friday deals",
+    "10 percent off truck accessories parts installation",
+    "truck running boards installation new jersey",
+    "tonneau cover bed liner installation nj",
+    "truck grille guards racks installation central jersey"
+  ],
+  "pmax_negative_keywords": [
+    {
+      "text": "free",
+      "match": "BROAD",
+      "reason": "Non-paying query intent"
+    },
+    {
+      "text": "diy",
+      "match": "BROAD",
+      "reason": "Do it yourself seekers; Auto Image sells professional installation"
+    },
+    {
+      "text": "how to install",
+      "match": "BROAD",
+      "reason": "Instructional query; not looking to hire an installer"
+    },
+    {
+      "text": "tutorial",
+      "match": "BROAD",
+      "reason": "Instructional video or article seekers"
+    },
+    {
+      "text": "youtube",
+      "match": "BROAD",
+      "reason": "Video/guide search intent"
+    },
+    {
+      "text": "wiring diagram",
+      "match": "BROAD",
+      "reason": "DIY technical repair documentation"
+    },
+    {
+      "text": "pinout",
+      "match": "BROAD",
+      "reason": "DIY electrical pinout seekers"
+    },
+    {
+      "text": "color code",
+      "match": "BROAD",
+      "reason": "DIY wire tracing"
+    },
+    {
+      "text": "troubleshooting",
+      "match": "BROAD",
+      "reason": "Repairing existing broken unit"
+    },
+    {
+      "text": "reset",
+      "match": "BROAD",
+      "reason": "Fixing/resetting existing hardware"
+    },
+    {
+      "text": "programming manual",
+      "match": "BROAD",
+      "reason": "Manual/programming documentation"
+    },
+    {
+      "text": "user manual",
+      "match": "BROAD",
+      "reason": "Documentation seekers"
+    },
+    {
+      "text": "owner manual",
+      "match": "BROAD",
+      "reason": "Documentation seekers"
+    },
+    {
+      "text": "pdf",
+      "match": "BROAD",
+      "reason": "Document download intent"
+    },
+    {
+      "text": "download",
+      "match": "BROAD",
+      "reason": "Software/manual downloads"
+    },
+    {
+      "text": "app store",
+      "match": "BROAD",
+      "reason": "Mobile app seekers"
+    },
+    {
+      "text": "google play",
+      "match": "BROAD",
+      "reason": "Mobile app seekers"
+    },
+    {
+      "text": "jobs",
+      "match": "BROAD",
+      "reason": "Employment seekers"
+    },
+    {
+      "text": "hiring",
+      "match": "BROAD",
+      "reason": "Employment seekers"
+    },
+    {
+      "text": "careers",
+      "match": "BROAD",
+      "reason": "Employment seekers"
+    },
+    {
+      "text": "salary",
+      "match": "BROAD",
+      "reason": "Employment/pay queries"
+    },
+    {
+      "text": "installer salary",
+      "match": "BROAD",
+      "reason": "Employment queries"
+    },
+    {
+      "text": "technician jobs",
+      "match": "BROAD",
+      "reason": "Employment queries"
+    },
+    {
+      "text": "apprenticeship",
+      "match": "BROAD",
+      "reason": "Job training"
+    },
+    {
+      "text": "course",
+      "match": "BROAD",
+      "reason": "School/course seekers"
+    },
+    {
+      "text": "certification",
+      "match": "BROAD",
+      "reason": "Technician training/schooling"
+    },
+    {
+      "text": "school",
+      "match": "BROAD",
+      "reason": "Training school"
+    },
+    {
+      "text": "class",
+      "match": "BROAD",
+      "reason": "Training classes"
+    },
+    {
+      "text": "wholesale",
+      "match": "BROAD",
+      "reason": "B2B wholesale distributors"
+    },
+    {
+      "text": "distributor",
+      "match": "BROAD",
+      "reason": "B2B bulk supplier"
+    },
+    {
+      "text": "supplier",
+      "match": "BROAD",
+      "reason": "B2B supplier inquiries"
+    },
+    {
+      "text": "bulk roll",
+      "match": "BROAD",
+      "reason": "B2B bulk film materials"
+    },
+    {
+      "text": "manufacturer",
+      "match": "BROAD",
+      "reason": "Factory manufacturer direct inquiries"
+    },
+    {
+      "text": "cheap",
+      "match": "BROAD",
+      "reason": "Ultra-low-end discount hunters mismatched with premium shop"
+    },
+    {
+      "text": "cheapest",
+      "match": "BROAD",
+      "reason": "Ultra-low-end price seekers"
+    },
+    {
+      "text": "salvage",
+      "match": "BROAD",
+      "reason": "Junkyard/salvage parts"
+    },
+    {
+      "text": "junkyard",
+      "match": "BROAD",
+      "reason": "Used scrap parts"
+    },
+    {
+      "text": "pull a part",
+      "match": "BROAD",
+      "reason": "Scrap yard queries"
+    },
+    {
+      "text": "craigslist",
+      "match": "BROAD",
+      "reason": "Classifieds"
+    },
+    {
+      "text": "ebay",
+      "match": "BROAD",
+      "reason": "Online auction hardware purchases"
+    },
+    {
+      "text": "amazon",
+      "match": "BROAD",
+      "reason": "Retail e-commerce hardware only"
+    },
+    {
+      "text": "temu",
+      "match": "BROAD",
+      "reason": "Cheap direct-from-China retail"
+    },
+    {
+      "text": "aliexpress",
+      "match": "BROAD",
+      "reason": "Cheap overseas goods"
+    },
+    {
+      "text": "walmart",
+      "match": "BROAD",
+      "reason": "Mass market cheap hardware retail"
+    },
+    {
+      "text": "autozone",
+      "match": "BROAD",
+      "reason": "Parts counter retail store"
+    },
+    {
+      "text": "advance auto parts",
+      "match": "BROAD",
+      "reason": "Retail auto parts chain"
+    },
+    {
+      "text": "oreilly",
+      "match": "BROAD",
+      "reason": "Retail auto parts chain"
+    },
+    {
+      "text": "harbor freight",
+      "match": "BROAD",
+      "reason": "Budget tool retail"
+    },
+    {
+      "text": "used remote starter",
+      "match": "BROAD",
+      "reason": "Second-hand hardware"
+    },
+    {
+      "text": "used tint",
+      "match": "BROAD",
+      "reason": "Used items"
+    },
+    {
+      "text": "used car stereo",
+      "match": "BROAD",
+      "reason": "Used electronics"
+    },
+    {
+      "text": "scratch removal compound",
+      "match": "BROAD",
+      "reason": "DIY polishing compounds"
+    },
+    {
+      "text": "magic eraser",
+      "match": "BROAD",
+      "reason": "DIY cleaning hacks"
+    },
+    {
+      "text": "spray can",
+      "match": "BROAD",
+      "reason": "DIY spray tint / clear coat"
+    },
+    {
+      "text": "peelable spray",
+      "match": "BROAD",
+      "reason": "Plasti-dip seekers"
+    },
+    {
+      "text": "plasti dip",
+      "match": "BROAD",
+      "reason": "Rubber dip seekers"
+    },
+    {
+      "text": "legal exemption form",
+      "match": "BROAD",
+      "reason": "State DMV legal form seekers"
+    },
+    {
+      "text": "nj mvc doctor form",
+      "match": "BROAD",
+      "reason": "Medical doctor paperwork"
+    },
+    {
+      "text": "window tint ticket",
+      "match": "BROAD",
+      "reason": "Legal ticket defense / fines"
+    },
+    {
+      "text": "tint ticket fine nj",
+      "match": "BROAD",
+      "reason": "Traffic violation questions"
+    },
+    {
+      "text": "how to pass inspection with tint",
+      "match": "BROAD",
+      "reason": "State inspection loopholes"
+    },
+    {
+      "text": "remove old tint diy",
+      "match": "BROAD",
+      "reason": "DIY tint removal tutorials"
+    },
+    {
+      "text": "steamer tint removal",
+      "match": "BROAD",
+      "reason": "DIY removal methods"
+    },
+    {
+      "text": "window tint cutter plotter",
+      "match": "BROAD",
+      "reason": "Commercial shop machinery"
+    },
+    {
+      "text": "ppf slip solution recipe",
+      "match": "BROAD",
+      "reason": "DIY film installation formulas"
+    },
+    {
+      "text": "squeegee bulk",
+      "match": "BROAD",
+      "reason": "Shop supply equipment"
+    },
+    {
+      "text": "heat gun",
+      "match": "BROAD",
+      "reason": "Tool hardware purchases"
+    },
+    {
+      "text": "best buy",
+      "match": "BROAD",
+      "reason": "Competitor chain navigational query"
+    },
+    {
+      "text": "geek squad",
+      "match": "BROAD",
+      "reason": "Competitor service division"
+    },
+    {
+      "text": "pc richard",
+      "match": "BROAD",
+      "reason": "Competitor regional appliance/electronics store"
+    },
+    {
+      "text": "crutchfield",
+      "match": "BROAD",
+      "reason": "E-commerce retailer mail order"
+    },
+    {
+      "text": "tint world",
+      "match": "BROAD",
+      "reason": "Competitor franchise"
+    },
+    {
+      "text": "daylans detailing",
+      "match": "BROAD",
+      "reason": "Local competitor shop"
+    },
+    {
+      "text": "elbow grease detailing",
+      "match": "BROAD",
+      "reason": "Local competitor shop"
+    },
+    {
+      "text": "shine pro automotive",
+      "match": "BROAD",
+      "reason": "Local competitor shop"
+    },
+    {
+      "text": "distinctive car toyz",
+      "match": "BROAD",
+      "reason": "Local competitor shop"
+    },
+    {
+      "text": "tronix autosports",
+      "match": "BROAD",
+      "reason": "Local competitor shop"
+    },
+    {
+      "text": "shore customs",
+      "match": "BROAD",
+      "reason": "Local competitor shop"
+    },
+    {
+      "text": "mechanic repair",
+      "match": "BROAD",
+      "reason": "General engine mechanical repair not performed by Auto Image"
+    },
+    {
+      "text": "oil change",
+      "match": "BROAD",
+      "reason": "Routine automotive maintenance"
+    },
+    {
+      "text": "brake pads",
+      "match": "BROAD",
+      "reason": "Mechanical brake work"
+    },
+    {
+      "text": "transmission repair",
+      "match": "BROAD",
+      "reason": "Mechanical repair"
+    },
+    {
+      "text": "tire rotation",
+      "match": "BROAD",
+      "reason": "Tire service"
+    },
+    {
+      "text": "wheel alignment",
+      "match": "BROAD",
+      "reason": "Tire/chassis alignment"
+    },
+    {
+      "text": "exhaust repair",
+      "match": "BROAD",
+      "reason": "Muffler/exhaust shop work"
+    },
+    {
+      "text": "catalytic converter",
+      "match": "BROAD",
+      "reason": "Exhaust mechanical parts"
+    },
+    {
+      "text": "battery replacement autozone",
+      "match": "BROAD",
+      "reason": "Standard car battery service"
+    },
+    {
+      "text": "alternator replacement",
+      "match": "BROAD",
+      "reason": "Mechanical electric repair"
+    },
+    {
+      "text": "collision center",
+      "match": "BROAD",
+      "reason": "Accident auto body collision shop"
+    },
+    {
+      "text": "dent repair paintless",
+      "match": "BROAD",
+      "reason": "PDR dent removal"
+    },
+    {
+      "text": "insurance claim",
+      "match": "BROAD",
+      "reason": "Insurance claims for collision"
+    },
+    {
+      "text": "auto glass replacement",
+      "match": "BROAD",
+      "reason": "Safelite windshield replacement"
+    },
+    {
+      "text": "cracked windshield fix",
+      "match": "BROAD",
+      "reason": "Glass repair service"
+    },
+    {
+      "text": "safelite",
+      "match": "BROAD",
+      "reason": "Windshield replacement competitor"
+    },
+    {
+      "text": "home window tinting",
+      "match": "BROAD",
+      "reason": "Residential architectural tint"
+    },
+    {
+      "text": "commercial window film",
+      "match": "BROAD",
+      "reason": "Office architectural film"
+    },
+    {
+      "text": "house tinting",
+      "match": "BROAD",
+      "reason": "Residential flat glass"
+    },
+    {
+      "text": "boat audio installer",
+      "match": "BROAD",
+      "reason": "Marine specialization"
+    },
+    {
+      "text": "motorcycle remote start",
+      "match": "BROAD",
+      "reason": "Motorcycle electronics"
+    },
+    {
+      "text": "signature detailing",
+      "match": "BROAD",
+      "reason": "Competitor detailing and PPF shop seen in SERP ads"
+    }
+  ],
+  "universal": {
+    "keywords": [],
+    "negative_keywords": [
+      {
+        "text": "free",
+        "match": "BROAD",
+        "reason": "Non-paying query intent"
+      },
+      {
+        "text": "diy",
+        "match": "BROAD",
+        "reason": "Do it yourself seekers; Auto Image sells professional installation"
+      },
+      {
+        "text": "how to install",
+        "match": "BROAD",
+        "reason": "Instructional query; not looking to hire an installer"
+      },
+      {
+        "text": "tutorial",
+        "match": "BROAD",
+        "reason": "Instructional video or article seekers"
+      },
+      {
+        "text": "youtube",
+        "match": "BROAD",
+        "reason": "Video/guide search intent"
+      },
+      {
+        "text": "wiring diagram",
+        "match": "BROAD",
+        "reason": "DIY technical repair documentation"
+      },
+      {
+        "text": "pinout",
+        "match": "BROAD",
+        "reason": "DIY electrical pinout seekers"
+      },
+      {
+        "text": "color code",
+        "match": "BROAD",
+        "reason": "DIY wire tracing"
+      },
+      {
+        "text": "troubleshooting",
+        "match": "BROAD",
+        "reason": "Repairing existing broken unit"
+      },
+      {
+        "text": "reset",
+        "match": "BROAD",
+        "reason": "Fixing/resetting existing hardware"
+      },
+      {
+        "text": "programming manual",
+        "match": "BROAD",
+        "reason": "Manual/programming documentation"
+      },
+      {
+        "text": "user manual",
+        "match": "BROAD",
+        "reason": "Documentation seekers"
+      },
+      {
+        "text": "owner manual",
+        "match": "BROAD",
+        "reason": "Documentation seekers"
+      },
+      {
+        "text": "pdf",
+        "match": "BROAD",
+        "reason": "Document download intent"
+      },
+      {
+        "text": "download",
+        "match": "BROAD",
+        "reason": "Software/manual downloads"
+      },
+      {
+        "text": "app store",
+        "match": "BROAD",
+        "reason": "Mobile app seekers"
+      },
+      {
+        "text": "google play",
+        "match": "BROAD",
+        "reason": "Mobile app seekers"
+      },
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "Employment seekers"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "Employment seekers"
+      },
+      {
+        "text": "careers",
+        "match": "BROAD",
+        "reason": "Employment seekers"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "Employment/pay queries"
+      },
+      {
+        "text": "installer salary",
+        "match": "BROAD",
+        "reason": "Employment queries"
+      },
+      {
+        "text": "technician jobs",
+        "match": "BROAD",
+        "reason": "Employment queries"
+      },
+      {
+        "text": "apprenticeship",
+        "match": "BROAD",
+        "reason": "Job training"
+      },
+      {
+        "text": "course",
+        "match": "BROAD",
+        "reason": "School/course seekers"
+      },
+      {
+        "text": "certification",
+        "match": "BROAD",
+        "reason": "Technician training/schooling"
+      },
+      {
+        "text": "school",
+        "match": "BROAD",
+        "reason": "Training school"
+      },
+      {
+        "text": "class",
+        "match": "BROAD",
+        "reason": "Training classes"
+      },
+      {
+        "text": "wholesale",
+        "match": "BROAD",
+        "reason": "B2B wholesale distributors"
+      },
+      {
+        "text": "distributor",
+        "match": "BROAD",
+        "reason": "B2B bulk supplier"
+      },
+      {
+        "text": "supplier",
+        "match": "BROAD",
+        "reason": "B2B supplier inquiries"
+      },
+      {
+        "text": "bulk roll",
+        "match": "BROAD",
+        "reason": "B2B bulk film materials"
+      },
+      {
+        "text": "manufacturer",
+        "match": "BROAD",
+        "reason": "Factory manufacturer direct inquiries"
+      },
+      {
+        "text": "cheap",
+        "match": "BROAD",
+        "reason": "Ultra-low-end discount hunters mismatched with premium shop"
+      },
+      {
+        "text": "cheapest",
+        "match": "BROAD",
+        "reason": "Ultra-low-end price seekers"
+      },
+      {
+        "text": "salvage",
+        "match": "BROAD",
+        "reason": "Junkyard/salvage parts"
+      },
+      {
+        "text": "junkyard",
+        "match": "BROAD",
+        "reason": "Used scrap parts"
+      },
+      {
+        "text": "pull a part",
+        "match": "BROAD",
+        "reason": "Scrap yard queries"
+      },
+      {
+        "text": "craigslist",
+        "match": "BROAD",
+        "reason": "Classifieds"
+      },
+      {
+        "text": "ebay",
+        "match": "BROAD",
+        "reason": "Online auction hardware purchases"
+      },
+      {
+        "text": "amazon",
+        "match": "BROAD",
+        "reason": "Retail e-commerce hardware only"
+      },
+      {
+        "text": "temu",
+        "match": "BROAD",
+        "reason": "Cheap direct-from-China retail"
+      },
+      {
+        "text": "aliexpress",
+        "match": "BROAD",
+        "reason": "Cheap overseas goods"
+      },
+      {
+        "text": "walmart",
+        "match": "BROAD",
+        "reason": "Mass market cheap hardware retail"
+      },
+      {
+        "text": "autozone",
+        "match": "BROAD",
+        "reason": "Parts counter retail store"
+      },
+      {
+        "text": "advance auto parts",
+        "match": "BROAD",
+        "reason": "Retail auto parts chain"
+      },
+      {
+        "text": "oreilly",
+        "match": "BROAD",
+        "reason": "Retail auto parts chain"
+      },
+      {
+        "text": "harbor freight",
+        "match": "BROAD",
+        "reason": "Budget tool retail"
+      },
+      {
+        "text": "used remote starter",
+        "match": "BROAD",
+        "reason": "Second-hand hardware"
+      },
+      {
+        "text": "used tint",
+        "match": "BROAD",
+        "reason": "Used items"
+      },
+      {
+        "text": "used car stereo",
+        "match": "BROAD",
+        "reason": "Used electronics"
+      },
+      {
+        "text": "scratch removal compound",
+        "match": "BROAD",
+        "reason": "DIY polishing compounds"
+      },
+      {
+        "text": "magic eraser",
+        "match": "BROAD",
+        "reason": "DIY cleaning hacks"
+      },
+      {
+        "text": "spray can",
+        "match": "BROAD",
+        "reason": "DIY spray tint / clear coat"
+      },
+      {
+        "text": "peelable spray",
+        "match": "BROAD",
+        "reason": "Plasti-dip seekers"
+      },
+      {
+        "text": "plasti dip",
+        "match": "BROAD",
+        "reason": "Rubber dip seekers"
+      },
+      {
+        "text": "legal exemption form",
+        "match": "BROAD",
+        "reason": "State DMV legal form seekers"
+      },
+      {
+        "text": "nj mvc doctor form",
+        "match": "BROAD",
+        "reason": "Medical doctor paperwork"
+      },
+      {
+        "text": "window tint ticket",
+        "match": "BROAD",
+        "reason": "Legal ticket defense / fines"
+      },
+      {
+        "text": "tint ticket fine nj",
+        "match": "BROAD",
+        "reason": "Traffic violation questions"
+      },
+      {
+        "text": "how to pass inspection with tint",
+        "match": "BROAD",
+        "reason": "State inspection loopholes"
+      },
+      {
+        "text": "remove old tint diy",
+        "match": "BROAD",
+        "reason": "DIY tint removal tutorials"
+      },
+      {
+        "text": "steamer tint removal",
+        "match": "BROAD",
+        "reason": "DIY removal methods"
+      },
+      {
+        "text": "window tint cutter plotter",
+        "match": "BROAD",
+        "reason": "Commercial shop machinery"
+      },
+      {
+        "text": "ppf slip solution recipe",
+        "match": "BROAD",
+        "reason": "DIY film installation formulas"
+      },
+      {
+        "text": "squeegee bulk",
+        "match": "BROAD",
+        "reason": "Shop supply equipment"
+      },
+      {
+        "text": "heat gun",
+        "match": "BROAD",
+        "reason": "Tool hardware purchases"
+      },
+      {
+        "text": "best buy",
+        "match": "BROAD",
+        "reason": "Competitor chain navigational query"
+      },
+      {
+        "text": "geek squad",
+        "match": "BROAD",
+        "reason": "Competitor service division"
+      },
+      {
+        "text": "pc richard",
+        "match": "BROAD",
+        "reason": "Competitor regional appliance/electronics store"
+      },
+      {
+        "text": "crutchfield",
+        "match": "BROAD",
+        "reason": "E-commerce retailer mail order"
+      },
+      {
+        "text": "tint world",
+        "match": "BROAD",
+        "reason": "Competitor franchise"
+      },
+      {
+        "text": "daylans detailing",
+        "match": "BROAD",
+        "reason": "Local competitor shop"
+      },
+      {
+        "text": "elbow grease detailing",
+        "match": "BROAD",
+        "reason": "Local competitor shop"
+      },
+      {
+        "text": "shine pro automotive",
+        "match": "BROAD",
+        "reason": "Local competitor shop"
+      },
+      {
+        "text": "distinctive car toyz",
+        "match": "BROAD",
+        "reason": "Local competitor shop"
+      },
+      {
+        "text": "tronix autosports",
+        "match": "BROAD",
+        "reason": "Local competitor shop"
+      },
+      {
+        "text": "shore customs",
+        "match": "BROAD",
+        "reason": "Local competitor shop"
+      },
+      {
+        "text": "mechanic repair",
+        "match": "BROAD",
+        "reason": "General engine mechanical repair not performed by Auto Image"
+      },
+      {
+        "text": "oil change",
+        "match": "BROAD",
+        "reason": "Routine automotive maintenance"
+      },
+      {
+        "text": "brake pads",
+        "match": "BROAD",
+        "reason": "Mechanical brake work"
+      },
+      {
+        "text": "transmission repair",
+        "match": "BROAD",
+        "reason": "Mechanical repair"
+      },
+      {
+        "text": "tire rotation",
+        "match": "BROAD",
+        "reason": "Tire service"
+      },
+      {
+        "text": "wheel alignment",
+        "match": "BROAD",
+        "reason": "Tire/chassis alignment"
+      },
+      {
+        "text": "exhaust repair",
+        "match": "BROAD",
+        "reason": "Muffler/exhaust shop work"
+      },
+      {
+        "text": "catalytic converter",
+        "match": "BROAD",
+        "reason": "Exhaust mechanical parts"
+      },
+      {
+        "text": "battery replacement autozone",
+        "match": "BROAD",
+        "reason": "Standard car battery service"
+      },
+      {
+        "text": "alternator replacement",
+        "match": "BROAD",
+        "reason": "Mechanical electric repair"
+      },
+      {
+        "text": "collision center",
+        "match": "BROAD",
+        "reason": "Accident auto body collision shop"
+      },
+      {
+        "text": "dent repair paintless",
+        "match": "BROAD",
+        "reason": "PDR dent removal"
+      },
+      {
+        "text": "insurance claim",
+        "match": "BROAD",
+        "reason": "Insurance claims for collision"
+      },
+      {
+        "text": "auto glass replacement",
+        "match": "BROAD",
+        "reason": "Safelite windshield replacement"
+      },
+      {
+        "text": "cracked windshield fix",
+        "match": "BROAD",
+        "reason": "Glass repair service"
+      },
+      {
+        "text": "safelite",
+        "match": "BROAD",
+        "reason": "Windshield replacement competitor"
+      },
+      {
+        "text": "home window tinting",
+        "match": "BROAD",
+        "reason": "Residential architectural tint"
+      },
+      {
+        "text": "commercial window film",
+        "match": "BROAD",
+        "reason": "Office architectural film"
+      },
+      {
+        "text": "house tinting",
+        "match": "BROAD",
+        "reason": "Residential flat glass"
+      },
+      {
+        "text": "boat audio installer",
+        "match": "BROAD",
+        "reason": "Marine specialization"
+      },
+      {
+        "text": "motorcycle remote start",
+        "match": "BROAD",
+        "reason": "Motorcycle electronics"
+      },
+      {
+        "text": "signature detailing",
+        "match": "BROAD",
+        "reason": "Competitor detailing and PPF shop seen in SERP ads"
+      }
+    ]
+  },
+  "assets": {
+    "callouts": [
+      {
+        "text": "Remote Start  Deal"
+      },
+      {
+        "text": " Off Full-Body PPF"
+      },
+      {
+        "text": " Off Front-End PPF"
+      },
+      {
+        "text": "20% Off Ceramic Tint"
+      },
+      {
+        "text": "10% Off Audio & Installs"
+      },
+      {
+        "text": "10% Off Truck Upgrades"
+      },
+      {
+        "text": "Pay By 11/27 Book Later"
+      },
+      {
+        "text": "5 New Jersey Locations"
+      },
+      {
+        "text": "Serving NJ Since 1987"
+      },
+      {
+        "text": "Pro Certified Techs"
+      }
+    ],
+    "structured_snippets": [
+      {
+        "header": "Service catalog",
+        "values": [
+          "Remote Start Systems",
+          "Paint Protection Film",
+          "Ceramic Window Tint",
+          "Car Audio Installation",
+          "Truck Accessories"
+        ]
+      },
+      {
+        "header": "Types",
+        "values": [
+          " Remote Starters",
+          "Full-Body PPF Wraps",
+          "Front-End Clear Bras",
+          "Nano-Ceramic Tint",
+          "CarPlay & Subwoofers",
+          "Running Boards & Racks"
+        ]
+      },
+      {
+        "header": "Brands",
+        "values": [
+          "Compustar",
+          "DroneMobile",
+          "XPEL Prime",
+          "Kenwood",
+          "Pioneer",
+          "JL Audio"
+        ]
+      }
+    ],
+    "sitelinks": [
+      {
+        "link_text": "Remote Start $299",
+        "description1": "Pre-warm your car this winter",
+        "description2": "Installed deal on most cars",
+        "url": "https://www.autoimage.com/remote-start/"
+      },
+      {
+        "link_text": "PPF Holiday Deals",
+        "description1": "Save up to $500 on PPF film",
+        "description2": "Protect paint from road salt",
+        "url": "https://www.autoimage.com/paint-protection-film/"
+      },
+      {
+        "link_text": "20% Off Ceramic Tint",
+        "description1": "Block heat and harsh winter glare",
+        "description2": "Crystal clear optical clarity",
+        "url": "https://www.autoimage.com/window-tint/"
+      },
+      {
+        "link_text": "10% Off Car Audio",
+        "description1": "Speakers subs amps head units",
+        "description2": "Professional in-bay installation",
+        "url": "https://www.autoimage.com/car-audio/"
+      },
+      {
+        "link_text": "10% Off Truck Parts",
+        "description1": "Running boards racks & gear",
+        "description2": "Parts and expert installation",
+        "url": "https://www.autoimage.com/truck-accessories/"
+      },
+      {
+        "link_text": "5 NJ Locations",
+        "description1": "Brick EB Sea Girt Tinton EH",
+        "description2": "Serving New Jersey since 1987",
+        "url": "https://www.autoimage.com/locations/"
+      }
+    ]
+  },
+  "pmax_asset_groups": [
+    {
+      "name": "GAds | PMax | Winter Commuters",
+      "audience": "Winter Commuters",
+      "unit_heading": "GAds | PMax | Winter Commuters",
+      "live_doc_tab": "GAds | PMax | Winter Commuters",
+      "landing_page": "https://www.autoimage.com/remote-start/",
+      "search_themes": [
+        "remote start installation deals black friday",
+        "remote car starter installed near me",
+        "compustar remote start installation new jersey",
+        "car remote starter 299 installed deal",
+        "remote starter installation brick nj",
+        "remote start installation east brunswick nj",
+        "remote starter installer tinton falls nj",
+        "remote starter installation sea girt nj",
+        "remote car starter installation egg harbor nj",
+        "2 way remote start installation deals",
+        "dronemobile smartphone remote start install",
+        "push to start remote starter installation nj",
+        "factory key fob remote start install 3x lock",
+        "car remote starter winter deals new jersey",
+        "compustar 1wg18 remote start install",
+        "compustar pro r5 remote start installer",
+        "winter car defrost remote starter installation",
+        "remote start quote central south jersey",
+        "professional remote starter installation ocean county",
+        "mobile electronics remote starter monmouth county",
+        "paint protection film black friday specials",
+        "ppf clear bra deals new jersey",
+        "500 off full body ppf installation",
+        "200 off front end clear bra deal",
+        "clear bra paint protection film installer nj",
+        "xpel prime clear bra installer new jersey",
+        "full front paint protection film ocean county",
+        "full vehicle ppf wrap installation monmouth county",
+        "rock chip protection film installer middlesex county",
+        "winter road salt paint protection film nj",
+        "self healing paint protection film installation",
+        "ceramic window tint black friday deals",
+        "20 percent off ceramic window tint deal",
+        "nano ceramic window tint installer new jersey",
+        "heat uv rejection ceramic window tinting",
+        "xpel ceramic window tint installer brick nj",
+        "car window tinting east brunswick nj",
+        "ceramic window tinting tinton falls nj",
+        "window tinting sea girt nj",
+        "ceramic window tint egg harbor city nj",
+        "car audio installation black friday deals nj",
+        "10 percent off car audio parts installation",
+        "apple carplay head unit installation new jersey",
+        "car subwoofer amplifier installation deals",
+        "custom car audio shop ocean county nj",
+        "truck accessories installation black friday deals",
+        "10 percent off truck accessories parts installation",
+        "truck running boards installation new jersey",
+        "tonneau cover bed liner installation nj",
+        "truck grille guards racks installation central jersey"
+      ],
+      "negative_keywords": [
+        {
+          "text": "free",
+          "match": "BROAD",
+          "reason": "Non-paying query intent"
+        },
+        {
+          "text": "diy",
+          "match": "BROAD",
+          "reason": "Do it yourself seekers; Auto Image sells professional installation"
+        },
+        {
+          "text": "how to install",
+          "match": "BROAD",
+          "reason": "Instructional query; not looking to hire an installer"
+        },
+        {
+          "text": "tutorial",
+          "match": "BROAD",
+          "reason": "Instructional video or article seekers"
+        },
+        {
+          "text": "youtube",
+          "match": "BROAD",
+          "reason": "Video/guide search intent"
+        },
+        {
+          "text": "wiring diagram",
+          "match": "BROAD",
+          "reason": "DIY technical repair documentation"
+        },
+        {
+          "text": "pinout",
+          "match": "BROAD",
+          "reason": "DIY electrical pinout seekers"
+        },
+        {
+          "text": "color code",
+          "match": "BROAD",
+          "reason": "DIY wire tracing"
+        },
+        {
+          "text": "troubleshooting",
+          "match": "BROAD",
+          "reason": "Repairing existing broken unit"
+        },
+        {
+          "text": "reset",
+          "match": "BROAD",
+          "reason": "Fixing/resetting existing hardware"
+        },
+        {
+          "text": "programming manual",
+          "match": "BROAD",
+          "reason": "Manual/programming documentation"
+        },
+        {
+          "text": "user manual",
+          "match": "BROAD",
+          "reason": "Documentation seekers"
+        },
+        {
+          "text": "owner manual",
+          "match": "BROAD",
+          "reason": "Documentation seekers"
+        },
+        {
+          "text": "pdf",
+          "match": "BROAD",
+          "reason": "Document download intent"
+        },
+        {
+          "text": "download",
+          "match": "BROAD",
+          "reason": "Software/manual downloads"
+        },
+        {
+          "text": "app store",
+          "match": "BROAD",
+          "reason": "Mobile app seekers"
+        },
+        {
+          "text": "google play",
+          "match": "BROAD",
+          "reason": "Mobile app seekers"
+        },
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "Employment seekers"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "Employment seekers"
+        },
+        {
+          "text": "careers",
+          "match": "BROAD",
+          "reason": "Employment seekers"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "Employment/pay queries"
+        },
+        {
+          "text": "installer salary",
+          "match": "BROAD",
+          "reason": "Employment queries"
+        },
+        {
+          "text": "technician jobs",
+          "match": "BROAD",
+          "reason": "Employment queries"
+        },
+        {
+          "text": "apprenticeship",
+          "match": "BROAD",
+          "reason": "Job training"
+        },
+        {
+          "text": "course",
+          "match": "BROAD",
+          "reason": "School/course seekers"
+        },
+        {
+          "text": "certification",
+          "match": "BROAD",
+          "reason": "Technician training/schooling"
+        },
+        {
+          "text": "school",
+          "match": "BROAD",
+          "reason": "Training school"
+        },
+        {
+          "text": "class",
+          "match": "BROAD",
+          "reason": "Training classes"
+        },
+        {
+          "text": "wholesale",
+          "match": "BROAD",
+          "reason": "B2B wholesale distributors"
+        },
+        {
+          "text": "distributor",
+          "match": "BROAD",
+          "reason": "B2B bulk supplier"
+        },
+        {
+          "text": "supplier",
+          "match": "BROAD",
+          "reason": "B2B supplier inquiries"
+        },
+        {
+          "text": "bulk roll",
+          "match": "BROAD",
+          "reason": "B2B bulk film materials"
+        },
+        {
+          "text": "manufacturer",
+          "match": "BROAD",
+          "reason": "Factory manufacturer direct inquiries"
+        },
+        {
+          "text": "cheap",
+          "match": "BROAD",
+          "reason": "Ultra-low-end discount hunters mismatched with premium shop"
+        },
+        {
+          "text": "cheapest",
+          "match": "BROAD",
+          "reason": "Ultra-low-end price seekers"
+        },
+        {
+          "text": "salvage",
+          "match": "BROAD",
+          "reason": "Junkyard/salvage parts"
+        },
+        {
+          "text": "junkyard",
+          "match": "BROAD",
+          "reason": "Used scrap parts"
+        },
+        {
+          "text": "pull a part",
+          "match": "BROAD",
+          "reason": "Scrap yard queries"
+        },
+        {
+          "text": "craigslist",
+          "match": "BROAD",
+          "reason": "Classifieds"
+        },
+        {
+          "text": "ebay",
+          "match": "BROAD",
+          "reason": "Online auction hardware purchases"
+        },
+        {
+          "text": "amazon",
+          "match": "BROAD",
+          "reason": "Retail e-commerce hardware only"
+        },
+        {
+          "text": "temu",
+          "match": "BROAD",
+          "reason": "Cheap direct-from-China retail"
+        },
+        {
+          "text": "aliexpress",
+          "match": "BROAD",
+          "reason": "Cheap overseas goods"
+        },
+        {
+          "text": "walmart",
+          "match": "BROAD",
+          "reason": "Mass market cheap hardware retail"
+        },
+        {
+          "text": "autozone",
+          "match": "BROAD",
+          "reason": "Parts counter retail store"
+        },
+        {
+          "text": "advance auto parts",
+          "match": "BROAD",
+          "reason": "Retail auto parts chain"
+        },
+        {
+          "text": "oreilly",
+          "match": "BROAD",
+          "reason": "Retail auto parts chain"
+        },
+        {
+          "text": "harbor freight",
+          "match": "BROAD",
+          "reason": "Budget tool retail"
+        },
+        {
+          "text": "used remote starter",
+          "match": "BROAD",
+          "reason": "Second-hand hardware"
+        },
+        {
+          "text": "used tint",
+          "match": "BROAD",
+          "reason": "Used items"
+        },
+        {
+          "text": "used car stereo",
+          "match": "BROAD",
+          "reason": "Used electronics"
+        },
+        {
+          "text": "scratch removal compound",
+          "match": "BROAD",
+          "reason": "DIY polishing compounds"
+        },
+        {
+          "text": "magic eraser",
+          "match": "BROAD",
+          "reason": "DIY cleaning hacks"
+        },
+        {
+          "text": "spray can",
+          "match": "BROAD",
+          "reason": "DIY spray tint / clear coat"
+        },
+        {
+          "text": "peelable spray",
+          "match": "BROAD",
+          "reason": "Plasti-dip seekers"
+        },
+        {
+          "text": "plasti dip",
+          "match": "BROAD",
+          "reason": "Rubber dip seekers"
+        },
+        {
+          "text": "legal exemption form",
+          "match": "BROAD",
+          "reason": "State DMV legal form seekers"
+        },
+        {
+          "text": "nj mvc doctor form",
+          "match": "BROAD",
+          "reason": "Medical doctor paperwork"
+        },
+        {
+          "text": "window tint ticket",
+          "match": "BROAD",
+          "reason": "Legal ticket defense / fines"
+        },
+        {
+          "text": "tint ticket fine nj",
+          "match": "BROAD",
+          "reason": "Traffic violation questions"
+        },
+        {
+          "text": "how to pass inspection with tint",
+          "match": "BROAD",
+          "reason": "State inspection loopholes"
+        },
+        {
+          "text": "remove old tint diy",
+          "match": "BROAD",
+          "reason": "DIY tint removal tutorials"
+        },
+        {
+          "text": "steamer tint removal",
+          "match": "BROAD",
+          "reason": "DIY removal methods"
+        },
+        {
+          "text": "window tint cutter plotter",
+          "match": "BROAD",
+          "reason": "Commercial shop machinery"
+        },
+        {
+          "text": "ppf slip solution recipe",
+          "match": "BROAD",
+          "reason": "DIY film installation formulas"
+        },
+        {
+          "text": "squeegee bulk",
+          "match": "BROAD",
+          "reason": "Shop supply equipment"
+        },
+        {
+          "text": "heat gun",
+          "match": "BROAD",
+          "reason": "Tool hardware purchases"
+        },
+        {
+          "text": "best buy",
+          "match": "BROAD",
+          "reason": "Competitor chain navigational query"
+        },
+        {
+          "text": "geek squad",
+          "match": "BROAD",
+          "reason": "Competitor service division"
+        },
+        {
+          "text": "pc richard",
+          "match": "BROAD",
+          "reason": "Competitor regional appliance/electronics store"
+        },
+        {
+          "text": "crutchfield",
+          "match": "BROAD",
+          "reason": "E-commerce retailer mail order"
+        },
+        {
+          "text": "tint world",
+          "match": "BROAD",
+          "reason": "Competitor franchise"
+        },
+        {
+          "text": "daylans detailing",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "elbow grease detailing",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "shine pro automotive",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "distinctive car toyz",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "tronix autosports",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "shore customs",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "mechanic repair",
+          "match": "BROAD",
+          "reason": "General engine mechanical repair not performed by Auto Image"
+        },
+        {
+          "text": "oil change",
+          "match": "BROAD",
+          "reason": "Routine automotive maintenance"
+        },
+        {
+          "text": "brake pads",
+          "match": "BROAD",
+          "reason": "Mechanical brake work"
+        },
+        {
+          "text": "transmission repair",
+          "match": "BROAD",
+          "reason": "Mechanical repair"
+        },
+        {
+          "text": "tire rotation",
+          "match": "BROAD",
+          "reason": "Tire service"
+        },
+        {
+          "text": "wheel alignment",
+          "match": "BROAD",
+          "reason": "Tire/chassis alignment"
+        },
+        {
+          "text": "exhaust repair",
+          "match": "BROAD",
+          "reason": "Muffler/exhaust shop work"
+        },
+        {
+          "text": "catalytic converter",
+          "match": "BROAD",
+          "reason": "Exhaust mechanical parts"
+        },
+        {
+          "text": "battery replacement autozone",
+          "match": "BROAD",
+          "reason": "Standard car battery service"
+        },
+        {
+          "text": "alternator replacement",
+          "match": "BROAD",
+          "reason": "Mechanical electric repair"
+        },
+        {
+          "text": "collision center",
+          "match": "BROAD",
+          "reason": "Accident auto body collision shop"
+        },
+        {
+          "text": "dent repair paintless",
+          "match": "BROAD",
+          "reason": "PDR dent removal"
+        },
+        {
+          "text": "insurance claim",
+          "match": "BROAD",
+          "reason": "Insurance claims for collision"
+        },
+        {
+          "text": "auto glass replacement",
+          "match": "BROAD",
+          "reason": "Safelite windshield replacement"
+        },
+        {
+          "text": "cracked windshield fix",
+          "match": "BROAD",
+          "reason": "Glass repair service"
+        },
+        {
+          "text": "safelite",
+          "match": "BROAD",
+          "reason": "Windshield replacement competitor"
+        },
+        {
+          "text": "home window tinting",
+          "match": "BROAD",
+          "reason": "Residential architectural tint"
+        },
+        {
+          "text": "commercial window film",
+          "match": "BROAD",
+          "reason": "Office architectural film"
+        },
+        {
+          "text": "house tinting",
+          "match": "BROAD",
+          "reason": "Residential flat glass"
+        },
+        {
+          "text": "boat audio installer",
+          "match": "BROAD",
+          "reason": "Marine specialization"
+        },
+        {
+          "text": "motorcycle remote start",
+          "match": "BROAD",
+          "reason": "Motorcycle electronics"
+        },
+        {
+          "text": "signature detailing",
+          "match": "BROAD",
+          "reason": "Competitor detailing and PPF shop seen in SERP ads"
+        }
+      ]
+    },
+    {
+      "name": "GAds | PMax | Protection and Holiday Upgrades",
+      "audience": "Protection and Holiday Upgrades",
+      "unit_heading": "GAds | PMax | Protection and Holiday Upgrades",
+      "live_doc_tab": "GAds | PMax | Protection and Holiday Upgrades",
+      "landing_page": "https://www.autoimage.com/",
+      "search_themes": [
+        "remote start installation deals black friday",
+        "remote car starter installed near me",
+        "compustar remote start installation new jersey",
+        "car remote starter 299 installed deal",
+        "remote starter installation brick nj",
+        "remote start installation east brunswick nj",
+        "remote starter installer tinton falls nj",
+        "remote starter installation sea girt nj",
+        "remote car starter installation egg harbor nj",
+        "2 way remote start installation deals",
+        "dronemobile smartphone remote start install",
+        "push to start remote starter installation nj",
+        "factory key fob remote start install 3x lock",
+        "car remote starter winter deals new jersey",
+        "compustar 1wg18 remote start install",
+        "compustar pro r5 remote start installer",
+        "winter car defrost remote starter installation",
+        "remote start quote central south jersey",
+        "professional remote starter installation ocean county",
+        "mobile electronics remote starter monmouth county",
+        "paint protection film black friday specials",
+        "ppf clear bra deals new jersey",
+        "500 off full body ppf installation",
+        "200 off front end clear bra deal",
+        "clear bra paint protection film installer nj",
+        "xpel prime clear bra installer new jersey",
+        "full front paint protection film ocean county",
+        "full vehicle ppf wrap installation monmouth county",
+        "rock chip protection film installer middlesex county",
+        "winter road salt paint protection film nj",
+        "self healing paint protection film installation",
+        "ceramic window tint black friday deals",
+        "20 percent off ceramic window tint deal",
+        "nano ceramic window tint installer new jersey",
+        "heat uv rejection ceramic window tinting",
+        "xpel ceramic window tint installer brick nj",
+        "car window tinting east brunswick nj",
+        "ceramic window tinting tinton falls nj",
+        "window tinting sea girt nj",
+        "ceramic window tint egg harbor city nj",
+        "car audio installation black friday deals nj",
+        "10 percent off car audio parts installation",
+        "apple carplay head unit installation new jersey",
+        "car subwoofer amplifier installation deals",
+        "custom car audio shop ocean county nj",
+        "truck accessories installation black friday deals",
+        "10 percent off truck accessories parts installation",
+        "truck running boards installation new jersey",
+        "tonneau cover bed liner installation nj",
+        "truck grille guards racks installation central jersey"
+      ],
+      "negative_keywords": [
+        {
+          "text": "free",
+          "match": "BROAD",
+          "reason": "Non-paying query intent"
+        },
+        {
+          "text": "diy",
+          "match": "BROAD",
+          "reason": "Do it yourself seekers; Auto Image sells professional installation"
+        },
+        {
+          "text": "how to install",
+          "match": "BROAD",
+          "reason": "Instructional query; not looking to hire an installer"
+        },
+        {
+          "text": "tutorial",
+          "match": "BROAD",
+          "reason": "Instructional video or article seekers"
+        },
+        {
+          "text": "youtube",
+          "match": "BROAD",
+          "reason": "Video/guide search intent"
+        },
+        {
+          "text": "wiring diagram",
+          "match": "BROAD",
+          "reason": "DIY technical repair documentation"
+        },
+        {
+          "text": "pinout",
+          "match": "BROAD",
+          "reason": "DIY electrical pinout seekers"
+        },
+        {
+          "text": "color code",
+          "match": "BROAD",
+          "reason": "DIY wire tracing"
+        },
+        {
+          "text": "troubleshooting",
+          "match": "BROAD",
+          "reason": "Repairing existing broken unit"
+        },
+        {
+          "text": "reset",
+          "match": "BROAD",
+          "reason": "Fixing/resetting existing hardware"
+        },
+        {
+          "text": "programming manual",
+          "match": "BROAD",
+          "reason": "Manual/programming documentation"
+        },
+        {
+          "text": "user manual",
+          "match": "BROAD",
+          "reason": "Documentation seekers"
+        },
+        {
+          "text": "owner manual",
+          "match": "BROAD",
+          "reason": "Documentation seekers"
+        },
+        {
+          "text": "pdf",
+          "match": "BROAD",
+          "reason": "Document download intent"
+        },
+        {
+          "text": "download",
+          "match": "BROAD",
+          "reason": "Software/manual downloads"
+        },
+        {
+          "text": "app store",
+          "match": "BROAD",
+          "reason": "Mobile app seekers"
+        },
+        {
+          "text": "google play",
+          "match": "BROAD",
+          "reason": "Mobile app seekers"
+        },
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "Employment seekers"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "Employment seekers"
+        },
+        {
+          "text": "careers",
+          "match": "BROAD",
+          "reason": "Employment seekers"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "Employment/pay queries"
+        },
+        {
+          "text": "installer salary",
+          "match": "BROAD",
+          "reason": "Employment queries"
+        },
+        {
+          "text": "technician jobs",
+          "match": "BROAD",
+          "reason": "Employment queries"
+        },
+        {
+          "text": "apprenticeship",
+          "match": "BROAD",
+          "reason": "Job training"
+        },
+        {
+          "text": "course",
+          "match": "BROAD",
+          "reason": "School/course seekers"
+        },
+        {
+          "text": "certification",
+          "match": "BROAD",
+          "reason": "Technician training/schooling"
+        },
+        {
+          "text": "school",
+          "match": "BROAD",
+          "reason": "Training school"
+        },
+        {
+          "text": "class",
+          "match": "BROAD",
+          "reason": "Training classes"
+        },
+        {
+          "text": "wholesale",
+          "match": "BROAD",
+          "reason": "B2B wholesale distributors"
+        },
+        {
+          "text": "distributor",
+          "match": "BROAD",
+          "reason": "B2B bulk supplier"
+        },
+        {
+          "text": "supplier",
+          "match": "BROAD",
+          "reason": "B2B supplier inquiries"
+        },
+        {
+          "text": "bulk roll",
+          "match": "BROAD",
+          "reason": "B2B bulk film materials"
+        },
+        {
+          "text": "manufacturer",
+          "match": "BROAD",
+          "reason": "Factory manufacturer direct inquiries"
+        },
+        {
+          "text": "cheap",
+          "match": "BROAD",
+          "reason": "Ultra-low-end discount hunters mismatched with premium shop"
+        },
+        {
+          "text": "cheapest",
+          "match": "BROAD",
+          "reason": "Ultra-low-end price seekers"
+        },
+        {
+          "text": "salvage",
+          "match": "BROAD",
+          "reason": "Junkyard/salvage parts"
+        },
+        {
+          "text": "junkyard",
+          "match": "BROAD",
+          "reason": "Used scrap parts"
+        },
+        {
+          "text": "pull a part",
+          "match": "BROAD",
+          "reason": "Scrap yard queries"
+        },
+        {
+          "text": "craigslist",
+          "match": "BROAD",
+          "reason": "Classifieds"
+        },
+        {
+          "text": "ebay",
+          "match": "BROAD",
+          "reason": "Online auction hardware purchases"
+        },
+        {
+          "text": "amazon",
+          "match": "BROAD",
+          "reason": "Retail e-commerce hardware only"
+        },
+        {
+          "text": "temu",
+          "match": "BROAD",
+          "reason": "Cheap direct-from-China retail"
+        },
+        {
+          "text": "aliexpress",
+          "match": "BROAD",
+          "reason": "Cheap overseas goods"
+        },
+        {
+          "text": "walmart",
+          "match": "BROAD",
+          "reason": "Mass market cheap hardware retail"
+        },
+        {
+          "text": "autozone",
+          "match": "BROAD",
+          "reason": "Parts counter retail store"
+        },
+        {
+          "text": "advance auto parts",
+          "match": "BROAD",
+          "reason": "Retail auto parts chain"
+        },
+        {
+          "text": "oreilly",
+          "match": "BROAD",
+          "reason": "Retail auto parts chain"
+        },
+        {
+          "text": "harbor freight",
+          "match": "BROAD",
+          "reason": "Budget tool retail"
+        },
+        {
+          "text": "used remote starter",
+          "match": "BROAD",
+          "reason": "Second-hand hardware"
+        },
+        {
+          "text": "used tint",
+          "match": "BROAD",
+          "reason": "Used items"
+        },
+        {
+          "text": "used car stereo",
+          "match": "BROAD",
+          "reason": "Used electronics"
+        },
+        {
+          "text": "scratch removal compound",
+          "match": "BROAD",
+          "reason": "DIY polishing compounds"
+        },
+        {
+          "text": "magic eraser",
+          "match": "BROAD",
+          "reason": "DIY cleaning hacks"
+        },
+        {
+          "text": "spray can",
+          "match": "BROAD",
+          "reason": "DIY spray tint / clear coat"
+        },
+        {
+          "text": "peelable spray",
+          "match": "BROAD",
+          "reason": "Plasti-dip seekers"
+        },
+        {
+          "text": "plasti dip",
+          "match": "BROAD",
+          "reason": "Rubber dip seekers"
+        },
+        {
+          "text": "legal exemption form",
+          "match": "BROAD",
+          "reason": "State DMV legal form seekers"
+        },
+        {
+          "text": "nj mvc doctor form",
+          "match": "BROAD",
+          "reason": "Medical doctor paperwork"
+        },
+        {
+          "text": "window tint ticket",
+          "match": "BROAD",
+          "reason": "Legal ticket defense / fines"
+        },
+        {
+          "text": "tint ticket fine nj",
+          "match": "BROAD",
+          "reason": "Traffic violation questions"
+        },
+        {
+          "text": "how to pass inspection with tint",
+          "match": "BROAD",
+          "reason": "State inspection loopholes"
+        },
+        {
+          "text": "remove old tint diy",
+          "match": "BROAD",
+          "reason": "DIY tint removal tutorials"
+        },
+        {
+          "text": "steamer tint removal",
+          "match": "BROAD",
+          "reason": "DIY removal methods"
+        },
+        {
+          "text": "window tint cutter plotter",
+          "match": "BROAD",
+          "reason": "Commercial shop machinery"
+        },
+        {
+          "text": "ppf slip solution recipe",
+          "match": "BROAD",
+          "reason": "DIY film installation formulas"
+        },
+        {
+          "text": "squeegee bulk",
+          "match": "BROAD",
+          "reason": "Shop supply equipment"
+        },
+        {
+          "text": "heat gun",
+          "match": "BROAD",
+          "reason": "Tool hardware purchases"
+        },
+        {
+          "text": "best buy",
+          "match": "BROAD",
+          "reason": "Competitor chain navigational query"
+        },
+        {
+          "text": "geek squad",
+          "match": "BROAD",
+          "reason": "Competitor service division"
+        },
+        {
+          "text": "pc richard",
+          "match": "BROAD",
+          "reason": "Competitor regional appliance/electronics store"
+        },
+        {
+          "text": "crutchfield",
+          "match": "BROAD",
+          "reason": "E-commerce retailer mail order"
+        },
+        {
+          "text": "tint world",
+          "match": "BROAD",
+          "reason": "Competitor franchise"
+        },
+        {
+          "text": "daylans detailing",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "elbow grease detailing",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "shine pro automotive",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "distinctive car toyz",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "tronix autosports",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "shore customs",
+          "match": "BROAD",
+          "reason": "Local competitor shop"
+        },
+        {
+          "text": "mechanic repair",
+          "match": "BROAD",
+          "reason": "General engine mechanical repair not performed by Auto Image"
+        },
+        {
+          "text": "oil change",
+          "match": "BROAD",
+          "reason": "Routine automotive maintenance"
+        },
+        {
+          "text": "brake pads",
+          "match": "BROAD",
+          "reason": "Mechanical brake work"
+        },
+        {
+          "text": "transmission repair",
+          "match": "BROAD",
+          "reason": "Mechanical repair"
+        },
+        {
+          "text": "tire rotation",
+          "match": "BROAD",
+          "reason": "Tire service"
+        },
+        {
+          "text": "wheel alignment",
+          "match": "BROAD",
+          "reason": "Tire/chassis alignment"
+        },
+        {
+          "text": "exhaust repair",
+          "match": "BROAD",
+          "reason": "Muffler/exhaust shop work"
+        },
+        {
+          "text": "catalytic converter",
+          "match": "BROAD",
+          "reason": "Exhaust mechanical parts"
+        },
+        {
+          "text": "battery replacement autozone",
+          "match": "BROAD",
+          "reason": "Standard car battery service"
+        },
+        {
+          "text": "alternator replacement",
+          "match": "BROAD",
+          "reason": "Mechanical electric repair"
+        },
+        {
+          "text": "collision center",
+          "match": "BROAD",
+          "reason": "Accident auto body collision shop"
+        },
+        {
+          "text": "dent repair paintless",
+          "match": "BROAD",
+          "reason": "PDR dent removal"
+        },
+        {
+          "text": "insurance claim",
+          "match": "BROAD",
+          "reason": "Insurance claims for collision"
+        },
+        {
+          "text": "auto glass replacement",
+          "match": "BROAD",
+          "reason": "Safelite windshield replacement"
+        },
+        {
+          "text": "cracked windshield fix",
+          "match": "BROAD",
+          "reason": "Glass repair service"
+        },
+        {
+          "text": "safelite",
+          "match": "BROAD",
+          "reason": "Windshield replacement competitor"
+        },
+        {
+          "text": "home window tinting",
+          "match": "BROAD",
+          "reason": "Residential architectural tint"
+        },
+        {
+          "text": "commercial window film",
+          "match": "BROAD",
+          "reason": "Office architectural film"
+        },
+        {
+          "text": "house tinting",
+          "match": "BROAD",
+          "reason": "Residential flat glass"
+        },
+        {
+          "text": "boat audio installer",
+          "match": "BROAD",
+          "reason": "Marine specialization"
+        },
+        {
+          "text": "motorcycle remote start",
+          "match": "BROAD",
+          "reason": "Motorcycle electronics"
+        },
+        {
+          "text": "signature detailing",
+          "match": "BROAD",
+          "reason": "Competitor detailing and PPF shop seen in SERP ads"
+        }
+      ]
+    }
+  ],
+  "pmax_search_themes": [
+    "remote start installation deals black friday",
+    "remote car starter installed near me",
+    "compustar remote start installation new jersey",
+    "car remote starter 299 installed deal",
+    "remote starter installation brick nj",
+    "remote start installation east brunswick nj",
+    "remote starter installer tinton falls nj",
+    "remote starter installation sea girt nj",
+    "remote car starter installation egg harbor nj",
+    "2 way remote start installation deals",
+    "dronemobile smartphone remote start install",
+    "push to start remote starter installation nj",
+    "factory key fob remote start install 3x lock",
+    "car remote starter winter deals new jersey",
+    "compustar 1wg18 remote start install",
+    "compustar pro r5 remote start installer",
+    "winter car defrost remote starter installation",
+    "remote start quote central south jersey",
+    "professional remote starter installation ocean county",
+    "mobile electronics remote starter monmouth county",
+    "paint protection film black friday specials",
+    "ppf clear bra deals new jersey",
+    "500 off full body ppf installation",
+    "200 off front end clear bra deal",
+    "clear bra paint protection film installer nj",
+    "xpel prime clear bra installer new jersey",
+    "full front paint protection film ocean county",
+    "full vehicle ppf wrap installation monmouth county",
+    "rock chip protection film installer middlesex county",
+    "winter road salt paint protection film nj",
+    "self healing paint protection film installation",
+    "ceramic window tint black friday deals",
+    "20 percent off ceramic window tint deal",
+    "nano ceramic window tint installer new jersey",
+    "heat uv rejection ceramic window tinting",
+    "xpel ceramic window tint installer brick nj",
+    "car window tinting east brunswick nj",
+    "ceramic window tinting tinton falls nj",
+    "window tinting sea girt nj",
+    "ceramic window tint egg harbor city nj",
+    "car audio installation black friday deals nj",
+    "10 percent off car audio parts installation",
+    "apple carplay head unit installation new jersey",
+    "car subwoofer amplifier installation deals",
+    "custom car audio shop ocean county nj",
+    "truck accessories installation black friday deals",
+    "10 percent off truck accessories parts installation",
+    "truck running boards installation new jersey",
+    "tonneau cover bed liner installation nj",
+    "truck grille guards racks installation central jersey",
+    "automotive aftermarket accessories installer south jersey",
+    "black friday auto upgrades pay now install later"
+  ]
+}

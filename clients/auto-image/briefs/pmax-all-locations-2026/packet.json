@@ -1,0 +1,47 @@
+{
+  "slug": "auto-image",
+  "flight_slug": "pmax-all-locations-2026",
+  "client_name": "Auto Image",
+  "campaign_goal": "Qualified leads / quote requests and calls across all NJ locations except Egg Harbor (Google PMax only, Maximize Conversions, $4 default CPC).",
+  "website_urls": [
+    "https://www.autoimage.com/"
+  ],
+  "campaign_brief_url": "https://docs.google.com/document/d/10LOyXnhGm7jNiOLZgdp8PfgIXkMHNnD-NSs9Wm62aZI/edit",
+  "platforms": [
+    "google_pmax"
+  ],
+  "google_campaign_types": {
+    "search": false,
+    "pmax": true,
+    "dgen": false,
+    "youtube": false
+  },
+  "google_ads_cid": "3320148821",
+  "bidding_strategy": "Maximize Conversions",
+  "default_cpc_override": 4,
+  "budget_range": {
+    "currency": "USD",
+    "period": "daily",
+    "min": 480,
+    "max": 750,
+    "label": "$150/day per location ($600/day total across Brick, Sea Girt, East Brunswick, Tinton Falls \u2014 leaning towards Window Tint). Good $480/day ($120/loc), Better $600/day ($150/loc), Best $750/day ($187.50/loc)."
+  },
+  "new_ad_accounts": "no",
+  "whatconverts": "other",
+  "geo": "New Jersey \u2014 4 Auto Image locations (Brick, East Brunswick, Tinton Falls, Sea Girt). Egg Harbor City excluded per Mitchell.",
+  "geo_needs_confirmation": true,
+  "offer": "Evergreen service-based campaigns (window tinting, ceramic coating, PPF, auto detailing, remote start, custom car audio, truck/auto accessories). Prioritize seasonal services and lean budget towards tint.",
+  "call_to_action": "Get a Free Quote",
+  "lead_follow_up": {
+    "retargeting_ad": true,
+    "email_automation": true,
+    "sms_automation": true
+  },
+  "landing_pages": [
+    "https://www.autoimage.com/"
+  ],
+  "exclusions_notes": "Exclude Egg Harbor City / Egg Harbor Township territory. Exclude past customers / recent converters (30 days).",
+  "special_ad_category": "NONE",
+  "cx_notes": "Google Ads CID 332-014-8821. Google PMax only: 1 campaign per location (Brick, East Brunswick, Tinton Falls, Sea Girt \u2014 all except Egg Harbor) with an asset group for each service offered at that location. Placeholder LP path for each location/service. $150/day total leaning towards tint, $4 default CPC, Maximize Conversions.",
+  "am_notes": "Doc 10LOyXnhGm7jNiOLZgdp8PfgIXkMHNnD-NSs9Wm62aZI (Auto Image PMAX Ad Brief 11/24/26). Strategy due Dec 1, 2026."
+}

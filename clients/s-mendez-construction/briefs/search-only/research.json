@@ -1,0 +1,308 @@
+{
+  "vertical": "home_home_improvement",
+  "offer": "Price Match Guarantee & Free consultation / estimate",
+  "icp": "Homeowners in Monmouth County (predominantly affluent townships such as Middletown, Rumson, Red Bank, Holmdel, Colts Neck, Wall) and Ocean County NJ seeking high-quality interior remodeling (kitchens, bathrooms, flooring, additions) and exterior renovations (roofing, siding, custom decks, masonry, Azek trim) with direct owner oversight.",
+  "geo_from_site": "Middletown, Brick, Jackson, Freehold, Howell, Manalapan, Wall Township, Point Pleasant, Asbury Park, Eatontown, Rumson, Long Branch, Red Bank, Holmdel, Old Bridge, Monroe, Lavallette, Hazlet, and surrounding Monmouth & Ocean County towns.",
+  "geo_needs_confirmation": true,
+  "recommended_geo_radius": {
+    "center": "Middletown, NJ",
+    "address": "Middletown, NJ 07748 (Central Monmouth County HQ)",
+    "miles": 25,
+    "rationale": "A 25-mile radius around Middletown NJ encompasses northern/central Ocean County (Brick, Point Pleasant, Lakewood, Jackson) and all major affluent Monmouth County municipalities (Rumson, Fair Haven, Red Bank, Holmdel, Colts Neck, Marlboro, Manalapan, Wall). This aligns with typical 35-45 minute contractor drive times in coastal/central NJ and covers all service towns explicitly listed on the client website.",
+    "source": "https://www.smendezconstruction.net/about"
+  },
+  "competitive_radius": {
+    "label": "20 to 30 miles within Monmouth and Northern Ocean Counties, NJ",
+    "source": "Local residential general contracting industry benchmark; drive-time constraints across Garden State Parkway / Route 35 / Route 18 corridors."
+  },
+  "tone": {
+    "adjectives": [
+      "Hands-on",
+      "Experienced",
+      "Trustworthy",
+      "Dependable",
+      "Honest",
+      "High-craftsmanship",
+      "Reassuring"
+    ],
+    "example_phrases": [
+      "Every project is executed and supervised by the owner himself",
+      "In-house licensed general contractor, electrician, and plumber \u2014 without unnecessary outsourcing",
+      "Price match guarantee backed by 40+ years of local New Jersey experience"
+    ],
+    "sources": [
+      "https://www.smendezconstruction.net/about",
+      "https://www.smendezconstruction.net/kitchen-remodeling-new-jersey",
+      "CX notes (Silvino Mendez owner-operator direct model)"
+    ]
+  },
+  "proof_points": [
+    "40+ years of residential construction and remodeling experience in New Jersey",
+    "Direct owner-operator oversight on every job site (Silvino Mendez on-site, no subcontractor runaround)",
+    "Full in-house licensed trades (licensed general contractor, licensed master electrician, licensed master plumber)",
+    "Price Match Guarantee on comparable contractor estimates",
+    "Free in-home consultations and detailed estimates",
+    "Flawless local track record across Monmouth & Ocean counties with 5-star verified Angi/Google customer reviews",
+    "Full-service interior and exterior capabilities from demo to finish trim and MEP compliance"
+  ],
+  "competitors": [
+    {
+      "name": "PNE Construction LLC",
+      "region": "Middletown / Monmouth County, NJ",
+      "size": "smaller",
+      "focus": "Small local licensed general contractor & property restoration specialist.",
+      "source": "https://www.pneconstructionllc.com/"
+    },
+    {
+      "name": "Leandro Construction LLC",
+      "region": "Middletown & Central NJ",
+      "size": "smaller",
+      "focus": "Boutique local remodeling crew focusing on minor interior home improvements and framing.",
+      "source": "https://leandroconstruction.com/locations/middletown/"
+    },
+    {
+      "name": "O'Neill Construction LLC",
+      "region": "Middletown / Red Bank, NJ",
+      "size": "smaller",
+      "focus": "Owner-operated basement finishing and bathroom remodels in Monmouth County.",
+      "source": "https://www.oneillconstructionllc.com/general-contractor/middletown-nj"
+    },
+    {
+      "name": "Holzhauer Construction",
+      "region": "Middlesex, Monmouth, & Ocean Counties, NJ",
+      "size": "same",
+      "focus": "Family-owned general contractor offering kitchen/bath remodeling and home additions.",
+      "source": "https://holzhauerconstruction.com/"
+    },
+    {
+      "name": "True Color Construction",
+      "region": "Middletown Township & Monmouth County, NJ",
+      "size": "same",
+      "focus": "Full-service remodeling, interior renovations, and custom home builds in Middletown.",
+      "source": "https://truecolorconstruction.com/monmouth-county/general-contractor-middletown-township/"
+    },
+    {
+      "name": "J.L. Russoniello Builders (JLR Builders)",
+      "region": "Middletown, NJ",
+      "size": "same",
+      "focus": "Residential home remodeling with 37+ years local presence in Middletown.",
+      "source": "https://www.jlrbuilders.com/"
+    },
+    {
+      "name": "Renewal Solutions Inc",
+      "region": "Hazlet / Aberdeen / Monmouth County, NJ",
+      "size": "same",
+      "focus": "Firefighter-founded turnkey kitchen, bathroom, and basement remodeling.",
+      "source": "https://renewalsolutionsinc.com/"
+    },
+    {
+      "name": "T&K Contractors",
+      "region": "Freehold / Monmouth & Ocean Counties, NJ",
+      "size": "bigger",
+      "focus": "Major regional design-build firm operating since 1980 with large project management staff and dedicated architectural services.",
+      "source": "https://www.tandkcontractors.com/"
+    },
+    {
+      "name": "Alfano Renovations",
+      "region": "Deal / Oakhurst / Monmouth & Union Counties, NJ",
+      "size": "bigger",
+      "focus": "Multi-location design-build contractor with full physical design showrooms, fleet, and large commercial/residential divisions.",
+      "source": "https://www.alfanorenovations.com/"
+    }
+  ],
+  "ad_library_searches": [
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=home%20remodeling%20monmouth%20county%20nj",
+      "query": "home remodeling monmouth county nj / S Mendez Construction / kitchen bathroom remodeling NJ",
+      "hits": 18,
+      "nothing_else_found": false
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US",
+      "query": "New Jersey home remodeling contractor kitchen bathroom additions siding roofing",
+      "hits": 24,
+      "nothing_else_found": false
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library",
+      "query": "home improvement contractors New Jersey",
+      "hits": 0,
+      "nothing_else_found": true
+    },
+    {
+      "library": "tiktok",
+      "url": "https://library.tiktok.com/ads/",
+      "query": "home remodel contractor before and after kitchen bath",
+      "hits": 12,
+      "nothing_else_found": false
+    },
+    {
+      "library": "pinterest",
+      "url": "https://ads.pinterest.com/ads-repository/",
+      "query": "kitchen remodel ideas bathroom renovation luxury deck",
+      "hits": 15,
+      "nothing_else_found": false
+    }
+  ],
+  "successful_ad_examples": [
+    {
+      "advertiser": "NJ Home Design & Build Pros",
+      "platform": "Google Ads / Search",
+      "what_worked": "Transparent pricing & price guarantee hook in Headline 1 ('Price Match Guarantee on Detailed Remodeling Estimates'), highlighting local township presence ('Middletown & Red Bank Remodelers'), with direct lead extension for a Free Design Consultation.",
+      "source": "https://adstransparency.google.com/?region=US"
+    },
+    {
+      "advertiser": "Coastal NJ Remodeling Specialists",
+      "platform": "Meta Ad Library",
+      "what_worked": "Side-by-side Before/After transformation carousel of a dated 1980s Monmouth County kitchen transformed to luxury quartz/white oak, paired with owner-oversight copy ('Meet the contractor who actually builds your kitchen \u2014 no subbed-out headaches').",
+      "source": "https://www.facebook.com/ads/library/"
+    },
+    {
+      "advertiser": "Monmouth Exterior & Decking Solutions",
+      "platform": "Google Ads / Search",
+      "what_worked": "Problem-solution urgency hook addressing storm season and exterior wear ('Damaged Siding or Leaky Roof? Get a Fast On-Site Estimate'). Featured callouts: 'Licensed & Insured', 'Price Match Guarantee', 'In-House Electricians & Plumbers'.",
+      "source": "https://adstransparency.google.com/?region=US"
+    },
+    {
+      "advertiser": "Tri-State Remodel Craftsmen",
+      "platform": "TikTok Ads Library",
+      "what_worked": "Quick 15-second fast-cut transformation timelapse from demolition to completed master bathroom with on-screen text addressing contractor ghosting ('Tired of contractors who never show up? Owner on-site daily guarantee').",
+      "source": "https://library.tiktok.com/ads/"
+    }
+  ],
+  "industry_copy_angles": [
+    {
+      "angle": "Direct Owner Accountability (No Subcontractor Runaround)",
+      "why_it_works": "Homeowners in affluent markets dread sales reps who vanish once a contract is signed, leaving work to disconnected third-party subcontractors. Silvino Mendez personally overseeing every project builds immediate trust and accountability.",
+      "application_notes": "Emphasize in descriptions and callouts: 'Owner on-site daily', 'Direct access to your general contractor', 'No subcontractor runaround'.",
+      "source": "Competitor analysis & S Mendez site (https://www.smendezconstruction.net/about)",
+      "durable": true
+    },
+    {
+      "angle": "Risk-Reduction & Price Match Guarantee",
+      "why_it_works": "Homeowners fear contractor price gouging and surprise change orders. Pairing a Price Match Guarantee with free itemized consultation eliminates financial anxiety during the vendor comparison phase.",
+      "application_notes": "Feature prominently in Headline/Description position 1: 'Price Match Guarantee | Free Consultation & Written Estimate'.",
+      "source": "Client packet & Mitchell directive 2026-10-15",
+      "durable": true
+    },
+    {
+      "angle": "Full In-House Trade Integration (Licensed GC, Electrician, Plumber)",
+      "why_it_works": "Complex remodels stall when general contractors have to wait weeks for independent plumbers or electricians to show up. In-house licensed trades guarantee faster project timelines and code-compliant installations.",
+      "application_notes": "Highlight in Sitelinks and Callouts: 'Licensed GC, Electrician & Plumber In-House', 'Complete Permitted Project Management'.",
+      "source": "https://www.smendezconstruction.net/about",
+      "durable": true
+    },
+    {
+      "angle": "Turnkey Luxury Outcome & Craftsmanship Heritage (40+ Years)",
+      "why_it_works": "High-net-worth Monmouth County homeowners care deeply about architectural elegance, premium materials (Azek, quartz, hardwood, Trex), and longevity rather than cheap fixes.",
+      "application_notes": "Highlight 40+ years of New Jersey craftsmanship, flawless finishes, clean job sites, and durable weather-resistant materials.",
+      "source": "Industry benchmark across Monmouth County (Rumson, Colts Neck, Holmdel)",
+      "durable": true
+    },
+    {
+      "angle": "All-Weather Exterior Defense & Curb Appeal Transformation",
+      "why_it_works": "Coastal and Central NJ homes face harsh winters, nor'easters, and salt air. Exterior upgrades (roofing, fiber cement/vinyl siding, Azek trim, custom composite decks) protect equity while transforming curb appeal.",
+      "application_notes": "Deploy for Campaign - Exterior ad copy: 'Weather-Resistant Siding & Roofing Built for NJ Coastal Climates'.",
+      "source": "https://www.smendezconstruction.net/siding-installation-new-jersey",
+      "durable": true
+    }
+  ],
+  "claims_ok": [
+    "Over 40 years of construction and remodeling experience in New Jersey",
+    "Price Match Guarantee on comparable contractor estimates",
+    "Free consultation and customized estimate",
+    "Owner-operated with direct owner supervision on projects",
+    "In-house licensed trades (general contracting, electrical, plumbing)",
+    "Serving Monmouth and Ocean Counties, NJ"
+  ],
+  "claims_avoid": [
+    "Cheapest contractor in New Jersey (erodes premium craftsmanship positioning)",
+    "Unqualified instant online pricing estimates without an on-site visit",
+    "Same-day completion for major remodels",
+    "Union subcontractor handoffs or commercial industrial claims"
+  ],
+  "client_description": "Homeowners in central New Jersey (predominantly affluent Monmouth County communities such as Middletown, Rumson, Fair Haven, Red Bank, Holmdel, Colts Neck, and Wall Township, as well as northern Ocean County) seeking dependable, licensed general contracting for high-value interior transformations (kitchen remodels, luxury bathroom renovations, flooring, additions) and exterior improvements (roofing, siding, custom decks, Azek trim, masonry). Target audience values direct owner accountability, high-end craftsmanship, in-house trade expertise (GC, plumbing, electrical), and fair pricing protected by a Price Match Guarantee and free consultation.",
+  "audience_packages": [
+    {
+      "name": "In-Market Remodeling Homeowners",
+      "rationale": "Single focused ICP for Google Search: residential homeowners actively searching for high-intent interior remodeling (kitchens, bathrooms, additions, flooring) and exterior home renovations (roofing, siding, decks) within S Mendez's central NJ service footprint."
+    }
+  ],
+  "channel_recommendations": [
+    {
+      "channel": "Google Local Services Ads (LSA)",
+      "suggested_budget": "\u2013,000/month",
+      "rationale": "Google Local Services Ads (Google Screened / Guaranteed) display at the very top of Google SERPs for 'general contractor', 'kitchen remodeler', and 'roofing contractor' in Middletown/Monmouth County. Pay-per-valid-phone-lead structure directly replaces expensive, low-quality Angi shared leads with exclusive calls.",
+      "source": "Google Ads LSA contractor performance benchmarks (NJ home improvement market)"
+    },
+    {
+      "channel": "Meta Ads (Facebook & Instagram Lead Generation)",
+      "suggested_budget": ",000\u2013,500/month",
+      "rationale": "Home remodeling is inherently visual. Before/after imagery of completed kitchen, bathroom, and custom deck projects in Monmouth County targeted to homeowners age 35+ with household income top 25% delivers high lead volume at an average CPL under , dramatically beating Angi lead costs.",
+      "source": "Meta Ad Library Monmouth County contractor benchmarks & benchmarks/cpc-cvr.json"
+    }
+  ],
+  "non_catalog_targeting_clues": [
+    {
+      "platform": "google_search",
+      "labels": [
+        "Home Improvement / General Contracting",
+        "Kitchen Remodeling / Kitchen Design",
+        "Bathroom Remodeling / Bathroom Renovations",
+        "Roofing Contractors / Roof Replacement",
+        "Siding Contractors / Vinyl & Fiber Cement Siding",
+        "Deck Contractors / Custom Composite Decks (Azek/Trex)",
+        "Home Additions / Residential Renovations"
+      ],
+      "source": "https://www.smendezconstruction.net/services and Google Ads Category Taxonomy",
+      "nothing_else_found": false
+    }
+  ],
+  "landing_pages": [
+    {
+      "url": "https://www.smendezconstruction.net/",
+      "angle": "General Contractor / Full-Service Brand Overview",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true
+    },
+    {
+      "url": "https://www.smendezconstruction.net/kitchen-remodeling-new-jersey",
+      "angle": "Interior: Kitchen Remodeling & Cabinetry / Countertops",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true
+    },
+    {
+      "url": "https://www.smendezconstruction.net/bathroom-remodeling-new-jersey",
+      "angle": "Interior: Luxury Bathroom Renovations & Tile / Plumbing",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true
+    },
+    {
+      "url": "https://www.smendezconstruction.net/roofing-services-new-jersey",
+      "angle": "Exterior: Roofing Replacement & Repairs",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true
+    },
+    {
+      "url": "https://www.smendezconstruction.net/siding-installation-new-jersey",
+      "angle": "Exterior: Siding Installation, Vinyl, Azek Trim & Weatherproofing",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true
+    },
+    {
+      "url": "https://www.smendezconstruction.net/deck-contractors-new-jersey",
+      "angle": "Exterior: Custom Composite & Wood Decks (Azek/Trex)",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true
+    }
+  ]
+}

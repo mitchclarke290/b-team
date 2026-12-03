@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/slice-marketing/briefs/flight-1/BRIEF_MEMORY.md

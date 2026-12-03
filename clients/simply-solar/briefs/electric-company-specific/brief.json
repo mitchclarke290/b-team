@@ -1,0 +1,1869 @@
+{
+  "meta": {
+    "client_slug": "simply-solar",
+    "flight_slug": "electric-company-specific",
+    "client_name": "Simply Solar",
+    "campaign_brief_url": "https://docs.google.com/document/d/1_7kQz4zpnZtE62dAwxglfYJ2LvWkoxt80rz8iT5keGU/edit?tab=t.o2uaeycolt1b",
+    "platforms": [
+      "meta"
+    ],
+    "meta_campaign_type": "Leads (Instant Form + Website A/B Test)",
+    "meta_ad_account_id": "1150042562669852",
+    "geo_needs_confirmation": true,
+    "custom_tabs_requested": [
+      "Meta Lead Forms (PSE&G, JCP&L, Atlantic City Electric)"
+    ]
+  },
+  "packet": {
+    "slug": "simply-solar",
+    "flight_slug": "electric-company-specific",
+    "client_name": "Simply Solar",
+    "campaign_goal": "Form submissions & Phone calls (Meta Leads: Instant Form + Website Landing Page A/B test; target $30-$40 CPL, 3 leads \u2248 1 sale, >4x ROAS)",
+    "website_urls": [
+      "https://mysimplysolar.com/"
+    ],
+    "campaign_brief_url": "https://docs.google.com/document/d/1_7kQz4zpnZtE62dAwxglfYJ2LvWkoxt80rz8iT5keGU/edit?tab=t.o2uaeycolt1b",
+    "platforms": [
+      "meta"
+    ],
+    "meta_campaign_type": "Leads (Instant Form + Website A/B Test)",
+    "meta_ad_account_id": "1150042562669852",
+    "google_campaign_types": {
+      "search": false,
+      "pmax": false,
+      "dgen": false,
+      "youtube": false
+    },
+    "budget_range": {
+      "currency": "USD",
+      "period": "daily",
+      "min": 300,
+      "max": 350,
+      "label": "$300-$350/day ($300/day utility split: PSE&G 50% $150/day [$75 Instant Form / $75 LP], JCP&L 25% $75/day [$37.50 / $37.50], Atlantic City Electric 25% $75/day [$37.50 / $37.50])"
+    },
+    "new_ad_accounts": "no",
+    "whatconverts": "other",
+    "geo": "New Jersey utility territories (zip lists pending from client): PSE&G (50% budget), JCP&L (25% budget), Atlantic City Electric (25% budget). Note: Atlantic City Electric was broad before; client requested zip codes.",
+    "geo_needs_confirmation": true,
+    "offer": "Free roof replacement and solar panels; Roof reimbursement and solar panels (if roof is under 10 years); $0 out-of-pocket when approved.",
+    "call_to_action": "Contact Us Now",
+    "lead_follow_up": {
+      "retargeting_ad": true,
+      "email_automation": true,
+      "sms_automation": true
+    },
+    "landing_pages": [
+      "https://mysimplysolar.com/new-jersey-homeowner-programs/"
+    ],
+    "exclusions_notes": "No renters / non-homeowners. Credit score under 650 cannot qualify (do not mention credit score in ad copy). Exclude areas where PSE&G/utilities cannot install solar once zip lists arrive. Exclude past 30d purchasers / recent leads.",
+    "special_ad_category": "NONE",
+    "cx_notes": "Tinh farms leads to Sunny Mac solar. Current ROAS 4x, target $30-$40 CPL, 3 leads = 1 sale ($7,500 AOV). Calls ~70% / forms ~30%. ActiveCampaign CRM + SalesMessage SMS (9am-9pm, missed-call + 5-day no-convert). Top competitor: EMT Solar. Offer: Free roof replacement + solar or roof reimbursement check ($300k in incentive checks last year). Target: NJ homeowners 25+, middle to lower-middle income, need roof repair/replacement, >650 credit. Utilities: PSE&G, JCP&L, Atlantic City Electric (zip lists pending).",
+    "am_notes": "Doc 1_7kQz4zpnZtE62dAwxglfYJ2LvWkoxt80rz8iT5keGU. Strategy due 12/3/26 (ASAP). Launch Mon-Thu for QA. Meta Leads: Instant Form + Website A/B test (50/50 split per utility, all new assets for Instant Form). Include a tab with text for a new Meta Lead Form for each targeted electric company (PSE&G, JCP&L, Atlantic City Electric). Creative folders: https://drive.google.com/drive/folders/17JSVVTrjyIpkqeUFHgWa8rLNWsNqeX3z and https://drive.google.com/drive/folders/1Flc8-26n3Y010geBWdO-QlmO3atttA5S",
+    "custom_tabs_requested": [
+      "Meta Lead Forms (PSE&G, JCP&L, Atlantic City Electric)"
+    ]
+  },
+  "research": {
+    "vertical": "home improvement / residential solar + roofing",
+    "benchmark_vertical": "home_home_improvement",
+    "offer": "High-efficiency residential solar for New Jersey homeowners in PSE&G, JCP&L, and Atlantic City Electric territories with $0 out-of-pocket when approved, paired with a free roof replacement (up to 50-year warranty when approved), roof reimbursement if the roof is under 10 years, or a home-improvement credit up to $12,000 when approved. Backed by a 25-year system + roof warranty, Energy Production Guarantee, and Rate Protection Guarantee.",
+    "icp": "New Jersey homeowners (no renters), age 25+, within PSE&G, JCP&L, and Atlantic City Electric (ACE) utility territories. Credit score 650+ required to qualify (sales qualifier only \u2014 do not mention in ad copy). Motivated by sharp NJ electric bill increases (+17.2% to +20.2% BGS hikes in June 2025, sustained in 2026) and aging roof replacement costs.",
+    "geo_from_site": "New Jersey statewide ('NJ homeowners', 'local municipalities and utility companies'). HQ: 1818 Shore Blvd, Point Pleasant, NJ 08742; Phone: 732-475-1123. Flight targets three specific NJ Electric Distribution Company (EDC) territories: PSE&G (50% budget), JCP&L (25% budget), and Atlantic City Electric (25% budget).",
+    "geo_needs_confirmation": true,
+    "recommended_geo_radius": {
+      "center": "Point Pleasant, NJ",
+      "address": "1818 Shore Blvd, Point Pleasant, NJ 08742",
+      "miles": 35,
+      "rationale": "Zip code lists for PSE&G, JCP&L, and Atlantic City Electric are pending from the client/Tinh. While NJ residential solar installers typically operate within a 25\u201350 mile (30\u201360 minute drive-time) radius per regional depot, Simply Solar routes leads statewide across NJ utility territories via its install partner Sunny Mac. Use utility-territory labels only until client zip lists arrive; do not invent zip codes.",
+      "source": "https://greenpowerenergy.com/how-much-time-does-solar-installation-service-take-in-nj/"
+    },
+    "competitive_radius": {
+      "label": "Statewide NJ / 30\u201350 miles (30\u201360 min drive time per regional hub)",
+      "source": "https://greenpowerenergy.com/how-much-time-does-solar-installation-service-take-in-nj/"
+    },
+    "meta_account_history": {
+      "ad_account_id": "1150042562669852",
+      "source": "/Users/mitchellclarke/.openclaw/workspaces/ads-janitor/runs/2026-11-29-1009-audit.json",
+      "note": "Latest 2026-12-01-0947-audit.json returned HTTP 400 Bad Request for Meta 1150042562669852; 2026-11-29-1009-audit.json is the most recent healthy 45-day snapshot.",
+      "window": "45 days ending 2026-11-29",
+      "spend_usd": 14131.3,
+      "impressions": 296290,
+      "clicks": 6568,
+      "conversions_leads": 223,
+      "historic_cpc_usd": 2.15,
+      "historic_ctr_pct": 2.22,
+      "historic_cvr_pct": 3.4,
+      "historic_cpl_usd": 63.37,
+      "target_cpl_usd_brief": "30-40",
+      "account_flags_observed": [
+        "Existing ad 'ACE-Free Roof-Video' had status WITH_ISSUES (Ad operation failed) \u2014 confirms prior Atlantic City Electric utility-specific creative testing.",
+        "Two ads ('3' and '5') had status WITH_ISSUES (Can Not Enable Ad with Ad Review Rejected) \u2014 reinforces strict Meta/FTC compliance on utility-program and 'free' claims."
+      ]
+    },
+    "nj_utility_programs": {
+      "statewide_incentives_2026": {
+        "susi_adi_srec_ii": "$77.00 per MWh (1 SREC-II per 1,000 kWh) locked for 15 years for residential systems registered on or after July 27, 2026 ($85.00/MWh for prior registrations). Homeowner retains SREC-II on cash/loan purchases; third-party owner absorbs SREC-II on Lease/PPA to lower monthly rates.",
+        "net_metering": "1-to-1 full retail kWh rollover across PSE&G, JCP&L, and ACE under N.J.A.C. 14:8-4.2/4.3, with annual true-up at wholesale avoided-cost rate. Systems capped at 100% of historical 12-month usage.",
+        "tax_exemptions": "100% NJ Sales Tax Exemption (6.625%) on solar equipment and 100% NJ Property Tax Exemption on added home value.",
+        "federal_itc_2026": "Section 25D direct homeowner tax credit expired Dec 31, 2025 ($0 for cash/loan in 2026). Section 48E commercial Clean Electricity Investment Credit (30% + MACRS) remains active for Third-Party Ownership (Leases/PPAs), enabling $0-down lower monthly rates.",
+        "sources": [
+          "https://dep.nj.gov/cleanenergy/technologies/solar/",
+          "https://powerlutions.com/brick/nj-net-metering-2026-utility-comparison/",
+          "https://www.energysage.com/solar/solar-tax-credit-explained/",
+          "https://nuwattenergy.com/en/new-jersey/section-48-homeowner-guide"
+        ]
+      },
+      "utilities": [
+        {
+          "name": "PSE&G (Public Service Electric and Gas)",
+          "budget_share": "50% ($150/day: $75 Instant Form / $75 Website LP)",
+          "coverage_area": "Urban & suburban North and Central New Jersey",
+          "rate_hike_context": "June 2025 BGS rate hike increased total residential bills ~17.2% (~+$27/mo for 650 kWh); Feb 2026 BGS dipped -1.8%, keeping all-in rates elevated (~19.79\u00a2/kWh supply; ~24\u201326\u00a2/kWh all-in).",
+          "fixed_monthly_grid_fee": "~$6.00/month",
+          "interconnection_notes": "Fast-track portal for residential systems under 10 kW; full 1:1 retail net metering.",
+          "sources": [
+            "https://www.nj.gov/bpu/newsroom/2025/approved/20250212.html",
+            "https://nj.pseg.com/-/media/pseg/public-site/documents/paymentassistance/bgs-electric-rate-increase-21225.ashx",
+            "https://powerlutions.com/brick/nj-net-metering-2026-utility-comparison/"
+          ]
+        },
+        {
+          "name": "JCP&L (Jersey Central Power & Light / FirstEnergy)",
+          "budget_share": "25% ($75/day: $37.50 Instant Form / $37.50 Website LP)",
+          "coverage_area": "Suburban & rural North, Central, and Shore New Jersey (including Monmouth & Ocean counties)",
+          "rate_hike_context": "June 2025 BGS rate hike jumped total residential bills ~20.2% (~+$23\u2013$28/mo); Feb 2026 BGS added +1.6% (~17.05\u00a2/kWh supply).",
+          "fixed_monthly_grid_fee": "~$4.27/month",
+          "interconnection_notes": "Managed via FirstEnergy portal; coastal Ocean/Monmouth pockets require transformer capacity checks early in design.",
+          "sources": [
+            "https://www.firstenergycorp.com/newsroom/featured_stories/higher-electric-supply-prices-coming-for-new-jersey-customers.html",
+            "https://whyy.org/articles/new-jersey-electricity-utility-bill-increase-june/",
+            "https://powerlutions.com/brick/nj-net-metering-2026-utility-comparison/"
+          ]
+        },
+        {
+          "name": "Atlantic City Electric (ACE / Exelon)",
+          "budget_share": "25% ($75/day: $37.50 Instant Form / $37.50 Website LP)",
+          "coverage_area": "Southern New Jersey (Camden, Atlantic, Cape May, Cumberland, Gloucester, Salem, Burlington/Ocean pockets)",
+          "rate_hike_context": "June 2025 BGS rate hike raised total residential bills ~17.2% (~+$28/mo, lifting avg bills from ~$162 to ~$190); 2026 BGS remained steady at elevated levels (~18.16\u00a2/kWh supply).",
+          "fixed_monthly_grid_fee": "~$6.75/month",
+          "interconnection_notes": "Managed via Exelon portal; strict anti-islanding and grid interconnect rules require early filing.",
+          "sources": [
+            "https://www.nj.gov/bpu/newsroom/2025/approved/20250212.html",
+            "https://whyy.org/articles/new-jersey-electricity-utility-bill-increase-june/",
+            "https://powerlutions.com/brick/nj-net-metering-2026-utility-comparison/"
+          ]
+        }
+      ]
+    },
+    "tone": {
+      "adjectives": [
+        "friendly",
+        "casual",
+        "local",
+        "plain-spoken",
+        "savings-led",
+        "warranty-forward",
+        "homeowner-direct"
+      ],
+      "example_phrases": [
+        "Start Saving With Solar",
+        "Replace your roof at no cost and get a 50-year warranty, with $0 out of pocket, when approved.",
+        "Our deep local market knowledge is unmatched."
+      ],
+      "industry_tone_comparison": "NJ competitors split across three registers: EMT Solar & Roofing uses a direct, trades-focused contractor tone ('Are you ready to do more with your roof?'); Trinity Solar uses an authoritative, legacy-driven tone ('30+ years, 125,000+ roofs completed'); Green Power Energy uses an analytical, financial-ROI tone. Simply Solar's friendly, casual, savings-led, and warranty-forward voice stands out by remaining approachable while leading with concrete roof + bill-relief outcomes. Avoid high-pressure door-to-door sales tropes or implied government/utility endorsement.",
+      "sources": [
+        "https://mysimplysolar.com/",
+        "https://mysimplysolar.com/simply-solar-programs/",
+        "https://emtsolar.com/",
+        "https://www.trinitysolar.com/",
+        "https://greenpowerenergy.com/",
+        "CX notes (friendly & casual; no brand guide)"
+      ]
+    },
+    "proof_points": [
+      "NJ electric bills surged +17.2% (PSE&G, ACE) to +20.2% (JCP&L) in June 2025 BGS hikes and remain elevated (~24\u201326\u00a2/kWh all-in) in 2026 (NJBPU / WHYY)",
+      "NJ SuSI / ADI SREC-II program locks $77.00/MWh for 15 years for systems registered on or after July 27, 2026 (NJBPU)",
+      "1:1 full retail net metering across PSE&G, JCP&L, and Atlantic City Electric (N.J.A.C. 14:8-4.2)",
+      "100% NJ Sales Tax Exemption (6.625%) and 100% NJ Property Tax Exemption on solar equipment/home value",
+      "Roof replacement at $0 out-of-pocket when approved with up to 50-year roof warranty (mysimplysolar.com)",
+      "Roof reimbursement if roof was replaced in the past 10 years (mysimplysolar.com)",
+      "25-year warranty covering solar system and roof + Energy Production Guarantee + Rate Protection Guarantee (mysimplysolar.com)"
+    ],
+    "competitors": [
+      {
+        "name": "NJ Solar Power",
+        "region": "Toms River / Ocean & Monmouth County, NJ",
+        "size": "smaller",
+        "focus": "Hyper-local coastal residential & commercial solar, wind-load compliance, local permitting (Proxy: single Ocean County office, smaller local crew)",
+        "source": "https://njsolarpower.com/our-solar-installation-process/"
+      },
+      {
+        "name": "Exact Solar",
+        "region": "Yardley, PA & Central/South NJ",
+        "size": "smaller",
+        "focus": "Boutique regional residential solar & battery installer praised for high customer satisfaction and small-team service (Proxy: small-business operation on Indeed/reviews)",
+        "source": "https://exactsolar.com/reviews/"
+      },
+      {
+        "name": "Emerald Energy Solutions",
+        "region": "Cherry Hill / West Deptford, South NJ",
+        "size": "smaller",
+        "focus": "Integrated residential solar, roofing, and home efficiency upgrades in Camden/South Jersey with door-to-door canvassing (Proxy: single South Jersey hub)",
+        "source": "https://www.emeraldenergynj.com/area-we-serve/solar-energy-company-cherry-hill-nj"
+      },
+      {
+        "name": "EMT Solar & Roofing",
+        "region": "Cherry Hill, NJ (NJ, PA, DE, MA)",
+        "size": "same",
+        "focus": "Dual-trade GAF Master Elite roofing + solar contractor with in-house crews, 50-year roofing warranty, and 40-point inspections (Proxy: regional multi-state mid-market operator, NJ HIC #13VH10238500)",
+        "source": "https://emtsolar.com/roofing-repair-replacement/"
+      },
+      {
+        "name": "PowerLutions",
+        "region": "Lakewood / Toms River, NJ (statewide NJ)",
+        "size": "same",
+        "focus": "In-house licensed electrical & NABCEP-certified solar teams specializing in JCP&L, PSE&G, and ACE interconnection and SuSI registration (Proxy: regional NJ operator)",
+        "source": "https://powerlutions.com/service-areas/nj/solar-company-toms-river/"
+      },
+      {
+        "name": "Green Power Energy",
+        "region": "Annandale & Avon-by-the-Sea, NJ (NJ, PA, CT)",
+        "size": "same",
+        "focus": "In-house crews offering single-loan roof + solar bundles, $0-down/PPA options, and ROI-focused education (Proxy: regional tri-state operator)",
+        "source": "https://greenpowerenergy.com/need-a-new-roof-for-your-nj-house-get-a-free-residential-solar-installation-and-a-roof-heres-how/"
+      },
+      {
+        "name": "Sea Bright Solar",
+        "region": "Oceanport, NJ (NJ, NY, CA)",
+        "size": "same",
+        "focus": "Custom residential design, Jersey Shore coastal aesthetics, and Tesla Powerwall / Enphase battery storage (Proxy: mid-sized regional installer)",
+        "source": "https://seabrightsolar.com/top-solar-energy-solutions-in-new-jersey/"
+      },
+      {
+        "name": "Trinity Solar",
+        "region": "Wall Township, NJ (East Coast)",
+        "size": "bigger",
+        "focus": "Turnkey residential solar + roofing with single-source warranty and bundled financing (Proxy: 30+ years, 125,000+ roofs completed)",
+        "source": "https://www.trinitysolar.com/roofing-and-solar/roof-replacement-with-solar-install"
+      },
+      {
+        "name": "Momentum Solar",
+        "region": "South Plainfield, NJ (multi-state)",
+        "size": "bigger",
+        "focus": "High-volume residential solar sales, PPAs, and leases across all NJ counties (Proxy: large national/multi-state sales & install organization)",
+        "source": "https://www.energysage.com/local-data/solar-companies/nj/"
+      },
+      {
+        "name": "Sunrun",
+        "region": "National (active statewide in NJ)",
+        "size": "bigger",
+        "focus": "Nation's largest residential solar + battery PPA/lease provider leveraging Section 48E third-party ownership (Proxy: public national market leader)",
+        "source": "https://www.sunrun.com/"
+      }
+    ],
+    "ad_library_searches": [
+      {
+        "library": "meta",
+        "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=PSEG%20solar",
+        "query": "site:facebook.com/ads/library \"Simply Solar\" OR \"EMT Solar\" OR \"NJ solar\" OR \"PSE&G\" OR \"JCP&L\" OR \"Atlantic City Electric\"",
+        "hits": 0,
+        "nothing_else_found": true,
+        "notes": "Dynamic JS library not directly indexed in search results; supplemented with published Meta solar ad case studies and NJ utility ad breakdowns."
+      },
+      {
+        "library": "google_transparency",
+        "url": "https://adstransparency.google.com/?region=US",
+        "query": "site:adstransparency.google.com \"EMT Solar\" OR \"Trinity Solar\" OR \"Sunny Mac\" OR \"Green Power Energy\" OR \"Sunrun\"",
+        "hits": 0,
+        "nothing_else_found": true,
+        "notes": "Dynamic JS portal not directly indexed in search results; competitor search positioning verified via live landing pages."
+      },
+      {
+        "library": "linkedin",
+        "url": "https://www.linkedin.com/ad-library",
+        "query": "site:linkedin.com/ad-library solar",
+        "hits": 0,
+        "nothing_else_found": true,
+        "notes": "LinkedIn Ad Library primarily indexes B2B/commercial solar (ROI, OpEx, 100kW+ rooftops) rather than residential NJ homeowner offers."
+      },
+      {
+        "library": "tiktok",
+        "url": "https://library.tiktok.com/ads/",
+        "query": "site:library.tiktok.com solar",
+        "hits": 1,
+        "nothing_else_found": false,
+        "notes": "Found official TikTok Business case study for Solar Energy Partners using Spark Ads + TikTok Instant Forms (72% lower CPL/CPA vs external web forms)."
+      },
+      {
+        "library": "pinterest",
+        "url": "https://ads.pinterest.com/ads-repository/",
+        "query": "site:ads.pinterest.com/ads-repository solar",
+        "hits": 0,
+        "nothing_else_found": true,
+        "notes": "Dynamic repository not directly indexed; Pinterest solar ads skew toward architectural aesthetics and battery/savings infographics."
+      }
+    ],
+    "successful_ad_examples": [
+      {
+        "advertiser": "NJ Utility-Targeted Solar Lead Gen Advertisers (Market Pattern)",
+        "platform": "Meta (Facebook/Instagram)",
+        "what_worked": "Calling out the specific utility territory ('ATTN PSE&G & JCP&L Customers' / 'Atlantic City Electric Homeowners') alongside a $0-down or Free Roof + Solar bundle hook and an Instant Form qualification quiz (bill >$150/mo, roof age). High-contrast utility bill + rooftop solar visuals outperform generic stock imagery.",
+        "source": "https://doneforyousolar.com/solar-leads/new-jersey/"
+      },
+      {
+        "advertiser": "Marketing 360 Solar Clients (Case Study)",
+        "platform": "Meta (Facebook/Instagram)",
+        "what_worked": "Financial savings and monthly bill relief hooks significantly outperform environmental/'go green' messaging on Meta Lead Forms. Including real installers/homeowners and video formats drives stronger CTR and form completion.",
+        "source": "https://blog.marketing360.com/case-studies/solar-facebook-ads-ad-examples-from-marketing-360/"
+      },
+      {
+        "advertiser": "GetHookd Scaled Solar Meta Ad Framework",
+        "platform": "Meta (Facebook/Instagram)",
+        "what_worked": "20\u201330s video structure: (1) 0\u20133s local utility rate-hike pain hook, (2) installer/roof footage proof, (3) single concrete offer ($0 down / free roof assessment), (4) warranty/trust signal + Meta Instant Form CTA.",
+        "source": "https://www.gethookd.ai/learn/facebook-ads-for-solar-companies-best-examples-strategies/"
+      },
+      {
+        "advertiser": "Solar Energy Partners (TikTok Business Case Study)",
+        "platform": "TikTok (Instant Forms)",
+        "what_worked": "Replacing external landing-page forms with native in-app Instant Forms + qualifying questions cut cost per lead/hire by 72%, validating the Instant Form arm of Simply Solar's A/B test.",
+        "source": "https://ads.tiktok.com/business/en-US/inspiration/solar-energy-partners-tiktok-instant-forms"
+      }
+    ],
+    "industry_copy_angles": [
+      {
+        "angle": "Utility Rate-Shock Protection (Utility-Specific Hook)",
+        "why_it_works": "NJ homeowners just absorbed +17.2% (PSE&G, ACE) to +20.2% (JCP&L) electric bill hikes in June 2025, keeping 2026 bills high (~24\u201326\u00a2/kWh). Naming their exact electric company creates immediate local relevance and urgency without implying utility endorsement.",
+        "application_notes": "Tailor primary text and Instant Form headline to PSE&G, JCP&L, or Atlantic City Electric separately.",
+        "source": "https://www.nj.gov/bpu/newsroom/2025/approved/20250212.html",
+        "durable": true
+      },
+      {
+        "angle": "Free Roof Replacement + Solar Bundle (Feature-to-Benefit / Cost Avoidance)",
+        "why_it_works": "An aging roof is the #1 physical blocker to going solar, and replacing a roof out-of-pocket costs $10k\u2013$20k+. Bundling a free roof replacement ($0 out-of-pocket when approved, up to 50-year warranty) removes both barriers at once.",
+        "application_notes": "Pair with roof reimbursement option for homeowners whose roof is under 10 years old.",
+        "source": "https://greenpowerenergy.com/need-a-new-roof-for-your-nj-house-get-a-free-residential-solar-installation-and-a-roof-heres-how/",
+        "durable": true
+      },
+      {
+        "angle": "$0 Out-of-Pocket via 2026 Third-Party Ownership (Section 48E Value)",
+        "why_it_works": "With the residential Section 25D tax credit expired for 2026 cash/loan purchases, homeowners rely on $0-down TPO/PPA/lease structures where the finance partner passes through the 30% Section 48E credit and NJ SREC-II value as lower monthly energy costs.",
+        "application_notes": "Keep copy plain-spoken ('$0 out of pocket when approved'); avoid tax-code jargon in primary text.",
+        "source": "https://nuwattenergy.com/en/new-jersey/section-48-homeowner-guide",
+        "durable": true
+      },
+      {
+        "angle": "NJ Incentive & Net-Metering Stacking (Value Proof)",
+        "why_it_works": "NJ offers 1:1 full retail net metering on PSE&G, JCP&L, and ACE, plus SuSI/ADI ($77/MWh for 15 years), 6.625% sales tax exemption, and 100% property tax exemption \u2014 giving NJ homeowners unusually strong solar economics.",
+        "application_notes": "Use as supporting bullet points on Instant Form intro cards and website LP.",
+        "source": "https://powerlutions.com/brick/nj-net-metering-2026-utility-comparison/",
+        "durable": true
+      },
+      {
+        "angle": "Single-Source Warranty & Peace of Mind (Risk Reduction)",
+        "why_it_works": "Homeowners fear roof leaks, voided shingle warranties from third-party solar crews, and bankrupt installers. A 25-year system + roof warranty, Energy Production Guarantee, and Rate Protection Guarantee directly neutralize this fear.",
+        "application_notes": "Highlight 25-year combined system + roof coverage and up to 50-year roof warranty when approved.",
+        "source": "https://www.trinitysolar.com/roofing-and-solar/roof-replacement-with-solar-install",
+        "durable": true
+      },
+      {
+        "angle": "30-Second Eligibility Check (Friction-Free Convenience)",
+        "why_it_works": "Positioning the CTA as a fast local qualification check ('See if your PSE&G/JCP&L/ACE home qualifies') lowers perceived commitment and boosts Meta Instant Form completion rates.",
+        "application_notes": "Use utility-specific Instant Form qualifying questions (utility provider, homeowner status, roof age, avg monthly bill).",
+        "source": "https://www.gethookd.ai/learn/facebook-ads-for-solar-companies-best-examples-strategies/",
+        "durable": true
+      }
+    ],
+    "claims_ok": [
+      "Free roof replacement with solar when approved (up to 50-year roof warranty)",
+      "Roof reimbursement if your roof is under 10 years old (when approved)",
+      "$0 out of pocket when approved",
+      "Serving NJ homeowners in PSE&G, JCP&L, and Atlantic City Electric territories",
+      "25-year warranty on system and roof + Energy Production Guarantee + Rate Protection Guarantee",
+      "NJ electric rates rose 17%\u201320% in 2025 and remain elevated \u2014 lock in predictable solar savings",
+      "1:1 net metering with your NJ utility"
+    ],
+    "claims_avoid": [
+      "Do NOT claim a '30% personal federal tax credit (Section 25D)' for cash/loan purchases \u2014 Section 25D expired Dec 31, 2025 (only Section 48E TPO/Lease/PPA applies in 2026)",
+      "Do NOT imply PSE&G, JCP&L, Atlantic City Electric, or the NJ government is sponsoring, endorsing, or running this program (FTC & Meta Ad Review rejection risk \u2014 account already has 2 rejected ads)",
+      "Do NOT mention the 650+ credit score requirement in ad copy or lead form headlines",
+      "Do NOT claim 'zero electric bill' or 'no more electric bill' (mandatory monthly utility connection fees of ~$4.27\u2013$6.75/mo remain)",
+      "Do NOT claim 'no increase in monthly household spend' unless bill-offset math is confirmed",
+      "Do NOT use 'free solar' or 'free roof' without 'when approved' qualification"
+    ],
+    "client_description": "New Jersey homeowners (no renters), age 25+, located in PSE&G (50% budget), JCP&L (25% budget), and Atlantic City Electric (25% budget) service territories who are dealing with rising electric bills and aging roofs. Reach them with utility-specific messaging for Simply Solar's $0 out-of-pocket solar + free roof replacement (or under-10-year roof reimbursement) offer when approved. Credit 650+ is a sales qualifier only and must not appear in ad copy. Utility zip-code lists are pending from the client.",
+    "audience_targeting_details": "Homeowners, age 25+, no renters, in NJ PSE&G, JCP&L, and Atlantic City Electric territories (exact zip lists pending from client). A/B test Meta Instant Forms (all new creative assets) vs. Website Landing Page (mysimplysolar.com/new-jersey-homeowner-programs/).",
+    "audience_packages": [
+      {
+        "name": "PSE&G Homeowners",
+        "rationale": "50% of daily budget ($150/day: $75 Instant Form / $75 Website LP); largest NJ urban/suburban utility territory with +17.2% 2025 BGS rate shock."
+      },
+      {
+        "name": "JCP&L Homeowners",
+        "rationale": "25% of daily budget ($75/day: $37.50 Instant Form / $37.50 Website LP); Central/North/Shore NJ territory with +20.2% 2025 BGS rate shock."
+      },
+      {
+        "name": "Atlantic City Electric Homeowners",
+        "rationale": "25% of daily budget ($75/day: $37.50 Instant Form / $37.50 Website LP); South Jersey territory with +17.2% 2025 BGS rate shock and prior Meta creative history."
+      }
+    ],
+    "channel_recommendations": [
+      {
+        "channel": "Google Search",
+        "suggested_budget": "$150\u2013$200/day incremental (if budget expands beyond $300/day Meta test)",
+        "rationale": "Captures high-intent NJ homeowners actively searching 'PSE&G solar incentives', 'JCP&L net metering', and 'free roof with solar NJ' where Search CVR typically beats cold social.",
+        "source": "https://benchmarks/cpc-cvr.json (home_home_improvement)"
+      },
+      {
+        "channel": "TikTok Instant Forms",
+        "suggested_budget": "$50\u2013$75/day test once Meta utility winners are proven",
+        "rationale": "Short-form 'bill shock' UGC videos paired with native TikTok Instant Forms drove 72% lower CPL in the Solar Energy Partners case study.",
+        "source": "https://ads.tiktok.com/business/en-US/inspiration/solar-energy-partners-tiktok-instant-forms"
+      }
+    ],
+    "non_catalog_targeting_clues": [],
+    "landing_pages": [
+      {
+        "url": "https://mysimplysolar.com/new-jersey-homeowner-programs/",
+        "angle": "Primary NJ homeowner utility & solar/roof programs LP for the Website A/B test arm (Note: direct automated fetch hit Cloudflare browser challenge; indexed via site search).",
+        "form_quality": "strong",
+        "use_now": true,
+        "cpc_lp_suggested": false
+      },
+      {
+        "url": "https://mysimplysolar.com/booking-page/",
+        "angle": "Direct free consultation / quote scheduling form",
+        "form_quality": "strong",
+        "use_now": false,
+        "cpc_lp_suggested": false
+      },
+      {
+        "url": "https://mysimplysolar.com/simply-solar-programs/",
+        "angle": "Free roof replacement / under-10-year roof reimbursement / $12,000 home-improvement credit details",
+        "form_quality": "weak",
+        "use_now": false,
+        "cpc_lp_suggested": false
+      },
+      {
+        "url": "https://mysimplysolar.com/faq/",
+        "angle": "Roof, warranty, and utility connection fee ($3\u2013$7/mo) objection handling",
+        "form_quality": "none",
+        "use_now": false,
+        "cpc_lp_suggested": false
+      }
+    ]
+  },
+  "targeting": {
+    "client_description": "New Jersey homeowners (no renters), age 25+, located in PSE&G (50% budget), JCP&L (25% budget), and Atlantic City Electric (25% budget) service territories who are dealing with rising electric bills and aging roofs. Reach them with utility-specific messaging for Simply Solar's $0 out-of-pocket solar + free roof replacement (or under-10-year roof reimbursement) offer when approved. Utility zip-code lists are pending from the client.",
+    "client_description_table": {
+      "age_range": [
+        "25+"
+      ],
+      "gender": [
+        "All"
+      ],
+      "income": [
+        "Middle to upper-middle income homeowners (Top 10\u201350% US zip-code income tiers)"
+      ],
+      "geo_targets": [
+        "New Jersey \u2014 PSE&G service territory (zip list pending)",
+        "New Jersey \u2014 JCP&L service territory (zip list pending)",
+        "New Jersey \u2014 Atlantic City Electric service territory (zip list pending)"
+      ],
+      "interests_behaviors": [
+        "Homeowners",
+        "Home improvement & DIY",
+        "Home appliances & residential real estate",
+        "Family & household decision-makers"
+      ],
+      "exclusions": [
+        "Renters / non-homeowners",
+        "Out-of-territory New Jersey zip codes / excluded service areas (list pending)",
+        "Recent leads / converters (30 days)"
+      ],
+      "notes": [
+        "Utility-specific budget split: PSE&G (50%), JCP&L (25%), Atlantic City Electric (25%).",
+        "Utility zip-code lists are pending confirmation to finalize territory boundaries.",
+        "A/B testing Meta Instant Forms against Website Landing Page conversions across each utility territory."
+      ]
+    },
+    "geo_needs_confirmation": true,
+    "audience_packages": [
+      {
+        "name": "PSE&G Homeowners",
+        "rationale": "50% of daily budget ($150/day: $75 Instant Form / $75 Website LP); largest NJ urban/suburban utility territory with +17.2% 2025 BGS rate hike."
+      },
+      {
+        "name": "JCP&L Homeowners",
+        "rationale": "25% of daily budget ($75/day: $37.50 Instant Form / $37.50 Website LP); Central/North/Shore NJ territory with +20.2% 2025 BGS rate hike."
+      },
+      {
+        "name": "Atlantic City Electric Homeowners",
+        "rationale": "25% of daily budget ($75/day: $37.50 Instant Form / $37.50 Website LP); South Jersey territory with +17.2% 2025 BGS rate hike and prior Meta creative history."
+      }
+    ],
+    "shared": {
+      "status": "ok",
+      "audiences": [
+        {
+          "name": "PSE&G Homeowners",
+          "age_range": [
+            "25+"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Top 10\u201350% US zip-code income tiers"
+          ],
+          "geo_targets": [
+            "New Jersey \u2014 PSE&G service territory (urban & suburban North and Central NJ; zip list pending)"
+          ],
+          "interests_behaviors": [
+            "Homeowners",
+            "Home improvement & DIY",
+            "Home appliances & real estate",
+            "Parents / household decision-makers"
+          ],
+          "custom_audiences": [
+            "Website Visitors \u2014 NJ Homeowner Programs LP (90 days)",
+            "Facebook & Instagram Page Engagers (90 days)",
+            "Video Viewers 50%+ (90 days)",
+            "Exclude: Past Leads / Converters (30 days)"
+          ],
+          "exclusions": [
+            "Renters / non-homeowners",
+            "Out-of-territory NJ zip codes (list pending)",
+            "Past leads / converters (30 days)"
+          ]
+        },
+        {
+          "name": "JCP&L Homeowners",
+          "age_range": [
+            "25+"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Top 10\u201350% US zip-code income tiers"
+          ],
+          "geo_targets": [
+            "New Jersey \u2014 JCP&L service territory (suburban & rural North, Central, and Shore NJ; zip list pending)"
+          ],
+          "interests_behaviors": [
+            "Homeowners",
+            "Home improvement & DIY",
+            "Home appliances & real estate",
+            "Parents / household decision-makers"
+          ],
+          "custom_audiences": [
+            "Website Visitors \u2014 NJ Homeowner Programs LP (90 days)",
+            "Facebook & Instagram Page Engagers (90 days)",
+            "Video Viewers 50%+ (90 days)",
+            "Exclude: Past Leads / Converters (30 days)"
+          ],
+          "exclusions": [
+            "Renters / non-homeowners",
+            "Out-of-territory NJ zip codes (list pending)",
+            "Past leads / converters (30 days)"
+          ]
+        },
+        {
+          "name": "Atlantic City Electric Homeowners",
+          "age_range": [
+            "25+"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Top 10\u201350% US zip-code income tiers"
+          ],
+          "geo_targets": [
+            "New Jersey \u2014 Atlantic City Electric service territory (Southern NJ; zip list pending)"
+          ],
+          "interests_behaviors": [
+            "Homeowners",
+            "Home improvement & DIY",
+            "Home appliances & real estate",
+            "Parents / household decision-makers"
+          ],
+          "custom_audiences": [
+            "Website Visitors \u2014 NJ Homeowner Programs LP (90 days)",
+            "Facebook & Instagram Page Engagers (90 days)",
+            "Video Viewers 50%+ (90 days)",
+            "Exclude: Past Leads / Converters (30 days)"
+          ],
+          "exclusions": [
+            "Renters / non-homeowners",
+            "Out-of-territory NJ zip codes (list pending)",
+            "Past leads / converters (30 days)"
+          ]
+        }
+      ]
+    },
+    "google": {
+      "status": "skipped"
+    },
+    "meta": {
+      "status": "ok",
+      "audiences": [
+        {
+          "name": "PSE&G Homeowners",
+          "age_range": [
+            {
+              "min": 25,
+              "max": 65,
+              "label": "25\u201365+"
+            }
+          ],
+          "gender": [
+            {
+              "id": 0,
+              "label": "All"
+            }
+          ],
+          "income": [
+            {
+              "id": "demographics/financial/income_top_10-25",
+              "label": "Income (Top 10-25%)"
+            },
+            {
+              "id": "demographics/financial/income_top_25-50",
+              "label": "Income (Top 25-50%)"
+            }
+          ],
+          "geo_targets": [
+            "New Jersey \u2014 PSE&G service territory (zip list pending)"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_home_improvement",
+              "label": "Home and garden (Home improvement)"
+            },
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_diy",
+              "label": "Home and garden (DIY)"
+            },
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_home_appliances",
+              "label": "Home and garden (Home appliances)"
+            },
+            {
+              "id": "interests/business_and_industry/real_estate",
+              "label": "Real estate"
+            },
+            {
+              "id": "demographics/parents/all_parents",
+              "label": "All Parents"
+            }
+          ],
+          "custom_audiences": [
+            "Website Visitors \u2014 NJ Homeowner Programs LP (90 days)",
+            "Facebook & Instagram Page Engagers (90 days)",
+            "Video Viewers 50%+ (90 days)",
+            "Exclude: Past Leads / Converters (30 days)"
+          ],
+          "exclusions": [
+            "Meta detailed-targeting exclusions removed (2025). Narrative: no renters; exclude non-PSE&G NJ zip codes once utility zip list is confirmed; exclude 30-day leads/purchasers via Custom Audience exclusion."
+          ],
+          "suggestions_not_in_catalog": [
+            "Solar / renewable energy as a Meta interest is not in the team pick-list \u2014 using Home improvement + DIY + Home appliances + Real estate + All Parents",
+            "Meta homeownership demographic is not in the catalog \u2014 do not free-type a homeowner ID"
+          ]
+        },
+        {
+          "name": "JCP&L Homeowners",
+          "age_range": [
+            {
+              "min": 25,
+              "max": 65,
+              "label": "25\u201365+"
+            }
+          ],
+          "gender": [
+            {
+              "id": 0,
+              "label": "All"
+            }
+          ],
+          "income": [
+            {
+              "id": "demographics/financial/income_top_10-25",
+              "label": "Income (Top 10-25%)"
+            },
+            {
+              "id": "demographics/financial/income_top_25-50",
+              "label": "Income (Top 25-50%)"
+            }
+          ],
+          "geo_targets": [
+            "New Jersey \u2014 JCP&L service territory (zip list pending)"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_home_improvement",
+              "label": "Home and garden (Home improvement)"
+            },
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_diy",
+              "label": "Home and garden (DIY)"
+            },
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_home_appliances",
+              "label": "Home and garden (Home appliances)"
+            },
+            {
+              "id": "interests/business_and_industry/real_estate",
+              "label": "Real estate"
+            },
+            {
+              "id": "demographics/parents/all_parents",
+              "label": "All Parents"
+            }
+          ],
+          "custom_audiences": [
+            "Website Visitors \u2014 NJ Homeowner Programs LP (90 days)",
+            "Facebook & Instagram Page Engagers (90 days)",
+            "Video Viewers 50%+ (90 days)",
+            "Exclude: Past Leads / Converters (30 days)"
+          ],
+          "exclusions": [
+            "Meta detailed-targeting exclusions removed (2025). Narrative: no renters; exclude non-JCP&L NJ zip codes once utility zip list is confirmed; exclude 30-day leads/purchasers via Custom Audience exclusion."
+          ],
+          "suggestions_not_in_catalog": [
+            "Solar / renewable energy as a Meta interest is not in the team pick-list \u2014 using Home improvement + DIY + Home appliances + Real estate + All Parents",
+            "Meta homeownership demographic is not in the catalog \u2014 do not free-type a homeowner ID"
+          ]
+        },
+        {
+          "name": "Atlantic City Electric Homeowners",
+          "age_range": [
+            {
+              "min": 25,
+              "max": 65,
+              "label": "25\u201365+"
+            }
+          ],
+          "gender": [
+            {
+              "id": 0,
+              "label": "All"
+            }
+          ],
+          "income": [
+            {
+              "id": "demographics/financial/income_top_10-25",
+              "label": "Income (Top 10-25%)"
+            },
+            {
+              "id": "demographics/financial/income_top_25-50",
+              "label": "Income (Top 25-50%)"
+            }
+          ],
+          "geo_targets": [
+            "New Jersey \u2014 Atlantic City Electric service territory (zip list pending)"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_home_improvement",
+              "label": "Home and garden (Home improvement)"
+            },
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_diy",
+              "label": "Home and garden (DIY)"
+            },
+            {
+              "id": "interests/hobbies_and_activities/home_and_garden_home_appliances",
+              "label": "Home and garden (Home appliances)"
+            },
+            {
+              "id": "interests/business_and_industry/real_estate",
+              "label": "Real estate"
+            },
+            {
+              "id": "demographics/parents/all_parents",
+              "label": "All Parents"
+            }
+          ],
+          "custom_audiences": [
+            "Website Visitors \u2014 NJ Homeowner Programs LP (90 days)",
+            "Facebook & Instagram Page Engagers (90 days)",
+            "Video Viewers 50%+ (90 days)",
+            "Exclude: Past Leads / Converters (30 days)"
+          ],
+          "exclusions": [
+            "Meta detailed-targeting exclusions removed (2025). Narrative: no renters; exclude non-Atlantic City Electric NJ zip codes once utility zip list is confirmed; exclude 30-day leads/purchasers via Custom Audience exclusion."
+          ],
+          "suggestions_not_in_catalog": [
+            "Solar / renewable energy as a Meta interest is not in the team pick-list \u2014 using Home improvement + DIY + Home appliances + Real estate + All Parents",
+            "Meta homeownership demographic is not in the catalog \u2014 do not free-type a homeowner ID"
+          ]
+        }
+      ]
+    },
+    "youtube_content": {
+      "status": "skipped"
+    },
+    "linkedin": {
+      "status": "skipped"
+    },
+    "lsa": {
+      "status": "skipped"
+    },
+    "tiktok": {
+      "status": "skipped"
+    }
+  },
+  "copy": {
+    "cta_label": "Learn More / Get Quote",
+    "landing_page_notes": "Website arms use the New Jersey homeowner programs page. Instant Form arms submit native Meta forms with a website CTA on the completion screen. Simply Solar is independent of the named utilities.",
+    "fixed": {
+      "status": "skipped",
+      "variants": []
+    },
+    "mads": {
+      "ad_sets": [
+        {
+          "name": "MAds | Leads | PSE&G | Form",
+          "unit_heading": "MAds | Leads | PSE&G | Form",
+          "live_doc_tab": "MAds | Leads | PSE&G | Form",
+          "audience": "PSE&G Homeowners",
+          "destination": "Instant Form",
+          "landing_page": null,
+          "instant_form_name": "Simply Solar | PSE&G Solar & Roof Check",
+          "primary_text": [
+            {
+              "text": "Winter snow puts an aging roof under a heavy load. Simply Solar can pair a new roof with solar for your home in PSE&G territory, including a free roof replacement when approved. Tap the form to see what fits."
+            },
+            {
+              "text": "Your electric bill keeps climbing while your roof keeps aging. Homeowners in PSE&G territory can handle both in one conversation: a new roof bundled with solar, with $0 out-of-pocket when approved. Fill out the quick form and let's get your home ready!"
+            },
+            {
+              "text": "Already replaced your roof? If it is under 10 years old, homeowners in PSE&G territory may qualify for a roof reimbursement check with solar, when approved. That could mean meaningful relief this winter. Share a few details to explore your options."
+            },
+            {
+              "text": "Heavy snow puts real weight on an older roof. With winter weather here, homeowners across PSE&G territory are checking whether a new roof with solar makes sense. Simply Solar can include a free roof replacement when approved. Share a few details and see your options."
+            },
+            {
+              "text": "Solar should feel exciting, not complicated. Simply Solar helps PSE&G-area homeowners plan a roof and solar project in one place, with $0 out-of-pocket solar when approved. Answer a few quick questions and our team will reach out with your options. Let's go!"
+            },
+            {
+              "text": "Holiday budgets are already stretched, and your roof cannot wait. Simply Solar can explore $0 out-of-pocket solar and a free roof replacement, when approved, for homes in PSE&G territory. Fill out the quick form now and get your personal review started."
+            },
+            {
+              "text": "Protect your home this winter with a roof built to handle what the season brings. Simply Solar backs eligible PSE&G territory roof and solar projects with a 25-year solar system and roof warranty. Share your details and we will follow up with next steps!"
+            }
+          ],
+          "headlines": [
+            {
+              "text": "PSE&G Solar + New Roof"
+            },
+            {
+              "text": "Winter-Ready Roof + Solar"
+            },
+            {
+              "text": "Free Roof When Approved"
+            },
+            {
+              "text": "$0 Out-of-Pocket Solar"
+            },
+            {
+              "text": "PSE&G Homeowners: Act Now"
+            },
+            {
+              "text": "Beat the Snow with Solar"
+            },
+            {
+              "text": "PSE&G Roof Review Today"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Free roof when approved"
+            },
+            {
+              "text": "$0 out-of-pocket when approved"
+            },
+            {
+              "text": "Reimbursement when approved"
+            },
+            {
+              "text": "Beat winter snow loads"
+            },
+            {
+              "text": "Quick form, fast follow-up"
+            },
+            {
+              "text": "Get your personal review"
+            },
+            {
+              "text": "Protect your home this winter"
+            }
+          ],
+          "cta": "GET_QUOTE"
+        },
+        {
+          "name": "MAds | Leads | PSE&G | Website",
+          "unit_heading": "MAds | Leads | PSE&G | Website",
+          "live_doc_tab": "MAds | Leads | PSE&G | Website",
+          "audience": "PSE&G Homeowners",
+          "destination": "Website LP",
+          "landing_page": "https://mysimplysolar.com/new-jersey-homeowner-programs/",
+          "instant_form_name": null,
+          "primary_text": [
+            {
+              "text": "Winter snow is no time to gamble on an aging roof. Homeowners in PSE&G territory can visit Simply Solar's New Jersey homeowner page to see how a roof replacement may pair with solar, including a free roof replacement when approved. Check it out today!"
+            },
+            {
+              "text": "Power bills are up and the roof is getting older. Simply Solar's New Jersey homeowner page shows homeowners in PSE&G territory how solar and roof options can work together, with $0 out-of-pocket solar when approved. Take a quick look and request your review."
+            },
+            {
+              "text": "Got a roof under 10 years old? Homeowners in PSE&G territory may qualify for a roof reimbursement check with solar, when approved. Visit the New Jersey homeowner page to see how it works and what it could mean for your home this winter."
+            },
+            {
+              "text": "Heavy snow puts real weight on your roof, so now is a smart time to plan. Simply Solar's New Jersey homeowner page explains how a free roof replacement, when approved, can bundle with solar for PSE&G-area homes. Explore the options today!"
+            },
+            {
+              "text": "Get excited about what solar can do for your home. Visit Simply Solar's New Jersey homeowner page to see the roof and solar options built for PSE&G territory homeowners. Compare your options and request a personal review today."
+            },
+            {
+              "text": "Picture a new roof and solar on your home with $0 out-of-pocket when approved. Homeowners in PSE&G territory can explore that path on Simply Solar's New Jersey page, then request a conversation about roof and electric needs. Start your winter upgrade now!"
+            },
+            {
+              "text": "Feel confident before you commit. Simply Solar's 25-year solar system and roof warranty covers eligible projects for homes in PSE&G territory. Visit the New Jersey homeowner page to review the details and request your personalized review."
+            }
+          ],
+          "headlines": [
+            {
+              "text": "See Your PSE&G Roof Options"
+            },
+            {
+              "text": "Roof Reimbursement, If Approved"
+            },
+            {
+              "text": "NJ Homeowner Solar Page"
+            },
+            {
+              "text": "Storm-Ready Roof + Solar"
+            },
+            {
+              "text": "PSE&G Solar Review Online"
+            },
+            {
+              "text": "$0 Out-of-Pocket When Approved"
+            },
+            {
+              "text": "25-Yr Warranty, Eligible Projects"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "See the NJ homeowner page"
+            },
+            {
+              "text": "Compare roof + solar options"
+            },
+            {
+              "text": "$0 out-of-pocket when approved"
+            },
+            {
+              "text": "Free roof when approved"
+            },
+            {
+              "text": "Reimbursement when approved"
+            },
+            {
+              "text": "Request a personal review"
+            },
+            {
+              "text": "25-yr warranty, when eligible"
+            }
+          ],
+          "cta": "LEARN_MORE"
+        },
+        {
+          "name": "MAds | Leads | JCP&L | Form",
+          "unit_heading": "MAds | Leads | JCP&L | Form",
+          "live_doc_tab": "MAds | Leads | JCP&L | Form",
+          "audience": "JCP&L Homeowners",
+          "destination": "Instant Form",
+          "landing_page": null,
+          "instant_form_name": "Simply Solar | JCP&L Solar & Roof Check",
+          "primary_text": [
+            {
+              "text": "Winter snow puts an aging roof under a heavy load. Simply Solar can pair a new roof with solar for your home in JCP&L territory, including a free roof replacement when approved. Tap the form to see what fits."
+            },
+            {
+              "text": "Your electric bill keeps climbing while your roof keeps aging. Homeowners in JCP&L territory can handle both in one conversation: a new roof bundled with solar, with $0 out-of-pocket when approved. Fill out the quick form and let's get your home ready!"
+            },
+            {
+              "text": "Already replaced your roof? If it is under 10 years old, homeowners in JCP&L territory may qualify for a roof reimbursement check with solar, when approved. That could mean meaningful relief this winter. Share a few details to explore your options."
+            },
+            {
+              "text": "Heavy snow puts real weight on an older roof. With winter weather here, homeowners across JCP&L territory are checking whether a new roof with solar makes sense. Simply Solar can include a free roof replacement when approved. Share a few details and see your options."
+            },
+            {
+              "text": "Solar should feel exciting, not complicated. Simply Solar helps JCP&L-area homeowners plan a roof and solar project in one place, with $0 out-of-pocket solar when approved. Answer a few quick questions and our team will reach out with your options. Let's go!"
+            },
+            {
+              "text": "Holiday budgets are already stretched, and your roof cannot wait. Simply Solar can explore $0 out-of-pocket solar and a free roof replacement, when approved, for homes in JCP&L territory. Fill out the quick form now and get your personal review started."
+            },
+            {
+              "text": "Protect your home this winter with a roof built to handle what the season brings. Simply Solar backs eligible JCP&L territory roof and solar projects with a 25-year solar system and roof warranty. Share your details and we will follow up with next steps!"
+            }
+          ],
+          "headlines": [
+            {
+              "text": "JCP&L Solar + New Roof"
+            },
+            {
+              "text": "Winter-Ready Roof + Solar"
+            },
+            {
+              "text": "Free Roof When Approved"
+            },
+            {
+              "text": "$0 Out-of-Pocket Solar"
+            },
+            {
+              "text": "JCP&L Homeowners: Act Now"
+            },
+            {
+              "text": "Beat the Snow with Solar"
+            },
+            {
+              "text": "JCP&L Roof Review Today"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Free roof when approved"
+            },
+            {
+              "text": "$0 out-of-pocket when approved"
+            },
+            {
+              "text": "Reimbursement when approved"
+            },
+            {
+              "text": "Beat winter snow loads"
+            },
+            {
+              "text": "Quick form, fast follow-up"
+            },
+            {
+              "text": "Get your personal review"
+            },
+            {
+              "text": "Protect your home this winter"
+            }
+          ],
+          "cta": "GET_QUOTE"
+        },
+        {
+          "name": "MAds | Leads | JCP&L | Website",
+          "unit_heading": "MAds | Leads | JCP&L | Website",
+          "live_doc_tab": "MAds | Leads | JCP&L | Website",
+          "audience": "JCP&L Homeowners",
+          "destination": "Website LP",
+          "landing_page": "https://mysimplysolar.com/new-jersey-homeowner-programs/",
+          "instant_form_name": null,
+          "primary_text": [
+            {
+              "text": "Winter snow is no time to gamble on an aging roof. Homeowners in JCP&L territory can visit Simply Solar's New Jersey homeowner page to see how a roof replacement may pair with solar, including a free roof replacement when approved. Check it out today!"
+            },
+            {
+              "text": "Power bills are up and the roof is getting older. Simply Solar's New Jersey homeowner page shows homeowners in JCP&L territory how solar and roof options can work together, with $0 out-of-pocket solar when approved. Take a quick look and request your review."
+            },
+            {
+              "text": "Got a roof under 10 years old? Homeowners in JCP&L territory may qualify for a roof reimbursement check with solar, when approved. Visit the New Jersey homeowner page to see how it works and what it could mean for your home this winter."
+            },
+            {
+              "text": "Heavy snow puts real weight on your roof, so now is a smart time to plan. Simply Solar's New Jersey homeowner page explains how a free roof replacement, when approved, can bundle with solar for JCP&L-area homes. Explore the options today!"
+            },
+            {
+              "text": "Get excited about what solar can do for your home. Visit Simply Solar's New Jersey homeowner page to see the roof and solar options built for JCP&L territory homeowners. Compare your options and request a personal review today."
+            },
+            {
+              "text": "Picture a new roof and solar on your home with $0 out-of-pocket when approved. Homeowners in JCP&L territory can explore that path on Simply Solar's New Jersey page, then request a conversation about roof and electric needs. Start your winter upgrade now!"
+            },
+            {
+              "text": "Feel confident before you commit. Simply Solar's 25-year solar system and roof warranty covers eligible projects for homes in JCP&L territory. Visit the New Jersey homeowner page to review the details and request your personalized review."
+            }
+          ],
+          "headlines": [
+            {
+              "text": "See Your JCP&L Roof Options"
+            },
+            {
+              "text": "Roof Reimbursement, If Approved"
+            },
+            {
+              "text": "NJ Homeowner Solar Page"
+            },
+            {
+              "text": "Storm-Ready Roof + Solar"
+            },
+            {
+              "text": "JCP&L Solar Review Online"
+            },
+            {
+              "text": "$0 Out-of-Pocket When Approved"
+            },
+            {
+              "text": "25-Yr Warranty, Eligible Projects"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "See the NJ homeowner page"
+            },
+            {
+              "text": "Compare roof + solar options"
+            },
+            {
+              "text": "$0 out-of-pocket when approved"
+            },
+            {
+              "text": "Free roof when approved"
+            },
+            {
+              "text": "Reimbursement when approved"
+            },
+            {
+              "text": "Request a personal review"
+            },
+            {
+              "text": "25-yr warranty, when eligible"
+            }
+          ],
+          "cta": "LEARN_MORE"
+        },
+        {
+          "name": "MAds | Leads | Atlantic City Electric | Form",
+          "unit_heading": "MAds | Leads | Atlantic City Electric | Form",
+          "live_doc_tab": "MAds | Leads | Atlantic City Electric | Form",
+          "audience": "Atlantic City Electric Homeowners",
+          "destination": "Instant Form",
+          "landing_page": null,
+          "instant_form_name": "Simply Solar | Atlantic City Electric Solar & Roof Check",
+          "primary_text": [
+            {
+              "text": "Winter snow puts an aging roof under a heavy load. Simply Solar can pair a new roof with solar for your home in Atlantic City Electric territory, including a free roof replacement when approved. Tap the form to see what fits."
+            },
+            {
+              "text": "Your electric bill keeps climbing while your roof keeps aging. Homeowners in Atlantic City Electric territory can handle both in one conversation: a new roof bundled with solar, with $0 out-of-pocket when approved. Fill out the quick form and let's get your home ready!"
+            },
+            {
+              "text": "Already replaced your roof? If it is under 10 years old, homeowners in Atlantic City Electric territory may qualify for a roof reimbursement check with solar, when approved. That could mean meaningful relief this winter. Share a few details to explore your options."
+            },
+            {
+              "text": "Heavy snow puts real weight on an older roof. With winter weather here, homeowners across Atlantic City Electric territory are checking whether a new roof with solar makes sense. Simply Solar can include a free roof replacement when approved. Share a few details and see your options."
+            },
+            {
+              "text": "Solar should feel exciting, not complicated. Simply Solar helps Atlantic City Electric-area homeowners plan a roof and solar project in one place, with $0 out-of-pocket solar when approved. Answer a few quick questions and our team will reach out with your options. Let's go!"
+            },
+            {
+              "text": "Holiday budgets are already stretched, and your roof cannot wait. Simply Solar can explore $0 out-of-pocket solar and a free roof replacement, when approved, for homes in Atlantic City Electric territory. Fill out the quick form now and get your personal review started."
+            },
+            {
+              "text": "Protect your home this winter with a roof built to handle what the season brings. Simply Solar backs eligible Atlantic City Electric territory roof and solar projects with a 25-year solar system and roof warranty. Share your details and we will follow up with next steps!"
+            }
+          ],
+          "headlines": [
+            {
+              "text": "ACE Solar + New Roof"
+            },
+            {
+              "text": "Winter-Ready Roof + Solar"
+            },
+            {
+              "text": "Free Roof When Approved"
+            },
+            {
+              "text": "$0 Out-of-Pocket Solar"
+            },
+            {
+              "text": "ACE Homeowners: Act Now"
+            },
+            {
+              "text": "Beat the Snow with Solar"
+            },
+            {
+              "text": "ACE Roof Review Today"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Free roof when approved"
+            },
+            {
+              "text": "$0 out-of-pocket when approved"
+            },
+            {
+              "text": "Reimbursement when approved"
+            },
+            {
+              "text": "Beat winter snow loads"
+            },
+            {
+              "text": "Quick form, fast follow-up"
+            },
+            {
+              "text": "Get your personal review"
+            },
+            {
+              "text": "Protect your home this winter"
+            }
+          ],
+          "cta": "GET_QUOTE"
+        },
+        {
+          "name": "MAds | Leads | Atlantic City Electric | Website",
+          "unit_heading": "MAds | Leads | Atlantic City Electric | Website",
+          "live_doc_tab": "MAds | Leads | Atlantic City Electric | Website",
+          "audience": "Atlantic City Electric Homeowners",
+          "destination": "Website LP",
+          "landing_page": "https://mysimplysolar.com/new-jersey-homeowner-programs/",
+          "instant_form_name": null,
+          "primary_text": [
+            {
+              "text": "Winter snow is no time to gamble on an aging roof. Homeowners in Atlantic City Electric territory can visit Simply Solar's New Jersey homeowner page to see how a roof replacement may pair with solar, including a free roof replacement when approved. Check it out today!"
+            },
+            {
+              "text": "Power bills are up and the roof is getting older. Simply Solar's New Jersey homeowner page shows homeowners in Atlantic City Electric territory how solar and roof options can work together, with $0 out-of-pocket solar when approved. Take a quick look and request your review."
+            },
+            {
+              "text": "Got a roof under 10 years old? Homeowners in Atlantic City Electric territory may qualify for a roof reimbursement check with solar, when approved. Visit the New Jersey homeowner page to see how it works and what it could mean for your home this winter."
+            },
+            {
+              "text": "Heavy snow puts real weight on your roof, so now is a smart time to plan. Simply Solar's New Jersey homeowner page explains how a free roof replacement, when approved, can bundle with solar for Atlantic City Electric-area homes. Explore the options today!"
+            },
+            {
+              "text": "Get excited about what solar can do for your home. Visit Simply Solar's New Jersey homeowner page to see the roof and solar options built for Atlantic City Electric territory homeowners. Compare your options and request a personal review today."
+            },
+            {
+              "text": "Picture a new roof and solar on your home with $0 out-of-pocket when approved. Homeowners in Atlantic City Electric territory can explore that path on Simply Solar's New Jersey page, then request a conversation about roof and electric needs. Start your winter upgrade now!"
+            },
+            {
+              "text": "Feel confident before you commit. Simply Solar's 25-year solar system and roof warranty covers eligible projects for homes in Atlantic City Electric territory. Visit the New Jersey homeowner page to review the details and request your personalized review."
+            }
+          ],
+          "headlines": [
+            {
+              "text": "See Your ACE Roof Options"
+            },
+            {
+              "text": "Roof Reimbursement, If Approved"
+            },
+            {
+              "text": "NJ Homeowner Solar Page"
+            },
+            {
+              "text": "Storm-Ready Roof + Solar"
+            },
+            {
+              "text": "ACE Solar Review Online"
+            },
+            {
+              "text": "$0 Out-of-Pocket When Approved"
+            },
+            {
+              "text": "25-Yr Warranty, Eligible Projects"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "See the NJ homeowner page"
+            },
+            {
+              "text": "Compare roof + solar options"
+            },
+            {
+              "text": "$0 out-of-pocket when approved"
+            },
+            {
+              "text": "Free roof when approved"
+            },
+            {
+              "text": "Reimbursement when approved"
+            },
+            {
+              "text": "Request a personal review"
+            },
+            {
+              "text": "25-yr warranty, when eligible"
+            }
+          ],
+          "cta": "LEARN_MORE"
+        }
+      ]
+    },
+    "lead_forms": [
+      {
+        "utility": "PSE&G",
+        "audience": "PSE&G Homeowners",
+        "form_name": "Simply Solar | PSE&G Solar & Roof Check",
+        "intro": {
+          "headline": "Winter-Ready Roof + Solar: PSE&G Homes",
+          "body": "Heavy snow is hard on an aging roof. Simply Solar is an independent solar company, not affiliated with or endorsed by your electric utility. Share a few details for a personalized review of roof and solar options for your New Jersey home. A free roof replacement or $0 out-of-pocket solar may be available when approved.",
+          "bullets": [
+            "Get winter-ready with a roof and solar review.",
+            "Ask about roof reimbursement if your roof is under 10 years old, when approved.",
+            "Our team will follow up with your next steps."
+          ]
+        },
+        "questions": [
+          {
+            "label": "Full name",
+            "type": "FULL_NAME",
+            "required": true
+          },
+          {
+            "label": "Phone number",
+            "type": "PHONE_NUMBER",
+            "required": true
+          },
+          {
+            "label": "Email address",
+            "type": "EMAIL",
+            "required": true
+          },
+          {
+            "label": "Street address",
+            "type": "STREET_ADDRESS",
+            "required": true
+          },
+          {
+            "label": "ZIP code",
+            "type": "ZIP_CODE",
+            "required": true
+          },
+          {
+            "label": "Do you own the home at this address?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "required": true
+          },
+          {
+            "label": "Is PSE&G your electric company at this address?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "Yes",
+              "No",
+              "Not sure"
+            ],
+            "required": true
+          },
+          {
+            "label": "How old is your roof?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "Under 10 years",
+              "10\u201320 years",
+              "Over 20 years",
+              "Not sure"
+            ],
+            "required": true
+          },
+          {
+            "label": "How would you describe your roof?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "In good condition",
+              "May need repairs",
+              "May need replacement",
+              "Not sure"
+            ],
+            "required": true
+          }
+        ],
+        "privacy_policy": {
+          "link_text": "Simply Solar Privacy Policy",
+          "url": "https://mysimplysolar.com/privacy-policy/"
+        },
+        "completion": {
+          "headline": "Thanks \u2014 your review is on its way",
+          "description": "Simply Solar will review the details for your PSE&G-area home and contact you about possible roof and solar options this winter. Approval and offer availability are determined after review.",
+          "cta": "Visit Website",
+          "cta_url": "https://mysimplysolar.com/new-jersey-homeowner-programs/"
+        }
+      },
+      {
+        "utility": "JCP&L",
+        "audience": "JCP&L Homeowners",
+        "form_name": "Simply Solar | JCP&L Solar & Roof Check",
+        "intro": {
+          "headline": "Winter-Ready Roof + Solar: JCP&L Homes",
+          "body": "Heavy snow is hard on an aging roof. Simply Solar is an independent solar company, not affiliated with or endorsed by your electric utility. Share a few details for a personalized review of roof and solar options for your New Jersey home. A free roof replacement or $0 out-of-pocket solar may be available when approved.",
+          "bullets": [
+            "Get winter-ready with a roof and solar review.",
+            "Ask about roof reimbursement if your roof is under 10 years old, when approved.",
+            "Our team will follow up with your next steps."
+          ]
+        },
+        "questions": [
+          {
+            "label": "Full name",
+            "type": "FULL_NAME",
+            "required": true
+          },
+          {
+            "label": "Phone number",
+            "type": "PHONE_NUMBER",
+            "required": true
+          },
+          {
+            "label": "Email address",
+            "type": "EMAIL",
+            "required": true
+          },
+          {
+            "label": "Street address",
+            "type": "STREET_ADDRESS",
+            "required": true
+          },
+          {
+            "label": "ZIP code",
+            "type": "ZIP_CODE",
+            "required": true
+          },
+          {
+            "label": "Do you own the home at this address?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "required": true
+          },
+          {
+            "label": "Is JCP&L your electric company at this address?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "Yes",
+              "No",
+              "Not sure"
+            ],
+            "required": true
+          },
+          {
+            "label": "How old is your roof?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "Under 10 years",
+              "10\u201320 years",
+              "Over 20 years",
+              "Not sure"
+            ],
+            "required": true
+          },
+          {
+            "label": "How would you describe your roof?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "In good condition",
+              "May need repairs",
+              "May need replacement",
+              "Not sure"
+            ],
+            "required": true
+          }
+        ],
+        "privacy_policy": {
+          "link_text": "Simply Solar Privacy Policy",
+          "url": "https://mysimplysolar.com/privacy-policy/"
+        },
+        "completion": {
+          "headline": "Thanks \u2014 your review is on its way",
+          "description": "Simply Solar will review the details for your JCP&L-area home and contact you about possible roof and solar options this winter. Approval and offer availability are determined after review.",
+          "cta": "Visit Website",
+          "cta_url": "https://mysimplysolar.com/new-jersey-homeowner-programs/"
+        }
+      },
+      {
+        "utility": "Atlantic City Electric",
+        "audience": "Atlantic City Electric Homeowners",
+        "form_name": "Simply Solar | Atlantic City Electric Solar & Roof Check",
+        "intro": {
+          "headline": "Winter-Ready Roof + Solar: Atlantic City Electric Homes",
+          "body": "Heavy snow is hard on an aging roof. Simply Solar is an independent solar company, not affiliated with or endorsed by your electric utility. Share a few details for a personalized review of roof and solar options for your New Jersey home. A free roof replacement or $0 out-of-pocket solar may be available when approved.",
+          "bullets": [
+            "Get winter-ready with a roof and solar review.",
+            "Ask about roof reimbursement if your roof is under 10 years old, when approved.",
+            "Our team will follow up with your next steps."
+          ]
+        },
+        "questions": [
+          {
+            "label": "Full name",
+            "type": "FULL_NAME",
+            "required": true
+          },
+          {
+            "label": "Phone number",
+            "type": "PHONE_NUMBER",
+            "required": true
+          },
+          {
+            "label": "Email address",
+            "type": "EMAIL",
+            "required": true
+          },
+          {
+            "label": "Street address",
+            "type": "STREET_ADDRESS",
+            "required": true
+          },
+          {
+            "label": "ZIP code",
+            "type": "ZIP_CODE",
+            "required": true
+          },
+          {
+            "label": "Do you own the home at this address?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "required": true
+          },
+          {
+            "label": "Is Atlantic City Electric your electric company at this address?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "Yes",
+              "No",
+              "Not sure"
+            ],
+            "required": true
+          },
+          {
+            "label": "How old is your roof?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "Under 10 years",
+              "10\u201320 years",
+              "Over 20 years",
+              "Not sure"
+            ],
+            "required": true
+          },
+          {
+            "label": "How would you describe your roof?",
+            "type": "MULTIPLE_CHOICE",
+            "options": [
+              "In good condition",
+              "May need repairs",
+              "May need replacement",
+              "Not sure"
+            ],
+            "required": true
+          }
+        ],
+        "privacy_policy": {
+          "link_text": "Simply Solar Privacy Policy",
+          "url": "https://mysimplysolar.com/privacy-policy/"
+        },
+        "completion": {
+          "headline": "Thanks \u2014 your review is on its way",
+          "description": "Simply Solar will review the details for your Atlantic City Electric-area home and contact you about possible roof and solar options this winter. Approval and offer availability are determined after review.",
+          "cta": "Visit Website",
+          "cta_url": "https://mysimplysolar.com/new-jersey-homeowner-programs/"
+        }
+      }
+    ],
+    "gads": {
+      "status": "skipped"
+    },
+    "youtube": {
+      "status": "skipped"
+    },
+    "ab_schedule": [
+      {
+        "title": "Week 0 | PSE&G Homeowners | Form vs Website",
+        "description": "Launch MAds | Leads | PSE&G | Form with \u201cWinter snow puts an aging roof under a heavy load. Simply Solar can pair a new roof with solar for your home in PSE&G territory, including a free roof replacement when approved. Tap the form to see what fits.\u201d against MAds | Leads | PSE&G | Website with \u201cWinter snow is no time to gamble on an aging roof. Homeowners in PSE&G territory can visit Simply Solar's New Jersey homeowner page to see how a roof replacement may pair with solar, including a free roof replacement when approved. Check it out today!\u201d. Keep audience, utility-territory targeting, daily budget split, launch timing and offer fixed; compare qualified cost per lead and contact rate. This tests the full form/creative vs website/creative bundles, not destination in isolation."
+      },
+      {
+        "title": "Week 2 | PSE&G Homeowners | bill-relief versus roof-need",
+        "description": "Keep the Week 0 winning destination and creative bundle for PSE&G Homeowners. If MAds | Leads | PSE&G | Form is the Week 0 winning arm, test \u201cYour electric bill keeps climbing while your roof keeps aging. Homeowners in PSE&G territory can handle both in one conversation: a new roof bundled with solar, with $0 out-of-pocket when approved. Fill out the quick form and let's get your home ready!\u201d against \u201cHeavy snow puts real weight on an older roof. With winter weather here, homeowners across PSE&G territory are checking whether a new roof with solar makes sense. Simply Solar can include a free roof replacement when approved. Share a few details and see your options.\u201d in that arm; If MAds | Leads | PSE&G | Website is the Week 0 winning arm, test \u201cPower bills are up and the roof is getting older. Simply Solar's New Jersey homeowner page shows homeowners in PSE&G territory how solar and roof options can work together, with $0 out-of-pocket solar when approved. Take a quick look and request your review.\u201d against \u201cHeavy snow puts real weight on your roof, so now is a smart time to plan. Simply Solar's New Jersey homeowner page explains how a free roof replacement, when approved, can bundle with solar for PSE&G-area homes. Explore the options today!\u201d in that arm. Change only primary text; keep landing page or Instant Form, audience, utility geo, creative, CTA and budget fixed. Choose the winner by qualified cost per lead with contact rate as a quality check."
+      },
+      {
+        "title": "Week 4 | PSE&G Homeowners | roof reimbursement versus warranty",
+        "description": "Keep the Week 2 winning destination and copy for PSE&G Homeowners as the control. If MAds | Leads | PSE&G | Form is the Week 0 winning arm, test \u201cAlready replaced your roof? If it is under 10 years old, homeowners in PSE&G territory may qualify for a roof reimbursement check with solar, when approved. That could mean meaningful relief this winter. Share a few details to explore your options.\u201d against \u201cProtect your home this winter with a roof built to handle what the season brings. Simply Solar backs eligible PSE&G territory roof and solar projects with a 25-year solar system and roof warranty. Share your details and we will follow up with next steps!\u201d in that arm; If MAds | Leads | PSE&G | Website is the Week 0 winning arm, test \u201cGot a roof under 10 years old? Homeowners in PSE&G territory may qualify for a roof reimbursement check with solar, when approved. Visit the New Jersey homeowner page to see how it works and what it could mean for your home this winter.\u201d against \u201cFeel confident before you commit. Simply Solar's 25-year solar system and roof warranty covers eligible projects for homes in PSE&G territory. Visit the New Jersey homeowner page to review the details and request your personalized review.\u201d in that arm. Change only primary text; keep landing page or Instant Form, audience, utility geo, creative, CTA and budget fixed. Choose the winner by qualified cost per lead with contact rate as a quality check."
+      },
+      {
+        "title": "Week 0 | JCP&L Homeowners | Form vs Website",
+        "description": "Launch MAds | Leads | JCP&L | Form with \u201cWinter snow puts an aging roof under a heavy load. Simply Solar can pair a new roof with solar for your home in JCP&L territory, including a free roof replacement when approved. Tap the form to see what fits.\u201d against MAds | Leads | JCP&L | Website with \u201cWinter snow is no time to gamble on an aging roof. Homeowners in JCP&L territory can visit Simply Solar's New Jersey homeowner page to see how a roof replacement may pair with solar, including a free roof replacement when approved. Check it out today!\u201d. Keep audience, utility-territory targeting, daily budget split, launch timing and offer fixed; compare qualified cost per lead and contact rate. This tests the full form/creative vs website/creative bundles, not destination in isolation."
+      },
+      {
+        "title": "Week 2 | JCP&L Homeowners | bill-relief versus roof-need",
+        "description": "Keep the Week 0 winning destination and creative bundle for JCP&L Homeowners. If MAds | Leads | JCP&L | Form is the Week 0 winning arm, test \u201cYour electric bill keeps climbing while your roof keeps aging. Homeowners in JCP&L territory can handle both in one conversation: a new roof bundled with solar, with $0 out-of-pocket when approved. Fill out the quick form and let's get your home ready!\u201d against \u201cHeavy snow puts real weight on an older roof. With winter weather here, homeowners across JCP&L territory are checking whether a new roof with solar makes sense. Simply Solar can include a free roof replacement when approved. Share a few details and see your options.\u201d in that arm; If MAds | Leads | JCP&L | Website is the Week 0 winning arm, test \u201cPower bills are up and the roof is getting older. Simply Solar's New Jersey homeowner page shows homeowners in JCP&L territory how solar and roof options can work together, with $0 out-of-pocket solar when approved. Take a quick look and request your review.\u201d against \u201cHeavy snow puts real weight on your roof, so now is a smart time to plan. Simply Solar's New Jersey homeowner page explains how a free roof replacement, when approved, can bundle with solar for JCP&L-area homes. Explore the options today!\u201d in that arm. Change only primary text; keep landing page or Instant Form, audience, utility geo, creative, CTA and budget fixed. Choose the winner by qualified cost per lead with contact rate as a quality check."
+      },
+      {
+        "title": "Week 4 | JCP&L Homeowners | roof reimbursement versus warranty",
+        "description": "Keep the Week 2 winning destination and copy for JCP&L Homeowners as the control. If MAds | Leads | JCP&L | Form is the Week 0 winning arm, test \u201cAlready replaced your roof? If it is under 10 years old, homeowners in JCP&L territory may qualify for a roof reimbursement check with solar, when approved. That could mean meaningful relief this winter. Share a few details to explore your options.\u201d against \u201cProtect your home this winter with a roof built to handle what the season brings. Simply Solar backs eligible JCP&L territory roof and solar projects with a 25-year solar system and roof warranty. Share your details and we will follow up with next steps!\u201d in that arm; If MAds | Leads | JCP&L | Website is the Week 0 winning arm, test \u201cGot a roof under 10 years old? Homeowners in JCP&L territory may qualify for a roof reimbursement check with solar, when approved. Visit the New Jersey homeowner page to see how it works and what it could mean for your home this winter.\u201d against \u201cFeel confident before you commit. Simply Solar's 25-year solar system and roof warranty covers eligible projects for homes in JCP&L territory. Visit the New Jersey homeowner page to review the details and request your personalized review.\u201d in that arm. Change only primary text; keep landing page or Instant Form, audience, utility geo, creative, CTA and budget fixed. Choose the winner by qualified cost per lead with contact rate as a quality check."
+      },
+      {
+        "title": "Week 0 | Atlantic City Electric Homeowners | Form vs Website",
+        "description": "Launch MAds | Leads | Atlantic City Electric | Form with \u201cWinter snow puts an aging roof under a heavy load. Simply Solar can pair a new roof with solar for your home in Atlantic City Electric territory, including a free roof replacement when approved. Tap the form to see what fits.\u201d against MAds | Leads | Atlantic City Electric | Website with \u201cWinter snow is no time to gamble on an aging roof. Homeowners in Atlantic City Electric territory can visit Simply Solar's New Jersey homeowner page to see how a roof replacement may pair with solar, including a free roof replacement when approved. Check it out today!\u201d. Keep audience, utility-territory targeting, daily budget split, launch timing and offer fixed; compare qualified cost per lead and contact rate. This tests the full form/creative vs website/creative bundles, not destination in isolation."
+      },
+      {
+        "title": "Week 2 | Atlantic City Electric Homeowners | bill-relief versus roof-need",
+        "description": "Keep the Week 0 winning destination and creative bundle for Atlantic City Electric Homeowners. If MAds | Leads | Atlantic City Electric | Form is the Week 0 winning arm, test \u201cYour electric bill keeps climbing while your roof keeps aging. Homeowners in Atlantic City Electric territory can handle both in one conversation: a new roof bundled with solar, with $0 out-of-pocket when approved. Fill out the quick form and let's get your home ready!\u201d against \u201cHeavy snow puts real weight on an older roof. With winter weather here, homeowners across Atlantic City Electric territory are checking whether a new roof with solar makes sense. Simply Solar can include a free roof replacement when approved. Share a few details and see your options.\u201d in that arm; If MAds | Leads | Atlantic City Electric | Website is the Week 0 winning arm, test \u201cPower bills are up and the roof is getting older. Simply Solar's New Jersey homeowner page shows homeowners in Atlantic City Electric territory how solar and roof options can work together, with $0 out-of-pocket solar when approved. Take a quick look and request your review.\u201d against \u201cHeavy snow puts real weight on your roof, so now is a smart time to plan. Simply Solar's New Jersey homeowner page explains how a free roof replacement, when approved, can bundle with solar for Atlantic City Electric-area homes. Explore the options today!\u201d in that arm. Change only primary text; keep landing page or Instant Form, audience, utility geo, creative, CTA and budget fixed. Choose the winner by qualified cost per lead with contact rate as a quality check."
+      },
+      {
+        "title": "Week 4 | Atlantic City Electric Homeowners | roof reimbursement versus warranty",
+        "description": "Keep the Week 2 winning destination and copy for Atlantic City Electric Homeowners as the control. If MAds | Leads | Atlantic City Electric | Form is the Week 0 winning arm, test \u201cAlready replaced your roof? If it is under 10 years old, homeowners in Atlantic City Electric territory may qualify for a roof reimbursement check with solar, when approved. That could mean meaningful relief this winter. Share a few details to explore your options.\u201d against \u201cProtect your home this winter with a roof built to handle what the season brings. Simply Solar backs eligible Atlantic City Electric territory roof and solar projects with a 25-year solar system and roof warranty. Share your details and we will follow up with next steps!\u201d in that arm; If MAds | Leads | Atlantic City Electric | Website is the Week 0 winning arm, test \u201cGot a roof under 10 years old? Homeowners in Atlantic City Electric territory may qualify for a roof reimbursement check with solar, when approved. Visit the New Jersey homeowner page to see how it works and what it could mean for your home this winter.\u201d against \u201cFeel confident before you commit. Simply Solar's 25-year solar system and roof warranty covers eligible projects for homes in Atlantic City Electric territory. Visit the New Jersey homeowner page to review the details and request your personalized review.\u201d in that arm. Change only primary text; keep landing page or Instant Form, audience, utility geo, creative, CTA and budget fixed. Choose the winner by qualified cost per lead with contact rate as a quality check."
+      }
+    ]
+  },
+  "budget": {
+    "status": "ok",
+    "client_slug": "simply-solar",
+    "flight_slug": "electric-company-specific",
+    "currency": "USD",
+    "period": "daily",
+    "historic_account_metrics": {
+      "platform": "meta_leads",
+      "ad_account_id": "1150042562669852",
+      "window": "45 days ending 2026-11-29",
+      "source": "/Users/mitchellclarke/.openclaw/workspaces/ads-janitor/runs/2026-11-29-1009-audit.json",
+      "spend_usd": 14131.3,
+      "impressions": 296290,
+      "clicks": 6568,
+      "conversions_leads": 223,
+      "cpc": 2.15,
+      "cvr": 0.034,
+      "cpl": 63.37,
+      "fallback_benchmark_ref": "meta_leads/home_home_improvement/2025",
+      "fallback_benchmark_cpc": 2.23,
+      "fallback_benchmark_cvr": 0.0522
+    },
+    "utility_ab_split_summary": {
+      "PSEG": "50% ($150/day at Good: $75/day Instant Form / $75/day Website LP)",
+      "JCPL": "25% ($75/day at Good: $37.50/day Instant Form / $37.50/day Website LP)",
+      "Atlantic_City_Electric": "25% ($75/day at Good: $37.50/day Instant Form / $37.50/day Website LP)"
+    },
+    "tiers": [
+      {
+        "name": "Good",
+        "suggested_ad_spend": 300,
+        "daily_spend_display": "$300/day",
+        "monthly_pacing_30d": 9000,
+        "estimated_cpc": 2.15,
+        "estimated_clicks": 139.5,
+        "estimated_conversions": 4.7,
+        "implied_cpl": 63.37,
+        "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+        "lines": [
+          {
+            "platform": "Meta Leads",
+            "campaign": "NJ Electric Company Specific \u2014 PSE&G Homeowners (50%)",
+            "share_pct": 50,
+            "daily_spend": 150,
+            "ab_split": {
+              "instant_form_daily": 75,
+              "website_lp_daily": 75
+            },
+            "cpc": 2.15,
+            "cvr": 0.034,
+            "implied_cpl": 63.37,
+            "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+            "formula": "clicks = daily_spend / cpc ($150.00 / $2.15); conversions = clicks * cvr (69.77 * 0.0340)",
+            "estimated_clicks": 69.8,
+            "estimated_conversions": 2.4
+          },
+          {
+            "platform": "Meta Leads",
+            "campaign": "NJ Electric Company Specific \u2014 JCP&L Homeowners (25%)",
+            "share_pct": 25,
+            "daily_spend": 75,
+            "ab_split": {
+              "instant_form_daily": 37.5,
+              "website_lp_daily": 37.5
+            },
+            "cpc": 2.15,
+            "cvr": 0.034,
+            "implied_cpl": 63.37,
+            "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+            "formula": "clicks = daily_spend / cpc ($75.00 / $2.15); conversions = clicks * cvr (34.88 * 0.0340)",
+            "estimated_clicks": 34.9,
+            "estimated_conversions": 1.2
+          },
+          {
+            "platform": "Meta Leads",
+            "campaign": "NJ Electric Company Specific \u2014 Atlantic City Electric Homeowners (25%)",
+            "share_pct": 25,
+            "daily_spend": 75,
+            "ab_split": {
+              "instant_form_daily": 37.5,
+              "website_lp_daily": 37.5
+            },
+            "cpc": 2.15,
+            "cvr": 0.034,
+            "implied_cpl": 63.37,
+            "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+            "formula": "clicks = daily_spend / cpc ($75.00 / $2.15); conversions = clicks * cvr (34.88 * 0.0340)",
+            "estimated_clicks": 34.9,
+            "estimated_conversions": 1.2
+          }
+        ]
+      },
+      {
+        "name": "Better",
+        "suggested_ad_spend": 325,
+        "daily_spend_display": "$325/day",
+        "monthly_pacing_30d": 9750,
+        "estimated_cpc": 2.15,
+        "estimated_clicks": 151.2,
+        "estimated_conversions": 5.1,
+        "implied_cpl": 63.37,
+        "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+        "lines": [
+          {
+            "platform": "Meta Leads",
+            "campaign": "NJ Electric Company Specific \u2014 PSE&G Homeowners (50%)",
+            "share_pct": 50,
+            "daily_spend": 162.5,
+            "ab_split": {
+              "instant_form_daily": 81.25,
+              "website_lp_daily": 81.25
+            },
+            "cpc": 2.15,
+            "cvr": 0.034,
+            "implied_cpl": 63.37,
+            "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+            "formula": "clicks = daily_spend / cpc ($162.50 / $2.15); conversions = clicks * cvr (75.58 * 0.0340)",
+            "estimated_clicks": 75.6,
+            "estimated_conversions": 2.6
+          },
+          {
+            "platform": "Meta Leads",
+            "campaign": "NJ Electric Company Specific \u2014 JCP&L Homeowners (25%)",
+            "share_pct": 25,
+            "daily_spend": 81.25,
+            "ab_split": {
+              "instant_form_daily": 40.63,
+              "website_lp_daily": 40.62
+            },
+            "cpc": 2.15,
+            "cvr": 0.034,
+            "implied_cpl": 63.37,
+            "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+            "formula": "clicks = daily_spend / cpc ($81.25 / $2.15); conversions = clicks * cvr (37.79 * 0.0340)",
+            "estimated_clicks": 37.8,
+            "estimated_conversions": 1.3
+          },
+          {
+            "platform": "Meta Leads",
+            "campaign": "NJ Electric Company Specific \u2014 Atlantic City Electric Homeowners (25%)",
+            "share_pct": 25,
+            "daily_spend": 81.25,
+            "ab_split": {
+              "instant_form_daily": 40.63,
+              "website_lp_daily": 40.62
+            },
+            "cpc": 2.15,
+            "cvr": 0.034,
+            "implied_cpl": 63.37,
+            "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+            "formula": "clicks = daily_spend / cpc ($81.25 / $2.15); conversions = clicks * cvr (37.79 * 0.0340)",
+            "estimated_clicks": 37.8,
+            "estimated_conversions": 1.3
+          }
+        ]
+      },
+      {
+        "name": "Best",
+        "suggested_ad_spend": 350,
+        "daily_spend_display": "$350/day",
+        "monthly_pacing_30d": 10500,
+        "estimated_cpc": 2.15,
+        "estimated_clicks": 162.8,
+        "estimated_conversions": 5.5,
+        "implied_cpl": 63.37,
+        "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+        "lines": [
+          {
+            "platform": "Meta Leads",
+            "campaign": "NJ Electric Company Specific \u2014 PSE&G Homeowners (50%)",
+            "share_pct": 50,
+            "daily_spend": 175,
+            "ab_split": {
+              "instant_form_daily": 87.5,
+              "website_lp_daily": 87.5
+            },
+            "cpc": 2.15,
+            "cvr": 0.034,
+            "implied_cpl": 63.37,
+            "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+            "formula": "clicks = daily_spend / cpc ($175.00 / $2.15); conversions = clicks * cvr (81.40 * 0.0340)",
+            "estimated_clicks": 81.4,
+            "estimated_conversions": 2.8
+          },
+          {
+            "platform": "Meta Leads",
+            "campaign": "NJ Electric Company Specific \u2014 JCP&L Homeowners (25%)",
+            "share_pct": 25,
+            "daily_spend": 87.5,
+            "ab_split": {
+              "instant_form_daily": 43.75,
+              "website_lp_daily": 43.75
+            },
+            "cpc": 2.15,
+            "cvr": 0.034,
+            "implied_cpl": 63.37,
+            "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+            "formula": "clicks = daily_spend / cpc ($87.50 / $2.15); conversions = clicks * cvr (40.70 * 0.0340)",
+            "estimated_clicks": 40.7,
+            "estimated_conversions": 1.4
+          },
+          {
+            "platform": "Meta Leads",
+            "campaign": "NJ Electric Company Specific \u2014 Atlantic City Electric Homeowners (25%)",
+            "share_pct": 25,
+            "daily_spend": 87.5,
+            "ab_split": {
+              "instant_form_daily": 43.75,
+              "website_lp_daily": 43.75
+            },
+            "cpc": 2.15,
+            "cvr": 0.034,
+            "implied_cpl": 63.37,
+            "benchmark_ref": "meta_ads_account/1150042562669852/45d_ending_2026-11-29",
+            "formula": "clicks = daily_spend / cpc ($87.50 / $2.15); conversions = clicks * cvr (40.70 * 0.0340)",
+            "estimated_clicks": 40.7,
+            "estimated_conversions": 1.4
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Budget tiers use the Campaign Brief daily spend range ($300-$350/day): Good = $300/day (min), Better = $325/day (midpoint), Best = $350/day (max).",
+      "CPC ($2.15), CVR (3.40%), and implied CPL ($63.37) come from Simply Solar's historic Meta Ad Account 1150042562669852 45-day snapshot ending 2026-11-29 ($14,131.30 spend, 6,568 clicks, 223 leads), per research.json.",
+      "Directional industry benchmark fallback (benchmarks/cpc-cvr.json -> meta_leads/home_home_improvement/2025) is $2.23 CPC and 5.22% CVR; historic account data supersedes the generic benchmark.",
+      "Campaign Brief target CPL is $30-$40 (3 leads = 1 sale, >4x ROAS). At the historic $63.37 CPL, utility-specific creative + dedicated NJ electric company Lead Forms + LP A/B testing must improve CVR toward ~5.4%-7.2% (or lower CPC) to hit the $30-$40 CPL goal.",
+      "Each utility campaign splits budget 50/50 between the Instant Form arm (all new assets) and the Website Landing Page arm (https://mysimplysolar.com/new-jersey-homeowner-programs/)."
+    ]
+  },
+  "recommendations": [
+    {
+      "channel": "Google Search",
+      "suggested_budget": "$150\u2013$200/day incremental (if budget expands beyond $300/day Meta test)",
+      "rationale": "Captures high-intent NJ homeowners actively searching 'PSE&G solar incentives', 'JCP&L net metering', and 'free roof with solar NJ' where Search CVR typically beats cold social.",
+      "source": "https://benchmarks/cpc-cvr.json (home_home_improvement)"
+    },
+    {
+      "channel": "TikTok Instant Forms",
+      "suggested_budget": "$50\u2013$75/day test once Meta utility winners are proven",
+      "rationale": "Short-form 'bill shock' UGC videos paired with native TikTok Instant Forms drove 72% lower CPL in the Solar Energy Partners case study.",
+      "source": "https://ads.tiktok.com/business/en-US/inspiration/solar-energy-partners-tiktok-instant-forms"
+    }
+  ]
+}

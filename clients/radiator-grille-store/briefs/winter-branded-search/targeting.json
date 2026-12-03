@@ -1,0 +1,304 @@
+{
+  "client_description": "Enthusiast owners of modern sports cars, performance coupes, and luxury performance vehicles equipped with large, low-slung front intake apertures\u2014specifically Porsche (911/992/991/981/987, 718 Boxster & Cayman, GT3/GT4, Macan, Cayenne), Chevrolet Corvette C8 (Stingray, Z06, E-Ray, ZR1), BMW M models (M2 G87, M3, M4, M5, X3M/X4M), Lamborghini Hurac\u00e1n, and Mercedes-AMG. Reaching US-based performance drivers seeking authentic, vehicle-specific protective radiator and intake grille mesh directly from Radiator Grille Store to shield delicate cooling packs from winter road salt, highway gravel, and track debris with easy, no-bumper-removal DIY installation.",
+  "client_description_table": {
+    "age_range": [
+      "25\u201365+ (core enthusiast sports car and performance vehicle owners)"
+    ],
+    "gender": [
+      "All genders"
+    ],
+    "income": [
+      "Affluent sports car and performance vehicle owners with disposable income for premium automotive enhancements, track days, and preventative vehicle preservation (typically Top 10%\u201330% household income)"
+    ],
+    "geo_targets": [
+      "United States (Nationwide eCommerce delivery across all 50 states)"
+    ],
+    "interests_behaviors": [
+      "Owners and enthusiasts of high-performance and luxury sports vehicles (Porsche 911, 718 Boxster/Cayman, GT3/GT4, Macan, Cayenne; Chevrolet Corvette C8 Stingray, Z06, E-Ray; BMW M2, M3, M4, M5, X3M; Mercedes-AMG GT; Lamborghini Hurac\u00e1n)",
+      "Automotive aftermarket performance parts buyers and DIY garage installers",
+      "Sports car track day, Driver Education (DE), autocross, and sports car club members (Porsche Club of America, Corvette Club, BMW CCA)",
+      "Drivers seeking preventative front-end protection against rock chips, road gravel, corrosive winter salt brine, leaves, and track rubber damage to vulnerable low-mounted radiators, oil coolers, and AC condensers"
+    ],
+    "exclusions": [
+      "Commercial diesel fleet vehicles, heavy industrial machinery, and non-performance commuter economy cars",
+      "Wholesale-only collision body repair salvage yards"
+    ],
+    "notes": [
+      "Official Radiator Grille Store genuine OEM-style protective mesh intake screens and radiator guards.",
+      "Engineered for vehicle-specific contoured fitments with straightforward DIY installation requiring no front bumper removal on most models.",
+      "Defends against catastrophic dealership radiator and AC condenser puncture repair bills exceeding $1,600+.",
+      "Powder-coated aluminum and UV-resistant materials rigorously tested over 10+ years across track and severe winter conditions with zero cooling airflow restriction.",
+      "Primary call to action: Protect Your Ride."
+    ]
+  },
+  "audience_packages": [
+    {
+      "name": "High-Intent Branded Searchers",
+      "rationale": "Direct branded search campaign ($25/day budget) targeting bottom-funnel vehicle owners actively searching for Radiator Grille Store by name, RGS model fitments, and official product installation instructions."
+    }
+  ],
+  "shared": {
+    "status": "skipped"
+  },
+  "google": {
+    "status": "ok",
+    "campaign_types": {
+      "search": true,
+      "pmax": false,
+      "dgen": false,
+      "youtube": false
+    },
+    "search": {
+      "status": "ok",
+      "ad_groups": [
+        "High-Intent Branded Searchers"
+      ],
+      "note": "Branded Search campaign ($25/day) targeting high-intent brand queries. Audience demographics, affinity segments, and in-market segments applied in Observation mode for bid adjustments and qualified enthusiast observation. Custom segments (Search History Seed and Browsing History Seed) define qualified intent parameters."
+    },
+    "pmax": {
+      "status": "skipped",
+      "reason": "Performance Max is not on this flight."
+    },
+    "dgen": {
+      "status": "skipped",
+      "reason": "Demand Gen is not on this flight."
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YouTube is not on this flight."
+    },
+    "audiences": [
+      {
+        "name": "High-Intent Branded Searchers",
+        "campaign_types": [
+          "search"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55\u201364"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          },
+          {
+            "id": "AGE_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41\u201350%"
+          },
+          {
+            "id": "INCOME_RANGE_0_50",
+            "label": "Lower 50%"
+          },
+          {
+            "id": "INCOME_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "geo_targets": [
+          "United States"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "in_market/autos_vehicles/auto_parts_accessories",
+            "label": "Auto Parts & Accessories"
+          },
+          {
+            "id": "in_market/autos_vehicles/motor_vehicles_by_type_sports_cars",
+            "label": "Motor Vehicles by Type (Sports Cars)"
+          },
+          {
+            "id": "in_market/autos_vehicles/motor_vehicles_by_type_luxury_vehicles",
+            "label": "Motor Vehicles by Type (Luxury Vehicles)"
+          },
+          {
+            "id": "in_market/autos_vehicles/motor_vehicles_by_brand_bmw",
+            "label": "Motor Vehicles by Brand (BMW)"
+          },
+          {
+            "id": "in_market/autos_vehicles/motor_vehicles_by_brand_chevrolet",
+            "label": "Motor Vehicles by Brand (Chevrolet)"
+          },
+          {
+            "id": "affinity/vehicles_transportation/auto_enthusiasts",
+            "label": "Auto Enthusiasts"
+          },
+          {
+            "id": "affinity/vehicles_transportation/performance_luxury_vehicle_enthusiasts",
+            "label": "Performance & Luxury Vehicle Enthusiasts"
+          },
+          {
+            "id": "affinity/shoppers/luxury_shoppers",
+            "label": "Luxury Shoppers"
+          }
+        ],
+        "custom_audiences": [
+          "Targeting Setting: Observation Only (No reach restriction \u2014 siphons 100% of branded search queries even from outside the audience)",
+          "Website Remarketing: All Visitors (Past 90 Days)",
+          "Cart & Checkout Abandoners: Unconverted Shoppers (Past 30 Days)",
+          "Past Purchasers: Customer Match List",
+          "Vehicle Fitment Page Browsers: Porsche, Corvette & BMW Hub Viewers"
+        ],
+        "search_history_seed": [
+          "radiator grille store",
+          "radiator grille store coupons",
+          "radiator grille store reviews",
+          "radiator grille store installation",
+          "rgs radiator grilles",
+          "rgs front grilles",
+          "radiator grill store porsche",
+          "radiator grille store porsche 911",
+          "radiator grille store 992",
+          "radiator grille store 991",
+          "radiator grille store 718",
+          "radiator grille store cayman",
+          "radiator grille store boxster",
+          "radiator grille store gt4",
+          "radiator grille store gt3",
+          "radiator grille store macan",
+          "radiator grille store corvette",
+          "radiator grille store c8",
+          "radiator grille store corvette c8",
+          "radiator grille store c8 z06",
+          "radiator grille store c8 stingray",
+          "radiator grille store bmw m2",
+          "radiator grille store bmw g87",
+          "radiator grille store intake screen",
+          "porsche front radiator mesh screen",
+          "porsche 992 front intake mesh",
+          "porsche 718 cayman radiator guard",
+          "porsche 991 radiator protection grilles",
+          "corvette c8 front radiator grille guards",
+          "corvette c8 front bumper mesh screens",
+          "c8 z06 intake radiator protection",
+          "bmw g87 m2 radiator protection screen",
+          "bmw m2 front bumper air intake mesh",
+          "front radiator rock guard mesh",
+          "ac condenser protective wire mesh car",
+          "sports car front bumper rock screen",
+          "no bumper removal radiator grilles",
+          "zunsport mesh grilles porsche",
+          "zunsport corvette c8 outer grille",
+          "scrape armor c8 radiator guards",
+          "scrape armor porsche radiator protection",
+          "rennline radiator protection screens 911",
+          "rennline front bumper mesh kit",
+          "custom car grilles c8 corvette mesh",
+          "paragon performance c8 front grill guards",
+          "cargraphic radiator protection screen porsche",
+          "porsche condenser replacement cost rock damage",
+          "corvette c8 punctured radiator repair cost",
+          "protect car radiator from road rocks",
+          "winter road salt front radiator protection mesh",
+          "prevent rock damage car ac condenser",
+          "diy radiator mesh grille installation"
+        ],
+        "browsing_history_seed": [
+          "https://www.zunsport.com/en/porsche-grilles",
+          "https://www.zunsport.com/en/chevrolet-grilles",
+          "https://us.zunsport.com/",
+          "https://www.scrapearmor.com/collections/radiator-guards",
+          "https://www.scrapearmor.com/products/corvette-c8-radiator-guards",
+          "https://www.rennline.com/exterior/radiator-protection-screens/",
+          "https://www.customcargrilles.com/Corvette-C8-Grilles.asp",
+          "https://paragonperf.com/c8-corvette-front-radiator-grille-guards.html",
+          "https://www.cargraphic.de/en/your-vehicle/for-porsche/",
+          "https://www.pelicanparts.com/Porsche/index-SC.htm",
+          "https://www.suncoastparts.com/",
+          "https://rennlist.com/forums/992/",
+          "https://rennlist.com/forums/718-gts-4-0-gt4-gt4-rs-spyder-and-spyder-rs-256/",
+          "https://www.corvetteforum.com/forums/c8-general-discussion-180/",
+          "https://g87.bimmerpost.com/forums/forumdisplay.php?f=934",
+          "https://www.midenginecorvetteforum.com/forum/mid-engine-corvettes/c8-corvette-general-discussion",
+          "https://www.planet-9.com/",
+          "https://fvd.net/us-en/",
+          "https://www.bimmerworld.com/",
+          "https://www.turnermotorsport.com/",
+          "https://www.ecstuning.com/",
+          "https://www.fcpeuro.com/",
+          "https://www.pca.org/",
+          "https://apexraceparts.com/",
+          "https://ind-distribution.com/"
+        ],
+        "exclusions": [
+          "Heavy truck and diesel engine fleet parts",
+          "Universal hardware store chicken wire"
+        ],
+        "targeting_mode": "Observation",
+        "targeting_setting": "Observation Only"
+      }
+    ]
+  },
+  "meta": {
+    "status": "skipped",
+    "reason": "Meta is off for this flight. Mitchell confirmed Google Ads Branded Search only."
+  },
+  "youtube_content": {
+    "status": "skipped",
+    "topics": [],
+    "placements": [],
+    "video_keywords": [],
+    "nothing_else_found": false,
+    "flag": ""
+  },
+  "linkedin": {
+    "status": "skipped",
+    "reason": "LinkedIn is off for this flight."
+  },
+  "lsa": {
+    "status": "skipped",
+    "reason": "LSA is off for this flight."
+  },
+  "tiktok": {
+    "status": "skipped",
+    "reason": "TikTok is off for this flight."
+  }
+}

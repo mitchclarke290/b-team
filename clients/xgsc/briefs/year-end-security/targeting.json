@@ -1,0 +1,634 @@
+{
+  "client_slug": "xgsc",
+  "flight_slug": "year-end-security",
+  "geo_needs_confirmation": false,
+  "special_ad_category": "NONE",
+  "client_description": "Business owners, founders, CEOs, and key IT/operations decision-makers of small to medium-sized businesses (1\u201310 employees, scaling up to 50) aged 40\u201360 located in the Winnipeg (60%) and Calgary (40%) metropolitan areas. These leaders are preparing their 2027 corporate IT budgets, navigating strict cyber insurance renewal mandates, and seeking enterprise-grade security clarity without administrative disruption or internal system intrusion.",
+  "client_description_table": {
+    "age_range": [
+      "40\u201360 (core SMB executive demographic)"
+    ],
+    "gender": [
+      "All genders (business owners, founders, and IT decision-makers)"
+    ],
+    "income": [
+      "Commercial B2B budget decision-makers across SMB revenue tiers ($1M\u2013$15M+ annual turnover)"
+    ],
+    "geo_targets": [
+      "Winnipeg Census Metropolitan Area (60% weight, 35-mile radius around downtown Winnipeg, MB)",
+      "Calgary Census Metropolitan Area (40% weight, 35-mile radius around downtown Calgary, AB)"
+    ],
+    "interests_behaviors": [
+      "SMB business owners, founders, CEOs, managing partners, and IT/operations decision-makers",
+      "Companies preparing 2027 corporate IT and cybersecurity capital budgets",
+      "Organizations undergoing annual cyber insurance policy underwriting and risk assessments",
+      "Businesses seeking external penetration testing, vulnerability auditing, and reliable local technology support"
+    ],
+    "exclusions": [
+      "Consumers seeking residential PC repair or home virus removal",
+      "National/enterprise corporations (>250 employees) with dedicated in-house red teams",
+      "Excluded service areas outside greater Winnipeg and Calgary metropolitan delivery corridors"
+    ],
+    "notes": [
+      "Offer: Free Year-End Penetration Testing & Security Risk Assessment with 60 Days of Free Technology Support Trial Partnership.",
+      "Zero disruption: external public-domain and attack-surface evaluation requiring no internal system access or credentials.",
+      "Tailored to satisfy strict Canadian cyber insurance underwriter compliance mandates and establish 2027 IT budget clarity.",
+      "Primary call to action: Assess Your Security Risks Before 2027."
+    ]
+  },
+  "audience_packages": [
+    {
+      "name": "SMB Business Owners & Founders",
+      "display_name": "SMB Business Owners & Founders",
+      "rationale": "Primary executive decision-makers (owners, founders, CEOs, managing partners) aged 40\u201360 who hold budget authority, evaluate cyber risk liability, and approve IT service partnerships."
+    },
+    {
+      "name": "IT & Operations Decision-Makers",
+      "display_name": "IT & Operations Decision-Makers",
+      "rationale": "Technical and operational leads (IT managers, operations directors, office administrators) at companies with 10\u201350 employees who require independent penetration testing validation to satisfy cyber insurance underwriter mandates and executive audits."
+    }
+  ],
+  "shared": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "SMB Business Owners & Founders",
+        "display_name": "SMB Business Owners & Founders"
+      },
+      {
+        "name": "IT & Operations Decision-Makers",
+        "display_name": "IT & Operations Decision-Makers"
+      }
+    ]
+  },
+  "google": {
+    "status": "ok",
+    "campaign_types": {
+      "search": true,
+      "pmax": true,
+      "dgen": false,
+      "youtube": false
+    },
+    "pmax": {
+      "status": "ok",
+      "asset_groups": [
+        {
+          "asset_group": "SMB Business Owners & Founders",
+          "audience_package": "SMB Business Owners & Founders",
+          "note": "Audience signals are guidance, not a hard cap. Uses small employer detailed demographics, business technology in-market, business professional affinities, and high-intent Search/Browsing history seeds."
+        },
+        {
+          "asset_group": "IT & Operations Decision-Makers",
+          "audience_package": "IT & Operations Decision-Makers",
+          "note": "Audience signals targeting technical leadership, tech industry demographics, antivirus & security in-market segments, and security research browsing seeds."
+        }
+      ]
+    },
+    "search": {
+      "status": "ok",
+      "ad_groups": [
+        "SMB Business Owners & Founders",
+        "IT & Operations Decision-Makers"
+      ],
+      "note": "Demographics and audience segments applied in Observation mode for bidding adjustments and query qualification."
+    },
+    "audiences": [
+      {
+        "name": "SMB Business Owners & Founders",
+        "display_name": "SMB Business Owners & Founders",
+        "campaign_types": [
+          "search",
+          "pmax"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55\u201364"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "geo_targets": [
+          "Winnipeg, MB (35-mile radius around downtown Winnipeg)",
+          "Calgary, AB (35-mile radius around downtown Calgary)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "detailed_demographics/employment_primarily_search_network/company_size_small_employer_1-249_employees",
+            "label": "Company Size: Small Employer (1-249 employees)"
+          },
+          {
+            "id": "in_market/business_services/business_technology_enterprise_software",
+            "label": "Business Technology (Enterprise Software)"
+          },
+          {
+            "id": "in_market/business_services/business_financial_services_commercial_lending",
+            "label": "Business Financial Services (Commercial Lending)"
+          },
+          {
+            "id": "in_market/software/antivirus_security",
+            "label": "Antivirus & Security"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/business_professionals",
+            "label": "Business Professionals"
+          },
+          {
+            "id": "affinity/news_politics/avid_business_news_readers",
+            "label": "Avid Business News Readers"
+          }
+        ],
+        "custom_audiences": [
+          "Website Visitors (All Visitors - Past 90 Days)",
+          "Security Assessment Landing Page Visitors (Past 180 Days)",
+          "Contact & Consultation Page Engagers (Past 180 Days)",
+          "Customer List / Lead Match (Past Inquiries)"
+        ],
+        "exclusions": [
+          "Converted Assessment Leads (Past 180 Days)",
+          "Existing Contracted Support Clients",
+          "Careers & Job Seeker Page Visitors"
+        ],
+        "search_history_seed": [
+          "penetration testing services winnipeg",
+          "penetration testing companies calgary",
+          "business cybersecurity assessment manitoba",
+          "cyber security audit calgary alberta",
+          "external vulnerability assessment winnipeg",
+          "cybersecurity risk assessment for small business",
+          "small business network security audit winnipeg",
+          "network penetration testing cost calgary",
+          "commercial it security evaluation manitoba",
+          "ransomware risk assessment calgary",
+          "business data breach prevention winnipeg",
+          "ethical hacking services for smb calgary",
+          "outsourced it security consultant winnipeg",
+          "cyber defense audit for business calgary",
+          "cyber insurance penetration testing requirements canada",
+          "cyber insurance security audit checklist alberta",
+          "mandatory penetration testing for cyber insurance",
+          "cyber insurance underwriting audit winnipeg",
+          "qualify for cyber insurance policy small business",
+          "prevent cyber insurance claim denial",
+          "canadian cyber insurance compliance requirements",
+          "cyber liability insurance risk assessment",
+          "underwriter cybersecurity requirements canada",
+          "2027 it budget planning checklist smb",
+          "how much should small business spend on cybersecurity",
+          "smb cybersecurity budget template 2027",
+          "reduce it support costs small business winnipeg",
+          "it spending priorities for small business 2027",
+          "eliminating unnecessary it overhead",
+          "fractional ciso budget planning alberta",
+          "strategic it planning for business owners",
+          "small business it support winnipeg",
+          "managed it services calgary alberta",
+          "local it support company winnipeg downtown",
+          "business it technology partner calgary",
+          "fast response it helpdesk winnipeg",
+          "outsourced tech support for small business calgary",
+          "best it service provider winnipeg grain exchange",
+          "business network support grain exchange winnipeg",
+          "365 technologies winnipeg alternative",
+          "avenir it winnipeg it support",
+          "constant c technology group winnipeg",
+          "teckpath calgary penetration testing",
+          "403tech calgary it services",
+          "gam tech alberta managed it",
+          "packetlabs penetration testing cost canada",
+          "f12 net it support calgary",
+          "maverickstech calgary security audit",
+          "wbm technologies managed it western canada",
+          "epic information solutions winnipeg",
+          "powerland it services winnipeg"
+        ],
+        "browsing_history_seed": [
+          "https://www.packetlabs.net/annual-state-of-pentesting-report/",
+          "https://www.cyber.gc.ca/en/guidance/baseline-cyber-security-controls-small-and-medium-organizations",
+          "https://www.365tech.ca/",
+          "https://avenir.ca/",
+          "https://teckpath.com/penetration-testing/",
+          "https://403tech.com/",
+          "https://gamtech.ca/",
+          "https://f12.net/locations/manitoba/",
+          "https://f12.net/locations/calgary/",
+          "https://maverickstech.ca/services/calgary-penetration-testing/",
+          "https://sageisg.com/services/penetration-testing",
+          "https://wbm.ca/services/managed-it-services/",
+          "https://www.cloudtango.net/msp/Winnipeg/",
+          "https://www.cloudtango.net/msp/Calgary/",
+          "https://clutch.co/ca/it-services/msp/winnipeg",
+          "https://themanifest.com/ca/cybersecurity/companies/calgary",
+          "https://www.cfib-fcei.ca/en/tools-resources/cybersecurity-small-business",
+          "https://winnipeg-chamber.com/",
+          "https://www.calgarychamber.com/",
+          "https://www.insurancebusinessmag.com/ca/news/cyber/cyber-insurance-requirements-canada-451234.aspx",
+          "https://www.getcybersafe.gc.ca/en/resources/cyber-security-guide-small-and-medium-businesses",
+          "https://www.investwinnipeg.com/",
+          "https://www.calgaryeconomicdevelopment.com/",
+          "https://mspcompanies.us/managed-it-services/ourcio",
+          "https://www.crest-approved.org/accredited-companies/",
+          "https://www.ibc.ca/commercial/risk-management/cyber-risk",
+          "https://www.itworldcanada.com/category/security"
+        ],
+        "suggestions_not_in_catalog": []
+      },
+      {
+        "name": "IT & Operations Decision-Makers",
+        "display_name": "IT & Operations Decision-Makers",
+        "campaign_types": [
+          "search",
+          "pmax"
+        ],
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55\u201364"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "geo_targets": [
+          "Winnipeg, MB (35-mile radius around downtown Winnipeg)",
+          "Calgary, AB (35-mile radius around downtown Calgary)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "detailed_demographics/employment_primarily_search_network/industry_technology",
+            "label": "Industry: Technology"
+          },
+          {
+            "id": "detailed_demographics/employment_primarily_search_network/company_size_small_employer_1-249_employees",
+            "label": "Company Size: Small Employer (1-249 employees)"
+          },
+          {
+            "id": "in_market/software/antivirus_security",
+            "label": "Antivirus & Security"
+          },
+          {
+            "id": "in_market/business_services/business_technology_enterprise_software",
+            "label": "Business Technology (Enterprise Software)"
+          },
+          {
+            "id": "in_market/employment/it_technical_jobs",
+            "label": "IT & Technical Jobs"
+          },
+          {
+            "id": "in_market/business_services/business_technology_web_hosting",
+            "label": "Business Technology (Web Hosting)"
+          },
+          {
+            "id": "affinity/technology/technophiles",
+            "label": "Technophiles"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/business_professionals",
+            "label": "Business Professionals"
+          }
+        ],
+        "custom_audiences": [
+          "Website Visitors (All Visitors - Past 90 Days)",
+          "Security Assessment Landing Page Visitors (Past 180 Days)",
+          "Technical Support & IT Services Page Visitors (Past 180 Days)",
+          "Customer List / Lead Match (Past Inquiries)"
+        ],
+        "exclusions": [
+          "Converted Assessment Leads (Past 180 Days)",
+          "Existing Contracted Support Clients",
+          "Careers & Job Seeker Page Visitors"
+        ],
+        "search_history_seed": [
+          "external network penetration testing report sample",
+          "black box penetration testing winnipeg",
+          "web application security assessment calgary",
+          "attack surface management smb",
+          "crest certified penetration testing canada",
+          "external vulnerability scanning tool comparison",
+          "third party security audit for soc 2 compliance calgary",
+          "vulnerability remediation roadmap template",
+          "firewall and port security audit winnipeg",
+          "active directory security assessment smb",
+          "dns and email authentication security check dmarc dkim",
+          "simulated cyber attack external perimeter",
+          "ethical hacking assessment quote calgary",
+          "network vulnerability penetration testing western canada",
+          "cyber insurance technical security questionnaire checklist",
+          "cyber insurance underwriter penetration testing verification",
+          "multi factor authentication cyber insurance audit failure",
+          "canadian center for cyber security baseline controls audit",
+          "cyber insurance policy renewal risk mitigation alberta",
+          "incident response plan template cyber insurance",
+          "ransomware readiness assessment report",
+          "cyber liability security posture certification",
+          "it operations budget planning tool 2027",
+          "allocating cybersecurity budget for 10 to 50 employees",
+          "fractional ciso security assessment roadmap",
+          "replace tier 1 it helpdesk with proactive monitoring",
+          "outsourced soc vs local it partner winnipeg",
+          "it infrastructure gap analysis template",
+          "smb endpoint protection audit calgary",
+          "server and cloud migration security review winnipeg",
+          "escalated tier 2 tier 3 it support winnipeg",
+          "microsoft 365 tenant security baseline audit calgary",
+          "co managed it services winnipeg",
+          "hybrid cloud network security assessment alberta",
+          "disaster recovery and immutable backup audit winnipeg",
+          "business continuity assessment calgary smb",
+          "packetlabs crest penetration testing report",
+          "teckpath breach attack simulation calgary",
+          "f12 net managed security services manitoba",
+          "sage isg threat modeling calgary",
+          "maverickstech offensive security testing alberta",
+          "avenir it security audits winnipeg",
+          "365 technologies managed security provider",
+          "crowdstrike vs sentinelone smb rollout winnipeg",
+          "fortinet vs sophos firewall audit calgary",
+          "rapid7 vulnerability scanner managed service",
+          "tenable nessus audit report small business",
+          "qualys external attack surface scan pricing",
+          "network security monitoring winnipeg smb",
+          "endpoint detection and response managed calgary",
+          "siem log management small business canada",
+          "zero trust network access evaluation smb"
+        ],
+        "browsing_history_seed": [
+          "https://www.packetlabs.net/services/penetration-testing/",
+          "https://teckpath.com/managed-it-services-calgary/",
+          "https://sageisg.com/services/vulnerability-assessment",
+          "https://maverickstech.ca/about-us/",
+          "https://f12.net/cybersecurity-solutions/",
+          "https://www.365tech.ca/services/cybersecurity/",
+          "https://avenir.ca/managed-it-services/",
+          "https://www.cloudsecuretech.com/ca/it-services/managed/calgary/",
+          "https://www.cloudtango.net/msp/Winnipeg/",
+          "https://www.cyber.gc.ca/en/guidance/top-10-it-security-actions-protect-internet-connected-networks-and-information",
+          "https://csrc.nist.gov/projects/cprt/catalog#/cprt/framework/version/CSF_1_1_0/home",
+          "https://www.sans.org/white-papers/",
+          "https://www.crest-approved.org/",
+          "https://owasp.org/www-project-top-ten/",
+          "https://www.cisa.gov/cyber-hygiene-services",
+          "https://www.canadianunderwriter.ca/insurance/cyber/",
+          "https://www.itbusiness.ca/news/security",
+          "https://www.bleepingcomputer.com/",
+          "https://krebsonsecurity.com/",
+          "https://www.channelfutures.com/managed-services",
+          "https://www.theregister.com/security/",
+          "https://darkreading.com/",
+          "https://www.securityweek.com/",
+          "https://www.infosecurity-magazine.com/",
+          "https://www.scmagazine.com/",
+          "https://community.spiceworks.com/c/security/15"
+        ],
+        "suggestions_not_in_catalog": []
+      }
+    ]
+  },
+  "meta": {
+    "status": "ok",
+    "special_ad_category": "NONE",
+    "cta": "LEARN_MORE",
+    "objective": "Leads",
+    "audiences": [
+      {
+        "name": "SMB Business Owners & Founders",
+        "display_name": "SMB Business Owners & Founders",
+        "age_range": [
+          {
+            "min": 35,
+            "max": 65,
+            "label": "35\u201365+"
+          }
+        ],
+        "gender": [
+          {
+            "id": 0,
+            "label": "All"
+          }
+        ],
+        "income": [],
+        "geo_targets": [
+          "Winnipeg, Manitoba, Canada (35-mile radius around downtown Winnipeg)",
+          "Calgary, Alberta, Canada (35-mile radius around downtown Calgary)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "demographics/work/industries_management",
+            "label": "Industries (Management)"
+          },
+          {
+            "id": "demographics/work/industries_businessfinancial",
+            "label": "Industries (Business/Financial)"
+          },
+          {
+            "id": "behaviors/digital_activities/facebook_page_admins_business_page_admins",
+            "label": "Facebook Page Admins (Business Page Admins)"
+          },
+          {
+            "id": "interests/business_and_industry/small_business",
+            "label": "Small business"
+          },
+          {
+            "id": "interests/business_and_industry/entrepreneurship",
+            "label": "Entrepreneurship"
+          },
+          {
+            "id": "interests/business_and_industry/business",
+            "label": "Business"
+          },
+          {
+            "id": "interests/business_and_industry/management",
+            "label": "Management"
+          }
+        ],
+        "custom_audiences": [
+          "Website Visitors (Pixel All Visitors - Past 90 Days)",
+          "Security Assessment Landing Page Visitors (Past 180 Days)",
+          "Facebook & Instagram Page Engagers (Past 365 Days)",
+          "Lead Form Openers / Non-Submitters (Past 90 Days)",
+          "Customer List / CRM Match (Past Contacts)"
+        ],
+        "exclusions": [
+          "Lead Form Submitters (Past 90 Days)",
+          "Converted Assessment Clients (Past 180 Days)"
+        ],
+        "suggestions_not_in_catalog": [
+          "Penetration testing and cyber insurance are not explicit Meta catalog interest IDs \u2014 using Small business + Entrepreneurship + Business Page Admins + Management industries"
+        ]
+      },
+      {
+        "name": "IT & Operations Decision-Makers",
+        "display_name": "IT & Operations Decision-Makers",
+        "age_range": [
+          {
+            "min": 28,
+            "max": 65,
+            "label": "28\u201365+"
+          }
+        ],
+        "gender": [
+          {
+            "id": 0,
+            "label": "All"
+          }
+        ],
+        "income": [],
+        "geo_targets": [
+          "Winnipeg, Manitoba, Canada (35-mile radius around downtown Winnipeg)",
+          "Calgary, Alberta, Canada (35-mile radius around downtown Calgary)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "demographics/work/industries_it",
+            "label": "Industries (IT)"
+          },
+          {
+            "id": "demographics/work/industries_management",
+            "label": "Industries (Management)"
+          },
+          {
+            "id": "behaviors/digital_activities/early_technology_adopters",
+            "label": "Early technology adopters"
+          },
+          {
+            "id": "interests/technology/computers_servers",
+            "label": "Computers (Servers)"
+          },
+          {
+            "id": "interests/technology/computers_software",
+            "label": "Computers (Software)"
+          },
+          {
+            "id": "interests/technology/computers_network_storage",
+            "label": "Computers (Network storage)"
+          },
+          {
+            "id": "interests/business_and_industry/small_business",
+            "label": "Small business"
+          }
+        ],
+        "custom_audiences": [
+          "Website Visitors (Pixel All Visitors - Past 90 Days)",
+          "Security Assessment Landing Page Visitors (Past 180 Days)",
+          "Facebook & Instagram Page Engagers (Past 365 Days)",
+          "Lead Form Openers / Non-Submitters (Past 90 Days)",
+          "Customer List / CRM Match (Past Contacts)"
+        ],
+        "exclusions": [
+          "Lead Form Submitters (Past 90 Days)",
+          "Converted Assessment Clients (Past 180 Days)"
+        ],
+        "suggestions_not_in_catalog": [
+          "Cybersecurity, network penetration testing, and IT infrastructure management are not catalog IDs \u2014 using Industries (IT) + Computers (Servers/Software/Network storage) + Early technology adopters"
+        ]
+      }
+    ]
+  },
+  "youtube_content": {
+    "status": "skipped",
+    "nothing_else_found": false,
+    "topics": [],
+    "placements": [],
+    "video_keywords": [],
+    "flag": "YouTube is not a built platform on this flight."
+  },
+  "linkedin": {
+    "status": "skipped",
+    "reason": "Not a built platform for this flight (recommended as a pilot test in brief recommendations)."
+  },
+  "lsa": {
+    "status": "skipped",
+    "reason": "LSA is not applicable to commercial penetration testing."
+  },
+  "tiktok": {
+    "status": "skipped",
+    "reason": "TikTok is not on this Brief."
+  }
+}

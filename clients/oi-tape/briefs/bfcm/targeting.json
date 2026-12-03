@@ -1,0 +1,1010 @@
+{
+  "client_slug": "oi-tape",
+  "flight_slug": "bfcm",
+  "status": "ok",
+  "special_ad_category": "NONE",
+  "geo_needs_confirmation": false,
+  "client_description": "Health and wellness consumers, chronic snorers, beauty-conscious sleepers, and families across the United States seeking a pain-free, medical-grade solution to mouth breathing during sleep. Key segments include women 25\u201365+ focused on anti-aging, jawline preservation, and morning facial de-puffing; skeptical men and their partners looking to eliminate loud mouth snoring and morning grogginess without painful tape removal over facial hair; and health-oriented parents seeking gentle, kid-friendly sleep tape that supports proper airway and pediatric jaw development without tears. Across all groups, the primary call to action is to purchase with 30% off sitewide during the Black Friday / Cyber Monday sale.",
+  "client_description_table": {
+    "age_range": [
+      "25\u201365+"
+    ],
+    "gender": [
+      "All"
+    ],
+    "income": [
+      "All income tiers (affordable daily wellness consumable starting under /night)"
+    ],
+    "geo_targets": [
+      "United States"
+    ],
+    "interests_behaviors": [
+      "Sleep wellness, nasal breathing optimization, anti-aging skincare, snoring relief, jawline definition, and pediatric airway health"
+    ],
+    "exclusions": [
+      "Wholesale distributors, international shipping destinations outside the United States"
+    ],
+    "notes": [
+      "30% Off Sitewide Black Friday / Cyber Monday sale",
+      "100% medical-grade silicone adhesive engineered for gentle, pain-free removal over facial hair and sensitive skin",
+      "Available in vented and non-vented strips"
+    ]
+  },
+  "audience_packages": [
+    {
+      "name": "Aesthetics & Anti-Aging Beauty",
+      "rationale": "High-intent visual angle targeting women and beauty/wellness consumers wanting to prevent mouth-breathing facial elongation, jawline sag, morning facial puffiness, and sleep wrinkles."
+    },
+    {
+      "name": "Snoring & Deep Sleep (Men / High-Doubt)",
+      "rationale": "High-pain problem-solution angle targeting chronic mouth snorers, light sleepers, and their partners seeking immediate silent sleep and beard-safe, pain-free silicone removal."
+    },
+    {
+      "name": "Family Sleep & Pediatric Jaw Development",
+      "rationale": "Educational and airway-focused angle targeting health-conscious parents seeking tear-free, kid-friendly mouth tape that fosters healthy nasal breathing and natural oral posture."
+    },
+    {
+      "name": "Meta Retargeting (All Website Visitors & Engagers)",
+      "rationale": "Dedicated first-party audience capturing warm traffic from the past 90 days, video viewers, and abandoned carts to maximize conversion efficiency on the 30% off BFCM promotion."
+    }
+  ],
+  "shared": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "Aesthetics & Anti-Aging Beauty",
+        "age_range": [
+          "AGE_RANGE_25_34",
+          "AGE_RANGE_35_44",
+          "AGE_RANGE_45_54",
+          "AGE_RANGE_55_64",
+          "AGE_RANGE_65_UP"
+        ],
+        "gender": [
+          "FEMALE",
+          "UNDETERMINED"
+        ],
+        "income": [
+          "INCOME_RANGE_90_UP",
+          "INCOME_RANGE_80_90",
+          "INCOME_RANGE_70_80",
+          "INCOME_RANGE_60_70",
+          "INCOME_RANGE_50_60",
+          "INCOME_RANGE_0_50",
+          "INCOME_RANGE_UNDETERMINED"
+        ],
+        "geo_targets": [
+          "United States"
+        ],
+        "custom_audiences": [
+          "GA4 Past 90-Day Website Visitors & Skincare Page Engagers",
+          "Customer Match List (Past Purchasers & Email Subscribers)"
+        ],
+        "exclusions": [
+          "Wholesale distributors, international shipping destinations outside the United States"
+        ]
+      },
+      {
+        "name": "Snoring & Deep Sleep (Men / High-Doubt)",
+        "age_range": [
+          "AGE_RANGE_25_34",
+          "AGE_RANGE_35_44",
+          "AGE_RANGE_45_54",
+          "AGE_RANGE_55_64",
+          "AGE_RANGE_65_UP"
+        ],
+        "gender": [
+          "MALE",
+          "FEMALE",
+          "UNDETERMINED"
+        ],
+        "income": [
+          "INCOME_RANGE_90_UP",
+          "INCOME_RANGE_80_90",
+          "INCOME_RANGE_70_80",
+          "INCOME_RANGE_60_70",
+          "INCOME_RANGE_50_60",
+          "INCOME_RANGE_0_50",
+          "INCOME_RANGE_UNDETERMINED"
+        ],
+        "geo_targets": [
+          "United States"
+        ],
+        "custom_audiences": [
+          "GA4 Past 90-Day Website Visitors & Sleep/Snoring Page Engagers",
+          "Customer Match List (Past Purchasers & Email Subscribers)"
+        ],
+        "exclusions": [
+          "Wholesale distributors, international shipping destinations outside the United States"
+        ]
+      },
+      {
+        "name": "Family Sleep & Pediatric Jaw Development",
+        "age_range": [
+          "AGE_RANGE_25_34",
+          "AGE_RANGE_35_44",
+          "AGE_RANGE_45_54"
+        ],
+        "gender": [
+          "MALE",
+          "FEMALE",
+          "UNDETERMINED"
+        ],
+        "income": [
+          "INCOME_RANGE_90_UP",
+          "INCOME_RANGE_80_90",
+          "INCOME_RANGE_70_80",
+          "INCOME_RANGE_60_70",
+          "INCOME_RANGE_50_60",
+          "INCOME_RANGE_0_50",
+          "INCOME_RANGE_UNDETERMINED"
+        ],
+        "geo_targets": [
+          "United States"
+        ],
+        "custom_audiences": [
+          "GA4 Past 90-Day Website Visitors & Kids/Family Blog Engagers",
+          "Customer Match List (Past Purchasers & Email Subscribers)"
+        ],
+        "exclusions": [
+          "Wholesale distributors, international shipping destinations outside the United States"
+        ]
+      },
+      {
+        "name": "Meta Retargeting (All Website Visitors & Engagers)",
+        "age_range": [
+          "18\u201365+"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [
+          "All income tiers"
+        ],
+        "geo_targets": [
+          "United States"
+        ],
+        "custom_audiences": [
+          "Meta Pixel All Website Visitors Past 90 Days",
+          "Meta Pixel ViewContent & AddToCart Past 90 Days",
+          "Instagram & Facebook Page Engagers Past 90 Days",
+          "Video Viewers (50%+ ThruPlay) Past 90 Days"
+        ],
+        "exclusions": [
+          "Meta Pixel Past Purchasers (Past 30 Days)"
+        ]
+      }
+    ]
+  },
+  "google": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "Aesthetics & Anti-Aging Beauty",
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55\u201364"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          }
+        ],
+        "gender": [
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "parental_status": [
+          {
+            "id": "PARENT",
+            "label": "Parent"
+          },
+          {
+            "id": "NOT_A_PARENT",
+            "label": "Not a parent"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41\u201350%"
+          },
+          {
+            "id": "INCOME_RANGE_0_50",
+            "label": "Lower 50%"
+          },
+          {
+            "id": "INCOME_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "geo_targets": [
+          "United States"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "affinity/beauty_wellness/beauty_mavens",
+            "label": "Beauty Mavens"
+          },
+          {
+            "id": "affinity/beauty_wellness/frequently_visits_salons",
+            "label": "Frequently Visits Salons"
+          },
+          {
+            "id": "affinity/sports_fitness/health_fitness_buffs",
+            "label": "Health & Fitness Buffs"
+          },
+          {
+            "id": "affinity/news_politics/womens_media_fans",
+            "label": "Women's Media Fans"
+          },
+          {
+            "id": "affinity/shoppers/luxury_shoppers",
+            "label": "Luxury Shoppers"
+          },
+          {
+            "id": "in_market/beauty_personal_care/skin_care",
+            "label": "Skin Care"
+          },
+          {
+            "id": "in_market/beauty_personal_care/bath_body_products",
+            "label": "Bath & Body Products"
+          },
+          {
+            "id": "in_market/beauty_personal_care/makeup_cosmetics",
+            "label": "Makeup & Cosmetics"
+          }
+        ],
+        "custom_audiences": [
+          "GA4 Past 90-Day Website Visitors & Skincare Page Engagers",
+          "Google Ads Customer Match: All-Time Purchasers & Email Leads"
+        ],
+        "exclusions": [
+          "Wholesale distributors, international shipping destinations outside the United States"
+        ],
+        "search_history_seed": [
+          "mouth tape for jawline",
+          "mouth tape double chin",
+          "mouth tape beauty sleep",
+          "mouth tape anti aging",
+          "mouth tape wrinkles",
+          "mouth tape sleep wrinkles",
+          "prevent mouth breathing face",
+          "mouth breathing facial changes",
+          "mouth breathing jawline before and after",
+          "mouth taping for face shape",
+          "mouth tape morning puffiness",
+          "mouth tape facial de puffing",
+          "jawline definition sleep",
+          "nasal breathing cheekbones",
+          "mewing mouth tape",
+          "mouth tape for mewing",
+          "passive nighttime mewing",
+          "mouth tape dry lips overnight",
+          "prevent dry mouth wrinkles",
+          "skin friendly mouth tape",
+          "silicone mouth tape for women",
+          "gentle mouth tape sensitive skin",
+          "mouth tape delicate facial skin",
+          "best mouth tape for beauty routine",
+          "grwm night routine mouth tape",
+          "anti aging sleep tape",
+          "sleep tape for face structure",
+          "mouth tape facial symmetry",
+          "mouth breathing long face syndrome",
+          "nasal breathing beauty benefits",
+          "how to stop mouth breathing while sleeping",
+          "mouth tape for hollow cheeks",
+          "mouth tape facial posture",
+          "tongue posture during sleep",
+          "mouth tape for better skin",
+          "wake up less puffy mouth tape",
+          "beauty sleep nasal breathing",
+          "lip tape for sleeping beauty",
+          "painless mouth tape removal",
+          "medical grade silicone face tape",
+          "mouth tape that doesnt stretch skin",
+          "hypoallergenic sleep tape beauty",
+          "skincare routine mouth tape",
+          "mouth tape night cream compatible",
+          "vented mouth tape for beginners beauty",
+          "mouth tape dark circles under eyes",
+          "nasal breathing facial aesthetics",
+          "mouth taping aesthetics tiktok",
+          "dream tape alternative",
+          "dryft sleep mouth tape alternative",
+          "gentle lip strips for sleeping",
+          "overnight facial tape mouth breathing"
+        ],
+        "browsing_history_seed": [
+          "https://dreamrecovery.io/",
+          "https://dreamrecovery.io/products/dream-tape",
+          "https://dryftsleep.com/",
+          "https://dryftsleep.com/products/mouth-tape",
+          "https://somnifix.com/",
+          "https://somnifix.com/products/mouth-strips",
+          "https://myotape.com/",
+          "https://myotape.com/shop/",
+          "https://respire.com/",
+          "https://flosandivy.com/",
+          "https://skinnyconfidential.com/",
+          "https://theskinnyconfidential.com/mouth-taping/",
+          "https://drelisabethkearney.com/mouth-taping-beauty/",
+          "https://poosh.com/mouth-taping-benefits/",
+          "https://goop.com/wellness/health/mouth-taping-sleep/",
+          "https://wellandgood.com/mouth-taping-jawline/",
+          "https://byrdie.com/mouth-taping-trend-review/",
+          "https://allure.com/story/mouth-taping-tiktok-trend-dermatologists/",
+          "https://vogue.com/article/mouth-taping-sleep-trend/",
+          "https://whowhatwear.com/mouth-taping-sleep-benefits/",
+          "https://shape.com/lifestyle/mind-and-body/mouth-taping-sleep/",
+          "https://mindbodygreen.com/articles/mouth-taping-benefits-and-how-to-do-it",
+          "https://healthline.com/health/mouth-taping-for-sleep",
+          "https://everydayhealth.com/sleep/mouth-taping-tiktok-trend/",
+          "https://sleepfoundation.org/snoring/mouth-taping-for-sleep",
+          "https://oxygenadvantage.com/science/mouth-tape-beauty/"
+        ]
+      },
+      {
+        "name": "Snoring & Deep Sleep (Men / High-Doubt)",
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55\u201364"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "parental_status": [
+          {
+            "id": "PARENT",
+            "label": "Parent"
+          },
+          {
+            "id": "NOT_A_PARENT",
+            "label": "Not a parent"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41\u201350%"
+          },
+          {
+            "id": "INCOME_RANGE_0_50",
+            "label": "Lower 50%"
+          },
+          {
+            "id": "INCOME_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "geo_targets": [
+          "United States"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "affinity/sports_fitness/health_fitness_buffs",
+            "label": "Health & Fitness Buffs"
+          },
+          {
+            "id": "affinity/news_politics/mens_media_fans",
+            "label": "Men's Media Fans"
+          },
+          {
+            "id": "detailed_demographics/marital_status/married",
+            "label": "Married"
+          },
+          {
+            "id": "detailed_demographics/marital_status/in_a_relationship",
+            "label": "In a Relationship"
+          },
+          {
+            "id": "in_market/financial_services/insurance_health",
+            "label": "Insurance (Health)"
+          }
+        ],
+        "custom_audiences": [
+          "GA4 Past 90-Day Website Visitors & Sleep/Snoring Page Engagers",
+          "Google Ads Customer Match: All-Time Purchasers & Email Leads"
+        ],
+        "exclusions": [
+          "Wholesale distributors, international shipping destinations outside the United States"
+        ],
+        "search_history_seed": [
+          "best mouth tape for snoring",
+          "mouth tape for men with beards",
+          "mouth tape beard friendly",
+          "mouth tape that sticks to beards",
+          "painless mouth tape beard removal",
+          "silicone mouth tape for beards",
+          "stop snoring mouth tape",
+          "how to stop mouth snoring immediately",
+          "mouth breathing snoring cure",
+          "sleep tape for snoring husband",
+          "anti snoring mouth strips",
+          "mouth tape vs chin strap snoring",
+          "mouth tape vs nasal strips snoring",
+          "mouth tape for deep sleep",
+          "nasal breathing for better rem sleep",
+          "wake up less tired mouth tape",
+          "stop waking up with dry mouth",
+          "chronic dry mouth morning fix",
+          "mouth tape for heavy snorers",
+          "mouth tape sleep apnea adjacent",
+          "cpap mouth leak mouth tape",
+          "mouth tape with cpap nasal pillows",
+          "mouth tape for whoop recovery score",
+          "mouth tape for oura ring sleep score",
+          "biohacking sleep mouth tape",
+          "hostage tape alternative",
+          "hostage tape hurts beard removal",
+          "gentle mouth tape for men",
+          "medical grade silicone tape snoring",
+          "nasal breathing athletic recovery sleep",
+          "stop snoring save marriage",
+          "silent sleep mouth strips",
+          "snoring relief for partner",
+          "heavy breathing sleep mouth tape",
+          "mouth tape without sticky residue",
+          "easy peel mouth tape beards",
+          "hypoallergenic snoring tape",
+          "vented mouth tape for snorers",
+          "mouth tape claustrophobia breathing hole",
+          "mouth breathing morning brain fog",
+          "lower resting heart rate sleep mouth tape",
+          "restful sleep nasal breathing strips",
+          "mouth tape for throat irritation morning",
+          "prevent snoring sleeping on back",
+          "mouth tape reviews for men",
+          "best tape to keep mouth closed sleeping",
+          "is mouth taping safe for snorers",
+          "mouth tape for high skepticism buyers",
+          "somnifix vs hostage tape vs oi tape",
+          "doctor recommended mouth tape snoring",
+          "medical silicone sleep strips men",
+          "painless facial hair sleep tape"
+        ],
+        "browsing_history_seed": [
+          "https://hostagetape.com/",
+          "https://hostagetape.com/products/hostage-tape",
+          "https://somnifix.com/",
+          "https://somnifix.com/blogs/discover/mouth-taping-for-sleep",
+          "https://dryftsleep.com/",
+          "https://respire.com/",
+          "https://www.adapthealthmarketplace.com/products/zzztape",
+          "https://myotape.com/",
+          "https://myotape.com/snoring/",
+          "https://breathe-right.com/",
+          "https://intakebreathing.com/",
+          "https://mutesnoring.com/",
+          "https://sleepfoundation.org/snoring",
+          "https://sleepfoundation.org/snoring/mouth-taping-for-sleep",
+          "https://hubermanlab.com/toolkit-for-sleep/",
+          "https://whoop.com/thelocker/mouth-taping-sleep-recovery/",
+          "https://ouraring.com/blog/mouth-taping/",
+          "https://menshealth.com/health/a42203875/mouth-taping-sleep-trend/",
+          "https://gq.com/story/mouth-taping-sleep-wellness-trend",
+          "https://barbend.com/mouth-taping-sleep-recovery/",
+          "https://bulletproof.com/sleep/sleep-hacks/mouth-taping/",
+          "https://bengreenfieldlife.com/article/sleep-articles/mouth-taping/",
+          "https://peterattiamd.com/category/sleep/",
+          "https://snorelab.com/mouth-taping-for-snoring/",
+          "https://snorerx.com/",
+          "https://vital-sleep.com/"
+        ]
+      },
+      {
+        "name": "Family Sleep & Pediatric Jaw Development",
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "parental_status": [
+          {
+            "id": "PARENT",
+            "label": "Parent"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41\u201350%"
+          },
+          {
+            "id": "INCOME_RANGE_0_50",
+            "label": "Lower 50%"
+          },
+          {
+            "id": "INCOME_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "geo_targets": [
+          "United States"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "detailed_demographics/parental_status/parents_of_grade_schoolers_6-12_years",
+            "label": "Parents of Grade Schoolers (6-12 years)"
+          },
+          {
+            "id": "detailed_demographics/parental_status/parents_of_preschoolers_4-5_years",
+            "label": "Parents of Preschoolers (4-5 years)"
+          },
+          {
+            "id": "detailed_demographics/parental_status/parents_of_teens_13-17_years",
+            "label": "Parents of Teens (13-17 years)"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/family-focused",
+            "label": "Family-Focused"
+          },
+          {
+            "id": "affinity/sports_fitness/health_fitness_buffs",
+            "label": "Health & Fitness Buffs"
+          },
+          {
+            "id": "in_market/baby_childrens_products/baby_childrens_apparel",
+            "label": "Baby & Children's Apparel"
+          }
+        ],
+        "custom_audiences": [
+          "GA4 Past 90-Day Website Visitors & Kids/Family Blog Engagers",
+          "Google Ads Customer Match: All-Time Purchasers & Email Leads"
+        ],
+        "exclusions": [
+          "Wholesale distributors, international shipping destinations outside the United States"
+        ],
+        "search_history_seed": [
+          "gentle mouth tape for kids",
+          "mouth tape for kids sleep",
+          "mouth breathing in children sleep",
+          "pediatric mouth breathing effects",
+          "mouth tape kids jaw development",
+          "prevent mouth breathing face in kids",
+          "mouth tape pediatric airway health",
+          "myotape for kids alternative",
+          "painless mouth tape for children",
+          "tear free mouth tape kids",
+          "safe mouth tape for 6 year old",
+          "mouth tape for preteens",
+          "mouth breathing adenoids children sleep",
+          "mouth breathing crooked teeth kids",
+          "palate expansion nasal breathing kids",
+          "oral posture exercises for kids",
+          "myofunctional therapy mouth tape kids",
+          "kid friendly sleep strips",
+          "vented mouth tape for children",
+          "silicone mouth tape sensitive skin kids",
+          "hypoallergenic sleep tape for kids",
+          "kids waking up tired mouth breathing",
+          "child restless sleep mouth open",
+          "stop child mouth breathing at night",
+          "how to train child to breathe through nose",
+          "nasal breathing benefits for kids focus",
+          "mouth breathing adhd symptoms sleep child",
+          "child snoring mouth open remedy",
+          "gentle lip tape for pediatric sleep",
+          "non toxic mouth tape for kids",
+          "bpa free latex free sleep tape children",
+          "airway dentistry mouth tape kids",
+          "orthodontic jaw development mouth tape",
+          "mouth breathing high narrow palate children",
+          "tongue posture training sleep children",
+          "oxygen advantage kids breathing tape",
+          "pediatric sleep hygiene nasal breathing",
+          "kids dark circles under eyes mouth breathing",
+          "dry mouth morning kids sleep",
+          "child drooling on pillow mouth breathing",
+          "painless adhesive tape for kids face",
+          "medical grade silicone tape pediatric",
+          "gentle tape to keep kids mouth closed",
+          "sleep tape for family health",
+          "holistic parenting mouth tape sleep",
+          "biological dental care mouth tape kids",
+          "habitual mouth breathing correction child",
+          "safe night tape for kids breathing",
+          "easy peel silicone tape for kids",
+          "family sleep wellness nasal breathing",
+          "nasal breathing for childhood development",
+          "pediatric dental oral posture tape"
+        ],
+        "browsing_history_seed": [
+          "https://myotape.com/myotape-for-children/",
+          "https://myotape.com/airway-health/",
+          "https://oxygenadvantage.com/children/",
+          "https://somnifix.com/blogs/discover/mouth-breathing-in-children",
+          "https://dryftsleep.com/",
+          "https://respire.com/",
+          "https://askthedentist.com/mouth-taping-kids/",
+          "https://askthedentist.com/mouth-breathing-children/",
+          "https://drstevenlin.com/mouth-breathing-children-facial-development/",
+          "https://drgarg.com/pediatric-airway-mouth-breathing/",
+          "https://airwayhealth.org/pediatric-airway/",
+          "https://aofatx.com/pediatric-myofunctional-therapy/",
+          "https://breathinstitute.com/pediatric-airway/",
+          "https://myofunctionaltherapy.com/children-mouth-breathing/",
+          "https://aap.org/en/patient-care/sleep/",
+          "https://sleepfoundation.org/children-and-sleep/mouth-breathing-while-sleeping",
+          "https://healthline.com/health/mouth-breathing-children",
+          "https://parents.com/toddlers-preschoolers/health/sleep/mouth-breathing-in-children/",
+          "https://motherandbaby.com/baby/health/mouth-breathing-in-babies-and-children/",
+          "https://westonaprice.org/health-topics/dentistry/facial-development-and-nasal-breathing/",
+          "https://stanfordhealthcare.org/medical-conditions/sleep/mouth-breathing.html",
+          "https://myoresearch.com/appliances/myosa",
+          "https://thefacialpaincenter.com/pediatric-airway-orthodontics/",
+          "https://drkandis.com/pediatric-airway-dentistry/",
+          "https://wellnessmama.com/health/mouth-taping/",
+          "https://charlottedentistry.com/mouth-breathing-jaw-development-children/"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "status": "ok",
+    "special_ad_category": "NONE",
+    "audiences": [
+      {
+        "name": "Aesthetics & Anti-Aging Beauty",
+        "age_min": 25,
+        "age_max": 65,
+        "age_range": [
+          {
+            "label": "25\u201365+"
+          }
+        ],
+        "gender": [
+          {
+            "id": 2,
+            "label": "Female"
+          }
+        ],
+        "income": [
+          "All household income tiers"
+        ],
+        "geo_targets": [
+          {
+            "label": "United States",
+            "mode": "country"
+          }
+        ],
+        "interests_behaviors": [
+          {
+            "id": "interests/shopping_and_fashion/beauty_cosmetics",
+            "label": "Beauty (Cosmetics)"
+          },
+          {
+            "id": "interests/shopping_and_fashion/beauty_beauty_salons",
+            "label": "Beauty (Beauty salons)"
+          },
+          {
+            "id": "interests/shopping_and_fashion/beauty_spas",
+            "label": "Beauty (Spas)"
+          },
+          {
+            "id": "interests/fitness_and_wellness/physical_fitness",
+            "label": "Physical fitness"
+          },
+          {
+            "id": "interests/shopping_and_fashion/shopping_luxury_goods",
+            "label": "Shopping (Luxury goods)"
+          },
+          {
+            "id": "behaviors/purchase_behavior/engaged_shoppers_users_who_have_clicked_on_the_call-to-action_button_shop_now_in",
+            "label": "Engaged Shoppers (Users who have clicked on the call-to-action button \"Shop Now\" in the past week)"
+          }
+        ],
+        "custom_audiences": [],
+        "exclusions": [
+          "Meta Pixel: All Website Visitors (Past 90 Days)",
+          "Meta Pixel: Past Purchasers (Past 30 Days)",
+          "Shoppers outside the United States"
+        ]
+      },
+      {
+        "name": "Snoring & Deep Sleep (Men / High-Doubt)",
+        "age_min": 25,
+        "age_max": 65,
+        "age_range": [
+          {
+            "label": "25\u201365+"
+          }
+        ],
+        "gender": [
+          {
+            "id": 1,
+            "label": "Male"
+          }
+        ],
+        "income": [
+          "All household income tiers"
+        ],
+        "geo_targets": [
+          {
+            "label": "United States",
+            "mode": "country"
+          }
+        ],
+        "interests_behaviors": [
+          {
+            "id": "demographics/relationship/relationship_status_married",
+            "label": "Relationship Status (Married)"
+          },
+          {
+            "id": "demographics/relationship/relationship_status_in_a_relationship",
+            "label": "Relationship Status (In a relationship)"
+          },
+          {
+            "id": "interests/fitness_and_wellness/physical_fitness",
+            "label": "Physical fitness"
+          },
+          {
+            "id": "interests/fitness_and_wellness/physical_exercise",
+            "label": "Physical exercise"
+          },
+          {
+            "id": "interests/business_and_industry/healthcare",
+            "label": "Healthcare"
+          }
+        ],
+        "custom_audiences": [],
+        "exclusions": [
+          "Meta Pixel: All Website Visitors (Past 90 Days)",
+          "Meta Pixel: Past Purchasers (Past 30 Days)",
+          "Shoppers outside the United States"
+        ]
+      },
+      {
+        "name": "Family Sleep & Pediatric Jaw Development",
+        "age_min": 25,
+        "age_max": 54,
+        "age_range": [
+          {
+            "label": "25\u201354"
+          }
+        ],
+        "gender": [
+          {
+            "id": 0,
+            "label": "All"
+          }
+        ],
+        "income": [
+          "All household income tiers"
+        ],
+        "geo_targets": [
+          {
+            "label": "United States",
+            "mode": "country"
+          }
+        ],
+        "interests_behaviors": [
+          {
+            "id": "demographics/parents/all_parents",
+            "label": "All Parents"
+          },
+          {
+            "id": "demographics/parents/parents_with_preschoolers_3-5_years",
+            "label": "Parents with preschoolers (3-5 years)"
+          },
+          {
+            "id": "demographics/parents/parents_with_preteens_9-12_years",
+            "label": "Parents with preteens (9-12 years)"
+          },
+          {
+            "id": "demographics/parents/parents_with_teenagers_13-17_years",
+            "label": "Parents with teenagers (13-17 years)"
+          },
+          {
+            "id": "demographics/parents/parents_with_toddlers_1-2_years",
+            "label": "Parents with toddlers (1-2 years)"
+          },
+          {
+            "id": "interests/family_and_relationships/family",
+            "label": "Family"
+          },
+          {
+            "id": "interests/family_and_relationships/parenting",
+            "label": "Parenting"
+          },
+          {
+            "id": "interests/shopping_and_fashion/clothing_childrens",
+            "label": "Clothing (Children's)"
+          }
+        ],
+        "custom_audiences": [],
+        "exclusions": [
+          "Meta Pixel: All Website Visitors (Past 90 Days)",
+          "Meta Pixel: Past Purchasers (Past 30 Days)",
+          "Shoppers outside the United States"
+        ]
+      },
+      {
+        "name": "Meta Retargeting (All Website Visitors & Engagers)",
+        "age_range": [
+          {
+            "min": 18,
+            "max": 65,
+            "label": "18\u201365+"
+          }
+        ],
+        "gender": [
+          {
+            "id": 0,
+            "label": "All"
+          }
+        ],
+        "income": [
+          "All income tiers"
+        ],
+        "geo_targets": [
+          "United States"
+        ],
+        "custom_audiences": [
+          "Meta Pixel All Website Visitors Past 90 Days",
+          "Meta Pixel ViewContent & AddToCart Past 90 Days",
+          "Instagram & Facebook Page Engagers Past 90 Days",
+          "Video Viewers (50%+ ThruPlay) Past 90 Days"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "interests/shopping_and_fashion/shopping_online_shopping",
+            "label": "Shopping (Online shopping)"
+          },
+          {
+            "id": "interests/fitness_and_wellness/physical_fitness",
+            "label": "Physical fitness"
+          }
+        ],
+        "exclusions": [
+          "Meta Pixel Past Purchasers (Past 30 Days)"
+        ]
+      }
+    ]
+  },
+  "youtube_content": {
+    "status": "skipped",
+    "topics": [],
+    "placements": [],
+    "video_keywords": [],
+    "nothing_else_found": false,
+    "flag": ""
+  },
+  "linkedin": {
+    "status": "skipped"
+  },
+  "lsa": {
+    "status": "skipped"
+  },
+  "tiktok": {
+    "status": "skipped"
+  }
+}

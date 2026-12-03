@@ -1,0 +1,117 @@
+{
+  "status": "ok",
+  "client_slug": "back9-golf",
+  "flight_slug": "pmax-dec-2026",
+  "currency": "USD",
+  "period": "daily",
+  "budget_source": "Campaign Brief budget_range $1,000/month (min 1000, max 1000). Meta $500/month and LinkedIn $300/month channel recommendations are not in this build and are not taken from this budget.",
+  "tier_assumption": "One Brief number. Good = 80%, Better = 100%, Best = 125%. Daily spend is that monthly amount divided by 30.4, the Google Ads monthly pacing factor (daily budget × 30.4 ≈ monthly cap). Good $26.32/day ($800/month), Better $32.89/day ($1,000/month), Best $41.12/day ($1,250/month).",
+  "benchmark_vertical": "sports_recreation",
+  "historic_cpc_sources": {
+    "google_pmax": {
+      "account": "Back9 Golf Toms River (CID 1079528188)",
+      "login_customer_id": "5671434588",
+      "window": "LAST_30_DAYS",
+      "channel": "PERFORMANCE_MAX",
+      "source_file": "clients/back9-golf/briefs/pmax-dec-2026/keywords.json",
+      "source_path": "client_search_read",
+      "campaign_id": "23093491655",
+      "campaign_name": "Indoor Golf Simulator",
+      "impressions": 0,
+      "clicks": 0,
+      "cost": 0,
+      "conversions": 0,
+      "historic_cpc": null,
+      "note": "Read only. The enabled PMax campaign had zero delivery in the last 30 days, so there is no historic CPC. CPC and CVR both come from benchmarks/cpc-cvr.json."
+    }
+  },
+  "tiers": [
+    {
+      "name": "Good",
+      "suggested_ad_spend": 26.32,
+      "daily_spend_display": "$26.32/day",
+      "estimated_cpc": 2.77,
+      "estimated_clicks": 9.5,
+      "estimated_conversions": 0.73,
+      "benchmark_ref": "google_search/sports_recreation/2026",
+      "lines": [
+        {
+          "platform": "Google Ads Performance Max",
+          "campaign": "Performance Max",
+          "audience_packages": [
+            "Toms River Golfers",
+            "Event Hosts"
+          ],
+          "daily_spend": 26.32,
+          "cpc": 2.77,
+          "cvr": 0.0769,
+          "benchmark_ref": "google_search/sports_recreation/2026",
+          "formula": "clicks = spend / cpc ($26.32 / $2.77) = 9.50; conversions = clicks * cvr (9.501805 * 0.0769) = 0.73",
+          "estimated_clicks": 9.5,
+          "estimated_conversions": 0.73
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "suggested_ad_spend": 32.89,
+      "daily_spend_display": "$32.89/day",
+      "estimated_cpc": 2.77,
+      "estimated_clicks": 11.87,
+      "estimated_conversions": 0.91,
+      "benchmark_ref": "google_search/sports_recreation/2026",
+      "lines": [
+        {
+          "platform": "Google Ads Performance Max",
+          "campaign": "Performance Max",
+          "audience_packages": [
+            "Toms River Golfers",
+            "Event Hosts"
+          ],
+          "daily_spend": 32.89,
+          "cpc": 2.77,
+          "cvr": 0.0769,
+          "benchmark_ref": "google_search/sports_recreation/2026",
+          "formula": "clicks = spend / cpc ($32.89 / $2.77) = 11.87; conversions = clicks * cvr (11.873646 * 0.0769) = 0.91",
+          "estimated_clicks": 11.87,
+          "estimated_conversions": 0.91
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "suggested_ad_spend": 41.12,
+      "daily_spend_display": "$41.12/day",
+      "estimated_cpc": 2.77,
+      "estimated_clicks": 14.84,
+      "estimated_conversions": 1.14,
+      "benchmark_ref": "google_search/sports_recreation/2026",
+      "lines": [
+        {
+          "platform": "Google Ads Performance Max",
+          "campaign": "Performance Max",
+          "audience_packages": [
+            "Toms River Golfers",
+            "Event Hosts"
+          ],
+          "daily_spend": 41.12,
+          "cpc": 2.77,
+          "cvr": 0.0769,
+          "benchmark_ref": "google_search/sports_recreation/2026",
+          "formula": "clicks = spend / cpc ($41.12 / $2.77) = 14.84; conversions = clicks * cvr (14.844765 * 0.0769) = 1.14",
+          "estimated_clicks": 14.84,
+          "estimated_conversions": 1.14
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Spend source is the Campaign Brief: $1,000/month. Good $26.32/day, Better $32.89/day, Best $41.12/day. Best is the one-number 125% planning tier, not a channel recommendation.",
+    "Daily = monthly / 30.4. Rounded daily budgets pace to about $800.13, $999.86, and $1,250.05 in a 30.4-day month. Research's 'about $33 a day' is the same Better tier before cent rounding.",
+    "The whole daily budget is one Performance Max campaign. Toms River Golfers and Event Hosts are asset groups inside that budget, not separate spend lines.",
+    "CPC $2.77 and CVR 7.69% are google_search/sports_recreation/2026 in benchmarks/cpc-cvr.json (WordStream 2026 US search median, as_of 2026-03-31). CID 1079528188, campaign 23093491655, LAST_30_DAYS: 0 impressions, 0 clicks, 0 cost. No historic CPC.",
+    "Planner top-of-page bids were not used. Most local themes have null bids. The only priced head term, 'golf simulator', is $1.21–$4.15 and is not a theme. $2.77 sits inside that range and is the cited row.",
+    "Blended estimated CPC is the single line CPC, $2.77. Clicks and conversions in the tiers are per day, so they match daily spend / CPC. A 30.4-day Better month is about 361 clicks and 27.8 conversions if the benchmark CVR holds. That is planning math, not a booking guarantee.",
+    "Meta and LinkedIn recommendation budgets are excluded. This table does not fund them from the $1,000."
+  ]
+}

@@ -18,7 +18,7 @@ Already seeded from official docs (do not re-ask unless you want a subset):
 - Google demographic enums, devices, match types, structured-snippet headers
 - Meta age/gender/special-ad-category/placement controls, CTA enum
 - Character limits for Google RSA + assets and Meta primary (120–300 chars, complete energetic sentences)/headline/description
-- Client workspace hierarchy: `clients/<client-slug>/CLIENT_MEMORY.md` and `clients/<client-slug>/briefs/<flight-slug>/BRIEF_MEMORY.md` plus flight artifacts.
+- Client facts: `~/.openclaw/workspaces/clients/<client-slug>/CLIENT_MEMORY.md` and `briefs/<flight-slug>/BRIEF_MEMORY.md`. Flight artifacts stay in this workspace under `clients/<client-slug>/briefs/<flight-slug>/`.
 
 ## Google Docs OAuth (B-Team live Doc fill)
 

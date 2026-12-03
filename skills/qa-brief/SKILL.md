@@ -5,7 +5,7 @@ description: Reject over-limit copy, off-catalog Meta/Google targeting, missing 
 
 # QA brief
 
-Read all brief JSON artifacts plus `BRIEF_MEMORY.md` under `clients/<client-slug>/briefs/<flight-slug>/` (or `briefs/<slug>/`), the client memory, and catalogs. Write `qa.json` in the active brief directory. Prefer running `scripts/validate_brief.py <target>` and merging any extra judgment (tone vs research, snippet header/value mismatch).
+Read all brief JSON artifacts plus `~/.openclaw/workspaces/clients/<client-slug>/briefs/<flight-slug>/BRIEF_MEMORY.md`, `~/.openclaw/workspaces/clients/<client-slug>/CLIENT_MEMORY.md`, and catalogs. Write `qa.json` in the active brief directory. Prefer running `scripts/validate_brief.py <target>` and merging any extra judgment (tone vs research, snippet header/value mismatch).
 
 ## Fail (must respawn the owning specialist)
 
@@ -28,6 +28,8 @@ Read all brief JSON artifacts plus `BRIEF_MEMORY.md` under `clients/<client-slug
 - The same exclusion or geo line duplicated across Geo-Targets and Exclusions (e.g. excluded service area in both).
 - Custom audiences written as if no pixel exists. Always assume a pixel; do not invent IDs.
 - YouTube skipped when the packet lists `google_youtube`.
+- Live Doc root tabs, when `campaign_brief_url` can be listed: `Launch Checklist` and `Live Ad Screenshots` are not the last two tabs, in that order. Nothing may sit after them. New tabs are inserted before that pair (`scripts/fill_campaign_brief_doc.py`); do not fix order by dragging those two tabs after the rest. If the Doc has neither tab, skip this check.
+- A/B Schedule Week 0, Week 2, or Week 4 description that does not name the ad group or asset group, quote the control line and the variant line, state what stays fixed (landing page, keywords, budget), and say how to pick the winner. "Test X against Y" with no lines, hold, or readout is a copy fail.
 
 ## Pass with warnings
 

@@ -1,0 +1,58 @@
+{
+  "client_name": "OI Tape",
+  "client_slug": "oi-tape",
+  "flight_slug": "bfcm",
+  "website": "https://oitape.com/",
+  "landing_page_url": "https://oitape.com/",
+  "campaign_brief_doc_id": "16y6FILGm0sjUvZuYIZbLq6cgfARwg1T0ZdCC8NHZAJM",
+  "campaign_brief_url": "https://docs.google.com/document/d/16y6FILGm0sjUvZuYIZbLq6cgfARwg1T0ZdCC8NHZAJM/edit?tab=t.o2uaeycolt1b",
+  "cx_doc_id": "196DVZ51z63gdM0E80CWNri4u-tpvCODAfSUV3UEc62Y",
+  "cx_doc_url": "https://docs.google.com/document/d/196DVZ51z63gdM0E80CWNri4u-tpvCODAfSUV3UEc62Y/edit?tab=t.0#heading=h.sx29ry7zcskr",
+  "creative_video_url": "https://next.frame.io/share/5dd9bd31-4d9b-4eb0-a846-91afa1f27199/view/24eb8894-7c59-4f46-babe-5053015313c6",
+  "platforms_to_build": {
+    "google_ads": {
+      "search": false,
+      "pmax": true,
+      "dgen": false,
+      "youtube": false
+    },
+    "meta": true,
+    "linkedin": false,
+    "tiktok": false
+  },
+  "budget": {
+    "flight_spend": 2500.0,
+    "flight_duration_days": 4,
+    "daily_spend": 625.0,
+    "budget_range": "$2,000 - $3,000 total ($2,500 midpoint across 4-day Black Friday \u2192 Cyber Monday flight)",
+    "allocation": "Google PMax ($450/day = $1,800 total) + Meta Retargeting ($175/day = $700 total)",
+    "notes": "Mitchell confirmed $2,500 total spend across the 4-day BFCM flight (Black Friday through Cyber Monday)."
+  },
+  "target_audience": {
+    "geo": "United States (National eCommerce)",
+    "packages": [
+      {
+        "name": "Aesthetics & Anti-Aging Beauty",
+        "focus": "Women and wellness seekers preventing mouth-breathing facial changes, jawline sag, morning facial puffiness, and dry-mouth sleep wrinkles."
+      },
+      {
+        "name": "Snoring & Deep Sleep (Men / High-Doubt)",
+        "focus": "Chronic mouth snorers, sleep-apnea adjacent sufferers, partners of snorers, and skeptical men seeking immediate nasal breathing and silent, restorative sleep."
+      },
+      {
+        "name": "Family Sleep & Pediatric Jaw Development",
+        "focus": "Parents and health-conscious families focused on kid-friendly, pain-free mouth tape supporting proper oral posture, airway expansion, and uninterrupted sleep."
+      },
+      {
+        "name": "Meta Retargeting (All Website Visitors & Engagers)",
+        "focus": "First-party pixel retargeting capturing past 90-day site visitors, cart abandoners, and social engagers with a direct 30% off BFCM closing offer."
+      }
+    ]
+  },
+  "offer": {
+    "headline": "Black Friday / Cyber Monday: 30% Off Sitewide",
+    "discount": "30% Off",
+    "cta": "Purchase",
+    "notes": "Premium medical-grade silicone adhesive mouth tape that doesn't pull facial hair or irritate skin. Promotes nasal breathing, eliminates snoring, and supports natural jaw alignment."
+  }
+}

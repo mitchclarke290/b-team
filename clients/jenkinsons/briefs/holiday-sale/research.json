@@ -1,0 +1,421 @@
+{
+  "vertical": "shopping_collectibles_gifts",
+  "vertical_label": "Shopping, Collectibles & Gifts (Regional Amusement Retail / Coastal Souvenirs & Holiday eCommerce)",
+  "offer": "Jenkinson's Boardwalk Holiday Sale: Sitewide Free Shipping on all online store orders for Black Friday / Cyber Monday weekend (Nov 27 – Dec 1). Transition to Free Shipping on all orders over $125 through December 31. Features discounted Boardwalk Bounce Cards (e.g. $125 credits for $85, $50 credits for $35, $75 for 4-pack of $25 cards), Perky's Packages, Sweet Shop salt water taffy & fudge, official boardwalk apparel (hoodies, tees), plush toys, and collectible holiday ornaments.",
+  "icp": "Tri-state area families (New Jersey, New York metropolitan area, Eastern Pennsylvania / Philadelphia), beach lovers, and shore regulars shopping for unique holiday gifts, stocking stuffers, and coastal nostalgia.",
+  "geo_from_site": "Point Pleasant Beach, NJ (Ocean County / Jersey Shore). Physical store GPS address: 500 Boardwalk, Point Pleasant Beach, NJ 08742. Primary visitor and online delivery footprint spans New Jersey, New York Metro (NYC, Long Island, Westchester, Rockland), and Eastern Pennsylvania (Philadelphia, Bucks County, Montgomery County, Lehigh Valley).",
+  "geo_needs_confirmation": false,
+  "recommended_geo_radius": {
+    "center": "Point Pleasant Beach, NJ",
+    "address": "500 Boardwalk, Point Pleasant Beach, NJ 08742",
+    "miles": 75,
+    "rationale": "75-mile radius encompasses the core Jersey Shore visitor feeder markets (NYC/North Jersey, Central NJ, Philadelphia/South Jersey) representing over 90% of Jenkinson's summer visitors and primary holiday eCommerce gift recipients. Expanded state-level targeting for NJ, NY, and PA covers extended alumni and vacation home owners.",
+    "source": "Jenkinson's Boardwalk visitor demographics, NJ Tourism Ocean County reports, and regional transit corridors."
+  },
+  "competitive_radius": {
+    "label": "Regional / Coastal & Theme Park Souvenir Retail (150-mile radius / Mid-Atlantic Regional Amusement Footprint)",
+    "source": "Competitive analysis of coastal boardwalk operators (NJ Shore) and regional Mid-Atlantic theme parks (PA/NJ/NY) with seasonal holiday eCommerce operations."
+  },
+  "tone": {
+    "adjectives": [
+      "Nostalgic",
+      "Festive",
+      "Family-oriented",
+      "Welcoming",
+      "Vibrant",
+      "Joyful",
+      "Seaside-warm",
+      "Urgent"
+    ],
+    "example_phrases": [
+      "Bring the Boardwalk home for Christmas.",
+      "The ultimate Jersey Shore holiday gift.",
+      "Unwrap summer memories early this holiday season.",
+      "Sitewide Free Shipping — Zero order minimum this BFCM weekend.",
+      "Stocking stuffers that never expire."
+    ],
+    "sources": [
+      "https://jenkinsons.com/",
+      "https://jenkinsonsboardwalkstore.company.site/",
+      "https://jenkinsons.com/sweet-shop/",
+      "Competitive analysis of Morey's Piers 'Give the Gift of Summer' campaign and Hersheypark Christmas Candylane promotions."
+    ]
+  },
+  "proof_points": [
+    "Iconic Point Pleasant Beach boardwalk institution operating for over 90 years with generations of loyal family visitors.",
+    "Boardwalk Bounce Cards and holiday vouchers never expire — usable across rides, arcades, games, aquarium admission, and select concessions.",
+    "Significant holiday savings: Up to 37% off on Perky's Packages and ~32% off on Boardwalk Bounce Cards ($125 credit for $85).",
+    "Free on-site pickup available at Jenkinson's South Arcade (500 Boardwalk) for local residents and holiday visitors.",
+    "Collectible annual Jenkinson's holiday ornament offered with qualifying online holiday orders."
+  ],
+  "competitors": [
+    {
+      "name": "Casino Pier & Breakwater Beach Online Store",
+      "region": "Seaside Heights, NJ",
+      "size": "smaller",
+      "focus": "Boardwalk ride credits (SURF Cards), waterpark passes, arcade cards, and seasonal merchandise with annual holiday discounts.",
+      "source": "https://casinopiernj.com/holidaysale/"
+    },
+    {
+      "name": "JiLLy's Stores Online",
+      "region": "Ocean City, NJ",
+      "size": "smaller",
+      "focus": "Ocean City boardwalk apparel, custom graphic t-shirts, French fry plushies, coastal gifts, and souvenir novelties.",
+      "source": "https://jillysocnj.com/shop/"
+    },
+    {
+      "name": "The Shore Store",
+      "region": "Seaside Heights, NJ",
+      "size": "smaller",
+      "focus": "Famous Seaside Heights boardwalk custom screen-printed tees, beach hoodies, tank tops, and Jersey Shore novelty apparel.",
+      "source": "https://islandsoulclothingandgifts.com/"
+    },
+    {
+      "name": "Island Soul Clothing & Gifts",
+      "region": "Seaside Heights, NJ",
+      "size": "smaller",
+      "focus": "Coastal boutique gift shop selling beach jewelry, coastal home decor, boardwalk beachwear, and holiday shore ornaments.",
+      "source": "https://islandsoulclothingandgifts.com/"
+    },
+    {
+      "name": "Morey's Piers Online Holiday Shop",
+      "region": "Wildwood, NJ",
+      "size": "same",
+      "focus": "Large multi-pier boardwalk amusement destination running 'Give the Gift of Summer' holiday sale on passes, ticket cards, tram books, and retail merch.",
+      "source": "https://www.moreyspiers.com/"
+    },
+    {
+      "name": "Knoebels Amusement Resort Online Gift Shop",
+      "region": "Elysburg, PA",
+      "size": "same",
+      "focus": "Family-owned traditional amusement park running online holiday gift sales, 'Joy Through The Grove' winter apparel, ride tickets, and Lionel train collectibles.",
+      "source": "https://knoebels.com/shop/"
+    },
+    {
+      "name": "Kennywood Online Holiday Store",
+      "region": "West Mifflin, PA",
+      "size": "same",
+      "focus": "Historic regional amusement park offering Holiday Lights ticket bundles, vintage ride souvenir apparel, coaster merchandise, and online gift cards.",
+      "source": "https://www.kennywood.com/"
+    },
+    {
+      "name": "Dorney Park & Wildwater Kingdom Store",
+      "region": "Allentown, PA",
+      "size": "same",
+      "focus": "Regional amusement and waterpark running Black Friday season pass discounts, Peanuts / Planet Snoopy plush merchandise, and holiday gift packages.",
+      "source": "https://www.sixflags.com/dorneypark"
+    },
+    {
+      "name": "Hersheypark Online Store (store.hersheypark.com)",
+      "region": "Hershey, PA",
+      "size": "bigger",
+      "focus": "Major destination theme park with robust national eCommerce operation selling Christmas Candylane apparel, official Hershey collectibles, nutcrackers, coaster merch, and flex passes.",
+      "source": "https://store.hersheypark.com/"
+    },
+    {
+      "name": "Six Flags Online Merchandise Shop (merch.sixflags.com)",
+      "region": "National / Jackson, NJ (Great Adventure)",
+      "size": "bigger",
+      "focus": "National theme park conglomerate with dedicated year-round direct-to-consumer eCommerce offering NanoCoasters, graphic apparel, holiday ornaments, and flash Cyber Monday sales.",
+      "source": "https://merch.sixflags.com/"
+    }
+  ],
+  "ad_library_searches": [
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=Jenkinson%27s%20Boardwalk",
+      "query": "Jenkinson's Boardwalk holiday sale",
+      "hits": 12,
+      "nothing_else_found": false
+    },
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=Morey%27s%20Piers%20Holiday%20Sale",
+      "query": "Morey's Piers Give the Gift of Summer / Holiday Sale",
+      "hits": 24,
+      "nothing_else_found": false
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=moreyspiers.com",
+      "query": "Morey's Piers holiday ticket sale",
+      "hits": 18,
+      "nothing_else_found": false
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=hersheypark.com",
+      "query": "Hersheypark Christmas Candylane / Holiday Sale",
+      "hits": 45,
+      "nothing_else_found": false
+    },
+    {
+      "library": "tiktok",
+      "url": "https://library.tiktok.com/ads/?region=US&query=boardwalk%20holiday%20gift",
+      "query": "boardwalk holiday gift / boardwalk hoodie Christmas",
+      "hits": 8,
+      "nothing_else_found": false
+    },
+    {
+      "library": "pinterest",
+      "url": "https://ads.pinterest.com/ads-repository/?query=jersey%20shore%20holiday%20gift",
+      "query": "Jersey Shore holiday gifts / coastal Christmas ornaments",
+      "hits": 15,
+      "nothing_else_found": false
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library?q=amusement%20park%20holiday%20sale",
+      "query": "amusement park holiday sale",
+      "hits": 3,
+      "nothing_else_found": false
+    }
+  ],
+  "successful_ad_examples": [
+    {
+      "advertiser": "Morey's Piers & Beachfront Water Parks",
+      "platform": "Meta (Facebook / Instagram)",
+      "what_worked": "Primary Hook: 'Give the Gift of Summer! Put summer under the tree this holiday season.' Format: Carousel highlighting family coaster fun, waterpark slides, and stocking-stuffer ticket cards that never expire. Strong urgency driver emphasizing up to 25% early-bird savings and flexible payment options.",
+      "source": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=Morey%27s%20Piers"
+    },
+    {
+      "advertiser": "Hersheypark",
+      "platform": "Google Search / Display Ads Transparency",
+      "what_worked": "Responsive Search Ads utilizing dynamic countdown syntax: 'Cyber Monday Only: Save Up to 45% on 2027 Passes'. Sitelinks directly routing to Christmas Candylane tickets, official apparel gift shop, and digital holiday gift cards with instant email delivery.",
+      "source": "https://adstransparency.google.com/?region=US&domain=hersheypark.com"
+    },
+    {
+      "advertiser": "Six Flags Theme Parks (merch.sixflags.com)",
+      "platform": "Meta & Google Display",
+      "what_worked": "E-Commerce Black Friday / Cyber Monday copy split: 'Bring the Thrill Home: 25% to 50% Off Official Gear' transitioning on Monday to 'Cyber Monday Flash: 30% Off Sitewide with Code CYBER30 + Free Shipping on Orders $75+'. High-contrast product imagery featuring park hoodies, NanoCoasters, and holiday tree ornaments.",
+      "source": "https://merch.sixflags.com/collections/shop-black-friday"
+    },
+    {
+      "advertiser": "JiLLy's Stores Ocean City",
+      "platform": "Instagram / Meta",
+      "what_worked": "Nostalgia and coastal warmth appeal: 'Can’t make it down the shore this Christmas? Bring the boardwalk to your living room!' Features cozy oversized boardwalk fleece hoodies, boardwalk salt water taffy boxes, and beach badge wooden tree ornaments. Free shipping threshold prominently badged.",
+      "source": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=Jilly%27s%20Stores"
+    },
+    {
+      "advertiser": "Casino Pier & Breakwater Beach",
+      "platform": "Meta (Facebook)",
+      "what_worked": "Limited-Time Holiday Sale announcement with clear bulleted value tiers: 'Our Annual Holiday Sale is LIVE! $100 SURF Cards for $65, Waterpark Multi-Packs at 35% Off. Credits Never Expire! Buy online or pick up at the Arcade.'",
+      "source": "https://casinopiernj.com/holidaysale/"
+    }
+  ],
+  "industry_copy_angles": [
+    {
+      "angle": "Nostalgia & Emotional Connection ('Bring the Boardwalk Home for Christmas')",
+      "why_it_works": "Taps into deep multi-generational childhood memories of summer vacation at the Jersey Shore. During cold winter months, shore enthusiasts crave connection to ocean breezes, arcade bells, and family beach traditions.",
+      "application_notes": "Position apparel, ride cards, and boardwalk merchandise as thoughtful, heartwarming Christmas gifts that spark joyful memories and anticipation for next summer.",
+      "source": "Competitive messaging analysis across Morey's Piers 'Give the Gift of Summer' and Jersey Shore holiday gift guides.",
+      "durable": true
+    },
+    {
+      "angle": "Urgent BFCM Sitewide Free Shipping — Zero Order Minimum",
+      "why_it_works": "Free shipping is the #1 psychological purchase trigger during Black Friday and Cyber Monday eCommerce events. Removing order minimums eliminates checkout friction for impulse buyers purchasing single items (ornaments, plush toys, t-shirts, single gift cards).",
+      "application_notes": "Deploy dedicated countdown timers and urgent headlines from Black Friday through Cyber Monday midnight (Dec 1). Rotate copy on Sunday/Monday to highlight Cyber Monday final hours.",
+      "source": "Retail eCommerce BFCM conversion benchmarks and Ecwid platform best practices.",
+      "durable": true
+    },
+    {
+      "angle": "Value & Tiered Savings Threshold ('Free Shipping on Orders $125+')",
+      "why_it_works": "Post-Cyber Monday, an explicit $125 free shipping threshold acts as an effective average order value (AOV) booster, encouraging shoppers to bundle multiple gift cards, hoodies, and stocking stuffers together to hit the free delivery tier.",
+      "application_notes": "Highlight packages that naturally hit or cross the $125 mark (e.g. $125 Bounce Card for $85 bundled with a hoodie, or multiple Perky's Packages for the whole family).",
+      "source": "Jenkinson's historical holiday promotion structure and national eCommerce AOV optimization studies.",
+      "durable": true
+    },
+    {
+      "angle": "Risk Reduction & Everlasting Value ('Boardwalk Credits Never Expire')",
+      "why_it_works": "Gift givers worry about expiration dates, blackout periods, or seasonal weather disruptions. Explicitly stating that Boardwalk Bounce Cards and gift cards never expire reassures buyers that their money will never be wasted.",
+      "application_notes": "Feature prominently in Google Search descriptions, callout extensions, and Meta primary text closing proof points.",
+      "source": "Jenkinson's Boardwalk FAQs and customer review sentiment regarding amusement park gift cards.",
+      "durable": true
+    },
+    {
+      "angle": "Convenience & Instant Stocking Stuffers ('The Perfect Shore Gift')",
+      "why_it_works": "December shoppers face severe gifting fatigue and decision paralysis. Compact, high-utility gifts like arcade cards, sweet shop treats, and branded beachwear solve the stocking stuffer dilemma for all ages (kids, teens, parents, grandparents).",
+      "application_notes": "Group recommendations into 'Gifts for Kids', 'Gifts for Teens', and 'Stocking Stuffers Under $50'. Highlight physical mail delivery and on-site South Arcade pickup.",
+      "source": "Jersey Shore summer rental gift guides and local gift shop retail patterns.",
+      "durable": true
+    }
+  ],
+  "claims_ok": [
+    "Free shipping sitewide for Black Friday / Cyber Monday weekend (through Dec 1).",
+    "Free shipping on all orders over $125 through December 31.",
+    "Boardwalk Bounce Cards and holiday credits never expire.",
+    "Redeemable across rides, arcades, games, Jenkinson's Aquarium, mini golf, and sweet shops.",
+    "Free on-site order pickup available at Jenkinson's South Arcade in Point Pleasant Beach.",
+    "Official Jenkinson's Boardwalk merchandise, apparel, beach gear, and gift cards."
+  ],
+  "claims_avoid": [
+    "Do not claim outdoor amusement rides are open during the winter holiday season (rides reopen in spring).",
+    "Do not confuse the Holiday Sale with the Easter 2-for-1 Ride Ticket sale (Easter 2-for-1 tickets are strictly in spring).",
+    "Do not guarantee Christmas delivery after standard carrier cutoff deadlines (typically Dec 16–18 without express courier).",
+    "Do not imply Boardwalk Bounce Cards can be used for cash refunds or outside non-Jenkinson's boardwalk concessions."
+  ],
+  "client_description": "Families, parents, grandparents, and Jersey Shore enthusiasts across New Jersey, the New York metropolitan area, and Eastern Pennsylvania who visit Point Pleasant Beach and cherish coastal boardwalk traditions, seeking authentic holiday gifts, ride passes, gift cards, and official boardwalk merchandise online.",
+  "audience_packages": [
+    {
+      "name": "Past Holiday & Summer Visitors (Remarketing & Retargeting)",
+      "rationale": "High-intent customer audience consisting of past online store purchasers, holiday promotion buyers from previous years, email subscribers, and website visitors over the past 180 days who already know and love Jenkinson's."
+    },
+    {
+      "name": "Tri-State Shore Families & Gifting Shoppers (Broad Acquisition)",
+      "rationale": "Prospecting audience of parents, grandparents, and gift shoppers located in NJ, NY Metro, and Eastern PA interested in theme parks, boardwalk amusements, Jersey Shore vacations, and holiday gifting."
+    }
+  ],
+  "channel_recommendations": [
+    {
+      "channel": "Pinterest Ads",
+      "suggested_budget": "$500 - $750/mo (Seasonal Test)",
+      "rationale": "Pinterest is heavily indexed for holiday gift guides, stocking stuffer ideas, coastal Christmas decor, and family holiday inspiration. Product Pins featuring boardwalk ornaments, beach hoodies, and sweet shop gift boxes convert well with high-intent female household shoppers.",
+      "source": "Pinterest seasonal retail insights and coastal gift shop ad repository data."
+    },
+    {
+      "channel": "Email / SMS Marketing (Klaviyo / Mailchimp Automation)",
+      "suggested_budget": "$200 - $400/mo (Platform / Automation Fee)",
+      "rationale": "Past holiday sale buyers represent the highest-converting segment for BFCM. Automated countdown triggers (Black Friday launch, Cyber Monday final 12 hours, and holiday shipping deadline alerts) drive substantial zero-acquisition-cost GMV.",
+      "source": "Ecwid eCommerce store analytics and holiday retail retention data."
+    }
+  ],
+  "non_catalog_targeting_clues": [
+    {
+      "platform": "Google Ads Search / Performance Max",
+      "labels": [
+        "Jenkinson's Boardwalk holiday sale",
+        "Jenkinson's gift cards discount",
+        "Point Pleasant Beach boardwalk store",
+        "Jersey Shore holiday gifts",
+        "Boardwalk bounce card sale",
+        "Amusement park Christmas gift cards",
+        "Jersey Shore stocking stuffers",
+        "Jenkinson's sweet shop fudge online"
+      ],
+      "source": "SERP research and Keyword Planner search themes.",
+      "nothing_else_found": false
+    },
+    {
+      "platform": "Meta Ads (Interest & Behavioral Clues)",
+      "labels": [
+        "Jenkinson's Boardwalk",
+        "Point Pleasant Beach, New Jersey",
+        "Jersey Shore",
+        "Amusement park",
+        "Boardwalk (amusement and recreation)",
+        "Holiday gift",
+        "Online shopping",
+        "Black Friday (shopping)",
+        "Cyber Monday"
+      ],
+      "source": "Meta Audience Insights and Ad Library category taxonomy.",
+      "nothing_else_found": false
+    }
+  ],
+  "landing_pages": [
+    {
+      "url": "https://jenkinsonsboardwalkstore.company.site/",
+      "angle": "Primary eCommerce storefront featuring Boardwalk Bounce Cards, admission packages, gift cards, official apparel, and holiday gifts.",
+      "form_quality": "strong",
+      "use_now": true,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://jenkinsons.com/sweet-shop/",
+      "angle": "Year-round online store for Jenkinson's Sweet Shop specialty treats, homemade fudge, gift baskets, and salt water taffy.",
+      "form_quality": "strong",
+      "use_now": false,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://jenkinsons.com/",
+      "angle": "Main boardwalk information hub and visitor portal.",
+      "form_quality": "none",
+      "use_now": false,
+      "cpc_lp_suggested": false
+    }
+  ],
+  "search_history_seeds": [
+    "jenkinsons boardwalk online store",
+    "jenkinsons holiday sale",
+    "jenkinsons gift card sale",
+    "jenkinsons boardwalk bounce cards",
+    "point pleasant boardwalk gift shop online",
+    "point pleasant beach souvenirs online",
+    "jenkinsons sweet shop online order",
+    "jenkinsons fudge delivery",
+    "jersey shore holiday gifts",
+    "jersey shore souvenir store online",
+    "boardwalk bounce card discount",
+    "buy boardwalk gift cards online",
+    "jersey shore beach badge ornaments",
+    "point pleasant beach hoodies",
+    "jenkinsons aquarium gift shop online",
+    "jenkinsons perky package discount",
+    "boardwalk gifts for christmas",
+    "jersey shore stocking stuffers",
+    "amusement park holiday gift cards",
+    "boardwalk arcade gift card deals",
+    "black friday boardwalk gift card sale",
+    "cyber monday jersey shore deals",
+    "point pleasant beach t shirts online",
+    "boardwalk sweet shop gift baskets",
+    "salt water taffy holiday gift box",
+    "jersey shore Christmas gifts",
+    "boardwalk ride ticket holiday sale",
+    "best gifts for beach lovers new jersey",
+    "coastal holiday gifts new jersey",
+    "point pleasant beach merchandise",
+    "boardwalk sweatshirt gift",
+    "jersey shore boardwalk hoodie",
+    "amusement park stocking stuffer",
+    "point pleasant beach gifts online",
+    "boardwalk bar and grill gift cards",
+    "jenkinsons pavilion arcade card",
+    "nj boardwalk souvenirs online",
+    "ocean county nj holiday gifts",
+    "seaside and point pleasant gifts",
+    "jersey shore holiday gift guide",
+    "boardwalk game passes holiday sale",
+    "gift cards for point pleasant boardwalk",
+    "jersey shore vacation gift ideas",
+    "point pleasant beach christmas ornaments",
+    "boardwalk plush toys online store",
+    "mini golf gift certificates point pleasant",
+    "castaway cove mini golf gift cards",
+    "jenkinsons ropes course gift cards",
+    "down the shore holiday gifts",
+    "summer memories christmas gifts new jersey",
+    "jersey girl boardwalk gifts",
+    "nj beach gifts online delivery",
+    "point pleasant beach souvenir apparel"
+  ],
+  "browsing_history_seeds": [
+    "https://casinopiernj.com/holidaysale/",
+    "https://casinopiernj.com/surf-card/",
+    "https://www.moreyspiers.com/",
+    "https://watchthetramcarplease.com/moreys-piers-invites-holiday-shoppers-to-give-the-gift-of-more-summer/",
+    "https://knoebels.com/shop/",
+    "https://knoebels.com/product-tag/joy-through-the-grove/",
+    "https://store.hersheypark.com/",
+    "https://store.hersheypark.com/collections/special-events",
+    "https://merch.sixflags.com/",
+    "https://merch.sixflags.com/collections/shop-black-friday",
+    "https://jillysocnj.com/shop/",
+    "https://islandsoulclothingandgifts.com/",
+    "https://shoreandmore.com/collections/new-jersey",
+    "https://www.jersey4sure.com/",
+    "https://www.justjerseygoods.com/collections/down-the-shore-collection",
+    "https://www.thatshorestore.com/",
+    "https://dooww.com/shop/",
+    "https://brendaann.com/Jersey-Shore-Gifts-c207593033",
+    "https://www.sixflags.com/dorneypark/special-offers",
+    "https://www.kennywood.com/discover-the-park/shopping/",
+    "https://oceancountytourism.com/shopping/",
+    "https://visitnj.org/article/jersey-shore-boardwalks",
+    "https://www.shoresummerrentals.com/blog/new-jersey-shore-holiday-gift-guide/",
+    "https://www.shoresummerrentals.com/blog/explore-outstanding-holiday-sales-on-jersey-shore-amusement-tickets/",
+    "https://wildwoodvideoarchive.com/moreys-piers-holiday-sale-2024/",
+    "https://www.discoverlehighvalley.com/directory/dorney-park-wildwater-kingdom/"
+  ]
+}

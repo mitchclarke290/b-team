@@ -1,0 +1,87 @@
+{
+  "slug": "xgsc-abm-winnipeg-calgary",
+  "client_name": "XGSC Technology",
+  "client_slug": "xgsc",
+  "flight_slug": "abm-winnipeg-calgary",
+  "campaign_goal": "Shift from broad B2C/B2B to account-based marketing. Generate qualified B2B leads from decision-makers and executives at businesses in Winnipeg and Calgary. Cover KPI is qualified B2B leads. CX stated a longer-term aim of 3–4 leads a month across Canadian cities; this flight’s build geo is Winnipeg and Calgary only.",
+  "website": "https://www.xgsctech.ca",
+  "website_urls": [
+    "https://www.xgsctech.ca",
+    "https://www.xgsctech.ca/security-assessment"
+  ],
+  "landing_page_url": "https://www.xgsctech.ca/security-assessment",
+  "landing_pages": [
+    "https://www.xgsctech.ca/security-assessment"
+  ],
+  "campaign_brief_doc_id": "1JCXE3TGZmBpGKN_CLJ1o-4u94dC1hBvDJ5GtT38fXHA",
+  "campaign_brief_url": "https://docs.google.com/document/d/1JCXE3TGZmBpGKN_CLJ1o-4u94dC1hBvDJ5GtT38fXHA/edit",
+  "cx_notes_doc_id": "1dzHLJ5HYbTC-DTiYJdGTzqi9FT5ShER-2vQ0ErKGgGA",
+  "cx_notes_url": "https://docs.google.com/document/d/1dzHLJ5HYbTC-DTiYJdGTzqi9FT5ShER-2vQ0ErKGgGA/edit",
+  "creative_assets_url": "https://drive.google.com/drive/folders/1A7BIdLkd17QMryYYF7XZzO2pwtEr6f7Y?usp=drive_link",
+  "creative_drive_folders": [
+    "https://drive.google.com/drive/folders/1A7BIdLkd17QMryYYF7XZzO2pwtEr6f7Y?usp=drive_link",
+    "https://drive.google.com/drive/folders/1O4Vlk1IlGDyJabJw9X3pgpdQoJ3et6Ul?usp=drive_link"
+  ],
+  "platforms": ["google_search", "google_pmax", "meta"],
+  "google_campaign_types": {
+    "search": true,
+    "pmax": true,
+    "dgen": false,
+    "youtube": false
+  },
+  "platforms_to_build": {
+    "google_ads": {
+      "search": true,
+      "pmax": true,
+      "dgen": false,
+      "youtube": false
+    },
+    "meta": "retargeting_only",
+    "linkedin": false,
+    "tiktok": false,
+    "reddit": false,
+    "pinterest": false
+  },
+  "meta_build_note": "Mitchell 2026-11-23: Meta is retargeting only. No Meta prospecting. No Meta ad account yet. Assume a pixel exists; do not invent a pixel ID. Do not use a Meta account historic CPC.",
+  "google_ads_customer_id": "2838228603",
+  "google_ads_cid_display": "283-822-8603",
+  "budget_range": {
+    "currency": "CAD",
+    "period": "daily",
+    "min": 50,
+    "max": 50,
+    "label": "$50 CAD/day"
+  },
+  "budget_notes": "Use the Campaign Brief figure: $50 CAD/day total. Ignore CX monthly pitch figures ($900–1000) and the prior year-end-security flight budget. Google historic CPC should come from CID 283-822-8603. Meta has no ad account, so Meta CPC falls back to benchmarks/cpc-cvr.json. Present Good/Better/Best as daily spend.",
+  "strategy_due_date": "2026-11-24",
+  "estimated_flight": {
+    "start": "",
+    "end": "",
+    "schedule": "Run standard ads Monday–Thursday. Pause standard ads on weekends. ABM retargeting may run on weekends."
+  },
+  "geo": "Winnipeg and Calgary, Canada. Cover also asks for radius targeting around specific business addresses using a lead-list CSV. That CSV was not attached.",
+  "geo_needs_confirmation": true,
+  "target_audience": {
+    "geo": "Winnipeg and Calgary",
+    "icp": "Executive and decision-making teams at business locations in Winnipeg and Calgary. Business owners aged 40+, companies with 10+ headcount. Strictly B2B. No B2C.",
+    "age_range": "40+",
+    "company_size": "10+ headcount"
+  },
+  "offer": "Free IT Security Assessment / IT Security Posture review. Also 60 days of free IT service. Do not use technical jargon such as penetration testing in customer-facing copy. Use lay language such as IT security assessment.",
+  "call_to_action": "Request Your Free Assessment / Schedule a Security Review",
+  "lead_follow_up": {
+    "retargeting_ad": true,
+    "email_automation": true,
+    "sms_automation": true,
+    "form_notification": "Form submissions must trigger a direct email to Anup Tuladhar."
+  },
+  "contacts": {
+    "approval": "Anup Tuladhar",
+    "phone": "305.337.7684",
+    "preferred_channel": "Email"
+  },
+  "exclusions_notes": "No B2C. No complex technical terms such as penetration testing in copy. Pause standard ads on weekends. Weekend exception is ABM retargeting only.",
+  "new_ad_accounts": "other",
+  "cx_notes": "CX doc 1dzHLJ5HYbTC-DTiYJdGTzqi9FT5ShER-2vQ0ErKGgGA. Approver Anup Tuladhar, phone 305.337.7684, email preferred. Goal in CX: 3–4 leads a month and a desire to work multiple Canadian cities (Calgary, Vancouver, Winnipeg). This flight builds Winnipeg and Calgary only. Top offer: cybersecurity assessment that leads to projects or a subscription. Differentiator: data center (large communications traffic through the building). Revenue about $20K CAD total; per seat about $100–150 CAD. Prefer businesses of about 5–50 people, market focus 10–50, business owner is usually the buyer. Close rate unknown; 3 leads, 2 declined. Buying cycle 2–3 months. Busy season is fiscal-year budget planning, often November into year-end. 60-day free service trial can be promoted. Prior Google spend about $700 CAD; he has been running Google himself and wants Meta and Google. Existing clients from referrals and phone. Services mentioned: cybersecurity evaluation, day-to-day IT support, hardware, email security, Microsoft 365, Google Workspace, network security. Incident response and virtual CISO are not the current focus. Custom CRM; Anup mostly uses Google Ads data. One-year CX revenue goal of +$500,000 is a pitch figure, not this flight’s budget.",
+  "am_notes": "Mitchell 2026-11-23: build Google Search, Google PMax, and Meta retargeting only. Website confirmed https://www.xgsctech.ca. No Meta ad account yet. Cover is the new Campaign Brief 1JCXE3TGZmBpGKN_CLJ1o-4u94dC1hBvDJ5GtT38fXHA, separate from the year-end-security flight."
+}

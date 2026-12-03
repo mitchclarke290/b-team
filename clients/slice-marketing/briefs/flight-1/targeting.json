@@ -1,0 +1,192 @@
+{
+  "client_slug": "slice-marketing",
+  "flight_slug": "flight-1",
+  "special_ad_category": null,
+  "geo_needs_confirmation": false,
+  "client_description": "New Jersey local business owners and merchants across all commercial sectors that accept credit cards (restaurants, pizzerias, local retailers, specialty shops, service businesses, and local farms) seeking zero-fee credit card processing, modern POS terminals, and local white-glove setup.",
+  "client_description_table": {
+    "age_range": "25\u201365+",
+    "gender": "All",
+    "income": "Small and medium business owners; all income brackets",
+    "geo_targets": "New Jersey (Statewide, with focus on Monmouth and Ocean counties)",
+    "interests_behaviors": "Business owners, merchant processing users, point-of-sale system managers, food & beverage operators, retail store owners",
+    "exclusions": "Consumers looking for personal credit cards, out-of-state businesses, non-commercial accounts",
+    "notes": "Exclusive NJ Offer: Free Equipment, No Contract, $0 Processing Fees, Free White Glove Installation, and Free 24/7 NJ-based Support."
+  },
+  "audience_packages": [
+    {
+      "name": "NJ Business Owners",
+      "display_name": "NJ Business Owners",
+      "description": "Local New Jersey merchants, restaurateurs, and independent business owners who accept credit card payments."
+    }
+  ],
+  "shared": {
+    "age_range": "25\u201365+",
+    "gender": "All",
+    "income": "All household income levels",
+    "geo_targets": "New Jersey",
+    "exclusions": "Consumers seeking personal credit cards or student loans"
+  },
+  "meta": {
+    "status": "ok",
+    "audiences": [
+      {
+        "name": "NJ Business Owners",
+        "display_name": "NJ Business Owners",
+        "age_range": "25\u201365+",
+        "gender": "All",
+        "income": "All",
+        "geo_targets": "New Jersey",
+        "interests_behaviors": [
+          "Small business owners",
+          "Business page admins",
+          "Retail",
+          "Restaurants",
+          "Point of sale",
+          "Payment processing"
+        ],
+        "custom_audiences": [
+          "Website visitors past 60 days",
+          "Landing page leads",
+          "Video viewers past 90 days"
+        ],
+        "exclusions": [
+          "Unemployed",
+          "Personal credit card seekers"
+        ]
+      }
+    ]
+  },
+  "google": {
+    "status": "ok",
+    "campaign_types": [
+      "search"
+    ],
+    "audiences": [
+      {
+        "name": "NJ Business Owners",
+        "display_name": "NJ Business Owners",
+        "age_range": [
+          "AGE_RANGE_25_34",
+          "AGE_RANGE_35_44",
+          "AGE_RANGE_45_54",
+          "AGE_RANGE_55_64",
+          "AGE_RANGE_65_UP",
+          "AGE_RANGE_UNDETERMINED"
+        ],
+        "gender": [
+          "MALE",
+          "FEMALE",
+          "UNDETERMINED"
+        ],
+        "income": [
+          "Top 10%",
+          "11\u201320%",
+          "21\u201330%",
+          "31\u201340%",
+          "41\u201350%",
+          "Lower 50%",
+          "Undetermined"
+        ],
+        "geo_targets": "New Jersey",
+        "interests_behaviors": [
+          "Business Financial Services",
+          "Point of Sale Systems",
+          "Merchant Services & Payment Processing"
+        ],
+        "custom_audiences": [
+          "Website visitors past 90 days",
+          "Offer page visitors"
+        ],
+        "exclusions": [
+          "Personal Finance & Credit Repair"
+        ],
+        "search_history_seed": [
+          "credit card processing nj",
+          "merchant services new jersey",
+          "zero fee credit card processing",
+          "restaurant pos system nj",
+          "small business pos machine",
+          "pos terminal for small business",
+          "point of sale systems nj",
+          "credit card machine for small business",
+          "merchant account provider nj",
+          "0 processing fee credit card",
+          "credit card processing company near me",
+          "best merchant services nj",
+          "retail pos systems new jersey",
+          "pizzeria pos system",
+          "dual pricing merchant services",
+          "cash discount credit card processing",
+          "toast pos alternative nj",
+          "square alternative for small business",
+          "clover pos alternative",
+          "touchbistro alternative",
+          "free pos terminal small business",
+          "credit card reader for retail",
+          "wireless credit card terminal",
+          "smart terminal pos",
+          "merchant processing rates comparison",
+          "credit card merchant services",
+          "restaurant payment processing",
+          "bar pos systems nj",
+          "cafe pos system new jersey",
+          "salon point of sale software",
+          "auto repair pos system nj",
+          "boutique point of sale",
+          "mobile credit card processing nj",
+          "contactless payment terminal",
+          "emv chip reader terminal",
+          "tap to pay business machine",
+          "interchange plus pricing nj",
+          "flat rate credit card processing",
+          "merchant processing no contract",
+          "business payment solutions nj",
+          "local credit card processor",
+          "central nj merchant services",
+          "monmouth county pos systems",
+          "ocean county payment processing",
+          "north jersey merchant processing",
+          "credit card processing for convenience store",
+          "liquor store pos system nj",
+          "bakery pos system",
+          "food truck credit card reader",
+          "fast food pos systems nj",
+          "grocery store point of sale",
+          "electronic payment systems nj",
+          "merchant cash advance alternative",
+          "merchant services consultant"
+        ],
+        "browsing_history_seed": [
+          "https://squareup.com/",
+          "https://pos.toasttab.com/",
+          "https://www.clover.com/",
+          "https://www.spoton.com/",
+          "https://www.shift4.com/",
+          "https://touchbistro.com/",
+          "https://www.lightspeedhq.com/",
+          "https://www.revelsystems.com/",
+          "https://www.talech.com/",
+          "https://www.tsys.com/",
+          "https://www.firstdata.com/",
+          "https://www.worldpay.com/",
+          "https://www.chase.com/business/payments",
+          "https://merchants.fiserv.com/",
+          "https://www.authorize.net/",
+          "https://stripe.com/",
+          "https://www.paypal.com/us/business",
+          "https://www.elavon.com/",
+          "https://www.globalpayments.com/",
+          "https://www.heartland.us/",
+          "https://www.emsnj.com/",
+          "https://gardenstatepayments.com/",
+          "https://www.cardconnect.com/",
+          "https://www.helcim.com/",
+          "https://www.nationalprocessing.com/",
+          "https://www.staxpayments.com/",
+          "https://www.fattmerchant.com/"
+        ]
+      }
+    ]
+  }
+}

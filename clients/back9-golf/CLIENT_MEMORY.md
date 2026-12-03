@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/back9-golf/CLIENT_MEMORY.md

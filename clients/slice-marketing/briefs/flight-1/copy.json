@@ -1,0 +1,180 @@
+{
+  "client_slug": "slice-marketing",
+  "flight_slug": "flight-1",
+  "cta_label": "LEARN_MORE",
+  "audience_packages": [
+    "NJ Business Owners"
+  ],
+  "landing_page_notes": "Official NJ Community landing page at https://startslice.com/offer/newjersey/",
+  "mads": {
+    "status": "ok",
+    "ad_sets": [
+      {
+        "name": "MAds | Leads | NJ Business Owners",
+        "audience": "NJ Business Owners",
+        "unit_heading": "MAds | Leads | NJ Business Owners",
+        "live_doc_tab": "MAds | Leads | NJ Business Owners",
+        "landing_page": "https://startslice.com/offer/newjersey/",
+        "cta": "LEARN_MORE",
+        "primary_text": [
+          "New Jersey business owners: stop giving away 2.5% to 3.5% of every swipe to corporate card processors. Slice gives our NJ community a true 0% credit card processing solution so you keep 100% of your sales.",
+          "Tired of high processing fees and rented equipment? Slice is offering New Jersey merchants free smart POS hardware, zero processing fees, no contracts, and free in-person white glove installation.",
+          "When your Friday dinner rush is packed, you need local support you can trust. Slice provides 24/7 NJ-based customer care with zero processing fees and no long-term contracts. See how much you save today.",
+          "Are junk fees eating into your margins? Slice eliminates statement, authorization, and swipe fees for local New Jersey restaurants and retailers with our exclusive 0% processing program.",
+          "Upgrade your checkout without spending a dime upfront. Get state-of-the-art POS equipment installed free by our local NJ technicians, with 24/7 local support and zero processing costs.",
+          "Keep 100% of what your customers spend. Local New Jersey merchants are saving $10,000 to $40,000 every year by switching to Slice. Zero contracts and zero termination penalties.",
+          "From Jersey Shore eateries to central NJ retail shops, Slice is the local payment partner built for small business owners. Claim your free POS terminal and $0 processing today."
+        ],
+        "headlines": [
+          "0% Processing for NJ Businesses",
+          "Keep 100% of Every Sale",
+          "Free POS Setup for NJ Merchants",
+          "Zero Contracts. Zero Fees.",
+          "Local 24/7 Support in NJ",
+          "Save $10k+ on Card Fees",
+          "Free Smart POS for NJ Shops"
+        ],
+        "descriptions": [
+          "Free terminal & $0 card fees.",
+          "Built for NJ local businesses.",
+          "Free white glove local setup.",
+          "Zero contracts. Switch anytime.",
+          "Keep 100% of your card sales.",
+          "24/7 New Jersey phone support.",
+          "Eliminate all processing fees."
+        ]
+      }
+    ]
+  },
+  "gads": {
+    "search": {
+      "status": "ok",
+      "ad_groups": [
+        {
+          "name": "GAds | Search | NJ Business Owners",
+          "audience": "NJ Business Owners",
+          "theme": "Merchant Services & POS",
+          "unit_heading": "GAds | Search | NJ Business Owners",
+          "live_doc_tab": "GAds | Search | NJ Business Owners",
+          "landing_page": "https://startslice.com/offer/newjersey/",
+          "headlines": [
+            {
+              "text": "0% Credit Card Processing"
+            },
+            {
+              "text": "Keep 100% of Your Sales"
+            },
+            {
+              "text": "Free POS Equipment for NJ"
+            },
+            {
+              "text": "Zero Processing Fees"
+            },
+            {
+              "text": "No Long-Term Contracts"
+            },
+            {
+              "text": "Free White Glove Install"
+            },
+            {
+              "text": "24/7 Local NJ Support"
+            },
+            {
+              "text": "Slice Merchant Services"
+            },
+            {
+              "text": "Restaurant POS Systems NJ"
+            },
+            {
+              "text": "Retail Payment Solutions"
+            },
+            {
+              "text": "Stop Paying Card Fees"
+            },
+            {
+              "text": "Modern Smart POS Hardware"
+            },
+            {
+              "text": "Central NJ Merchant Pros"
+            },
+            {
+              "text": "Eliminate Statement Fees"
+            },
+            {
+              "text": "Get Your Free Quote Today"
+            },
+            {
+              "text": "Save $10k+ on Annual Fees"
+            },
+            {
+              "text": "Zero Merchant Junk Fees"
+            },
+            {
+              "text": "Smart Terminal Included"
+            },
+            {
+              "text": "Local NJ Support Team"
+            },
+            {
+              "text": "Switch to Slice in NJ"
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Special offer for NJ businesses: Free equipment, no contract, and $0 processing fees."
+            },
+            {
+              "text": "Keep 100% of your credit card sales. Free white glove install & 24/7 local NJ support."
+            },
+            {
+              "text": "Stop losing thousands to card fees. Switch to Slice with zero setup costs or contracts."
+            },
+            {
+              "text": "Trusted by thousands of local merchants. Modern POS hardware with true 0% processing."
+            },
+            {
+              "text": "No statement fees, batch fees, or contracts. Free local installation across New Jersey."
+            },
+            {
+              "text": "Get your modern smart POS terminal delivered and set up for free by our local NJ team."
+            }
+          ]
+        }
+      ]
+    },
+    "pmax": {
+      "status": "skipped",
+      "reason": "PMax is not on this flight."
+    },
+    "dgen": {
+      "status": "skipped",
+      "reason": "Demand Gen is not on this flight."
+    }
+  },
+  "ab_schedule": [
+    {
+      "week": "0",
+      "title": "Fee Elimination Hook vs Free Hardware Value",
+      "description": "On MAds | Leads | NJ Business Owners and GAds | Search | NJ Business Owners (both sending traffic to https://startslice.com/offer/newjersey/), test the direct savings angle against the upfront zero-cost hardware offer. Control headline: '0% Credit Card Processing' with description 'Keep 100% of your credit card sales.' Variant headline: 'Free POS Equipment for NJ' with description 'Free equipment, no contract, and $0 processing fees.' Targeting, landing page, and daily budget remain constant. Winner evaluated on lowest Cost Per Qualified Lead (CPL) tracked into Salesforce.",
+      "control_line": "0% Credit Card Processing",
+      "variant_line": "Free POS Equipment for NJ",
+      "success_metric": "Salesforce-verified Cost Per Qualified Merchant Lead (CPL)"
+    },
+    {
+      "week": "2",
+      "title": "Local NJ Support vs Community Trust Proof",
+      "description": "Keep the winning headline angle from Week 0 fixed. Test the local New Jersey support advantage against peer business social proof. Control line: '24/7 Local NJ Support' with description 'Real NJ-based customer care with zero processing fees.' Variant line: 'Trusted by Thousands of NJ Merchants' with description 'Local New Jersey businesses save thousands every month with Slice.' All keywords, ad formats, and bid caps held fixed.",
+      "control_line": "24/7 Local NJ Support",
+      "variant_line": "Trusted by Thousands of NJ Merchants",
+      "success_metric": "Lead-to-Opportunity Conversion Rate"
+    },
+    {
+      "week": "4",
+      "title": "Call to Action Framing: Free Equipment vs Instant Savings Audit",
+      "description": "Retain the top-performing headline and body copy combinations from Weeks 0 and 2. Test direct offer CTA framing. Control line: 'Claim Your Free Smart POS' against Variant line: 'Calculate Your Monthly Fee Savings'. Measure impact on form submission completion rate and downstream merchant account activation rate.",
+      "control_line": "Claim Your Free Smart POS",
+      "variant_line": "Calculate Your Monthly Fee Savings",
+      "success_metric": "Landing page form completion and merchant contract execution rate"
+    }
+  ]
+}

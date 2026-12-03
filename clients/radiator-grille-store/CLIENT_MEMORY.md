@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/radiator-grille-store/CLIENT_MEMORY.md

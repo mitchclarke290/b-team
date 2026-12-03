@@ -1,0 +1,436 @@
+{
+  "client_slug": "eat-clean-bro",
+  "flight_slug": "retargeting-jan-2027",
+  "special_ad_category": "NONE",
+  "geo_needs_confirmation": false,
+  "client_description": "Health-conscious consumers, busy working professionals, fitness and gym enthusiasts, and families across New Jersey, the New York City Metro area, and Greater Philadelphia who value fresh, chef-prepared meals delivered cold and ready to heat without grocery shopping, meal prep, or frozen shortcuts.",
+  "client_description_table": {
+    "age_range": "- 25\u201365+",
+    "gender": "- All",
+    "income": "- All household income tiers ($50k+ HHI)",
+    "geo_targets": "- United States (National \u2014 all past engagers, site visitors, and previous customers nationwide)",
+    "interests_behaviors": "- Fresh meal prep, clean eating, high-protein nutrition, macro tracking, gym fitness, healthy convenience, and family meal planning.",
+    "exclusions": "- Wholesale food suppliers, non-service areas outside the Northeast/Mid-Atlantic delivery footprint.",
+    "notes": "- January 2027 retargeting push.\n- 30% off for first-time purchasers with code COMEBACK30.\n- 20% off for past purchasers to drive re-order frequency.\n- Educational focus: 100% fresh never frozen, 7-day tray stay-fresh seal, RD-certified nutritional profiles, heat in 2\u20133 minutes."
+  },
+  "audience_packages": [
+    {
+      "name": "Engaged Non-Purchasers",
+      "rationale": "High-intent prospects who engaged with the 30% off introductory ad, browsed meals, or added to cart but did not complete checkout. Needs educational barrier-breaking and the COMEBACK30 incentive."
+    },
+    {
+      "name": "Past Purchasers Winback",
+      "rationale": "Existing customers who previously bought with the 30% off promotion. Needs routine reactivation, seasonal menu awareness, and a 20% re-order incentive to sustain long-term customer LTV."
+    }
+  ],
+  "google": {
+    "status": "ready",
+    "audiences": [
+      {
+        "name": "Engaged Non-Purchasers",
+        "display_name": "Engaged Non-Purchasers",
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55\u201364"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          },
+          {
+            "id": "AGE_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41\u201350%"
+          },
+          {
+            "id": "INCOME_RANGE_0_50",
+            "label": "Lower 50%"
+          },
+          {
+            "id": "INCOME_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "geo_targets": [
+          "United States (National \u2014 all past engagers, site visitors, and previous customers nationwide)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "affinity/food_dining/foodies",
+            "label": "Foodies"
+          },
+          {
+            "id": "affinity/sports_fitness/health_fitness_buffs",
+            "label": "Health & Fitness Buffs"
+          },
+          {
+            "id": "affinity/food_dining/cooking_enthusiasts_30_minute_chefs",
+            "label": "Cooking Enthusiasts (30 Minute Chefs)"
+          },
+          {
+            "id": "in_market/sports_fitness/fitness_equipment_weights",
+            "label": "Fitness Equipment (Weights)"
+          }
+        ],
+        "custom_audiences": [
+          "GA4 90-Day Website Visitors (Engaged Non-Purchasers)",
+          "Cart & Checkout Abandoners (Past 60 Days)"
+        ],
+        "exclusions": [
+          "Google Ads Customer Match: 30-Day Active Purchasers",
+          "Non-service areas outside Northeast delivery corridor"
+        ],
+        "search_history_seed": [
+          "healthy meal delivery nj",
+          "fresh prepared meals delivered nyc",
+          "ready to eat meals philadelphia",
+          "high protein meal prep delivery",
+          "fresh meal delivery service",
+          "macro balanced meal prep delivery",
+          "prepared healthy food delivery",
+          "clean eating meal service",
+          "heat and eat healthy meals",
+          "never frozen meal delivery",
+          "eat clean bro reviews",
+          "eat clean bro menu",
+          "healthy meal prep near me",
+          "best meal delivery for weight loss",
+          "gym meal prep delivery"
+        ],
+        "browsing_history_seed": [
+          "https://www.factor75.com/",
+          "https://www.cookunity.com/",
+          "https://www.cleaneatzkitchen.com/",
+          "https://www.trifectanutrition.com/",
+          "https://www.myfitnesspal.com/",
+          "https://www.bodybuilding.com/"
+        ]
+      },
+      {
+        "name": "Past Purchasers Winback",
+        "display_name": "Past Purchasers Winback",
+        "age_range": [
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55\u201364"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          },
+          {
+            "id": "AGE_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [
+          {
+            "id": "INCOME_RANGE_90_UP",
+            "label": "Top 10%"
+          },
+          {
+            "id": "INCOME_RANGE_80_90",
+            "label": "11\u201320%"
+          },
+          {
+            "id": "INCOME_RANGE_70_80",
+            "label": "21\u201330%"
+          },
+          {
+            "id": "INCOME_RANGE_60_70",
+            "label": "31\u201340%"
+          },
+          {
+            "id": "INCOME_RANGE_50_60",
+            "label": "41\u201350%"
+          },
+          {
+            "id": "INCOME_RANGE_0_50",
+            "label": "Lower 50%"
+          },
+          {
+            "id": "INCOME_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "geo_targets": [
+          "United States (National \u2014 all past engagers, site visitors, and previous customers nationwide)"
+        ],
+        "interests_behaviors": [
+          {
+            "id": "affinity/food_dining/foodies",
+            "label": "Foodies"
+          },
+          {
+            "id": "affinity/sports_fitness/health_fitness_buffs",
+            "label": "Health & Fitness Buffs"
+          },
+          {
+            "id": "affinity/food_dining/cooking_enthusiasts_30_minute_chefs",
+            "label": "Cooking Enthusiasts (30 Minute Chefs)"
+          },
+          {
+            "id": "in_market/sports_fitness/fitness_equipment_weights",
+            "label": "Fitness Equipment (Weights)"
+          }
+        ],
+        "custom_audiences": [
+          "Google Ads Customer Match: Past Purchasers (30\u2013180 Days Inactive)",
+          "Lapsed Subscribers / Multi-Order Customers"
+        ],
+        "exclusions": [
+          "Active Purchasers (Past 14 Days)",
+          "Non-service areas outside Northeast delivery corridor"
+        ],
+        "search_history_seed": [
+          "eat clean bro reorder",
+          "eat clean bro menu this week",
+          "healthy meal prep discounts",
+          "fresh chef meals delivery",
+          "convenient healthy meal delivery",
+          "prepared meals ready in 3 minutes",
+          "refrigerated meal delivery service",
+          "macro friendly meal plans",
+          "family meal prep delivery"
+        ],
+        "browsing_history_seed": [
+          "https://www.factor75.com/",
+          "https://www.cookunity.com/",
+          "https://www.cleaneatzkitchen.com/",
+          "https://www.trifectanutrition.com/"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "status": "ready",
+    "packages": [
+      {
+        "name": "Engaged Non-Purchasers",
+        "campaign_types": [
+          "sales"
+        ],
+        "age_min": 25,
+        "age_max": 65,
+        "gender": "All",
+        "locations": [
+          "United States (National \u2014 all past engagers, site visitors, and previous customers nationwide)"
+        ],
+        "detailed_targeting": [
+          "Health & wellness",
+          "Physical fitness",
+          "Clean eating",
+          "Engaged Shoppers (Users who have clicked on the call-to-action button \"Shop Now\" in the past week)"
+        ],
+        "custom_audiences": [
+          "Meta Pixel: All Website Visitors (Past 90 Days)",
+          "Meta Pixel: ViewContent & AddToCart (Past 60 Days)",
+          "Instagram & Facebook Page Engagers (Past 90 Days)"
+        ],
+        "exclusions": [
+          "Meta Pixel: Past Purchasers (Past 30 Days)",
+          "Outside verified delivery zip codes"
+        ],
+        "notes": "Educational retargeting dismantling frozen meal skepticism and emphasizing fresh chef delivery + 30% off code COMEBACK30.",
+        "geo_targets": [
+          "United States (National \u2014 all past engagers, site visitors, and previous customers nationwide)"
+        ],
+        "interests_behaviors": [
+          "Health & wellness",
+          "Physical fitness",
+          "Clean eating",
+          "Engaged Shoppers (Users who have clicked on the call-to-action button \"Shop Now\" in the past week)"
+        ],
+        "age_range": "25\u201365+",
+        "income": "All household income tiers"
+      },
+      {
+        "name": "Past Purchasers Winback",
+        "campaign_types": [
+          "sales"
+        ],
+        "age_min": 25,
+        "age_max": 65,
+        "gender": "All",
+        "locations": [
+          "United States (National \u2014 all past engagers, site visitors, and previous customers nationwide)"
+        ],
+        "detailed_targeting": [
+          "Health & wellness",
+          "Physical fitness",
+          "Meal delivery"
+        ],
+        "custom_audiences": [
+          "Meta Custom Audience: Past Purchasers (30\u2013180 Days Lapsed)",
+          "Past Order Completed (1+ Orders)"
+        ],
+        "exclusions": [
+          "Meta Pixel: Active Purchasers (Past 14 Days)",
+          "Outside verified delivery zip codes"
+        ],
+        "notes": "Winback retargeting reinforcing New Year routine momentum and offering 20% off re-orders.",
+        "geo_targets": [
+          "United States (National \u2014 all past engagers, site visitors, and previous customers nationwide)"
+        ],
+        "interests_behaviors": [
+          "Health & wellness",
+          "Physical fitness",
+          "Meal delivery"
+        ],
+        "age_range": "25\u201365+",
+        "income": "All household income tiers"
+      }
+    ],
+    "audiences": [
+      {
+        "name": "Engaged Non-Purchasers",
+        "campaign_types": [
+          "sales"
+        ],
+        "age_min": 25,
+        "age_max": 65,
+        "gender": "All",
+        "locations": [
+          "United States (National \u2014 all past engagers, site visitors, and previous customers nationwide)"
+        ],
+        "detailed_targeting": [
+          "Health & wellness",
+          "Physical fitness",
+          "Clean eating",
+          "Engaged Shoppers (Users who have clicked on the call-to-action button \"Shop Now\" in the past week)"
+        ],
+        "custom_audiences": [
+          "Meta Pixel: All Website Visitors (Past 90 Days)",
+          "Meta Pixel: ViewContent & AddToCart (Past 60 Days)",
+          "Instagram & Facebook Page Engagers (Past 90 Days)"
+        ],
+        "exclusions": [
+          "Meta Pixel: Past Purchasers (Past 30 Days)",
+          "Outside verified delivery zip codes"
+        ],
+        "notes": "Educational retargeting dismantling frozen meal skepticism and emphasizing fresh chef delivery + 30% off code COMEBACK30.",
+        "geo_targets": [
+          "United States (National \u2014 all past engagers, site visitors, and previous customers nationwide)"
+        ],
+        "interests_behaviors": [
+          "Health & wellness",
+          "Physical fitness",
+          "Clean eating",
+          "Engaged Shoppers (Users who have clicked on the call-to-action button \"Shop Now\" in the past week)"
+        ],
+        "age_range": "25\u201365+",
+        "income": "All household income tiers"
+      },
+      {
+        "name": "Past Purchasers Winback",
+        "campaign_types": [
+          "sales"
+        ],
+        "age_min": 25,
+        "age_max": 65,
+        "gender": "All",
+        "locations": [
+          "United States (National \u2014 all past engagers, site visitors, and previous customers nationwide)"
+        ],
+        "detailed_targeting": [
+          "Health & wellness",
+          "Physical fitness",
+          "Meal delivery"
+        ],
+        "custom_audiences": [
+          "Meta Custom Audience: Past Purchasers (30\u2013180 Days Lapsed)",
+          "Past Order Completed (1+ Orders)"
+        ],
+        "exclusions": [
+          "Meta Pixel: Active Purchasers (Past 14 Days)",
+          "Outside verified delivery zip codes"
+        ],
+        "notes": "Winback retargeting reinforcing New Year routine momentum and offering 20% off re-orders.",
+        "geo_targets": [
+          "United States (National \u2014 all past engagers, site visitors, and previous customers nationwide)"
+        ],
+        "interests_behaviors": [
+          "Health & wellness",
+          "Physical fitness",
+          "Meal delivery"
+        ],
+        "age_range": "25\u201365+",
+        "income": "All household income tiers"
+      }
+    ]
+  }
+}

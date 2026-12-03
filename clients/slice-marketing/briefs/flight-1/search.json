@@ -1,0 +1,785 @@
+{
+  "client_slug": "slice-marketing",
+  "flight_slug": "flight-1",
+  "campaigns": [
+    {
+      "name": "Google Ads - Search",
+      "ad_groups": [
+        {
+          "name": "GAds | Search | NJ Business Owners",
+          "audience": "NJ Business Owners",
+          "theme": "Merchant Services & POS",
+          "landing_page": "https://startslice.com/offer/newjersey/",
+          "keywords": [
+            {
+              "text": "credit card processing nj",
+              "match": "PHRASE"
+            },
+            {
+              "text": "credit card processing new jersey",
+              "match": "PHRASE"
+            },
+            {
+              "text": "merchant services nj",
+              "match": "PHRASE"
+            },
+            {
+              "text": "merchant services new jersey",
+              "match": "PHRASE"
+            },
+            {
+              "text": "pos system new jersey",
+              "match": "PHRASE"
+            },
+            {
+              "text": "pos systems nj",
+              "match": "PHRASE"
+            },
+            {
+              "text": "restaurant pos systems nj",
+              "match": "PHRASE"
+            },
+            {
+              "text": "restaurant credit card processing",
+              "match": "PHRASE"
+            },
+            {
+              "text": "zero fee credit card processing",
+              "match": "PHRASE"
+            },
+            {
+              "text": "0 processing fee credit card",
+              "match": "PHRASE"
+            },
+            {
+              "text": "credit card machine for small business",
+              "match": "PHRASE"
+            },
+            {
+              "text": "credit card processing company near me",
+              "match": "PHRASE"
+            },
+            {
+              "text": "merchant account providers nj",
+              "match": "PHRASE"
+            },
+            {
+              "text": "small business payment processing",
+              "match": "PHRASE"
+            },
+            {
+              "text": "pizzeria pos system",
+              "match": "PHRASE"
+            },
+            {
+              "text": "retail pos system new jersey",
+              "match": "PHRASE"
+            },
+            {
+              "text": "dual pricing credit card processing",
+              "match": "PHRASE"
+            },
+            {
+              "text": "cash discount merchant processing",
+              "match": "PHRASE"
+            },
+            {
+              "text": "toast pos alternative",
+              "match": "PHRASE"
+            },
+            {
+              "text": "square alternative for small business",
+              "match": "PHRASE"
+            },
+            {
+              "text": "0 processing fees",
+              "match": "EXACT"
+            },
+            {
+              "text": "credit card processing companies",
+              "match": "EXACT"
+            },
+            {
+              "text": "restaurant pos system",
+              "match": "EXACT"
+            },
+            {
+              "text": "clover alternative nj",
+              "match": "PHRASE"
+            },
+            {
+              "text": "best credit card processing for restaurants",
+              "match": "PHRASE"
+            },
+            {
+              "text": "point of sale system new jersey",
+              "match": "PHRASE"
+            },
+            {
+              "text": "local merchant services provider",
+              "match": "PHRASE"
+            },
+            {
+              "text": "free credit card terminal small business",
+              "match": "PHRASE"
+            }
+          ],
+          "negative_keywords": [
+            {
+              "text": "jobs",
+              "match": "BROAD"
+            },
+            {
+              "text": "careers",
+              "match": "BROAD"
+            },
+            {
+              "text": "salary",
+              "match": "BROAD"
+            },
+            {
+              "text": "hiring",
+              "match": "BROAD"
+            },
+            {
+              "text": "internship",
+              "match": "BROAD"
+            },
+            {
+              "text": "apply for credit card",
+              "match": "BROAD"
+            },
+            {
+              "text": "chase credit card login",
+              "match": "BROAD"
+            },
+            {
+              "text": "capital one login",
+              "match": "BROAD"
+            },
+            {
+              "text": "personal credit card",
+              "match": "BROAD"
+            },
+            {
+              "text": "credit score",
+              "match": "BROAD"
+            },
+            {
+              "text": "credit repair",
+              "match": "BROAD"
+            },
+            {
+              "text": "student credit cards",
+              "match": "BROAD"
+            },
+            {
+              "text": "cash back credit cards",
+              "match": "BROAD"
+            },
+            {
+              "text": "free pizza",
+              "match": "BROAD"
+            },
+            {
+              "text": "slice pizza app",
+              "match": "BROAD"
+            },
+            {
+              "text": "pizza delivery app",
+              "match": "BROAD"
+            },
+            {
+              "text": "order pizza online",
+              "match": "BROAD"
+            },
+            {
+              "text": "slice life customer service",
+              "match": "BROAD"
+            },
+            {
+              "text": "consumer card login",
+              "match": "BROAD"
+            },
+            {
+              "text": "bank login",
+              "match": "BROAD"
+            },
+            {
+              "text": "atm machine",
+              "match": "BROAD"
+            },
+            {
+              "text": "cryptocurrency processing",
+              "match": "BROAD"
+            },
+            {
+              "text": "bitcoin payment",
+              "match": "BROAD"
+            },
+            {
+              "text": "lawsuit",
+              "match": "BROAD"
+            },
+            {
+              "text": "scam",
+              "match": "BROAD"
+            },
+            {
+              "text": "reviews complaints",
+              "match": "BROAD"
+            },
+            {
+              "text": "bbb rating",
+              "match": "BROAD"
+            },
+            {
+              "text": "diy pos raspberry pi",
+              "match": "BROAD"
+            },
+            {
+              "text": "open source pos free",
+              "match": "BROAD"
+            },
+            {
+              "text": "github pos software",
+              "match": "BROAD"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "universal": {
+    "negative_keywords": [
+      {
+        "text": "diy",
+        "match": "BROAD"
+      },
+      {
+        "text": "how to",
+        "match": "BROAD"
+      },
+      {
+        "text": "tutorial",
+        "match": "BROAD"
+      },
+      {
+        "text": "class",
+        "match": "BROAD"
+      },
+      {
+        "text": "classes",
+        "match": "BROAD"
+      },
+      {
+        "text": "course",
+        "match": "BROAD"
+      },
+      {
+        "text": "courses",
+        "match": "BROAD"
+      },
+      {
+        "text": "school",
+        "match": "BROAD"
+      },
+      {
+        "text": "training",
+        "match": "BROAD"
+      },
+      {
+        "text": "certification",
+        "match": "BROAD"
+      },
+      {
+        "text": "resume",
+        "match": "BROAD"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD"
+      },
+      {
+        "text": "jobs",
+        "match": "BROAD"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD"
+      },
+      {
+        "text": "career",
+        "match": "BROAD"
+      },
+      {
+        "text": "intern",
+        "match": "BROAD"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD"
+      },
+      {
+        "text": "apprenticeship",
+        "match": "BROAD"
+      },
+      {
+        "text": "cheap",
+        "match": "BROAD"
+      },
+      {
+        "text": "discount",
+        "match": "BROAD"
+      },
+      {
+        "text": "free",
+        "match": "BROAD"
+      },
+      {
+        "text": "craigslist",
+        "match": "BROAD"
+      },
+      {
+        "text": "ebay",
+        "match": "BROAD"
+      },
+      {
+        "text": "amazon",
+        "match": "BROAD"
+      },
+      {
+        "text": "parts",
+        "match": "BROAD"
+      },
+      {
+        "text": "manual",
+        "match": "BROAD"
+      },
+      {
+        "text": "instructions",
+        "match": "BROAD"
+      },
+      {
+        "text": "diagram",
+        "match": "BROAD"
+      },
+      {
+        "text": "rent",
+        "match": "BROAD"
+      },
+      {
+        "text": "rental",
+        "match": "BROAD"
+      },
+      {
+        "text": "auto",
+        "match": "BROAD"
+      },
+      {
+        "text": "car",
+        "match": "BROAD"
+      },
+      {
+        "text": "vehicle",
+        "match": "BROAD"
+      },
+      {
+        "text": "boat",
+        "match": "BROAD"
+      },
+      {
+        "text": "rv",
+        "match": "BROAD"
+      },
+      {
+        "text": "motorcycle",
+        "match": "BROAD"
+      },
+      {
+        "text": "cleaning",
+        "match": "BROAD"
+      },
+      {
+        "text": "maid",
+        "match": "BROAD"
+      },
+      {
+        "text": "janitor",
+        "match": "BROAD"
+      },
+      {
+        "text": "supplies",
+        "match": "BROAD"
+      },
+      {
+        "text": "tools",
+        "match": "BROAD"
+      },
+      {
+        "text": "equipment",
+        "match": "BROAD"
+      },
+      {
+        "text": "software crack",
+        "match": "BROAD"
+      },
+      {
+        "text": "app store",
+        "match": "BROAD"
+      },
+      {
+        "text": "calculator",
+        "match": "BROAD"
+      },
+      {
+        "text": "estimator",
+        "match": "BROAD"
+      },
+      {
+        "text": "template",
+        "match": "BROAD"
+      },
+      {
+        "text": "design tool",
+        "match": "BROAD"
+      },
+      {
+        "text": "reviews",
+        "match": "BROAD"
+      },
+      {
+        "text": "complaints",
+        "match": "BROAD"
+      },
+      {
+        "text": "lawsuit",
+        "match": "BROAD"
+      },
+      {
+        "text": "history",
+        "match": "BROAD"
+      },
+      {
+        "text": "meaning",
+        "match": "BROAD"
+      },
+      {
+        "text": "definition",
+        "match": "BROAD"
+      },
+      {
+        "text": "what is",
+        "match": "BROAD"
+      },
+      {
+        "text": "why does",
+        "match": "BROAD"
+      },
+      {
+        "text": "pictures of",
+        "match": "BROAD"
+      },
+      {
+        "text": "wallpaper",
+        "match": "BROAD"
+      },
+      {
+        "text": "toy",
+        "match": "BROAD"
+      },
+      {
+        "text": "model",
+        "match": "BROAD"
+      },
+      {
+        "text": "miniature",
+        "match": "BROAD"
+      },
+      {
+        "text": "lego",
+        "match": "BROAD"
+      },
+      {
+        "text": "simulator",
+        "match": "BROAD"
+      },
+      {
+        "text": "game",
+        "match": "BROAD"
+      },
+      {
+        "text": "video",
+        "match": "BROAD"
+      },
+      {
+        "text": "youtube",
+        "match": "BROAD"
+      },
+      {
+        "text": "podcast",
+        "match": "BROAD"
+      },
+      {
+        "text": "blog",
+        "match": "BROAD"
+      },
+      {
+        "text": "forum",
+        "match": "BROAD"
+      },
+      {
+        "text": "reddit",
+        "match": "BROAD"
+      },
+      {
+        "text": "quora",
+        "match": "BROAD"
+      },
+      {
+        "text": "pinterest",
+        "match": "BROAD"
+      },
+      {
+        "text": "instagram",
+        "match": "BROAD"
+      },
+      {
+        "text": "tiktok",
+        "match": "BROAD"
+      },
+      {
+        "text": "facebook group",
+        "match": "BROAD"
+      },
+      {
+        "text": "scam",
+        "match": "BROAD"
+      },
+      {
+        "text": "fraud",
+        "match": "BROAD"
+      },
+      {
+        "text": "diy kit",
+        "match": "BROAD"
+      },
+      {
+        "text": "wholesale",
+        "match": "BROAD"
+      },
+      {
+        "text": "manufacturer",
+        "match": "BROAD"
+      },
+      {
+        "text": "distributor",
+        "match": "BROAD"
+      },
+      {
+        "text": "import",
+        "match": "BROAD"
+      },
+      {
+        "text": "export",
+        "match": "BROAD"
+      },
+      {
+        "text": "factory",
+        "match": "BROAD"
+      },
+      {
+        "text": "warehouse",
+        "match": "BROAD"
+      },
+      {
+        "text": "union",
+        "match": "BROAD"
+      },
+      {
+        "text": "strike",
+        "match": "BROAD"
+      },
+      {
+        "text": "law",
+        "match": "BROAD"
+      },
+      {
+        "text": "regulation",
+        "match": "BROAD"
+      },
+      {
+        "text": "grant",
+        "match": "BROAD"
+      },
+      {
+        "text": "personal credit card",
+        "match": "BROAD"
+      },
+      {
+        "text": "credit repair",
+        "match": "BROAD"
+      },
+      {
+        "text": "credit karma",
+        "match": "BROAD"
+      },
+      {
+        "text": "credit score check",
+        "match": "BROAD"
+      },
+      {
+        "text": "free pizza delivery",
+        "match": "BROAD"
+      },
+      {
+        "text": "slice pizza coupons",
+        "match": "BROAD"
+      },
+      {
+        "text": "slice customer support consumer",
+        "match": "BROAD"
+      },
+      {
+        "text": "order pizza slice",
+        "match": "BROAD"
+      },
+      {
+        "text": "dominos",
+        "match": "BROAD"
+      },
+      {
+        "text": "pizza hut",
+        "match": "BROAD"
+      }
+    ]
+  },
+  "assets_and_extensions": {
+    "callouts": [
+      {
+        "text": "0% Processing Fees"
+      },
+      {
+        "text": "Free POS Equipment"
+      },
+      {
+        "text": "No Long-Term Contract"
+      },
+      {
+        "text": "Free White Glove Setup"
+      },
+      {
+        "text": "24/7 Local NJ Support"
+      },
+      {
+        "text": "Keep 100% Of Sales"
+      }
+    ],
+    "structured_snippets": [
+      {
+        "header": "Service catalog",
+        "values": [
+          "Zero Fee Processing",
+          "Restaurant POS",
+          "Retail Payment Terminals",
+          "White Glove Installation",
+          "24/7 NJ Tech Support"
+        ]
+      }
+    ],
+    "sitelinks": [
+      {
+        "title": "Zero Processing Fees",
+        "description_1": "Keep 100% of your sales",
+        "description_2": "Eliminate junk fees today",
+        "final_url": "https://startslice.com/offer/newjersey/",
+        "url": "https://startslice.com/offer/newjersey/"
+      },
+      {
+        "title": "Free POS Equipment",
+        "description_1": "Modern terminal included",
+        "description_2": "Free white glove installation",
+        "final_url": "https://startslice.com/offer/newjersey/",
+        "url": "https://startslice.com/offer/newjersey/"
+      },
+      {
+        "title": "No Contracts Ever",
+        "description_1": "No long-term commitments",
+        "description_2": "Switch anytime with no fees",
+        "final_url": "https://startslice.com/offer/newjersey/",
+        "url": "https://startslice.com/offer/newjersey/"
+      },
+      {
+        "title": "24/7 Local NJ Support",
+        "description_1": "Real local tech support",
+        "description_2": "Here for your busy shifts",
+        "final_url": "https://startslice.com/offer/newjersey/",
+        "url": "https://startslice.com/offer/newjersey/"
+      }
+    ]
+  },
+  "assets": {
+    "callouts": [
+      {
+        "text": "0% Processing Fees"
+      },
+      {
+        "text": "Free POS Equipment"
+      },
+      {
+        "text": "No Long-Term Contract"
+      },
+      {
+        "text": "Free White Glove Setup"
+      },
+      {
+        "text": "24/7 Local NJ Support"
+      },
+      {
+        "text": "Keep 100% Of Sales"
+      }
+    ],
+    "structured_snippets": [
+      {
+        "header": "Service catalog",
+        "values": [
+          "Zero Fee Processing",
+          "Restaurant POS",
+          "Retail Payment Terminals",
+          "White Glove Installation",
+          "24/7 NJ Tech Support"
+        ]
+      }
+    ],
+    "sitelinks": [
+      {
+        "title": "Zero Processing Fees",
+        "description_1": "Keep 100% of your sales",
+        "description_2": "Eliminate junk fees today",
+        "final_url": "https://startslice.com/offer/newjersey/",
+        "url": "https://startslice.com/offer/newjersey/"
+      },
+      {
+        "title": "Free POS Equipment",
+        "description_1": "Modern terminal included",
+        "description_2": "Free white glove installation",
+        "final_url": "https://startslice.com/offer/newjersey/",
+        "url": "https://startslice.com/offer/newjersey/"
+      },
+      {
+        "title": "No Contracts Ever",
+        "description_1": "No long-term commitments",
+        "description_2": "Switch anytime with no fees",
+        "final_url": "https://startslice.com/offer/newjersey/",
+        "url": "https://startslice.com/offer/newjersey/"
+      },
+      {
+        "title": "24/7 Local NJ Support",
+        "description_1": "Real local tech support",
+        "description_2": "Here for your busy shifts",
+        "final_url": "https://startslice.com/offer/newjersey/",
+        "url": "https://startslice.com/offer/newjersey/"
+      }
+    ]
+  }
+}

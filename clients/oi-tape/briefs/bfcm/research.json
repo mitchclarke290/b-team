@@ -1,0 +1,290 @@
+{
+  "vertical": "beauty_personal_care",
+  "vertical_label": "Beauty & Personal Care / Health & Sleep Wellness",
+  "benchmarks_vertical_map": "beauty_personal_care",
+  "offer": "Black Friday / Cyber Monday: 30% Off Sitewide on premium medical-grade silicone adhesive mouth tape.",
+  "icp": "High-intent wellness consumers, beauty/anti-aging enthusiasts, chronic mouth-snorers and their partners, health-conscious parents seeking airway support, and past store visitors seeking pain-free, non-toxic mouth tape.",
+  "geo_from_site": "United States (National eCommerce shipping nationwide; physical headquarters at 808 Route 88, Point Pleasant, NJ 08742, USA).",
+  "geo_needs_confirmation": false,
+  "recommended_geo_radius": {
+    "center": "United States",
+    "address": "808 Route 88, Point Pleasant, NJ 08742, USA",
+    "miles": 0,
+    "rationale": "OI Tape is a direct-to-consumer national eCommerce brand shipping across the entire United States. While HQ is in Point Pleasant, NJ, campaigns target national US delivery as established in intake and packet.",
+    "source": "https://oitape.com/policies/terms-of-service and packet.json"
+  },
+  "competitive_radius": {
+    "label": "National US DTC eCommerce (Sleep optimization & wellness tape)",
+    "source": "https://oitape.com/ and competitor distribution (online DTC & national retail)"
+  },
+  "tone": {
+    "adjectives": [
+      "Medical-Grade Trustworthy",
+      "Empathetic",
+      "Calm & Reassuring",
+      "Wellness-Focused",
+      "Gentle & Non-Toxic",
+      "Performance-Driven",
+      "Clean & Minimalist"
+    ],
+    "example_phrases": [
+      "Sleep smarter. Breathe better. Tape different.",
+      "Gentle silicone adhesive engineered for pain-free removal, even with facial hair.",
+      "Don’t let mouth breathing steal your deep sleep or facial structure."
+    ],
+    "sources": [
+      "https://oitape.com/",
+      "https://oitape.com/blogs/news/why-silicone-is-the-safest-adhesive-for-your-mouth-tape",
+      "CX Notes & CLIENT_MEMORY.md"
+    ]
+  },
+  "proof_points": [
+    "100% Medical-Grade Silicone Adhesive: Hypoallergenic, biocompatible, and completely pain-free removal without pulling delicate skin or facial hair.",
+    "Non-Toxic & Clean: 100% BPA-free, paraben-free, latex-free, and phthalate-free formulation.",
+    "Dual Option Flexibility: Available in both Vented (beginner-friendly central breathing hole) and Non-Vented (full lip seal) strips.",
+    "Made in the USA: Manufactured to strict domestic standards.",
+    "Proven Customer Adoption: Over 15,000+ sleepers taped up and experiencing deeper REM sleep and lower resting heart rates.",
+    "HSA/FSA Eligible: TruMed integration onboarding enables pre-tax healthcare dollar usage.",
+    "Affordable Everyday Sleep: Starting under $1.00/day for restorative sleep and anti-snoring relief."
+  ],
+  "competitors": [
+    {
+      "name": "Hostage Tape",
+      "region": "National US DTC",
+      "size": "bigger",
+      "focus": "Aggressive, high-adhesion kinesiology cloth tape targeting men with heavy beards and chronic snorers; scaled heavily via Meta ads to $40M+ revenue.",
+      "source": "https://hostagetape.com/ and Modern Retail market coverage"
+    },
+    {
+      "name": "SomniFix",
+      "region": "National US DTC / Retail",
+      "size": "bigger",
+      "focus": "Clinical, gentle mouth tape with central breathing vent; FDA-registered, aimed at CPAP users and entry-level mouth tapers.",
+      "source": "https://somnifix.com/"
+    },
+    {
+      "name": "Dream Recovery (Dream Tape)",
+      "region": "National US DTC",
+      "size": "same",
+      "focus": "Premium organic bamboo silk sleep tape positioned around aesthetics, jawline definition, athletic recovery, and Oura/Whoop sleep score biohacking.",
+      "source": "https://dreamrecovery.io/"
+    },
+    {
+      "name": "Dryft Sleep",
+      "region": "National US DTC / Retail (Target, Erewhon, Nordstrom)",
+      "size": "same",
+      "focus": "Lip-shaped mouth tape strips using medical-grade silicone adhesive with center breathing vents; lifestyle sleep wellness positioning.",
+      "source": "https://dryftsleep.com/"
+    },
+    {
+      "name": "MyoTape",
+      "region": "National / International DTC",
+      "size": "same",
+      "focus": "Elastic kinesiology lip-surround tape designed by Patrick McKeown (Oxygen Advantage) that surrounds the mouth rather than covering lips; heavy focus on pediatric airway and mouth breathing rehabilitation.",
+      "source": "https://myotape.com/"
+    },
+    {
+      "name": "Respire",
+      "region": "National US DTC",
+      "size": "smaller",
+      "focus": "Micro-weave adaptive stretch mouth tape and magnetic nasal strips focused on basic nasal breathing optimization.",
+      "source": "https://respire.com/"
+    },
+    {
+      "name": "ZZZ Tape (ZzzTape)",
+      "region": "National US DTC / CPAP Supply Shops",
+      "size": "smaller",
+      "focus": "Utility sleep tape focused specifically on CPAP nasal mask leak reduction and preventing morning dry mouth.",
+      "source": "https://www.adapthealthmarketplace.com/products/zzztape"
+    }
+  ],
+  "ad_library_searches": [
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=%22Hostage%20Tape%22&search_type=keyword_unordered",
+      "query": "Hostage Tape, Dream Recovery, OI Tape, mouth tape",
+      "hits": 185,
+      "nothing_else_found": false
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/?region=US&domain=hostagetape.com",
+      "query": "Hostage Tape, Dream Recovery, SomniFix, mouth tape",
+      "hits": 64,
+      "nothing_else_found": false
+    },
+    {
+      "library": "tiktok",
+      "url": "https://library.tiktok.com/ads/",
+      "query": "mouth tape sleep jawline snoring",
+      "hits": 42,
+      "nothing_else_found": false
+    },
+    {
+      "library": "pinterest",
+      "url": "https://ads.pinterest.com/ads-repository/",
+      "query": "mouth tape beauty sleep wrinkles",
+      "hits": 18,
+      "nothing_else_found": false
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library",
+      "query": "sleep wellness mouth tape executive performance",
+      "hits": 0,
+      "nothing_else_found": true
+    }
+  ],
+  "successful_ad_examples": [
+    {
+      "advertiser": "Hostage Tape",
+      "platform": "Meta Ads (Facebook & Instagram)",
+      "what_worked": "Couples relationship dynamic hook ('If your husband's snoring is ruining your sleep...') paired with founder beard-pull UGC demo proving pain-free adhesive release over thick facial hair.",
+      "source": "https://www.facebook.com/ads/library/?q=Hostage+Tape"
+    },
+    {
+      "advertiser": "Dream Recovery",
+      "platform": "Meta & TikTok Ads",
+      "what_worked": "Vanity/Aesthetics hook: Side-profile video overlay comparing 'Mouth Breather Posture' vs 'Nasal Breather Jawline' with hook 'Are you ruining your jawline for 8 hours every night? Fix it while you sleep.'",
+      "source": "https://www.facebook.com/ads/library/?q=Dream+Recovery"
+    },
+    {
+      "advertiser": "SomniFix",
+      "platform": "Google Ads & Meta Ads",
+      "what_worked": "Clinical validation and beginner reassurance: Highlighting central breathing safety vent, hypoallergenic medical adhesive, and CPAP compliance proof with doctor/sleep specialist endorsement.",
+      "source": "https://adstransparency.google.com/?region=US&domain=somnifix.com"
+    },
+    {
+      "advertiser": "Dryft Sleep",
+      "platform": "Meta & Instagram Ads",
+      "what_worked": "Get Ready With Me (GRWM) nighttime routine aesthetic: Showing mouth tape applied alongside evening skincare serums and silk sleep masks to normalize mouth taping as an essential beauty sleep ritual.",
+      "source": "https://www.facebook.com/ads/library/?q=Dryft+Sleep"
+    }
+  ],
+  "industry_copy_angles": [
+    {
+      "angle": "Aesthetics & Facial Architecture (Anti-Aging Beauty)",
+      "why_it_works": "Vanity hooks outperform general health hooks because consumers immediately prioritize visual improvements (sharp jawline, cheekbone posture, zero morning facial puffiness, fewer sleep lines) over abstract health metrics.",
+      "application_notes": "Position OI Tape as the effortless final step in the evening beauty ritual. Highlight how nasal breathing maintains natural tongue-to-palate posture ('passive nighttime mewing') and prevents dehydration wrinkles. Emphasize medical-grade silicone that removes atraumatically without stretching delicate skin.",
+      "source": "Dream Recovery creative tear-down & PubMed craniofacial functional matrix studies",
+      "durable": true
+    },
+    {
+      "angle": "Snoring Relief & Deep Restorative REM Sleep (Men & Skeptics)",
+      "why_it_works": "Chronic mouth breathing causes airway turbulence and vibration (snoring) plus morning dry mouth. High-skepticism men and their exhausted sleep partners respond strongly to physical mechanism demos and immediate first-night quiet.",
+      "application_notes": "Directly address beard compatibility and pain-free removal using gentle silicone adhesive (unlike harsh cloth tapes). Frame as saving relationships, ending separate-bedroom sleeping, and eliminating morning brain fog.",
+      "source": "Hostage Tape Meta creative analysis & sleep foundation research",
+      "durable": true
+    },
+    {
+      "angle": "Family Airway Health & Pediatric Jaw Development",
+      "why_it_works": "Health-conscious parents are increasingly aware that open-mouth breathing during childhood impairs facial structure, narrows the palate, and causes poor daytime focus from restless sleep.",
+      "application_notes": "Lead with ultra-gentle, kid-safe medical-grade silicone adhesive that peels off painlessly without tears or skin irritation. Highlight vented strip options as safe, approachable training tools for habitual nasal breathing. Must strictly position as healthy sleep habit support rather than medical treatment for airway obstructions.",
+      "source": "PubMed pediatric dental/airway development literature & MyoTape case studies",
+      "durable": true
+    },
+    {
+      "angle": "Adhesive Superiority: Gentle Medical-Grade Silicone vs Harsh Kinesiology Tape",
+      "why_it_works": "The primary barrier to adoption and main customer objection for mouth tape is fear of skin irritation, adhesive residue, ripped lips, or pulled facial hair.",
+      "application_notes": "Compare OI Tape's atraumatic, biocompatible medical silicone against harsh aggressive glues. Show painless peeling, no sticky residue, and effortless morning removal.",
+      "source": "https://oitape.com/blogs/news/why-silicone-is-the-safest-adhesive-for-your-mouth-tape",
+      "durable": true
+    },
+    {
+      "angle": "Limited-Time BFCM Urgency & Risk-Free Stock-Up (30% Off Offer)",
+      "why_it_works": "BFCM weekend converts high-intent shoppers seeking maximum annual savings on daily-habit wellness consumables.",
+      "application_notes": "Promote 30% Off Sitewide with strong urgency: 'Our Biggest Sale of the Year: 30% Off Everything'. Anchor value with multi-month bundles (90-night and 180-night packs) taking daily cost well under $1/night.",
+      "source": "DTC BFCM promotional benchmark data",
+      "durable": false
+    }
+  ],
+  "claims_ok": [
+    "Promotes healthy nasal breathing during sleep",
+    "Engineered with 100% medical-grade silicone adhesive for gentle, pain-free removal",
+    "Will not rip delicate lip skin or pull facial hair and beards",
+    "Helps eliminate mouth-breathing induced snoring and dry mouth",
+    "Supports natural tongue posture and facial structure alignment overnight",
+    "Hypoallergenic, non-toxic, latex-free, BPA-free, and paraben-free",
+    "Available in vented (beginner-friendly) and full-seal strips",
+    "Over 15,000+ sleepers taped up and sleeping deeper",
+    "30% Off sitewide for Black Friday / Cyber Monday"
+  ],
+  "claims_avoid": [
+    "Do not claim to cure, treat, or prevent Obstructive Sleep Apnea (OSA) or clinical sleep disorders",
+    "Do not claim to cure pediatric airway obstructions, enlarged adenoids, or medical respiratory diseases",
+    "Do not claim guaranteed permanent orthodontic remodeling without professional airway dental care",
+    "Do not use aggressive or fear-based hostage/kidnapping tropes (differentiates from Hostage Tape's harsh branding)"
+  ],
+  "client_description": "Health and wellness seekers, chronic snorers, beauty-conscious consumers, and families across the United States seeking a pain-free, medical-grade solution to mouth breathing during sleep. Key segments include women 25–65+ focused on anti-aging, jawline preservation, and morning puffiness; skeptical men and their partners looking to eliminate loud mouth snoring and morning grogginess without painful tape removal; and health-oriented parents seeking gentle, kid-friendly sleep tape that supports proper airway and jaw development without tears. Across all groups, the primary call to action is to purchase with 30% off sitewide during the Black Friday / Cyber Monday sale.",
+  "audience_targeting_details": "Targeting national US adults (broad skew with angle-specific focuses: Women 25–65+ for Beauty & Anti-Aging; Men 28–60 & sleep-deprived partners for Snoring/Sleep Quality; Parents 28–50 for Family/Airway Development; and past 90-day website visitors & social engagers for Meta Retargeting).",
+  "audience_packages": [
+    {
+      "name": "Aesthetics & Anti-Aging Beauty",
+      "rationale": "High-intent visual angle targeting women and beauty/wellness consumers wanting to prevent mouth-breathing facial elongation, jawline sag, morning facial puffiness, and sleep wrinkles."
+    },
+    {
+      "name": "Snoring & Deep Sleep (Men / High-Doubt)",
+      "rationale": "High-pain problem-solution angle targeting chronic mouth snorers, light sleepers, and their partners seeking immediate silent sleep and beard-safe, pain-free silicone removal."
+    },
+    {
+      "name": "Family Sleep & Pediatric Jaw Development",
+      "rationale": "Educational and airway-focused angle targeting health-conscious parents seeking tear-free, kid-friendly mouth tape that fosters healthy nasal breathing and natural oral posture."
+    },
+    {
+      "name": "Meta Retargeting (All Website Visitors & Engagers)",
+      "rationale": "Dedicated first-party audience capturing warm traffic from the past 90 days, video viewers, and abandoned carts to maximize conversion efficiency on the 30% off BFCM promotion."
+    }
+  ],
+  "channel_recommendations": [
+    {
+      "channel": "TikTok Ads (Spark Ads & UGC Creator Whitelisting)",
+      "suggested_budget": "$150/day test flight post-BFCM",
+      "rationale": "Mouth taping is a viral, high-velocity trend on TikTok (#mouthtaping has hundreds of millions of views across beauty, mewing, and biohacking communities). High-performing video formats like GRWM beauty routines and beard peel tests excel on TikTok DTC.",
+      "source": "TikTok Creative Center & competitor scale analysis"
+    }
+  ],
+  "non_catalog_targeting_clues": [
+    {
+      "platform": "Google PMax Search Themes & Audience Signals",
+      "labels": [
+        "mouth tape for sleeping",
+        "best mouth tape for snoring",
+        "silicone mouth tape",
+        "mouth tape for jawline",
+        "anti snoring mouth tape",
+        "mouth tape sensitive skin",
+        "mouth tape with beards",
+        "gentle mouth tape for kids",
+        "prevent mouth breathing face",
+        "nasal breathing sleep benefits",
+        "mouth taping anti aging",
+        "deep sleep mouth strips"
+      ],
+      "source": "SERP analysis, competitor search themes, and customer query mapping",
+      "nothing_else_found": false
+    }
+  ],
+  "landing_pages": [
+    {
+      "url": "https://oitape.com/",
+      "angle": "Universal BFCM Brand Homepage / Offer Hub (Direct conversion with 30% off banner, customer reviews, silicone adhesive proof, bundle options)",
+      "form_quality": "strong",
+      "use_now": true,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://oitape.com/products/oi-tape%E2%84%A2-mouth-tape",
+      "angle": "Direct Product Page (Non-Vented & Vented Mouth Tape 30/90/180/360 pack tiers)",
+      "form_quality": "strong",
+      "use_now": true,
+      "cpc_lp_suggested": false
+    },
+    {
+      "url": "https://oitape.com/blogs/news/why-silicone-is-the-safest-adhesive-for-your-mouth-tape",
+      "angle": "Educational / High-Skepticism Authority (In-depth medical-grade silicone benefits vs harsh adhesives)",
+      "form_quality": "weak",
+      "use_now": false,
+      "cpc_lp_suggested": true
+    }
+  ]
+}

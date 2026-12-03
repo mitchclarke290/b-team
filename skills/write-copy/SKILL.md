@@ -1,11 +1,11 @@
 ---
 name: write-copy
-description: Write platform ad copy to B-Team paste rules. YouTube when listed; fixed copy only for LinkedIn/TikTok. Parent must spawn this specialist with model openai/gpt-6-sol.
+description: Write platform ad copy to B-Team paste rules. YouTube when listed; fixed copy only for LinkedIn/TikTok. Parent must spawn this specialist with model openai/gpt-6-sol. That model runs on the OpenClaw runtime with codeMode false. Spawn also adds read, write, edit, and apply_patch to its inherited tool allowlist, because a Cursor parent session does not pass those through. Do not turn code mode back on for it.
 ---
 
 # Write copy
 
-Read packet + `research.json` + `BRIEF_MEMORY.md` (under `clients/<client-slug>/briefs/<flight-slug>/`), and `clients/<client-slug>/CLIENT_MEMORY.md`. Use the client and brief memories for inspiration, but prioritize current packet facts and do not turn unverified learnings into claims. Write only `clients/<client-slug>/briefs/<flight-slug>/copy.json`.
+Read packet + `research.json` + `~/.openclaw/workspaces/clients/<client-slug>/briefs/<flight-slug>/BRIEF_MEMORY.md` and `~/.openclaw/workspaces/clients/<client-slug>/CLIENT_MEMORY.md`. Use the client and brief memories for inspiration, but prioritize current packet facts and do not turn unverified learnings into claims. Write only `clients/<client-slug>/briefs/<flight-slug>/copy.json`.
 
 ## Paste law
 
@@ -66,6 +66,37 @@ When Google Search is requested, per Search ad group:
 - **6** descriptions, **< 91** characters
 - **No long headlines**
 
+### Dynamic Insertion & Customizer Rules
+
+1. **Dynamic Keyword Insertion (DKI)**
+   - Automatically updates RSA headlines or descriptions with matching keywords.
+   - Syntax: `{KEYWORD:Default Text}`
+   - Capitalization options:
+     - `{keyword:default text}` — all lowercase
+     - `{Keyword:default text}` — capitalizes first letter
+     - `{KeyWord:default text}` — Title Case (each word capitalized)
+     - `{KEYWORD:default text}` — all uppercase
+   - Default text: Appears if inserted keyword exceeds character limit (30 chars for headlines) or is invalid.
+
+2. **Location Insertion**
+   - Dynamically displays city, state, or country of the searching user or location of interest.
+   - Syntax: `{LOCATION(City):Default Text}` (or state/country options).
+   - Example: `{LOCATION(City):Local} Plumber` shows "Miami Plumber" to a user in Miami, or "Local Plumber" as fallback.
+
+3. **Countdown Functions**
+   - Displays live ticking countdown to a specific date, time, or sale end.
+   - Syntax: Inserted using bracket menu in editor: `"Sale ends in {=COUNTDOWN(\"2026/12/31 23:59:59\")}!"`
+
+4. **Ad Customizers**
+   - Pass dynamic attributes (prices, inventory counts, product types) linked at campaign, ad group, or account level.
+   - Syntax: `{CUSTOMIZER.AttributeName:Default Value}`
+   - Dynamic replacements work inside headlines and descriptions, not in final URLs or display paths.
+
+### Dynamic Insertion Best Practices
+- **Always provide a fallback:** Never omit default text.
+- **Check character counts:** Default headline text with dynamic insertion must still respect the 30-character limit, and descriptions must respect the 90-character limit.
+- **Keep ad groups tightly themed:** DKI works best when all keywords share a close semantic theme.
+
 ## Google PMax / Demand Gen / YouTube
 
 When PMax, Demand Gen, or YouTube is requested, per ad/asset group:
@@ -79,7 +110,7 @@ Use `research.successful_ad_examples` for angle inspiration only — do not past
 
 ## A/B schedule
 
-Week 0 / Week 2 / Week 4: title + what changes.
+Week 0 / Week 2 / Week 4: a short title plus an executable description. Each description must name the ad group or asset group, quote the control line and the variant line from the copy already written, state what stays fixed (landing page, keywords, budget), and say how to pick the winner. A one-line "test X against Y" is not enough. Later weeks say which earlier winner is kept and what single element changes.
 
 ## Landing pages
 

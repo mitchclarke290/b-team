@@ -1,0 +1,50 @@
+{
+  "client_name": "XGSC",
+  "client_slug": "xgsc",
+  "flight_slug": "year-end-security",
+  "website": "https://www.xgsctech.ca",
+  "landing_page_url": "https://www.xgsctech.ca/security-assessment",
+  "campaign_brief_doc_id": "1dKsmYrQaHT0WiGWo1x6ucNeHITvzZuytGySylHMd6QY",
+  "cx_notes_doc_id": "1dzHLJ5HYbTC-DTiYJdGTzqi9FT5ShER-2vQ0ErKGgGA",
+  "creative_drive_folder": "https://drive.google.com/drive/folders/1A7BIdLkd17QMryYYF7XZzO2pwtEr6f7Y",
+  "google_ads_cid": "283-822-8603",
+  "platforms_to_build": {
+    "google_ads": {
+      "search": true,
+      "pmax": true,
+      "dgen": false,
+      "youtube": false
+    },
+    "meta": true,
+    "linkedin": false,
+    "tiktok": false
+  },
+  "budget": {
+    "monthly_google_ads_midpoint": 1500,
+    "monthly_meta_midpoint": 1000,
+    "total_monthly_midpoint": 2500,
+    "notes": "Middle point (Better): $1500/mo Google ($50/day) + $1000/mo Meta (~$33.33/day). Good: ~80% ($1200 Google / $800 Meta = $2000 total). Best: ~120% ($1800 Google / $1200 Meta = $3000 total)."
+  },
+  "target_audience": {
+    "geo": "Winnipeg (60%) and Calgary (40%), Canada",
+    "icp": "Business owners, founders, CEOs, and IT decision-makers of SMBs (1\u201310, up to 50 employees) aged 40\u201360 in Winnipeg and Calgary.",
+    "age_range": "40-60"
+  },
+  "offer": {
+    "headline": "Free Year-End Penetration Testing & Security Risk Assessment",
+    "cta": "Assess Your Security Risks Before 2027",
+    "secondary_offer": "60 Days of Free Technology Support Partnership with XGSC",
+    "disclaimer": "No system access is required to run the assessment."
+  },
+  "core_messaging": [
+    "Before planning your 2027 IT budget, understand where your security weaknesses are and what needs to be fixed.",
+    "Year-End Security Assessment: assess network security before year-end.",
+    "2027 IT Budget Planning: eliminate unnecessary IT overhead and reallocate resources where protection is needed.",
+    "Importance of Penetration Testing: simulate real-world cyber attacks to locate vulnerabilities before attackers exploit them.",
+    "Cyber Insurance Requirements: ensure security posture satisfies strict insurance provider mandates so claims are never denied."
+  ],
+  "contacts": {
+    "approval": "Anup Tuladhar",
+    "phone": "305.337.7684"
+  }
+}

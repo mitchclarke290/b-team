@@ -5,7 +5,7 @@ description: Fill Targeting/Audience tables. Meta + Google from catalogs; other 
 
 # Select targeting
 
-Read the packet + `research.json` + `BRIEF_MEMORY.md` (under `clients/<client-slug>/briefs/<flight-slug>/` or `briefs/<slug>/`). Consult `clients/<client-slug>/CLIENT_MEMORY.md` as well. Write `targeting.json` in the active brief directory using **template field names**.
+Read the packet + `research.json` + `~/.openclaw/workspaces/clients/<client-slug>/briefs/<flight-slug>/BRIEF_MEMORY.md` and `~/.openclaw/workspaces/clients/<client-slug>/CLIENT_MEMORY.md`. Write `targeting.json` in the active brief directory using **template field names**.
 
 ## Law
 

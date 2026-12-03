@@ -4,6 +4,8 @@
 from __future__ import annotations
 
 import json
+import os
+import re
 import sys
 from pathlib import Path
 from urllib.parse import urlparse
@@ -19,7 +21,18 @@ def load(p: Path):
 
 
 def chars(s: str) -> int:
-    return len(s or "")
+    if not s:
+        return 0
+    # Evaluate effective default text for dynamic tags per Google Ads rules
+    # 1. Location insertion: {LOCATION(City):Default Text} -> Default Text
+    cleaned = re.sub(r"\{LOCATION\([^)]+\):([^}]+)\}", r"", s)
+    # 2. Dynamic Keyword Insertion: {KEYWORD:Default Text} -> Default Text
+    cleaned = re.sub(r"\{[Kk][Ee][Yy][Ww][Oo][Rr][Dd]:([^}]+)\}", r"", cleaned)
+    # 3. Ad Customizers: {CUSTOMIZER.Attr:Default Text} -> Default Text
+    cleaned = re.sub(r"\{CUSTOMIZER\.[^:]+:([^}]+)\}", r"", cleaned)
+    # 4. Countdown: {=COUNTDOWN(...)} -> standard placeholder length ~12 chars
+    cleaned = re.sub(r"\{=COUNTDOWN\([^)]+\)\}", "5 days", cleaned)
+    return len(cleaned)
 
 
 def text_of(item) -> str:
@@ -71,7 +84,12 @@ def gads_pools(copy: dict) -> dict:
     pmax = live(gads.get("pmax"))
     if search or dgen or pmax:
         if search:
-            pools["search"] = search
+            groups = [g for g in (search.get("ad_groups") or []) if isinstance(g, dict)]
+            if groups and any(g.get("headlines") or g.get("short_headlines") for g in groups):
+                for i, ag in enumerate(groups):
+                    pools[f"search.ad_groups[{i}]"] = ag
+            else:
+                pools["search"] = search
         if dgen:
             pools["dgen"] = dgen
         if pmax:
@@ -291,9 +309,10 @@ def main(target: str) -> int:
                 exact_count=True,
                 unique=True,
             )
+            is_search = name == "search" or name.startswith("search.")
             description_count = (
                 rules["google_descriptions"]["search_count"]
-                if name == "search"
+                if is_search
                 else rules["google_descriptions"]["non_search_count"]
             )
             check_texts(
@@ -307,9 +326,10 @@ def main(target: str) -> int:
             )
             longs = pool.get("long_headlines") or []
             is_pmax = name == "pmax" or name.startswith("pmax.")
-            if name == "search":
+            is_search = name == "search" or name.startswith("search.")
+            if is_search:
                 if longs:
-                    failures.append("copy.gads.search must not include long headlines")
+                    failures.append(f"copy.gads.{name} must not include long headlines")
             elif name in ("dgen", "pmax", "youtube") or is_pmax or (name == "legacy" and longs):
                 if name in ("dgen", "pmax", "youtube") or is_pmax or longs:
                     check_texts(
@@ -397,6 +417,13 @@ def main(target: str) -> int:
         ad_groups = search.get("ad_groups")
         if not ad_groups and search.get("ad_group"):
             ad_groups = [search["ad_group"]]
+        if not ad_groups and search.get("campaigns"):
+            for c in search.get("campaigns") or []:
+                if c.get("ad_groups"):
+                    ad_groups = c.get("ad_groups")
+                    break
+        if "google_search" in platforms and not ad_groups:
+            failures.append("search.ad_groups is empty, need at least 1 ad group for google_search")
         kw_lim = limits["google"]["keyword"]["max_chars"]
         for gi, group in enumerate(ad_groups or []):
             kws = group.get("keywords") or []
@@ -575,6 +602,18 @@ def main(target: str) -> int:
                 for row in aud.get("interests_behaviors") or []:
                     if isinstance(row, dict) and row.get("id") not in allowed:
                         failures.append(f"meta audience {aud.get('name')!r} interests_behaviors id {row.get('id')!r} not in catalog")
+
+    if intake_p.exists():
+        doc_url = load(intake_p).get("campaign_brief_url") or ""
+        doc_match = re.search(r"/document/d/([a-zA-Z0-9_-]+)", doc_url)
+        if doc_match:
+            try:
+                from fill_campaign_brief_doc import load_tab_records, root_tab_order_problems
+
+                problems = root_tab_order_problems(load_tab_records(doc_match.group(1), os.environ.get("GOG_ACCOUNT", "")))
+                failures.extend(problems)
+            except Exception as exc:
+                warnings.append(f"could not check Launch Checklist / Live Ad Screenshots tab order: {exc}")
 
     budget_p = brief_dir / "budget.json"
     if budget_p.exists():

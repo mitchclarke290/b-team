@@ -1,0 +1,457 @@
+{
+  "status": "ok",
+  "keyword_planner": {
+    "status": "unavailable",
+    "reason": "Google Ads MCP tool in environment does not support Keyword Planner API / keyword ideas generation (restricted to search, customer list, and video asset upload). Research conducted via live SERP analysis across target geographies.",
+    "customer_id_used": "3077854578",
+    "client_customer_id": null,
+    "asked_mitchell_for_client_id": false
+  },
+  "seeds": [
+    {
+      "query": "roll off dumpster rental monmouth county nj",
+      "source": "research"
+    },
+    {
+      "query": "dumpster rental ocean county nj",
+      "source": "research"
+    },
+    {
+      "query": "dumpster rental mercer county nj roll off",
+      "source": "research"
+    },
+    {
+      "query": "roll off dumpster rental middlesex county nj",
+      "source": "research"
+    },
+    {
+      "query": "contractor roll off dumpster rental nj job site",
+      "source": "research"
+    },
+    {
+      "query": "holiday cleanout roll off dumpster rental nj",
+      "source": "cx"
+    },
+    {
+      "query": "dumpster rental freehold nj howell jackson marlboro",
+      "source": "site"
+    },
+    {
+      "query": "dumpster rental edison nj woodbridge new brunswick",
+      "source": "site"
+    },
+    {
+      "query": "dumpster rental near me monmouth ocean middlesex mercer nj",
+      "source": "research"
+    },
+    {
+      "query": "site:higginshauling.com roll off dumpster rental",
+      "source": "site"
+    }
+  ],
+  "serp_notes": [
+    {
+      "query": "roll off dumpster rental monmouth county nj",
+      "source_url": "https://www.google.com/search?q=roll+off+dumpster+rental+monmouth+county+nj",
+      "paa": [
+        "How much does it cost to rent a dumpster in Monmouth County NJ?",
+        "Do you need a permit for a dumpster in Monmouth County?",
+        "What sizes of dumpsters are available in NJ?",
+        "What items cannot be put in a dumpster in New Jersey?"
+      ],
+      "related": [
+        "cheap dumpster rental monmouth county nj",
+        "hometown waste monmouth county",
+        "dumpster rental freehold nj",
+        "20 yard dumpster rental cost nj",
+        "residential dumpster rental monmouth county"
+      ],
+      "ads_seen": [
+        "Budget Dumpster - Fast & Reliable Roll Off Containers",
+        "Hometown Waste & Recycling - Same Day Delivery Central NJ",
+        "Mazza Recycling - Local Roll Off Dumpsters"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "dumpster rental ocean county nj",
+      "source_url": "https://www.google.com/search?q=dumpster+rental+ocean+county+nj",
+      "paa": [
+        "How much is a 20 yard dumpster in Ocean County NJ?",
+        "Can a dumpster be placed in the street in Toms River NJ?",
+        "Who is the cheapest dumpster rental in Ocean County?"
+      ],
+      "related": [
+        "dumpster rental toms river nj",
+        "alco disposal ocean county",
+        "the dumpster guy toms river",
+        "10 yard dumpster rental ocean county"
+      ],
+      "ads_seen": [
+        "Alco Disposal - Ocean County Dumpster Rentals",
+        "The Dumpster Guy - Residential Dumpster Service",
+        "Bin There Dump That Ocean County"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "dumpster rental mercer county nj roll off",
+      "source_url": "https://www.google.com/search?q=dumpster+rental+mercer+county+nj+roll+off",
+      "paa": [
+        "Do you need a dumpster permit in Hamilton NJ?",
+        "What is the average cost of a dumpster in Mercer County?",
+        "Can you put concrete in a roll off dumpster in NJ?"
+      ],
+      "related": [
+        "dumpster rental trenton nj",
+        "dumpster rental princeton nj",
+        "swemmer disposal mercer county",
+        "construction dumpster mercer county nj"
+      ],
+      "ads_seen": [
+        "Swemmer Disposal Services - Mercer County Roll Offs",
+        "Horizon Disposal - Fast Dumpster Drop Off"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "roll off dumpster rental middlesex county nj",
+      "source_url": "https://www.google.com/search?q=roll+off+dumpster+rental+middlesex+county+nj",
+      "paa": [
+        "How much does a 30 yard dumpster cost in Middlesex County?",
+        "Do I need a permit for a dumpster in Edison NJ?",
+        "What cannot go into a roll off dumpster in Middlesex County?"
+      ],
+      "related": [
+        "dumpster rental edison nj",
+        "dumpster rental woodbridge nj",
+        "dumpster rental new brunswick nj",
+        "hometown waste old bridge nj"
+      ],
+      "ads_seen": [
+        "Hometown Waste - Middlesex County Carting",
+        "Falgi Carting - Woodbridge Dumpster Rentals",
+        "Green Street Services Woodbridge"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "contractor roll off dumpster rental nj job site",
+      "source_url": "https://www.google.com/search?q=contractor+roll+off+dumpster+rental+nj+job+site",
+      "paa": [
+        "What size dumpster is best for roofing tear offs?",
+        "How fast can contractors get a dumpster swap out in NJ?",
+        "What are clean fill concrete dumpster rates in NJ?"
+      ],
+      "related": [
+        "commercial roll off dumpster rental nj",
+        "construction debris dumpster central nj",
+        "roofing dumpster rental nj",
+        "contractor dumpster swap out services nj"
+      ],
+      "ads_seen": [
+        "Franklin Dumpster Rentals - Commercial & Contractor Containers",
+        "Hometown Waste - Job Site Roll Off Solutions"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "holiday cleanout roll off dumpster rental nj",
+      "source_url": "https://www.google.com/search?q=holiday+cleanout+roll+off+dumpster+rental+nj",
+      "paa": [
+        "When is the best time to rent a dumpster for holiday cleanouts?",
+        "Can you put old furniture and mattresses in a dumpster in NJ?",
+        "How to protect driveway from roll off dumpster wheels?"
+      ],
+      "related": [
+        "garage cleanout dumpster rental nj",
+        "basement cleanout dumpster rental central nj",
+        "residential waste container holiday promo nj",
+        "small roll off dumpster rental nj"
+      ],
+      "ads_seen": [
+        "Mazza Minis - Driveway Friendly Cleanout Dumpsters",
+        "Bin There Dump That - Residential Dumpster Rentals"
+      ],
+      "intent": "commercial"
+    }
+  ],
+  "ad_groups": [],
+  "pmax_search_themes": [
+    {
+      "audience": "Holiday Home Cleanouts",
+      "theme": "Residential & Holiday Cleanouts",
+      "search_themes": [
+        "residential dumpster rental central nj",
+        "roll off dumpster rental monmouth county",
+        "roll off dumpster rental ocean county",
+        "dumpster rental middlesex county nj",
+        "dumpster rental mercer county nj",
+        "holiday cleanout dumpster rental",
+        "garage cleanout dumpster rental",
+        "basement cleanout dumpster service",
+        "estate cleanout dumpster rental",
+        "attic decluttering dumpster rental",
+        "10 yard dumpster rental nj",
+        "15 yard roll off dumpster rental",
+        "20 yard home cleanout dumpster",
+        "driveway roll off container rental",
+        "small dumpster rental for homeowners",
+        "residential roll off container nj",
+        "yard waste dumpster rental central nj",
+        "furniture disposal dumpster rental",
+        "decluttering dumpster rental near me",
+        "local roll off dumpster rental freehold nj",
+        "dumpster rental marlboro nj",
+        "dumpster rental howell nj",
+        "dumpster rental toms river nj",
+        "dumpster rental brick nj",
+        "dumpster rental jackson nj",
+        "dumpster rental edison nj",
+        "dumpster rental woodbridge nj",
+        "dumpster rental new brunswick nj",
+        "dumpster rental princeton nj",
+        "dumpster rental hamilton nj"
+      ]
+    },
+    {
+      "audience": "Contractor Job Sites",
+      "theme": "Contractors & Construction",
+      "search_themes": [
+        "contractor dumpster rental central nj",
+        "construction dumpster rental monmouth county",
+        "job site roll off dumpster ocean county",
+        "commercial roll off dumpster middlesex county",
+        "job site dumpster rental mercer county",
+        "roofing dumpster rental central nj",
+        "remodeling debris roll off container",
+        "20 yard construction dumpster rental",
+        "30 yard roll off dumpster nj",
+        "clean concrete roll off dumpster nj",
+        "masonry and brick dumpster rental",
+        "construction demolition debris container",
+        "fast dumpster swap out for contractors nj",
+        "heavy debris roll off dumpster rental",
+        "contractor waste management central nj",
+        "drywall debris roll off container",
+        "commercial construction roll off service",
+        "local hauler roll off dumpsters nj",
+        "job site waste container delivery",
+        "licensed njdep roll off hauler",
+        "kitchen bath remodel dumpster rental",
+        "deck tear down dumpster rental",
+        "roof shingle tear off dumpster",
+        "higgins hauling roll off dumpsters",
+        "driveway safe construction dumpster"
+      ]
+    }
+  ],
+  "universal": {
+    "negative_keywords": [
+      { "text": "free", "match": "BROAD", "reason": "Non-paying queries seeking free services or giveaways" },
+      { "text": "free dump", "match": "PHRASE", "reason": "Municipal or public free dump seekers" },
+      { "text": "free landfill", "match": "PHRASE", "reason": "Non-commercial searchers looking for free dumping" },
+      { "text": "cheap", "match": "BROAD", "reason": "Low-margin price shoppers looking for sub-market cut-rate services" },
+      { "text": "cheapest", "match": "BROAD", "reason": "Bottom-dollar shoppers inconsistent with transparent published pricing" },
+      { "text": "diy", "match": "BROAD", "reason": "Do it yourself project advice and guides" },
+      { "text": "how to", "match": "PHRASE", "reason": "Informational guide and instructional intent" },
+      { "text": "dumpster diving", "match": "PHRASE", "reason": "Irrelevant hobbyist search" },
+      { "text": "dumpster diver", "match": "PHRASE", "reason": "Irrelevant scavenger activity" },
+      { "text": "jobs", "match": "BROAD", "reason": "Employment and job recruitment seekers" },
+      { "text": "careers", "match": "BROAD", "reason": "Job seekers searching company openings" },
+      { "text": "hiring", "match": "BROAD", "reason": "Employment recruitment traffic" },
+      { "text": "salary", "match": "BROAD", "reason": "Wage and employment salary compensation queries" },
+      { "text": "driver job", "match": "PHRASE", "reason": "CDL truck driver employment searchers" },
+      { "text": "cdl driver", "match": "PHRASE", "reason": "Commercial driver job seekers" },
+      { "text": "employment", "match": "BROAD", "reason": "Job listings seekers" },
+      { "text": "stock", "match": "BROAD", "reason": "Financial and public stock ticker queries" },
+      { "text": "investor", "match": "BROAD", "reason": "Corporate financial relations" },
+      { "text": "bagster", "match": "BROAD", "reason": "Competitor branded canvas bag product (Waste Management)" },
+      { "text": "waste management stock", "match": "PHRASE", "reason": "Financial search for WM ticker" },
+      { "text": "republic services", "match": "PHRASE", "reason": "National municipal waste competitor" },
+      { "text": "waste connections", "match": "PHRASE", "reason": "National municipal waste competitor" },
+      { "text": "curbside trash", "match": "PHRASE", "reason": "Weekly residential curbside municipal garbage service" },
+      { "text": "weekly trash pickup", "match": "PHRASE", "reason": "Municipal residential scheduled trash service" },
+      { "text": "municipal dump", "match": "PHRASE", "reason": "Township public drop-off facility" },
+      { "text": "county reclamation center hours", "match": "PHRASE", "reason": "County landfill operating schedule seekers" },
+      { "text": "landfill hours", "match": "PHRASE", "reason": "Municipal landfill hours queries" },
+      { "text": "toxic waste", "match": "PHRASE", "reason": "Prohibited hazardous chemical waste" },
+      { "text": "hazardous waste disposal", "match": "PHRASE", "reason": "Regulated prohibited materials not accepted in roll-offs" },
+      { "text": "asbestos disposal", "match": "PHRASE", "reason": "Prohibited hazardous material requiring abatement license" },
+      { "text": "asbestos removal", "match": "PHRASE", "reason": "Specialty environmental remediation service" },
+      { "text": "paint disposal", "match": "PHRASE", "reason": "Prohibited wet liquid/chemical waste" },
+      { "text": "chemical disposal", "match": "PHRASE", "reason": "Prohibited hazardous waste" },
+      { "text": "oil disposal", "match": "PHRASE", "reason": "Prohibited motor oil and fluids" },
+      { "text": "gasoline disposal", "match": "PHRASE", "reason": "Flammable prohibited hazardous liquid" },
+      { "text": "propane tank disposal", "match": "PHRASE", "reason": "Explosive/pressurized container prohibited" },
+      { "text": "medical waste", "match": "PHRASE", "reason": "Regulated biohazard/sharps disposal" },
+      { "text": "biohazard disposal", "match": "PHRASE", "reason": "Regulated biological waste" },
+      { "text": "tires disposal", "match": "PHRASE", "reason": "Prohibited item carrying heavy NJDEP surcharges" },
+      { "text": "car tire recycling", "match": "PHRASE", "reason": "Automotive tire disposal" },
+      { "text": "car battery disposal", "match": "PHRASE", "reason": "Prohibited hazardous automotive battery" },
+      { "text": "freon disposal", "match": "PHRASE", "reason": "Regulated refrigerant prohibited without certified degassing" },
+      { "text": "e-waste drop off", "match": "PHRASE", "reason": "NJ mandated electronic recycling drop-off centers" },
+      { "text": "tv recycling", "match": "PHRASE", "reason": "Mandated separate electronics disposal" },
+      { "text": "computer recycling", "match": "PHRASE", "reason": "Electronics waste requiring depot recycling" },
+      { "text": "buy used dumpster", "match": "PHRASE", "reason": "Steel equipment purchasing queries" },
+      { "text": "used dumpsters for sale", "match": "PHRASE", "reason": "Container equipment sales shoppers" },
+      { "text": "dumpsters for sale", "match": "PHRASE", "reason": "Hardware/equipment purchase intent" },
+      { "text": "roll off container for sale", "match": "PHRASE", "reason": "Equipment sales rather than rental service" },
+      { "text": "dumpster manufacture", "match": "PHRASE", "reason": "Steel container fabricators" },
+      { "text": "dump truck for sale", "match": "PHRASE", "reason": "Heavy commercial vehicle sales" },
+      { "text": "used roll off truck", "match": "PHRASE", "reason": "Commercial vehicle sales" },
+      { "text": "dumpster rental software", "match": "PHRASE", "reason": "B2B SaaS software queries" },
+      { "text": "dumpster broker", "match": "PHRASE", "reason": "Middlemen lead generation services" },
+      { "text": "franchise opportunity", "match": "PHRASE", "reason": "Business franchise seekers" },
+      { "text": "dumpster business plan", "match": "PHRASE", "reason": "Entrepreneur research/informational" },
+      { "text": "dumpster dimensions", "match": "PHRASE", "reason": "Informational specification queries without rental intent" },
+      { "text": "dumpster lock", "match": "PHRASE", "reason": "Hardware accessory seekers" },
+      { "text": "dumpster pad cleaning", "match": "PHRASE", "reason": "Commercial pressure washing maintenance service" },
+      { "text": "dumpster corral", "match": "PHRASE", "reason": "Enclosure construction and fencing hardware" },
+      { "text": "compactor repair", "match": "PHRASE", "reason": "Mechanical commercial compactor service" },
+      { "text": "compactor rental", "match": "PHRASE", "reason": "Industrial static compactor equipment" },
+      { "text": "baler rental", "match": "PHRASE", "reason": "Cardboard recycling baler machinery" },
+      { "text": "portable toilet rental", "match": "PHRASE", "reason": "Sanitation porta-potty rental queries" },
+      { "text": "porta potty", "match": "PHRASE", "reason": "Sanitation equipment queries" },
+      { "text": "storage container rental", "match": "PHRASE", "reason": "Storage pods and sea can moving containers" },
+      { "text": "shipping container for sale", "match": "PHRASE", "reason": "Conex shipping container sales" },
+      { "text": "moving pods", "match": "PHRASE", "reason": "PODS moving and storage container services" },
+      { "text": "pack rat", "match": "PHRASE", "reason": "Competitor storage pod moving brand" },
+      { "text": "metal scrap yard hours", "match": "PHRASE", "reason": "Scrap recycling yard hours queries" },
+      { "text": "copper scrap prices", "match": "PHRASE", "reason": "Commodity pricing queries" },
+      { "text": "free wood chips", "match": "PHRASE", "reason": "Free mulch and tree service giveaways" },
+      { "text": "dirt for sale", "match": "PHRASE", "reason": "Topsoil supplier sales" },
+      { "text": "gravel delivery", "match": "PHRASE", "reason": "Aggregate material supplier orders" },
+      { "text": "mulch delivery", "match": "PHRASE", "reason": "Landscape mulch supply queries" },
+      { "text": "septic tank pumping", "match": "PHRASE", "reason": "Septic sanitation maintenance" },
+      { "text": "towing service", "match": "PHRASE", "reason": "Automotive wrecker and tow trucks" },
+      { "text": "crane rental", "match": "PHRASE", "reason": "Heavy lift crane machinery rental" },
+      { "text": "scaffolding rental", "match": "PHRASE", "reason": "Construction staging and scaffold rental" },
+      { "text": "bobcat rental", "match": "PHRASE", "reason": "Skid steer machinery rental without operator" },
+      { "text": "excavator rental", "match": "PHRASE", "reason": "Heavy equipment rental (Home Depot/Sunbelt)" },
+      { "text": "sunbelt rentals", "match": "PHRASE", "reason": "Tool and heavy equipment hire competitor" },
+      { "text": "united rentals", "match": "PHRASE", "reason": "Industrial equipment hire company" },
+      { "text": "home depot tool rental", "match": "PHRASE", "reason": "Hardware store DIY tool hire" },
+      { "text": "lowes dumpster", "match": "PHRASE", "reason": "Big box retail search" },
+      { "text": "new york city", "match": "PHRASE", "reason": "Out-of-service area geography (NYC)" },
+      { "text": "brooklyn", "match": "BROAD", "reason": "Out-of-service area NY borough" },
+      { "text": "staten island", "match": "PHRASE", "reason": "Out-of-service area NY borough" },
+      { "text": "queens", "match": "BROAD", "reason": "Out-of-service area NY borough" },
+      { "text": "manhattan", "match": "BROAD", "reason": "Out-of-service area NY borough" },
+      { "text": "bronx", "match": "BROAD", "reason": "Out-of-service area NY borough" },
+      { "text": "philadelphia", "match": "BROAD", "reason": "Out-of-service area PA metro" },
+      { "text": "bucks county pa", "match": "PHRASE", "reason": "Out-of-service area Pennsylvania county" },
+      { "text": "bergen county", "match": "PHRASE", "reason": "North Jersey out-of-territory county" },
+      { "text": "passaic county", "match": "PHRASE", "reason": "North Jersey out-of-territory county" },
+      { "text": "hudson county", "match": "PHRASE", "reason": "North Jersey out-of-territory county" },
+      { "text": "sussex county", "match": "PHRASE", "reason": "North Jersey out-of-territory county" },
+      { "text": "morris county", "match": "PHRASE", "reason": "North Jersey out-of-territory county" },
+      { "text": "camden county", "match": "PHRASE", "reason": "South Jersey out-of-territory county" },
+      { "text": "gloucester county", "match": "PHRASE", "reason": "South Jersey out-of-territory county" },
+      { "text": "atlantic county", "match": "PHRASE", "reason": "South Jersey out-of-territory county" }
+    ]
+  },
+  "pmax_negative_keywords": [
+    { "text": "free", "match": "BROAD", "reason": "Non-paying queries seeking free services or giveaways" },
+    { "text": "free dump", "match": "PHRASE", "reason": "Municipal or public free dump seekers" },
+    { "text": "free landfill", "match": "PHRASE", "reason": "Non-commercial searchers looking for free dumping" },
+    { "text": "cheap", "match": "BROAD", "reason": "Low-margin price shoppers looking for sub-market cut-rate services" },
+    { "text": "cheapest", "match": "BROAD", "reason": "Bottom-dollar shoppers inconsistent with transparent published pricing" },
+    { "text": "diy", "match": "BROAD", "reason": "Do it yourself project advice and guides" },
+    { "text": "how to", "match": "PHRASE", "reason": "Informational guide and instructional intent" },
+    { "text": "dumpster diving", "match": "PHRASE", "reason": "Irrelevant hobbyist search" },
+    { "text": "dumpster diver", "match": "PHRASE", "reason": "Irrelevant scavenger activity" },
+    { "text": "jobs", "match": "BROAD", "reason": "Employment and job recruitment seekers" },
+    { "text": "careers", "match": "BROAD", "reason": "Job seekers searching company openings" },
+    { "text": "hiring", "match": "BROAD", "reason": "Employment recruitment traffic" },
+    { "text": "salary", "match": "BROAD", "reason": "Wage and employment salary compensation queries" },
+    { "text": "driver job", "match": "PHRASE", "reason": "CDL truck driver employment searchers" },
+    { "text": "cdl driver", "match": "PHRASE", "reason": "Commercial driver job seekers" },
+    { "text": "employment", "match": "BROAD", "reason": "Job listings seekers" },
+    { "text": "stock", "match": "BROAD", "reason": "Financial and public stock ticker queries" },
+    { "text": "investor", "match": "BROAD", "reason": "Corporate financial relations" },
+    { "text": "bagster", "match": "BROAD", "reason": "Competitor branded canvas bag product (Waste Management)" },
+    { "text": "waste management stock", "match": "PHRASE", "reason": "Financial search for WM ticker" },
+    { "text": "republic services", "match": "PHRASE", "reason": "National municipal waste competitor" },
+    { "text": "waste connections", "match": "PHRASE", "reason": "National municipal waste competitor" },
+    { "text": "curbside trash", "match": "PHRASE", "reason": "Weekly residential curbside municipal garbage service" },
+    { "text": "weekly trash pickup", "match": "PHRASE", "reason": "Municipal residential scheduled trash service" },
+    { "text": "municipal dump", "match": "PHRASE", "reason": "Township public drop-off facility" },
+    { "text": "county reclamation center hours", "match": "PHRASE", "reason": "County landfill operating schedule seekers" },
+    { "text": "landfill hours", "match": "PHRASE", "reason": "Municipal landfill hours queries" },
+    { "text": "toxic waste", "match": "PHRASE", "reason": "Prohibited hazardous chemical waste" },
+    { "text": "hazardous waste disposal", "match": "PHRASE", "reason": "Regulated prohibited materials not accepted in roll-offs" },
+    { "text": "asbestos disposal", "match": "PHRASE", "reason": "Prohibited hazardous material requiring abatement license" },
+    { "text": "asbestos removal", "match": "PHRASE", "reason": "Specialty environmental remediation service" },
+    { "text": "paint disposal", "match": "PHRASE", "reason": "Prohibited wet liquid/chemical waste" },
+    { "text": "chemical disposal", "match": "PHRASE", "reason": "Prohibited hazardous waste" },
+    { "text": "oil disposal", "match": "PHRASE", "reason": "Prohibited motor oil and fluids" },
+    { "text": "gasoline disposal", "match": "PHRASE", "reason": "Flammable prohibited hazardous liquid" },
+    { "text": "propane tank disposal", "match": "PHRASE", "reason": "Explosive/pressurized container prohibited" },
+    { "text": "medical waste", "match": "PHRASE", "reason": "Regulated biohazard/sharps disposal" },
+    { "text": "biohazard disposal", "match": "PHRASE", "reason": "Regulated biological waste" },
+    { "text": "tires disposal", "match": "PHRASE", "reason": "Prohibited item carrying heavy NJDEP surcharges" },
+    { "text": "car tire recycling", "match": "PHRASE", "reason": "Automotive tire disposal" },
+    { "text": "car battery disposal", "match": "PHRASE", "reason": "Prohibited hazardous automotive battery" },
+    { "text": "freon disposal", "match": "PHRASE", "reason": "Regulated refrigerant prohibited without certified degassing" },
+    { "text": "e-waste drop off", "match": "PHRASE", "reason": "NJ mandated electronic recycling drop-off centers" },
+    { "text": "tv recycling", "match": "PHRASE", "reason": "Mandated separate electronics disposal" },
+    { "text": "computer recycling", "match": "PHRASE", "reason": "Electronics waste requiring depot recycling" },
+    { "text": "buy used dumpster", "match": "PHRASE", "reason": "Steel equipment purchasing queries" },
+    { "text": "used dumpsters for sale", "match": "PHRASE", "reason": "Container equipment sales shoppers" },
+    { "text": "dumpsters for sale", "match": "PHRASE", "reason": "Hardware/equipment purchase intent" },
+    { "text": "roll off container for sale", "match": "PHRASE", "reason": "Equipment sales rather than rental service" },
+    { "text": "dumpster manufacture", "match": "PHRASE", "reason": "Steel container fabricators" },
+    { "text": "dump truck for sale", "match": "PHRASE", "reason": "Heavy commercial vehicle sales" },
+    { "text": "used roll off truck", "match": "PHRASE", "reason": "Commercial vehicle sales" },
+    { "text": "dumpster rental software", "match": "PHRASE", "reason": "B2B SaaS software queries" },
+    { "text": "dumpster broker", "match": "PHRASE", "reason": "Middlemen lead generation services" },
+    { "text": "franchise opportunity", "match": "PHRASE", "reason": "Business franchise seekers" },
+    { "text": "dumpster business plan", "match": "PHRASE", "reason": "Entrepreneur research/informational" },
+    { "text": "dumpster dimensions", "match": "PHRASE", "reason": "Informational specification queries without rental intent" },
+    { "text": "dumpster lock", "match": "PHRASE", "reason": "Hardware accessory seekers" },
+    { "text": "dumpster pad cleaning", "match": "PHRASE", "reason": "Commercial pressure washing maintenance service" },
+    { "text": "dumpster corral", "match": "PHRASE", "reason": "Enclosure construction and fencing hardware" },
+    { "text": "compactor repair", "match": "PHRASE", "reason": "Mechanical commercial compactor service" },
+    { "text": "compactor rental", "match": "PHRASE", "reason": "Industrial static compactor equipment" },
+    { "text": "baler rental", "match": "PHRASE", "reason": "Cardboard recycling baler machinery" },
+    { "text": "portable toilet rental", "match": "PHRASE", "reason": "Sanitation porta-potty rental queries" },
+    { "text": "porta potty", "match": "PHRASE", "reason": "Sanitation equipment queries" },
+    { "text": "storage container rental", "match": "PHRASE", "reason": "Storage pods and sea can moving containers" },
+    { "text": "shipping container for sale", "match": "PHRASE", "reason": "Conex shipping container sales" },
+    { "text": "moving pods", "match": "PHRASE", "reason": "PODS moving and storage container services" },
+    { "text": "pack rat", "match": "PHRASE", "reason": "Competitor storage pod moving brand" },
+    { "text": "metal scrap yard hours", "match": "PHRASE", "reason": "Scrap recycling yard hours queries" },
+    { "text": "copper scrap prices", "match": "PHRASE", "reason": "Commodity pricing queries" },
+    { "text": "free wood chips", "match": "PHRASE", "reason": "Free mulch and tree service giveaways" },
+    { "text": "dirt for sale", "match": "PHRASE", "reason": "Topsoil supplier sales" },
+    { "text": "gravel delivery", "match": "PHRASE", "reason": "Aggregate material supplier orders" },
+    { "text": "mulch delivery", "match": "PHRASE", "reason": "Landscape mulch supply queries" },
+    { "text": "septic tank pumping", "match": "PHRASE", "reason": "Septic sanitation maintenance" },
+    { "text": "towing service", "match": "PHRASE", "reason": "Automotive wrecker and tow trucks" },
+    { "text": "crane rental", "match": "PHRASE", "reason": "Heavy lift crane machinery rental" },
+    { "text": "scaffolding rental", "match": "PHRASE", "reason": "Construction staging and scaffold rental" },
+    { "text": "bobcat rental", "match": "PHRASE", "reason": "Skid steer machinery rental without operator" },
+    { "text": "excavator rental", "match": "PHRASE", "reason": "Heavy equipment rental (Home Depot/Sunbelt)" },
+    { "text": "sunbelt rentals", "match": "PHRASE", "reason": "Tool and heavy equipment hire competitor" },
+    { "text": "united rentals", "match": "PHRASE", "reason": "Industrial equipment hire company" },
+    { "text": "home depot tool rental", "match": "PHRASE", "reason": "Hardware store DIY tool hire" },
+    { "text": "lowes dumpster", "match": "PHRASE", "reason": "Big box retail search" },
+    { "text": "new york city", "match": "PHRASE", "reason": "Out-of-service area geography (NYC)" },
+    { "text": "brooklyn", "match": "BROAD", "reason": "Out-of-service area NY borough" },
+    { "text": "staten island", "match": "PHRASE", "reason": "Out-of-service area NY borough" },
+    { "text": "queens", "match": "BROAD", "reason": "Out-of-service area NY borough" },
+    { "text": "manhattan", "match": "BROAD", "reason": "Out-of-service area NY borough" },
+    { "text": "bronx", "match": "BROAD", "reason": "Out-of-service area NY borough" },
+    { "text": "philadelphia", "match": "BROAD", "reason": "Out-of-service area PA metro" },
+    { "text": "bucks county pa", "match": "PHRASE", "reason": "Out-of-service area Pennsylvania county" },
+    { "text": "bergen county", "match": "PHRASE", "reason": "North Jersey out-of-territory county" },
+    { "text": "passaic county", "match": "PHRASE", "reason": "North Jersey out-of-territory county" },
+    { "text": "hudson county", "match": "PHRASE", "reason": "North Jersey out-of-territory county" },
+    { "text": "sussex county", "match": "PHRASE", "reason": "North Jersey out-of-territory county" },
+    { "text": "morris county", "match": "PHRASE", "reason": "North Jersey out-of-territory county" },
+    { "text": "camden county", "match": "PHRASE", "reason": "South Jersey out-of-territory county" },
+    { "text": "gloucester county", "match": "PHRASE", "reason": "South Jersey out-of-territory county" },
+    { "text": "atlantic county", "match": "PHRASE", "reason": "South Jersey out-of-territory county" }
+  ]
+}

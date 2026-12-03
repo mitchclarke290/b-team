@@ -33,6 +33,8 @@ from copy_text import title_case_headline
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE_DOC_ID = "1IxPmVt1OoRmy2Q3s4Ma1qlwVMYoRrUWLJ10OD-glswQ"
 NEVER_FILL_TABS = frozenset({"Campaign Brief", "Launch Checklist", "Ad Previews", "Live Ad Screenshots"})
+# Root tabs that must stay at the end. New tabs are inserted before this pair.
+END_ROOT_TABS = ("Launch Checklist", "Live Ad Screenshots")
 DOC_ID_RE = re.compile(r"/document/d/([a-zA-Z0-9_-]+)")
 COPY_ONLY_PREFIXES = (
     "MAds |",
@@ -40,6 +42,10 @@ COPY_ONLY_PREFIXES = (
     "TAds |",
     "LAds |",
     "RAds |",
+    "Search |",
+    "PMax |",
+    "DGen |",
+    "YouTube |",
     "MAds —",
     "Search —",
     "PMax —",
@@ -802,16 +808,24 @@ def active_search_groups(search: dict, search_pool: dict) -> tuple[list[dict], l
     researched Search group when present.
     """
     base_groups = (search or {}).get("ad_groups") or ([search["ad_group"]] if (search or {}).get("ad_group") else [])
+    if not base_groups and (search or {}).get("campaigns"):
+        for c in (search or {}).get("campaigns") or []:
+            if c.get("ad_groups"):
+                base_groups = c.get("ad_groups")
+                break
     copy_groups = (search_pool or {}).get("ad_groups") or []
     if not copy_groups:
         return base_groups, []
 
     by_key = {group_key(g): g for g in base_groups}
     by_tab = {search_tab_title(g): g for g in base_groups}
+    by_name = {g.get("name"): g for g in base_groups if isinstance(g, dict) and g.get("name")}
     active: list[dict] = []
     active_tabs: set[str] = set()
     for cg in copy_groups:
         base = by_key.get(group_key(cg)) or by_tab.get(search_tab_title(cg)) or {}
+        if not base and isinstance(cg, dict):
+            base = by_name.get(cg.get("name") or "") or {}
         merged = merge_search_group(base, cg)
         active.append(merged)
         active_tabs.add(search_tab_title(merged))
@@ -964,19 +978,29 @@ def build_ops(brief: dict, fill_map: dict, *, skip_budget: bool = False) -> list
                 ops.append(Op("delete_tab", tab_title, "remove unused platform targeting tab", "TikTok not on this flight."))
             continue
         fields = platform_targeting_fields(platform)
+        platform_packages = [
+            name for name in packages
+            if find_named_audience(targeting.get(platform) or {}, name)
+        ]
+        if not platform_packages:
+            platform_packages = [
+                aud.get("name")
+                for aud in platform_audiences(targeting.get(platform) or {})
+                if aud.get("name")
+            ]
         ops.append(Op("ensure_tab", tab_title, "create platform targeting tab", tab_title, parent="Targeting/Audience"))
         ops.append(
             Op(
                 "rebuild_targeting",
                 tab_title,
                 f"rebuild {platform} profile tables",
-                ", ".join(packages) or platform,
-                packages=packages,
+                ", ".join(platform_packages) or platform,
+                packages=platform_packages,
                 field_pairs=fields,
                 intro=tab_title.replace("Targeting — ", ""),
             )
         )
-        append_targeting_profile_cells(ops, tab_title, targeting, packages, platform)
+        append_targeting_profile_cells(ops, tab_title, targeting, platform_packages, platform)
 
     fixed = copy.get("fixed") or {}
     variants = fixed.get("variants") or []
@@ -998,7 +1022,7 @@ def build_ops(brief: dict, fill_map: dict, *, skip_budget: bool = False) -> list
     if remove_unused:
         ops.append(Op("delete_tab", "Fixed Ad Copy", "remove unused tab", "Fixed Ad Copy is a table guideline, not a live tab. Copy lives on MAds/GAds/TAds/LAds child tabs."))
 
-    mads = copy.get("mads") or {}
+    mads = copy.get("mads") or copy.get("meta") or {}
     ad_sets = mads.get("ad_sets") or ([mads] if mads.get("primary_text") else [])
     units_cfg = fill_map.get("copy_units") or {}
     ops.append(Op("ensure_tab", COPY_PARENT_TAB, "create Ad Copy parent", COPY_PARENT_TAB))
@@ -1036,8 +1060,12 @@ def build_ops(brief: dict, fill_map: dict, *, skip_budget: bool = False) -> list
     elif remove_unused:
         ops.append(Op("delete_tab", "GAds - Universal Keywords", "remove unused tab", "Google not on this flight."))
         ops.append(Op("delete_tab", "GAds - Assets & Extensions", "remove unused tab", "Google not on this flight."))
-    ops.append(Op("ensure_tab", "A/B Schedule", "create tab", "A/B Schedule"))
-    ops.append(Op("ensure_tables", "A/B Schedule", "create tables", "1 table", tables=AB_TABLES, rebuild=True))
+    if not ab or getattr(copy, "get", lambda k: None)("ab_schedule") == "skipped" or (brief.get("ab_schedule") == "skipped"):
+        if remove_unused:
+            ops.append(Op("delete_tab", "A/B Schedule", "remove unused tab", "A/B schedule is not used for this flight."))
+    else:
+        ops.append(Op("ensure_tab", "A/B Schedule", "create tab", "A/B Schedule"))
+        ops.append(Op("ensure_tables", "A/B Schedule", "create tables", "1 table", tables=AB_TABLES, rebuild=True))
     if plat.get("meta"):
         for aset in ad_sets:
             tab = mads_tab_title(aset)
@@ -1082,7 +1110,10 @@ def build_ops(brief: dict, fill_map: dict, *, skip_budget: bool = False) -> list
             ops.append(Op("cell", tab, "descriptions", copy_lines(pool.get("descriptions")), table=2, row=2, col=3))
         if remove_unused and not pmax_pool:
             for pool in nested_copy_units(dgen_pool) or ([dgen_pool] if dgen_pool else []):
-                ops.append(Op("delete_tab", pmax_tab_title(pool), "remove renamed PMax copy tab", "PMax renamed to DGen for this flight."))
+                p_title = pmax_tab_title(pool)
+                d_title = dgen_tab_title(pool)
+                if p_title != d_title:
+                    ops.append(Op("delete_tab", p_title, "remove renamed PMax copy tab", "PMax renamed to DGen for this flight."))
 
     if gplat.get("pmax"):
         pmax_search = (search.get("pmax") or {}) if isinstance(search.get("pmax"), dict) else {}
@@ -1167,13 +1198,14 @@ def build_ops(brief: dict, fill_map: dict, *, skip_budget: bool = False) -> list
         ops.append(Op("cell", "GAds - Assets & Extensions", "structured_snippets", snippets_md(assets.get("structured_snippets") or []), table=atab["table_index"], row=atab["rows"]["structured_snippets"], col=atab["value_col"], reset_style=True))
         ops.append(Op("cell", "GAds - Assets & Extensions", "sitelinks", sitelinks_md(assets.get("sitelinks") or []), table=atab["table_index"], row=atab["rows"]["sitelinks"], col=atab["value_col"], reset_style=True))
 
-    stab = tabs["A/B Schedule"]
-    ops.append(Op("style_header", "A/B Schedule", "header row", "", table=1, cols=3, widths=scale_widths([80, 140, 248])))
-    by_week = {item.get("week"): item for item in ab}
-    for week, row in stab["week_rows"].items():
-        item = by_week.get(week) or {}
-        ops.append(Op("cell", "A/B Schedule", f"{week} title", item.get("title") or "", table=stab["table_index"], row=row, col=stab["cols"]["title"]))
-        ops.append(Op("cell", "A/B Schedule", f"{week} description", item.get("description") or "", table=stab["table_index"], row=row, col=stab["cols"]["description"]))
+    if ab and brief.get("ab_schedule") != "skipped" and copy.get("ab_schedule") != "skipped":
+        stab = tabs["A/B Schedule"]
+        ops.append(Op("style_header", "A/B Schedule", "header row", "", table=1, cols=3, widths=scale_widths([80, 140, 248])))
+        by_week = {item.get("week"): item for item in ab}
+        for week, row in stab["week_rows"].items():
+            item = by_week.get(week) or {}
+            ops.append(Op("cell", "A/B Schedule", f"{week} title", item.get("title") or "", table=stab["table_index"], row=row, col=stab["cols"]["title"]))
+            ops.append(Op("cell", "A/B Schedule", f"{week} description", item.get("description") or "", table=stab["table_index"], row=row, col=stab["cols"]["description"]))
 
     concepts = brief.get("landing_page_concepts") or []
     lp_tab = "Suggested LP Concepts"
@@ -1544,7 +1576,7 @@ def apply_insert_end(op: Op, doc_id: str, account: str) -> None:
 
 def is_quota_error(exc: subprocess.CalledProcessError) -> bool:
     text = f"{exc.stderr or ''}\n{exc.stdout or ''}".lower()
-    return any(s in text for s in ("quota", "rate limit", "429", "resource_exhausted", "userratelimit"))
+    return any(s in text for s in ("quota", "rate limit", "429", "resource_exhausted", "userratelimit", "revision id", "latest revision"))
 
 
 def is_silent_error(exc: subprocess.CalledProcessError) -> bool:
@@ -1562,6 +1594,136 @@ def failure_details(exc: subprocess.CalledProcessError) -> str:
     if command:
         lines.append(f"command: {command}")
     return "\n".join(lines)
+
+
+def load_tab_records(doc_id: str, account: str) -> list[dict]:
+    proc = run_gog(["docs", "list-tabs", doc_id, "-j", "--results-only"], account)
+    data = json.loads(proc.stdout or "null")
+    if isinstance(data, dict):
+        data = data.get("tabs") or data.get("items") or []
+    return data if isinstance(data, list) else []
+
+
+def root_tab_records(records: list[dict]) -> list[dict]:
+    roots = [
+        tab
+        for tab in records
+        if not tab.get("parentTabId") and int(tab.get("nestingLevel") or 0) == 0
+    ]
+    return sorted(roots, key=lambda tab: int(tab.get("index") or 0))
+
+
+def end_tab_insert_index(records: list[dict]) -> int | None:
+    """Index of the first end tab, so a new root tab is inserted in front of the pair."""
+    indexes = [
+        int(tab["index"])
+        for tab in root_tab_records(records)
+        if tab.get("title") in END_ROOT_TABS
+    ]
+    return min(indexes) if indexes else None
+
+
+def root_tab_order_problems(records: list[dict]) -> list[str]:
+    """Launch Checklist then Live Ad Screenshots must be the last root tabs, in that order."""
+    titles = [tab.get("title") for tab in root_tab_records(records)]
+    present = [name for name in END_ROOT_TABS if name in titles]
+    if not present:
+        return []
+    if len(present) == 2:
+        if titles[-2:] != list(END_ROOT_TABS):
+            return [
+                "root tabs must end with Launch Checklist then Live Ad Screenshots; "
+                f"last two are {titles[-2:]!r}"
+            ]
+        return []
+    if titles[-1:] != present:
+        return [f"{present[0]} must be the last root tab; last tab is {titles[-1]!r}"]
+    return []
+
+
+def place_content_tabs_before_end_pair(doc_id: str, account: str) -> list[str]:
+    """Move root tabs that landed after the end pair back in front of it.
+
+    New tabs should already be inserted with --index. This repairs a Doc where
+    content was appended after Launch Checklist / Live Ad Screenshots.
+    """
+    moved: list[str] = []
+    for _ in range(30):
+        records = load_tab_records(doc_id, account)
+        if not root_tab_order_problems(records):
+            return moved
+        roots = root_tab_records(records)
+        anchor = next((tab for tab in roots if tab.get("title") == END_ROOT_TABS[0]), None)
+        if anchor is None:
+            anchor = next((tab for tab in roots if tab.get("title") in END_ROOT_TABS), None)
+        if anchor is None:
+            return moved
+        anchor_index = int(anchor["index"])
+        late = [
+            tab
+            for tab in roots
+            if int(tab.get("index") or 0) > anchor_index and tab.get("title") not in END_ROOT_TABS
+        ]
+        if not late:
+            _order_end_pair(doc_id, account, roots)
+            moved.append("end-pair order")
+            continue
+        tab = late[0]
+        _set_root_tab_index(doc_id, account, str(tab.get("id") or ""), anchor_index)
+        moved.append(str(tab.get("title") or ""))
+    return moved
+
+
+def _order_end_pair(doc_id: str, account: str, roots: list[dict]) -> None:
+    """Put the end pair in order when nothing else sits after them."""
+    by_title = {tab.get("title"): tab for tab in roots}
+    last = len(roots) - 1
+    screenshots = by_title.get(END_ROOT_TABS[1])
+    checklist = by_title.get(END_ROOT_TABS[0])
+    if screenshots and int(screenshots.get("index") or 0) != last:
+        _set_root_tab_index(doc_id, account, str(screenshots.get("id") or ""), last)
+    if checklist and int(checklist.get("index") or 0) != last - (1 if screenshots else 0):
+        records = load_tab_records(doc_id, account)
+        roots = root_tab_records(records)
+        target = len(roots) - (2 if any(tab.get("title") == END_ROOT_TABS[1] for tab in roots) else 1)
+        checklist = next(tab for tab in roots if tab.get("title") == END_ROOT_TABS[0])
+        _set_root_tab_index(doc_id, account, str(checklist.get("id") or ""), target)
+
+
+def _set_root_tab_index(doc_id: str, account: str, tab_id: str, index: int) -> None:
+    if not tab_id:
+        raise RuntimeError("cannot move a tab with no id")
+    body = {
+        "requests": [
+            {
+                "updateDocumentTabProperties": {
+                    "tabProperties": {
+                        "tabId": tab_id,
+                        "index": index,
+                    },
+                    "fields": "index",
+                }
+            }
+        ]
+    }
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as handle:
+        json.dump(body, handle)
+        path = handle.name
+    run_gog(
+        [
+            "api",
+            "call",
+            "docs",
+            "v1",
+            "docs.documents.batchUpdate",
+            "--allow-write",
+            "-y",
+            "--no-input",
+            f"--params={json.dumps({'documentId': doc_id})}",
+            f"--body=@{path}",
+        ],
+        account,
+    )
 
 
 def flatten_tab_titles(data) -> set[str]:
@@ -1587,14 +1749,19 @@ def flatten_tab_titles(data) -> set[str]:
 
 
 def apply_ensure_tab(op: Op, doc_id: str, account: str) -> None:
-    proc = run_gog(["docs", "list-tabs", doc_id, "-j", "--results-only"], account)
-    titles = flatten_tab_titles(json.loads(proc.stdout or "null"))
+    records = load_tab_records(doc_id, account)
+    titles = {tab.get("title") for tab in records}
     if op.tab in titles:
         return
     args = ["docs", "add-tab", doc_id, f"--title={op.tab}"]
     parent = op.kwargs.get("parent")
     if parent and parent in titles:
         args.append(f"--parent-tab={parent}")
+    else:
+        # Insert in front of Launch Checklist / Live Ad Screenshots so those stay last.
+        index = end_tab_insert_index(records)
+        if index is not None:
+            args.append(f"--index={index}")
     run_gog(args, account)
 
 
@@ -1659,7 +1826,7 @@ def style_table(op: Op, doc_id: str, account: str, index: int, spec: dict, curre
         existing = have[col - 1] if len(have) >= col else None
         if existing is not None and abs(existing - width) < 0.5:
             continue
-        run_gog(
+        proc = run_gog(
             [
                 "docs",
                 "table-column-width",
@@ -1670,7 +1837,29 @@ def style_table(op: Op, doc_id: str, account: str, index: int, spec: dict, curre
                 f"--tab={op.tab}",
             ],
             account,
+            check=False,
         )
+        if proc.returncode != 0:
+            err = f"{proc.stderr or ''}{proc.stdout or ''}".lower()
+            if "revision id" in err or "latest revision" in err:
+                import time
+                time.sleep(2)
+                # Retry once on revision error
+                run_gog(
+                    [
+                        "docs",
+                        "table-column-width",
+                        doc_id,
+                        f"--table-index={index}",
+                        f"--col={col}",
+                        f"--width={width}",
+                        f"--tab={op.tab}",
+                    ],
+                    account,
+                    check=False,
+                )
+            else:
+                proc.check_returncode()
     if (current or {}).get("header_shaded"):
         return
     cols = len(widths) or len((spec.get("values") or [[]])[0]) or 1
@@ -2007,6 +2196,9 @@ def apply_ops(
                 raise
         if sleep_s and i < len(ops):
             time.sleep(sleep_s)
+    moved = place_content_tabs_before_end_pair(doc_id, account)
+    if moved:
+        print(f"placed tabs before Launch Checklist / Live Ad Screenshots: {', '.join(moved)}", flush=True)
 
 
 def resolve_doc_fill_paths(target: str) -> tuple[Path, Path, str]:

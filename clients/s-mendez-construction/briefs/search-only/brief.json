@@ -1,0 +1,3598 @@
+{
+  "client_name": "S Mendez Construction",
+  "client_slug": "s-mendez-construction",
+  "flight_slug": "search-only",
+  "campaign_goal": "Looking to increase leads currently is on Angies list but it is too expensive",
+  "budget_range": {
+    "min": 1000,
+    "max": 5000,
+    "label": "Recommendations ($1,000\u2013$5,000/month)",
+    "raw": "Recommendations"
+  },
+  "platforms": [
+    "google_search"
+  ],
+  "offer": "Price Match Guarantee & Free consultation / estimate",
+  "call_to_action": "Get a free consult",
+  "landing_page_url": "https://www.smendezconstruction.net/",
+  "budget": {
+    "status": "ok",
+    "client_slug": "s-mendez-construction",
+    "flight_slug": "search-only",
+    "currency": "USD",
+    "period": "monthly",
+    "spend_source": {
+      "packet_field": "budget_range",
+      "min": 1000,
+      "max": 5000,
+      "label": "Recommendations ($1,000\u2013$5,000/month)",
+      "note": "Campaign Brief number from packet budget_range ($1,000 to $5,000/month recommendations). Tiers follow min\u2013midpoint\u2013max: Good = $1,000, Better = $3,000, Best = $5,000."
+    },
+    "built_platforms": [
+      "google_search"
+    ],
+    "campaigns": [
+      "Campaign - Interior",
+      "Campaign - Exterior"
+    ],
+    "vertical": "home_home_improvement",
+    "benchmark_used": {
+      "benchmark_ref": "google_search/home_home_improvement/2026",
+      "platform": "google_search",
+      "vertical": "home_home_improvement",
+      "vertical_label": "Home & Home Improvement",
+      "cpc": 8.33,
+      "cvr": 0.0805,
+      "source_ref": "wordstream_search_2026",
+      "file": "benchmarks/cpc-cvr.json",
+      "note": "WordStream 2026 Google Ads search benchmarks for Home & Home Improvement in the US. Median CPC is $8.33, median CVR is 0.0805 (8.05%)."
+    },
+    "allocation": {
+      "campaign_split": {
+        "Campaign - Interior": 0.5,
+        "Campaign - Exterior": 0.5
+      },
+      "rationale": "Even 50/50 allocation across the two Search campaigns (Campaign - Interior and Campaign - Exterior) targeting the In-Market Remodeling Homeowners audience package in Monmouth and northern Ocean County, NJ."
+    },
+    "formulas": {
+      "tier_spend": "Good = $1,000 (min), Better = $3,000 (midpoint), Best = $5,000 (max)",
+      "clicks": "clicks = spend / cpc",
+      "conversions": "conversions = clicks * cvr",
+      "estimated_cpc": "blended CPC across requested platforms; 100% Google Search Home & Home Improvement so estimated_cpc = $8.33"
+    },
+    "tiers": [
+      {
+        "name": "Good",
+        "suggested_ad_spend": 1000,
+        "estimated_cpc": 8.33,
+        "estimated_clicks": 120.0,
+        "estimated_conversions": 9.7,
+        "benchmark_ref": "google_search/home_home_improvement/2026",
+        "tier_note": "Lower boundary of recommendation range ($1,000/mo). Provides foundational Search visibility (~4 clicks/day) across core interior and exterior remodeling terms.",
+        "lines": [
+          {
+            "platform": "google_search",
+            "audience_package": "In-Market Remodeling Homeowners",
+            "campaign_name": "Campaign - Interior",
+            "spend": 500.0,
+            "spend_share": 0.5,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 60.0,
+            "conversions": 4.8,
+            "formula": "spend=0.50*1000=500.00; clicks=500.00/8.33=60.02; conversions=60.02*0.0805=4.83",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          },
+          {
+            "platform": "google_search",
+            "audience_package": "In-Market Remodeling Homeowners",
+            "campaign_name": "Campaign - Exterior",
+            "spend": 500.0,
+            "spend_share": 0.5,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 60.0,
+            "conversions": 4.8,
+            "formula": "spend=0.50*1000=500.00; clicks=500.00/8.33=60.02; conversions=60.02*0.0805=4.83",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          }
+        ]
+      },
+      {
+        "name": "Better",
+        "suggested_ad_spend": 3000,
+        "estimated_cpc": 8.33,
+        "estimated_clicks": 360.1,
+        "estimated_conversions": 29.0,
+        "benchmark_ref": "google_search/home_home_improvement/2026",
+        "tier_note": "Midpoint of recommendation range ($3,000/mo). Recommended starting flight budget (~12 clicks/day, ~$100/day daily cap across campaigns) to capture high-intent kitchen, bath, roofing, and siding queries consistently.",
+        "lines": [
+          {
+            "platform": "google_search",
+            "audience_package": "In-Market Remodeling Homeowners",
+            "campaign_name": "Campaign - Interior",
+            "spend": 1500.0,
+            "spend_share": 0.5,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 180.1,
+            "conversions": 14.5,
+            "formula": "spend=0.50*3000=1500.00; clicks=1500.00/8.33=180.07; conversions=180.07*0.0805=14.50",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          },
+          {
+            "platform": "google_search",
+            "audience_package": "In-Market Remodeling Homeowners",
+            "campaign_name": "Campaign - Exterior",
+            "spend": 1500.0,
+            "spend_share": 0.5,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 180.1,
+            "conversions": 14.5,
+            "formula": "spend=0.50*3000=1500.00; clicks=1500.00/8.33=180.07; conversions=180.07*0.0805=14.50",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          }
+        ]
+      },
+      {
+        "name": "Best",
+        "suggested_ad_spend": 5000,
+        "estimated_cpc": 8.33,
+        "estimated_clicks": 600.2,
+        "estimated_conversions": 48.3,
+        "benchmark_ref": "google_search/home_home_improvement/2026",
+        "tier_note": "Upper recommendation tier ($5,000/mo). Maximizes high-intent search impression share across central NJ (~20 clicks/day) to fully replace Angi volume with exclusive direct contractor leads.",
+        "lines": [
+          {
+            "platform": "google_search",
+            "audience_package": "In-Market Remodeling Homeowners",
+            "campaign_name": "Campaign - Interior",
+            "spend": 2500.0,
+            "spend_share": 0.5,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 300.1,
+            "conversions": 24.2,
+            "formula": "spend=0.50*5000=2500.00; clicks=2500.00/8.33=300.12; conversions=300.12*0.0805=24.16",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          },
+          {
+            "platform": "google_search",
+            "audience_package": "In-Market Remodeling Homeowners",
+            "campaign_name": "Campaign - Exterior",
+            "spend": 2500.0,
+            "spend_share": 0.5,
+            "cpc": 8.33,
+            "cvr": 0.0805,
+            "clicks": 300.1,
+            "conversions": 24.2,
+            "formula": "spend=0.50*5000=2500.00; clicks=2500.00/8.33=300.12; conversions=300.12*0.0805=24.16",
+            "benchmark_ref": "google_search/home_home_improvement/2026"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Spend source is the Campaign Brief packet budget_range recommendations ($1,000 to $5,000/month). Tiers represent min ($1,000), midpoint ($3,000), and max ($5,000).",
+      "100% Google Search allocation across two campaigns: Campaign - Interior (50%) and Campaign - Exterior (50%), supporting the In-Market Remodeling Homeowners audience package.",
+      "Benchmark row used: google_search/home_home_improvement/2026 from benchmarks/cpc-cvr.json (WordStream 2026 US search ad benchmarks for Home & Home Improvement; median CPC $8.33, median CVR 0.0805 / 8.05%).",
+      "Conversions are estimated web consultation form submissions and direct calls from search ads, based on industry median conversion rates. Actual lead volume will vary with seasonal demand, site conversion rate, and geographic concentration.",
+      "Do not print a Math section in brief.md or on the live Doc Budget Breakdown tab (Doc table contains Good/Better/Best summary rows only)."
+    ]
+  },
+  "targeting": {
+    "client_slug": "s-mendez-construction",
+    "flight_slug": "search-only",
+    "special_ad_category": "NONE",
+    "geo_needs_confirmation": true,
+    "client_description": "Homeowners in central New Jersey (predominantly affluent Monmouth County communities such as Middletown, Rumson, Fair Haven, Red Bank, Holmdel, Colts Neck, and Wall Township, as well as northern Ocean County) seeking dependable, licensed general contracting for high-value interior transformations (kitchen remodels, luxury bathroom renovations, flooring, additions) and exterior improvements (roofing, siding, custom decks, Azek trim, masonry). Target audience values direct owner accountability, high-end craftsmanship, in-house trade expertise (GC, plumbing, electrical), and fair pricing protected by a Price Match Guarantee and free consultation.",
+    "client_description_table": {
+      "age_range": [
+        "30+"
+      ],
+      "gender": [
+        "All"
+      ],
+      "income": [
+        "Middle to high-income homeowners with disposable budget for substantial residential remodeling and exterior renovations"
+      ],
+      "geo_targets": [
+        "25-mile radius around Middletown, NJ 07748 (Central Monmouth County HQ; covers Monmouth County affluent townships including Middletown, Rumson, Fair Haven, Red Bank, Holmdel, Colts Neck, Marlboro, Manalapan, Freehold, Wall Township, plus northern/central Ocean County communities including Brick, Point Pleasant, Jackson)"
+      ],
+      "interests_behaviors": [
+        "Homeowners seeking turnkey kitchen remodeling, luxury bathroom renovations, home additions, custom decks, roofing replacement, siding installation, masonry, and interior/exterior residential contracting"
+      ],
+      "exclusions": [
+        "Commercial industrial facilities and commercial property managers",
+        "Renters and apartment tenants seeking landlord repairs",
+        "Low-budget handyman micro-tasks (minor furniture assembly, small drywall patches)",
+        "New construction developments outside service footprint"
+      ],
+      "notes": [
+        "Price Match Guarantee on comparable contractor estimates",
+        "Free in-home consultations and detailed written estimates",
+        "Owner-operated with direct owner supervision on all jobsites (Silvino Mendez on-site; no subcontractor runaround)",
+        "In-house licensed general contractor, master electrician, and master plumber"
+      ]
+    },
+    "audience_packages": [
+      {
+        "name": "In-Market Remodeling Homeowners",
+        "rationale": "Single focused ICP for Google Search: residential homeowners actively searching for high-intent interior remodeling (kitchens, bathrooms, additions, flooring) and exterior home renovations (roofing, siding, decks) within S Mendez's central NJ service footprint."
+      }
+    ],
+    "shared": {
+      "status": "ok",
+      "audiences": [
+        {
+          "name": "In-Market Remodeling Homeowners",
+          "age_range": [
+            "30+"
+          ],
+          "gender": [
+            "All"
+          ],
+          "income": [
+            "Middle to high-income homeowners with budget for home renovations"
+          ],
+          "geo_targets": [
+            "25-mile radius around Middletown, NJ 07748"
+          ],
+          "interests_behaviors": [
+            "Homeowners",
+            "Home Improvement (Roofing)",
+            "Home Improvement (Flooring)",
+            "Home Improvement (Doors & Windows)",
+            "Home Improvement (Plumbing)",
+            "Outdoor & Garden (Garden & Outdoor Furniture)",
+            "Outdoor & Garden (Pools & Spas)",
+            "Outdoor & Garden (BBQs & Grills)",
+            "Residential Properties (Pre-owned Homes)",
+            "Insurance (Home)",
+            "Loans (Home Loans/Mortgages)",
+            "Home Decor Enthusiasts"
+          ],
+          "custom_audiences": [
+            "Website visitors, past 30 days",
+            "Website visitors, past 90 days",
+            "High-intent interior/exterior service page visitors, past 60 days",
+            "Contact and quote form viewers / past engagers"
+          ],
+          "exclusions": [
+            "Commercial industrial facilities and commercial property managers",
+            "Renters and apartment tenants",
+            "Low-budget handyman micro-tasks"
+          ]
+        }
+      ]
+    },
+    "google": {
+      "status": "ok",
+      "special_ad_category": "NONE",
+      "location_presence": "PRESENCE",
+      "campaign_types": {
+        "search": true,
+        "pmax": false,
+        "dgen": false,
+        "youtube": false
+      },
+      "search": {
+        "status": "ok",
+        "audience_mode": "observation",
+        "campaigns": [
+          "Campaign - Interior",
+          "Campaign - Exterior"
+        ]
+      },
+      "pmax": {
+        "status": "skipped",
+        "reason": "Performance Max is off for this flight."
+      },
+      "dgen": {
+        "status": "skipped",
+        "reason": "Demand Gen is off for this flight."
+      },
+      "youtube": {
+        "status": "skipped",
+        "reason": "YouTube is off for this flight."
+      },
+      "audiences": [
+        {
+          "name": "In-Market Remodeling Homeowners",
+          "campaign_types": [
+            "search"
+          ],
+          "campaign_names": [
+            "Campaign - Interior",
+            "Campaign - Exterior"
+          ],
+          "age_range": [
+            {
+              "id": "AGE_RANGE_35_44",
+              "label": "35\u201344"
+            },
+            {
+              "id": "AGE_RANGE_45_54",
+              "label": "45\u201354"
+            },
+            {
+              "id": "AGE_RANGE_55_64",
+              "label": "55\u201364"
+            },
+            {
+              "id": "AGE_RANGE_65_UP",
+              "label": "65+"
+            },
+            {
+              "id": "AGE_RANGE_UNDETERMINED",
+              "label": "Undetermined"
+            }
+          ],
+          "gender": [
+            {
+              "id": "MALE",
+              "label": "Male"
+            },
+            {
+              "id": "FEMALE",
+              "label": "Female"
+            },
+            {
+              "id": "UNDETERMINED",
+              "label": "Undetermined"
+            }
+          ],
+          "income": [
+            {
+              "id": "INCOME_RANGE_90_UP",
+              "label": "Top 10%"
+            },
+            {
+              "id": "INCOME_RANGE_80_90",
+              "label": "11\u201320%"
+            },
+            {
+              "id": "INCOME_RANGE_70_80",
+              "label": "21\u201330%"
+            },
+            {
+              "id": "INCOME_RANGE_60_70",
+              "label": "31\u201340%"
+            },
+            {
+              "id": "INCOME_RANGE_50_60",
+              "label": "41\u201350%"
+            },
+            {
+              "id": "INCOME_RANGE_UNDETERMINED",
+              "label": "Undetermined"
+            }
+          ],
+          "geo_targets": [
+            "25-mile radius around Middletown, NJ 07748"
+          ],
+          "custom_audiences": [
+            "Website visitors, past 30 days",
+            "Website visitors, past 90 days",
+            "Interior and exterior service page visitors, past 60 days",
+            "Contact form abandoners / engagers"
+          ],
+          "interests_behaviors": [
+            {
+              "id": "detailed_demographics/homeownership_status/homeowners",
+              "label": "Homeowners"
+            },
+            {
+              "id": "in_market/home_garden/home_improvement_roofing",
+              "label": "Home Improvement (Roofing)"
+            },
+            {
+              "id": "in_market/home_garden/home_improvement_flooring",
+              "label": "Home Improvement (Flooring)"
+            },
+            {
+              "id": "in_market/home_garden/home_improvement_doors_windows",
+              "label": "Home Improvement (Doors & Windows)"
+            },
+            {
+              "id": "in_market/home_garden/home_improvement_plumbing",
+              "label": "Home Improvement (Plumbing)"
+            },
+            {
+              "id": "in_market/home_garden/outdoor_garden_garden_outdoor_furniture",
+              "label": "Outdoor & Garden (Garden & Outdoor Furniture)"
+            },
+            {
+              "id": "in_market/home_garden/outdoor_garden_pools_spas",
+              "label": "Outdoor & Garden (Pools & Spas)"
+            },
+            {
+              "id": "in_market/home_garden/outdoor_garden_bbqs_grills",
+              "label": "Outdoor & Garden (BBQs & Grills)"
+            },
+            {
+              "id": "in_market/real_estate/residential_properties_pre-owned_homes",
+              "label": "Residential Properties (Pre-owned Homes)"
+            },
+            {
+              "id": "in_market/financial_services/insurance_home",
+              "label": "Insurance (Home)"
+            },
+            {
+              "id": "in_market/financial_services/loans_home_loansmortgages",
+              "label": "Loans (Home Loans/Mortgages)"
+            },
+            {
+              "id": "affinity/home_garden/home_decor_enthusiasts",
+              "label": "Home Decor Enthusiasts"
+            }
+          ],
+          "search_history_seed": [
+            "general contractor near me",
+            "general contractor middletown nj",
+            "general contractor monmouth county nj",
+            "licensed residential builder near me",
+            "home remodeling contractor monmouth county",
+            "home renovation contractors near me",
+            "home remodeling red bank nj",
+            "general contractor rumson nj",
+            "licensed general contractor central nj",
+            "custom home renovations monmouth county",
+            "kitchen remodel contractor near me",
+            "kitchen remodeling monmouth county nj",
+            "kitchen renovation cost nj",
+            "kitchen design and build contractor",
+            "custom kitchen cabinets and countertops nj",
+            "kitchen remodeler middletown nj",
+            "luxury kitchen renovation contractors",
+            "open concept kitchen remodel contractor",
+            "local kitchen remodeling company",
+            "kitchen contractor holmdel nj",
+            "bathroom remodel contractor near me",
+            "bathroom remodeling monmouth county nj",
+            "master bath renovation cost nj",
+            "custom tile bathroom remodeler",
+            "walk in shower remodel contractor",
+            "bathroom renovation red bank nj",
+            "licensed bathroom remodeler near me",
+            "full bathroom remodel contractors nj",
+            "luxury bathroom renovation monmouth county",
+            "bathroom contractor colts neck nj",
+            "home addition contractors near me",
+            "room addition cost new jersey",
+            "second story addition contractors monmouth county",
+            "flooring installation contractors near me",
+            "interior home renovation contractors",
+            "roof replacement contractor near me",
+            "roofing contractor monmouth county nj",
+            "roofing and siding contractor central nj",
+            "residential roof replacement middletown nj",
+            "gaf certified roofing contractor near me",
+            "siding replacement contractor monmouth county",
+            "james hardie siding installers nj",
+            "vinyl siding replacement near me",
+            "azek trim installation contractors",
+            "exterior home remodeling contractors nj",
+            "custom deck builder monmouth county nj",
+            "composite deck builders near me",
+            "trex deck installer monmouth county",
+            "azek deck contractors central nj",
+            "deck replacement contractor middletown nj",
+            "patio and walkway masonry contractor",
+            "residential masonry contractor monmouth county",
+            "t&k contractors reviews",
+            "alfano renovations reviews",
+            "angi general contractors monmouth county nj",
+            "price match contractor home remodeling",
+            "licensed and insured contractor red bank nj",
+            "free home remodel estimate monmouth county",
+            "owner operated general contractor nj"
+          ],
+          "browsing_history_seed": [
+            "https://www.tandkcontractors.com/",
+            "https://www.alfanorenovations.com/",
+            "https://www.jlrbuilders.com/",
+            "https://truecolorconstruction.com/monmouth-county/general-contractor-middletown-township/",
+            "https://renewalsolutionsinc.com/",
+            "https://holzhauerconstruction.com/",
+            "https://www.oneillconstructionllc.com/general-contractor/middletown-nj",
+            "https://www.pneconstructionllc.com/",
+            "https://leandroconstruction.com/locations/middletown/",
+            "https://www.kraftmasterrenovations.com/",
+            "https://www.trademarkbuildersnj.com/",
+            "https://www.monmouthdesignbuild.com/",
+            "https://www.clarkecustombuilders.com/",
+            "https://www.shorebuildersnj.com/",
+            "https://www.shorelineconstructionnj.com/",
+            "https://www.houzz.com/professionals/general-contractor/c/monmouth-county-nj",
+            "https://www.houzz.com/photos/kitchen-ideas-phbr0-bp~t_709",
+            "https://www.houzz.com/photos/bathroom-design-ideas-phbr0-bp~t_712",
+            "https://www.architecturaldigest.com/story/kitchen-remodel-ideas",
+            "https://www.thisoldhouse.com/kitchens",
+            "https://www.thisoldhouse.com/bathrooms",
+            "https://www.remodelingcalculator.org/",
+            "https://www.trex.com/find-a-contractor/",
+            "https://www.timbertech.com/contractor-locator/",
+            "https://azek.com/",
+            "https://www.gaf.com/en-us/roofing-contractors/residential",
+            "https://www.certainteed.com/find-a-pro/",
+            "https://www.jameshardie.com/find-a-contractor",
+            "https://www.angi.com/companylist/new-jersey/middletown/general-contractors.htm",
+            "https://www.angi.com/companylist/new-jersey/middletown/kitchen-remodeling.htm",
+            "https://www.angi.com/companylist/new-jersey/middletown/roofing.htm",
+            "https://www.homeadvisor.com/c.General-Contractors.Middletown.NJ.html",
+            "https://www.zillow.com/middletown-nj/",
+            "https://www.realtor.com/realestateandhomes-search/Monmouth-County_NJ"
+          ],
+          "exclusions": [
+            "Commercial industrial facilities and commercial property managers",
+            "Renters and apartment tenants",
+            "Low-budget handyman micro-tasks"
+          ],
+          "suggestions_not_in_catalog": []
+        }
+      ]
+    },
+    "meta": {
+      "status": "skipped",
+      "reason": "Meta is off for this flight per packet and Mitchell instructions."
+    },
+    "youtube_content": {
+      "status": "skipped",
+      "topics": [],
+      "placements": [],
+      "video_keywords": [],
+      "nothing_else_found": false,
+      "flag": "YouTube is off for this flight."
+    },
+    "linkedin": {
+      "status": "skipped"
+    },
+    "lsa": {
+      "status": "skipped"
+    },
+    "tiktok": {
+      "status": "skipped"
+    }
+  },
+  "copy": {
+    "client_slug": "s-mendez-construction",
+    "flight_slug": "search-only",
+    "cta_label": "Get a free consult",
+    "audience_packages": [
+      "In-Market Remodeling Homeowners"
+    ],
+    "landing_page_notes": "Primary conversion URLs: https://www.smendezconstruction.net/kitchen-remodeling-new-jersey for Campaign - Interior and https://www.smendezconstruction.net/siding-installation-new-jersey for Campaign - Exterior. The homepage https://www.smendezconstruction.net/ serves as fallback general overview. A dedicated high-converting CPC landing page with click-to-call and a short consultation request form is recommended.",
+    "mads": {
+      "status": "skipped",
+      "reason": "Meta is not on this flight."
+    },
+    "gads": {
+      "search": {
+        "status": "ok",
+        "ad_groups": [
+          {
+            "name": "Campaign - Interior",
+            "audience": "In-Market Remodeling Homeowners",
+            "theme": "Interior",
+            "unit_heading": "Campaign - Interior",
+            "live_doc_tab": "Campaign - Interior",
+            "landing_page": "https://www.smendezconstruction.net/kitchen-remodeling-new-jersey",
+            "headlines": [
+              {
+                "text": "Price Match Guarantee"
+              },
+              {
+                "text": "Free In-Home Consultation"
+              },
+              {
+                "text": "We Match Written Estimates"
+              },
+              {
+                "text": "Owner on Every Jobsite"
+              },
+              {
+                "text": "No Subcontractor Runaround"
+              },
+              {
+                "text": "Direct Contractor Access"
+              },
+              {
+                "text": "Silvino Mendez Construction"
+              },
+              {
+                "text": "40+ Years of NJ Experience"
+              },
+              {
+                "text": "5-Star NJ Home Remodeling"
+              },
+              {
+                "text": "Licensed & Insured NJ GC"
+              },
+              {
+                "text": "In-House Electric & Plumbing"
+              },
+              {
+                "text": "Full Turnkey Renovations"
+              },
+              {
+                "text": "Kitchen & Bath Remodeling"
+              },
+              {
+                "text": "Custom Kitchen Renovations"
+              },
+              {
+                "text": "Luxury Bathroom Remodeling"
+              },
+              {
+                "text": "Monmouth County Remodelers"
+              },
+              {
+                "text": "Home Additions & Flooring"
+              },
+              {
+                "text": "Book Your Free Estimate"
+              },
+              {
+                "text": "Transform Your Living Space"
+              },
+              {
+                "text": "Request Your Free Quote"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Price Match Guarantee on comparable remodel quotes. NJ kitchen & bath pros. Call today."
+              },
+              {
+                "text": "Owner Silvino Mendez is on-site daily. No subcontractor runaround on your home remodel."
+              },
+              {
+                "text": "In-house licensed GC, master electrician & plumber. Faster turnaround with zero delays."
+              },
+              {
+                "text": "40+ years of New Jersey craftsmanship. Custom kitchens, luxury baths & full home renos."
+              },
+              {
+                "text": "Planning a kitchen or bath remodel? Get a free detailed in-home consultation & estimate."
+              },
+              {
+                "text": "Transform your home with premium cabinetry, tile & flooring. Call now for a free quote."
+              }
+            ]
+          },
+          {
+            "name": "Campaign - Exterior",
+            "audience": "In-Market Remodeling Homeowners",
+            "theme": "Exterior",
+            "unit_heading": "Campaign - Exterior",
+            "live_doc_tab": "Campaign - Exterior",
+            "landing_page": "https://www.smendezconstruction.net/siding-installation-new-jersey",
+            "headlines": [
+              {
+                "text": "Price Match Guarantee"
+              },
+              {
+                "text": "Free Exterior Estimate"
+              },
+              {
+                "text": "We Match Written Estimates"
+              },
+              {
+                "text": "Owner on Every Jobsite"
+              },
+              {
+                "text": "Direct Contractor Oversight"
+              },
+              {
+                "text": "Silvino Mendez Construction"
+              },
+              {
+                "text": "Local Monmouth County GC"
+              },
+              {
+                "text": "40+ Years of NJ Roofing"
+              },
+              {
+                "text": "Licensed & Insured NJ Crew"
+              },
+              {
+                "text": "5-Star NJ Exterior Pros"
+              },
+              {
+                "text": "Azek Trim & Custom Decks"
+              },
+              {
+                "text": "Premium Roofing & Siding"
+              },
+              {
+                "text": "Coastal Weather Defense"
+              },
+              {
+                "text": "Roofing & Siding Specialists"
+              },
+              {
+                "text": "Custom Composite Decks"
+              },
+              {
+                "text": "Masonry, Patios & Steps"
+              },
+              {
+                "text": "Exterior Home Renovations"
+              },
+              {
+                "text": "Durable Weatherproof Siding"
+              },
+              {
+                "text": "Protect Your Home Equity"
+              },
+              {
+                "text": "Schedule Your Free Consult"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Price Match Guarantee on exterior estimates. Top-grade roofing, siding & decks in NJ."
+              },
+              {
+                "text": "Owner Silvino Mendez inspects every job site. Direct contractor access, no sub handoffs."
+              },
+              {
+                "text": "Built for coastal NJ weather. Premium Azek trim, durable siding & custom composite decks."
+              },
+              {
+                "text": "40+ years serving Monmouth & Ocean County. Complete roof replacements, siding & masonry."
+              },
+              {
+                "text": "Need a new roof, siding, or deck? Get a free on-site consultation and itemized estimate."
+              },
+              {
+                "text": "Boost curb appeal and protect your home's equity. Licensed, insured, and locally trusted."
+              }
+            ]
+          }
+        ]
+      },
+      "dgen": {
+        "status": "skipped",
+        "reason": "Demand Gen is not on this flight."
+      },
+      "pmax": {
+        "status": "skipped",
+        "reason": "Performance Max is not on this flight."
+      }
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YouTube is not on this flight."
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TikTok is not on this flight."
+    },
+    "linkedin": {
+      "status": "skipped",
+      "reason": "LinkedIn is not on this flight."
+    },
+    "ab_schedule": [
+      {
+        "week": "Week 0",
+        "title": "Price Match Guarantee versus Direct Owner Oversight",
+        "description": "On Campaign - Interior (landing page https://www.smendezconstruction.net/kitchen-remodeling-new-jersey) and Campaign - Exterior (landing page https://www.smendezconstruction.net/siding-installation-new-jersey). Control leads with Price Match Guarantee and \"Price Match Guarantee on comparable remodel quotes. NJ kitchen & bath pros. Call today.\" (Interior) / \"Price Match Guarantee on exterior estimates. Top-grade roofing, siding & decks in NJ.\" (Exterior). Variant leads with Owner on Every Jobsite and \"Owner Silvino Mendez is on-site daily. No subcontractor runaround on your home remodel.\" (Interior) / \"Owner Silvino Mendez inspects every job site. Direct contractor access, no sub handoffs.\" (Exterior). Hold keywords, geo-radius (25 miles around Middletown HQ), budget, and landing page URLs fixed. Pick the winner by qualified consultation form submissions and click-to-call conversion volume at comparable CPA after 14 days."
+      },
+      {
+        "week": "Week 2",
+        "title": "Tenure proof versus in-house trade convenience",
+        "description": "Keep the winning primary value proposition from Week 0 across both Campaign - Interior and Campaign - Exterior. Test secondary supporting angles while holding the Week 0 winning headline and description lead fixed. Control tests 40+ Years of NJ Experience and \"40+ years of New Jersey craftsmanship. Custom kitchens, luxury baths & full home renos.\" (Interior) / 40+ Years of NJ Roofing and \"40+ years serving Monmouth & Ocean County. Complete roof replacements, siding & masonry.\" (Exterior). Variant replaces that proof angle with In-House Electric & Plumbing and \"In-house licensed GC, master electrician & plumber. Faster turnaround with zero delays.\" (Interior) / Azek Trim & Custom Decks and \"Built for coastal NJ weather. Premium Azek trim, durable siding & custom composite decks.\" (Exterior). Hold keywords, geo, daily budget, and landing pages constant. Pick the winner based on lead form completion rate and phone call duration over 60 seconds."
+      },
+      {
+        "week": "Week 4",
+        "title": "Offer framing: Free consultation ask versus transparent itemized quote",
+        "description": "Retain the winning headline and proof combinations from Weeks 0 and 2. Test call-to-action closing lines. Campaign - Interior only: Control leads with Free In-Home Consultation and \"Planning a kitchen or bath remodel? Get a free detailed in-home consultation & estimate.\" Variant tests Request Your Free Quote with \"Transform your home with premium cabinetry, tile & flooring. Call now for a free quote.\" Campaign - Exterior only: Control tests Free Exterior Estimate and \"Need a new roof, siding, or deck? Get a free on-site consultation and itemized estimate.\" against Variant Schedule Your Free Consult and \"Boost curb appeal and protect your home's equity. Licensed, insured, and locally trusted.\" Keep all keyword bids, negative keyword lists, geo boundaries, and landing page URLs fixed. Pick the winning ad creative by highest conversion rate (form submissions and call conversions) at the lowest cost per acquisition."
+      }
+    ]
+  },
+  "search": {
+    "ad_groups": [
+      {
+        "name": "Campaign - Interior",
+        "audience": "In-Market Remodeling Homeowners",
+        "theme": "Interior",
+        "landing_page": "https://www.smendezconstruction.net/kitchen-remodeling-new-jersey",
+        "keywords": [
+          {
+            "text": "kitchen remodeling contractors",
+            "match": "PHRASE"
+          },
+          {
+            "text": "kitchen remodeling nj",
+            "match": "EXACT"
+          },
+          {
+            "text": "kitchen renovation contractors",
+            "match": "PHRASE"
+          },
+          {
+            "text": "kitchen remodel company",
+            "match": "PHRASE"
+          },
+          {
+            "text": "kitchen renovation costs",
+            "match": "PHRASE"
+          },
+          {
+            "text": "custom kitchen cabinets",
+            "match": "EXACT"
+          },
+          {
+            "text": "kitchen island installer",
+            "match": "EXACT"
+          },
+          {
+            "text": "nj kitchen design",
+            "match": "PHRASE"
+          },
+          {
+            "text": "cabinet refacing nj",
+            "match": "EXACT"
+          },
+          {
+            "text": "backsplash tile installation",
+            "match": "PHRASE"
+          },
+          {
+            "text": "bathroom remodeling contractors",
+            "match": "EXACT"
+          },
+          {
+            "text": "bathroom remodel company",
+            "match": "PHRASE"
+          },
+          {
+            "text": "luxury bathroom design",
+            "match": "PHRASE"
+          },
+          {
+            "text": "shower remodel experts",
+            "match": "EXACT"
+          },
+          {
+            "text": "tub to shower conversion",
+            "match": "PHRASE"
+          },
+          {
+            "text": "home improvement contractor",
+            "match": "PHRASE"
+          },
+          {
+            "text": "residential general contractor",
+            "match": "EXACT"
+          },
+          {
+            "text": "home renovation contractors",
+            "match": "EXACT"
+          },
+          {
+            "text": "whole house renovation",
+            "match": "PHRASE"
+          },
+          {
+            "text": "room addition builders",
+            "match": "PHRASE"
+          },
+          {
+            "text": "nj home additions",
+            "match": "PHRASE"
+          },
+          {
+            "text": "basement remodeling company",
+            "match": "EXACT"
+          },
+          {
+            "text": "attic conversion contractor",
+            "match": "EXACT"
+          },
+          {
+            "text": "hardwood floor installers",
+            "match": "PHRASE"
+          },
+          {
+            "text": "hardwood refinishing nj",
+            "match": "PHRASE"
+          },
+          {
+            "text": "flooring installation nj",
+            "match": "EXACT"
+          },
+          {
+            "text": "tile floor installers",
+            "match": "EXACT"
+          },
+          {
+            "text": "vinyl plank flooring nj",
+            "match": "PHRASE"
+          },
+          {
+            "text": "laminate floor fitting",
+            "match": "EXACT"
+          },
+          {
+            "text": "interior painting services",
+            "match": "EXACT"
+          },
+          {
+            "text": "local house painters",
+            "match": "PHRASE"
+          },
+          {
+            "text": "ceiling painting services",
+            "match": "PHRASE"
+          },
+          {
+            "text": "interior trim installation",
+            "match": "PHRASE"
+          },
+          {
+            "text": "drywall repair contractors",
+            "match": "EXACT"
+          },
+          {
+            "text": "local plumbing company",
+            "match": "EXACT"
+          },
+          {
+            "text": "water heater replacement",
+            "match": "PHRASE"
+          },
+          {
+            "text": "sump pump installation",
+            "match": "EXACT"
+          },
+          {
+            "text": "emergency plumbers nj",
+            "match": "PHRASE"
+          },
+          {
+            "text": "licensed electricians nj",
+            "match": "EXACT"
+          },
+          {
+            "text": "electrical panel upgrade",
+            "match": "EXACT"
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "asphalt",
+            "match": "BROAD"
+          },
+          {
+            "text": "tree",
+            "match": "BROAD"
+          },
+          {
+            "text": "fence",
+            "match": "BROAD"
+          },
+          {
+            "text": "fencing",
+            "match": "BROAD"
+          },
+          {
+            "text": "solar",
+            "match": "BROAD"
+          },
+          {
+            "text": "brick",
+            "match": "BROAD"
+          },
+          {
+            "text": "roofing",
+            "match": "BROAD"
+          },
+          {
+            "text": "weed",
+            "match": "BROAD"
+          },
+          {
+            "text": "patio",
+            "match": "BROAD"
+          },
+          {
+            "text": "roof",
+            "match": "BROAD"
+          },
+          {
+            "text": "pool",
+            "match": "BROAD"
+          },
+          {
+            "text": "ice",
+            "match": "BROAD"
+          },
+          {
+            "text": "deck",
+            "match": "BROAD"
+          },
+          {
+            "text": "awning",
+            "match": "BROAD"
+          },
+          {
+            "text": "outdoor",
+            "match": "BROAD"
+          },
+          {
+            "text": "exterior",
+            "match": "BROAD"
+          },
+          {
+            "text": "bug",
+            "match": "BROAD"
+          },
+          {
+            "text": "snow",
+            "match": "BROAD"
+          },
+          {
+            "text": "lawn",
+            "match": "BROAD"
+          },
+          {
+            "text": "pest",
+            "match": "BROAD"
+          },
+          {
+            "text": "chimney",
+            "match": "BROAD"
+          },
+          {
+            "text": "siding",
+            "match": "BROAD"
+          },
+          {
+            "text": "landscaping",
+            "match": "BROAD"
+          },
+          {
+            "text": "decking",
+            "match": "BROAD"
+          },
+          {
+            "text": "paving",
+            "match": "BROAD"
+          },
+          {
+            "text": "gutter",
+            "match": "BROAD"
+          },
+          {
+            "text": "plow",
+            "match": "BROAD"
+          },
+          {
+            "text": "masonry",
+            "match": "BROAD"
+          },
+          {
+            "text": "driveway",
+            "match": "BROAD"
+          },
+          {
+            "text": "stucco",
+            "match": "BROAD"
+          }
+        ]
+      },
+      {
+        "name": "Campaign - Exterior",
+        "audience": "In-Market Remodeling Homeowners",
+        "theme": "Exterior",
+        "landing_page": "https://www.smendezconstruction.net/roofing-services-new-jersey",
+        "keywords": [
+          {
+            "text": "roofing services nj",
+            "match": "EXACT"
+          },
+          {
+            "text": "roofing company nj",
+            "match": "EXACT"
+          },
+          {
+            "text": "shingle roof replacement",
+            "match": "PHRASE"
+          },
+          {
+            "text": "roof repair experts",
+            "match": "PHRASE"
+          },
+          {
+            "text": "metal roof installers",
+            "match": "EXACT"
+          },
+          {
+            "text": "skylight replacement nj",
+            "match": "EXACT"
+          },
+          {
+            "text": "siding installation contractors",
+            "match": "PHRASE"
+          },
+          {
+            "text": "vinyl siding installation",
+            "match": "EXACT"
+          },
+          {
+            "text": "fiber cement siding",
+            "match": "EXACT"
+          },
+          {
+            "text": "cedar shake siding",
+            "match": "EXACT"
+          },
+          {
+            "text": "siding repair services",
+            "match": "PHRASE"
+          },
+          {
+            "text": "soffit and fascia repair",
+            "match": "PHRASE"
+          },
+          {
+            "text": "azek trim installation",
+            "match": "EXACT"
+          },
+          {
+            "text": "pvc trim installers",
+            "match": "PHRASE"
+          },
+          {
+            "text": "exterior trim contractors",
+            "match": "PHRASE"
+          },
+          {
+            "text": "deck builders near me",
+            "match": "EXACT"
+          },
+          {
+            "text": "wood deck builders",
+            "match": "EXACT"
+          },
+          {
+            "text": "composite deck construction",
+            "match": "PHRASE"
+          },
+          {
+            "text": "backyard deck design",
+            "match": "PHRASE"
+          },
+          {
+            "text": "porch construction company",
+            "match": "PHRASE"
+          },
+          {
+            "text": "window replacement company",
+            "match": "PHRASE"
+          },
+          {
+            "text": "new window installation",
+            "match": "PHRASE"
+          },
+          {
+            "text": "energy efficient windows",
+            "match": "EXACT"
+          },
+          {
+            "text": "window glass replacement",
+            "match": "EXACT"
+          },
+          {
+            "text": "house window contractors",
+            "match": "PHRASE"
+          },
+          {
+            "text": "exterior door installation",
+            "match": "EXACT"
+          },
+          {
+            "text": "front door replacement",
+            "match": "PHRASE"
+          },
+          {
+            "text": "sliding patio doors",
+            "match": "EXACT"
+          },
+          {
+            "text": "storm door installation",
+            "match": "EXACT"
+          },
+          {
+            "text": "entryway door upgrades",
+            "match": "PHRASE"
+          },
+          {
+            "text": "masonry contractors nj",
+            "match": "PHRASE"
+          },
+          {
+            "text": "stone patio masonry",
+            "match": "EXACT"
+          },
+          {
+            "text": "brick walkway masonry",
+            "match": "EXACT"
+          },
+          {
+            "text": "outdoor stone steps",
+            "match": "PHRASE"
+          },
+          {
+            "text": "retaining wall contractors",
+            "match": "EXACT"
+          },
+          {
+            "text": "concrete driveway masonry",
+            "match": "EXACT"
+          },
+          {
+            "text": "gutter guards nj",
+            "match": "PHRASE"
+          },
+          {
+            "text": "exterior house repairs",
+            "match": "PHRASE"
+          },
+          {
+            "text": "custom trellis builders",
+            "match": "EXACT"
+          },
+          {
+            "text": "roofing contractors monmouth county nj",
+            "match": "PHRASE"
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "furniture",
+            "match": "BROAD"
+          },
+          {
+            "text": "appliances",
+            "match": "BROAD"
+          },
+          {
+            "text": "room",
+            "match": "BROAD"
+          },
+          {
+            "text": "cabinet",
+            "match": "BROAD"
+          },
+          {
+            "text": "kitchen",
+            "match": "BROAD"
+          },
+          {
+            "text": "paint",
+            "match": "BROAD"
+          },
+          {
+            "text": "mold",
+            "match": "BROAD"
+          },
+          {
+            "text": "shower",
+            "match": "BROAD"
+          },
+          {
+            "text": "ac",
+            "match": "BROAD"
+          },
+          {
+            "text": "hvac",
+            "match": "BROAD"
+          },
+          {
+            "text": "heating",
+            "match": "BROAD"
+          },
+          {
+            "text": "insulation",
+            "match": "BROAD"
+          },
+          {
+            "text": "carpet",
+            "match": "BROAD"
+          },
+          {
+            "text": "interior",
+            "match": "BROAD"
+          },
+          {
+            "text": "furnace",
+            "match": "BROAD"
+          },
+          {
+            "text": "toilet",
+            "match": "BROAD"
+          },
+          {
+            "text": "bed",
+            "match": "BROAD"
+          },
+          {
+            "text": "bathroom",
+            "match": "BROAD"
+          },
+          {
+            "text": "plumbing",
+            "match": "BROAD"
+          },
+          {
+            "text": "electrical",
+            "match": "BROAD"
+          },
+          {
+            "text": "flooring",
+            "match": "BROAD"
+          },
+          {
+            "text": "foundation",
+            "match": "BROAD"
+          },
+          {
+            "text": "boiler",
+            "match": "BROAD"
+          },
+          {
+            "text": "sink",
+            "match": "BROAD"
+          },
+          {
+            "text": "attic",
+            "match": "BROAD"
+          },
+          {
+            "text": "decor",
+            "match": "BROAD"
+          },
+          {
+            "text": "basement",
+            "match": "BROAD"
+          },
+          {
+            "text": "drywall",
+            "match": "BROAD"
+          },
+          {
+            "text": "framing",
+            "match": "BROAD"
+          },
+          {
+            "text": "indoor",
+            "match": "BROAD"
+          }
+        ]
+      }
+    ],
+    "universal": {
+      "keywords": [
+        {
+          "text": "s mendez construction",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mendez construction nj",
+          "match": "PHRASE"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "amazon",
+          "match": "BROAD"
+        },
+        {
+          "text": "app",
+          "match": "BROAD"
+        },
+        {
+          "text": "apprenticeship",
+          "match": "BROAD"
+        },
+        {
+          "text": "auto",
+          "match": "BROAD"
+        },
+        {
+          "text": "blog",
+          "match": "BROAD"
+        },
+        {
+          "text": "boat",
+          "match": "BROAD"
+        },
+        {
+          "text": "calculator",
+          "match": "BROAD"
+        },
+        {
+          "text": "car",
+          "match": "BROAD"
+        },
+        {
+          "text": "career",
+          "match": "BROAD"
+        },
+        {
+          "text": "certification",
+          "match": "BROAD"
+        },
+        {
+          "text": "cheap",
+          "match": "BROAD"
+        },
+        {
+          "text": "class",
+          "match": "BROAD"
+        },
+        {
+          "text": "classes",
+          "match": "BROAD"
+        },
+        {
+          "text": "cleaning",
+          "match": "BROAD"
+        },
+        {
+          "text": "commercial only",
+          "match": "BROAD"
+        },
+        {
+          "text": "complaints",
+          "match": "BROAD"
+        },
+        {
+          "text": "course",
+          "match": "BROAD"
+        },
+        {
+          "text": "courses",
+          "match": "BROAD"
+        },
+        {
+          "text": "craigslist",
+          "match": "BROAD"
+        },
+        {
+          "text": "definition",
+          "match": "BROAD"
+        },
+        {
+          "text": "design tool",
+          "match": "BROAD"
+        },
+        {
+          "text": "diagram",
+          "match": "BROAD"
+        },
+        {
+          "text": "discount",
+          "match": "BROAD"
+        },
+        {
+          "text": "distributor",
+          "match": "BROAD"
+        },
+        {
+          "text": "diy",
+          "match": "BROAD"
+        },
+        {
+          "text": "diy kit",
+          "match": "BROAD"
+        },
+        {
+          "text": "ebay",
+          "match": "BROAD"
+        },
+        {
+          "text": "equipment",
+          "match": "BROAD"
+        },
+        {
+          "text": "estimator",
+          "match": "BROAD"
+        },
+        {
+          "text": "export",
+          "match": "BROAD"
+        },
+        {
+          "text": "facebook group",
+          "match": "BROAD"
+        },
+        {
+          "text": "factory",
+          "match": "BROAD"
+        },
+        {
+          "text": "forum",
+          "match": "BROAD"
+        },
+        {
+          "text": "fraud",
+          "match": "BROAD"
+        },
+        {
+          "text": "free",
+          "match": "BROAD"
+        },
+        {
+          "text": "game",
+          "match": "BROAD"
+        },
+        {
+          "text": "grant",
+          "match": "BROAD"
+        },
+        {
+          "text": "harbor freight",
+          "match": "BROAD"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD"
+        },
+        {
+          "text": "history",
+          "match": "BROAD"
+        },
+        {
+          "text": "home depot",
+          "match": "BROAD"
+        },
+        {
+          "text": "how to",
+          "match": "BROAD"
+        },
+        {
+          "text": "import",
+          "match": "BROAD"
+        },
+        {
+          "text": "industrial only",
+          "match": "BROAD"
+        },
+        {
+          "text": "instagram",
+          "match": "BROAD"
+        },
+        {
+          "text": "instructions",
+          "match": "BROAD"
+        },
+        {
+          "text": "intern",
+          "match": "BROAD"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD"
+        },
+        {
+          "text": "janitor",
+          "match": "BROAD"
+        },
+        {
+          "text": "jobs",
+          "match": "BROAD"
+        },
+        {
+          "text": "law",
+          "match": "BROAD"
+        },
+        {
+          "text": "lawsuit",
+          "match": "BROAD"
+        },
+        {
+          "text": "lego",
+          "match": "BROAD"
+        },
+        {
+          "text": "lowes",
+          "match": "BROAD"
+        },
+        {
+          "text": "maid",
+          "match": "BROAD"
+        },
+        {
+          "text": "manual",
+          "match": "BROAD"
+        },
+        {
+          "text": "manufacturer",
+          "match": "BROAD"
+        },
+        {
+          "text": "meaning",
+          "match": "BROAD"
+        },
+        {
+          "text": "menards",
+          "match": "BROAD"
+        },
+        {
+          "text": "miniature",
+          "match": "BROAD"
+        },
+        {
+          "text": "mobile home",
+          "match": "BROAD"
+        },
+        {
+          "text": "model",
+          "match": "BROAD"
+        },
+        {
+          "text": "motorcycle",
+          "match": "BROAD"
+        },
+        {
+          "text": "parts",
+          "match": "BROAD"
+        },
+        {
+          "text": "pictures of",
+          "match": "BROAD"
+        },
+        {
+          "text": "pinterest",
+          "match": "BROAD"
+        },
+        {
+          "text": "podcast",
+          "match": "BROAD"
+        },
+        {
+          "text": "quora",
+          "match": "BROAD"
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD"
+        },
+        {
+          "text": "regulation",
+          "match": "BROAD"
+        },
+        {
+          "text": "rent",
+          "match": "BROAD"
+        },
+        {
+          "text": "rental",
+          "match": "BROAD"
+        },
+        {
+          "text": "resume",
+          "match": "BROAD"
+        },
+        {
+          "text": "reviews",
+          "match": "BROAD"
+        },
+        {
+          "text": "rv",
+          "match": "BROAD"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD"
+        },
+        {
+          "text": "scam",
+          "match": "BROAD"
+        },
+        {
+          "text": "school",
+          "match": "BROAD"
+        },
+        {
+          "text": "simulator",
+          "match": "BROAD"
+        },
+        {
+          "text": "software",
+          "match": "BROAD"
+        },
+        {
+          "text": "strike",
+          "match": "BROAD"
+        },
+        {
+          "text": "supplies",
+          "match": "BROAD"
+        },
+        {
+          "text": "sweeping",
+          "match": "BROAD"
+        },
+        {
+          "text": "template",
+          "match": "BROAD"
+        },
+        {
+          "text": "tiktok",
+          "match": "BROAD"
+        },
+        {
+          "text": "tools",
+          "match": "BROAD"
+        },
+        {
+          "text": "toy",
+          "match": "BROAD"
+        },
+        {
+          "text": "trailer",
+          "match": "BROAD"
+        },
+        {
+          "text": "training",
+          "match": "BROAD"
+        },
+        {
+          "text": "tutorial",
+          "match": "BROAD"
+        },
+        {
+          "text": "union",
+          "match": "BROAD"
+        },
+        {
+          "text": "vehicle",
+          "match": "BROAD"
+        },
+        {
+          "text": "video",
+          "match": "BROAD"
+        },
+        {
+          "text": "wallpaper",
+          "match": "BROAD"
+        },
+        {
+          "text": "warehouse",
+          "match": "BROAD"
+        },
+        {
+          "text": "what is",
+          "match": "BROAD"
+        },
+        {
+          "text": "who invented",
+          "match": "BROAD"
+        },
+        {
+          "text": "wholesale",
+          "match": "BROAD"
+        },
+        {
+          "text": "why does",
+          "match": "BROAD"
+        },
+        {
+          "text": "youtube",
+          "match": "BROAD"
+        }
+      ]
+    },
+    "search_themes": [],
+    "assets": {
+      "callouts": [
+        {
+          "text": "Price Match Guarantee"
+        },
+        {
+          "text": "Free Estimates"
+        },
+        {
+          "text": "Owner On-Site Daily"
+        },
+        {
+          "text": "40+ Years Experience"
+        },
+        {
+          "text": "In-House Electricians"
+        },
+        {
+          "text": "In-House Master Plumbers"
+        },
+        {
+          "text": "Licensed & Insured NJ GC"
+        }
+      ],
+      "structured_snippets": [
+        {
+          "header": "Service catalog",
+          "values": [
+            "Kitchen Remodeling",
+            "Bathroom Renovation",
+            "Roof Replacement",
+            "Siding Installation",
+            "Custom Decks",
+            "Azek Trim"
+          ]
+        }
+      ],
+      "sitelinks": [
+        {
+          "link_text": "Price Match Guarantee",
+          "description1": "Match Valid Contractor Quotes",
+          "description2": "Fair Pricing On Full Remodels",
+          "url": "https://www.smendezconstruction.net/"
+        },
+        {
+          "link_text": "Free In-Home Estimate",
+          "description1": "Detailed Written Estimates",
+          "description2": "Consult With Silvino Directly",
+          "url": "https://www.smendezconstruction.net/about"
+        },
+        {
+          "link_text": "Kitchen Remodeling",
+          "description1": "Custom Cabinets & Islands",
+          "description2": "Full NJ Kitchen Renovations",
+          "url": "https://www.smendezconstruction.net/kitchen-remodeling-new-jersey"
+        },
+        {
+          "link_text": "Bathroom Renovations",
+          "description1": "Master Bath & Tile Upgrades",
+          "description2": "In-House Plumbing & Electric",
+          "url": "https://www.smendezconstruction.net/bathroom-remodeling-new-jersey"
+        },
+        {
+          "link_text": "Roofing & Siding",
+          "description1": "Architectural Shingles & Siding",
+          "description2": "Complete Exterior Protection",
+          "url": "https://www.smendezconstruction.net/roofing-services-new-jersey"
+        },
+        {
+          "link_text": "Custom Composite Decks",
+          "description1": "Trex & Azek Deck Builders",
+          "description2": "Built For Coastal NJ Weather",
+          "url": "https://www.smendezconstruction.net/deck-contractors-new-jersey"
+        }
+      ]
+    }
+  },
+  "keywords": {
+    "status": "ok",
+    "keyword_planner": {
+      "status": "unavailable",
+      "reason": "Google Ads API generateKeywordIdeas / KeywordPlanService tools are not exposed on the google-ads MCP server; retrieved existing account structure, historical metrics, live keyword criteria, ad-group-level negatives, and the 100 account-level universal negative shared set via Google Ads API SearchService on client CID 7411063778 with manager CID 5671434588.",
+      "customer_id_used": "7411063778",
+      "client_customer_id": "7411063778",
+      "asked_mitchell_for_client_id": false
+    },
+    "seeds": [
+      {
+        "query": "kitchen remodeling contractors monmouth county nj",
+        "source": "research"
+      },
+      {
+        "query": "bathroom remodelers middletown nj",
+        "source": "research"
+      },
+      {
+        "query": "general contractor monmouth county nj",
+        "source": "cx"
+      },
+      {
+        "query": "home addition contractors near me",
+        "source": "site"
+      },
+      {
+        "query": "roof replacement middletown nj",
+        "source": "research"
+      },
+      {
+        "query": "siding installation contractors monmouth county",
+        "source": "site"
+      },
+      {
+        "query": "custom deck builders central nj",
+        "source": "site"
+      },
+      {
+        "query": "masonry patio walkway contractors nj",
+        "source": "site"
+      },
+      {
+        "query": "price match general contractor nj",
+        "source": "cx"
+      },
+      {
+        "query": "residential remodel contractor owner on site",
+        "source": "research"
+      }
+    ],
+    "serp_notes": [
+      {
+        "query": "kitchen remodeling contractors monmouth county nj",
+        "source_url": "https://www.google.com/search?q=kitchen+remodeling+contractors+monmouth+county+nj",
+        "paa": [
+          "How much does a full kitchen remodel cost in NJ?",
+          "Do you need a permit to remodel a kitchen in New Jersey?",
+          "How long does an average kitchen remodel take?",
+          "Should I hire a general contractor or cabinet company for kitchen remodel?"
+        ],
+        "related": [
+          "luxury kitchen remodelers monmouth county nj",
+          "custom kitchen cabinet installation red bank nj",
+          "kitchen island and backsplash installation middletown",
+          "turnkey kitchen renovation colts neck nj"
+        ],
+        "ads_seen": [
+          "NJ Home Design & Build Pros: Price Match Guarantee on Detailed Remodeling Estimates - Free Design Consultation",
+          "True Color Construction: Middletown Kitchen Remodelers - Licensed & Insured GC"
+        ],
+        "intent": "commercial"
+      },
+      {
+        "query": "bathroom remodel company middletown nj",
+        "source_url": "https://www.google.com/search?q=bathroom+remodel+company+middletown+nj",
+        "paa": [
+          "What is the average cost to renovate a master bathroom in NJ?",
+          "Can a general contractor do both plumbing and electrical in NJ?",
+          "How much does a tub to walk-in shower conversion cost?"
+        ],
+        "related": [
+          "master bathroom renovation contractors monmouth county",
+          "tub to shower conversion contractors nj",
+          "luxury tile and shower remodel rumson nj",
+          "licensed bathroom remodel plumber electrician nj"
+        ],
+        "ads_seen": [
+          "Alfano Renovations: Full Service Luxury Bathrooms",
+          "Renewal Solutions Inc: Turnkey Kitchen & Bath Remodeling"
+        ],
+        "intent": "commercial"
+      },
+      {
+        "query": "siding and roofing replacement contractors monmouth county nj",
+        "source_url": "https://www.google.com/search?q=siding+and+roofing+replacement+contractors+monmouth+county+nj",
+        "paa": [
+          "How much does vinyl siding cost per square foot in NJ?",
+          "Is Azek trim better than wood for coastal NJ homes?",
+          "How to find a licensed roofing and siding contractor in Monmouth County?"
+        ],
+        "related": [
+          "shingle roof replacement contractors middletown nj",
+          "vinyl siding installation brick nj",
+          "azek exterior trim replacement monmouth county",
+          "storm damage exterior siding roof repairs central nj"
+        ],
+        "ads_seen": [
+          "Monmouth Exterior & Decking Solutions: Damaged Siding or Leaky Roof? Fast On-Site Estimate",
+          "T&K Contractors: Regional Exterior Renovations & Siding"
+        ],
+        "intent": "commercial"
+      },
+      {
+        "query": "custom composite deck builders monmouth county nj",
+        "source_url": "https://www.google.com/search?q=custom+composite+deck+builders+monmouth+county+nj",
+        "paa": [
+          "How much does a custom Trex or Azek deck cost in NJ?",
+          "Do deck builders handle township permits in Monmouth County?",
+          "Which deck material holds up best near coastal NJ?"
+        ],
+        "related": [
+          "composite deck builders near me",
+          "azek composite deck installation middletown nj",
+          "custom wood deck construction red bank nj",
+          "patio and deck builders ocean county nj"
+        ],
+        "ads_seen": [
+          "Coastal NJ Decking Pros: Custom Trex & TimberTech Decks - Free Estimates"
+        ],
+        "intent": "commercial"
+      }
+    ],
+    "ad_groups": [
+      {
+        "name": "In-Market Remodeling Homeowners | Interior",
+        "audience": "In-Market Remodeling Homeowners",
+        "theme": "Interior",
+        "campaign_name": "Campaign - Interior",
+        "keywords": [
+          {
+            "text": "kitchen remodeling contractors",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "kitchen remodeling nj",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "kitchen renovation contractors",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "kitchen remodel company",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "kitchen renovation costs",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "custom kitchen cabinets",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "kitchen island installer",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "nj kitchen design",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "cabinet refacing nj",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "backsplash tile installation",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "bathroom remodeling contractors",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "bathroom remodel company",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "luxury bathroom design",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "shower remodel experts",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "tub to shower conversion",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "home improvement contractor",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "residential general contractor",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "home renovation contractors",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "whole house renovation",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "room addition builders",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "nj home additions",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "basement remodeling company",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "attic conversion contractor",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "hardwood floor installers",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "hardwood refinishing nj",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "flooring installation nj",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "tile floor installers",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "vinyl plank flooring nj",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "laminate floor fitting",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "interior painting services",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "local house painters",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "ceiling painting services",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "interior trim installation",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "drywall repair contractors",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "local plumbing company",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "water heater replacement",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "sump pump installation",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "emergency plumbers nj",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "licensed electricians nj",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "electrical panel upgrade",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "residential electrical repair",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "recessed lighting install",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "kitchen remodeler monmouth county",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "bathroom remodel monmouth county nj",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "licensed general contractor middletown nj",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "kitchen renovation contractors near me",
+            "match": "EXACT",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "bathroom renovation contractors near me",
+            "match": "EXACT",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "home remodeling contractors monmouth county",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "asphalt",
+            "match": "BROAD",
+            "reason": "Exterior paving term irrelevant to interior jobs"
+          },
+          {
+            "text": "tree",
+            "match": "BROAD",
+            "reason": "Exterior tree service negative"
+          },
+          {
+            "text": "fence",
+            "match": "BROAD",
+            "reason": "Exterior fencing negative"
+          },
+          {
+            "text": "fencing",
+            "match": "BROAD",
+            "reason": "Exterior fencing negative stem"
+          },
+          {
+            "text": "solar",
+            "match": "BROAD",
+            "reason": "Exterior solar installation negative"
+          },
+          {
+            "text": "brick",
+            "match": "BROAD",
+            "reason": "Exterior masonry negative for interior"
+          },
+          {
+            "text": "roofing",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Exterior"
+          },
+          {
+            "text": "weed",
+            "match": "BROAD",
+            "reason": "Exterior lawn/weed service negative"
+          },
+          {
+            "text": "patio",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Exterior"
+          },
+          {
+            "text": "roof",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Exterior"
+          },
+          {
+            "text": "pool",
+            "match": "BROAD",
+            "reason": "Outdoor swimming pool negative"
+          },
+          {
+            "text": "ice",
+            "match": "BROAD",
+            "reason": "Winter storm/ice removal negative"
+          },
+          {
+            "text": "deck",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Exterior"
+          },
+          {
+            "text": "awning",
+            "match": "BROAD",
+            "reason": "Exterior awning negative"
+          },
+          {
+            "text": "outdoor",
+            "match": "BROAD",
+            "reason": "Outdoor work negative for interior campaign"
+          },
+          {
+            "text": "exterior",
+            "match": "BROAD",
+            "reason": "Campaign split negative routing"
+          },
+          {
+            "text": "bug",
+            "match": "BROAD",
+            "reason": "Pest control negative"
+          },
+          {
+            "text": "snow",
+            "match": "BROAD",
+            "reason": "Snow removal negative"
+          },
+          {
+            "text": "lawn",
+            "match": "BROAD",
+            "reason": "Lawn care landscaping negative"
+          },
+          {
+            "text": "pest",
+            "match": "BROAD",
+            "reason": "Exterminator negative"
+          },
+          {
+            "text": "chimney",
+            "match": "BROAD",
+            "reason": "Exterior masonry/chimney sweep negative"
+          },
+          {
+            "text": "siding",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Exterior"
+          },
+          {
+            "text": "landscaping",
+            "match": "BROAD",
+            "reason": "Outdoor grounds negative"
+          },
+          {
+            "text": "decking",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Exterior"
+          },
+          {
+            "text": "paving",
+            "match": "BROAD",
+            "reason": "Exterior driveway paving negative"
+          },
+          {
+            "text": "gutter",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Exterior"
+          },
+          {
+            "text": "plow",
+            "match": "BROAD",
+            "reason": "Snow plow negative"
+          },
+          {
+            "text": "masonry",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Exterior"
+          },
+          {
+            "text": "driveway",
+            "match": "BROAD",
+            "reason": "Driveway paving negative"
+          },
+          {
+            "text": "stucco",
+            "match": "BROAD",
+            "reason": "Exterior stucco negative"
+          },
+          {
+            "text": "commercial interior painters",
+            "match": "EXACT",
+            "reason": "Commercial only exclusion, residential focus"
+          }
+        ]
+      },
+      {
+        "name": "In-Market Remodeling Homeowners | Exterior",
+        "audience": "In-Market Remodeling Homeowners",
+        "theme": "Exterior",
+        "campaign_name": "Campaign - Exterior",
+        "keywords": [
+          {
+            "text": "roofing services nj",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "roofing company nj",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "shingle roof replacement",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "roof repair experts",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "metal roof installers",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "skylight replacement nj",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "siding installation contractors",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "vinyl siding installation",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "fiber cement siding",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "cedar shake siding",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "siding repair services",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "soffit and fascia repair",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "azek trim installation",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "pvc trim installers",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "exterior trim contractors",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "deck builders near me",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "wood deck builders",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "composite deck construction",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "backyard deck design",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "porch construction company",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "window replacement company",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "new window installation",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "energy efficient windows",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "window glass replacement",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "house window contractors",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "exterior door installation",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "front door replacement",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "sliding patio doors",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "storm door installation",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "entryway door upgrades",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "masonry contractors nj",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "stone patio masonry",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "brick walkway masonry",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "outdoor stone steps",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "retaining wall contractors",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "concrete driveway masonry",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "gutter guards nj",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "exterior house repairs",
+            "match": "PHRASE",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "custom trellis builders",
+            "match": "EXACT",
+            "source": "both",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "roofing contractors monmouth county nj",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "siding contractors middletown nj",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "custom deck builder monmouth county",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "azek deck installation nj",
+            "match": "EXACT",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "residential roofing replacement near me",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "exterior home remodeling contractors nj",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          },
+          {
+            "text": "masonry and patio contractors monmouth county",
+            "match": "PHRASE",
+            "source": "serp",
+            "avg_monthly_searches": null,
+            "competition": null
+          }
+        ],
+        "negative_keywords": [
+          {
+            "text": "furniture",
+            "match": "BROAD",
+            "reason": "Interior home furnishing negative"
+          },
+          {
+            "text": "appliances",
+            "match": "BROAD",
+            "reason": "Kitchen appliances negative"
+          },
+          {
+            "text": "room",
+            "match": "BROAD",
+            "reason": "Interior room painting/renovation negative"
+          },
+          {
+            "text": "cabinet",
+            "match": "BROAD",
+            "reason": "Kitchen cabinet negative routed to Interior"
+          },
+          {
+            "text": "kitchen",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Interior"
+          },
+          {
+            "text": "paint",
+            "match": "BROAD",
+            "reason": "Interior wall painting negative"
+          },
+          {
+            "text": "mold",
+            "match": "BROAD",
+            "reason": "Basement/indoor mold remediation negative"
+          },
+          {
+            "text": "shower",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Interior"
+          },
+          {
+            "text": "ac",
+            "match": "BROAD",
+            "reason": "HVAC air conditioning repair negative"
+          },
+          {
+            "text": "hvac",
+            "match": "BROAD",
+            "reason": "HVAC mechanical contractor negative"
+          },
+          {
+            "text": "heating",
+            "match": "BROAD",
+            "reason": "Furnace and heating negative"
+          },
+          {
+            "text": "insulation",
+            "match": "BROAD",
+            "reason": "Attic insulation installer negative"
+          },
+          {
+            "text": "carpet",
+            "match": "BROAD",
+            "reason": "Interior carpeting negative"
+          },
+          {
+            "text": "interior",
+            "match": "BROAD",
+            "reason": "Campaign split negative routing"
+          },
+          {
+            "text": "furnace",
+            "match": "BROAD",
+            "reason": "Furnace replacement negative"
+          },
+          {
+            "text": "toilet",
+            "match": "BROAD",
+            "reason": "Bathroom plumbing negative"
+          },
+          {
+            "text": "bed",
+            "match": "BROAD",
+            "reason": "Bedroom furniture negative"
+          },
+          {
+            "text": "bathroom",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Interior"
+          },
+          {
+            "text": "plumbing",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Interior"
+          },
+          {
+            "text": "electrical",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Interior"
+          },
+          {
+            "text": "flooring",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Interior"
+          },
+          {
+            "text": "foundation",
+            "match": "BROAD",
+            "reason": "Heavy structural foundation repair negative"
+          },
+          {
+            "text": "boiler",
+            "match": "BROAD",
+            "reason": "Boiler heating unit negative"
+          },
+          {
+            "text": "sink",
+            "match": "BROAD",
+            "reason": "Kitchen/bathroom sink negative"
+          },
+          {
+            "text": "attic",
+            "match": "BROAD",
+            "reason": "Attic conversion negative"
+          },
+          {
+            "text": "decor",
+            "match": "BROAD",
+            "reason": "Home decor negative"
+          },
+          {
+            "text": "basement",
+            "match": "BROAD",
+            "reason": "Routed to Campaign - Interior"
+          },
+          {
+            "text": "drywall",
+            "match": "BROAD",
+            "reason": "Interior sheetrock drywall negative"
+          },
+          {
+            "text": "framing",
+            "match": "BROAD",
+            "reason": "Rough framing negative"
+          },
+          {
+            "text": "indoor",
+            "match": "BROAD",
+            "reason": "Indoor living space negative"
+          },
+          {
+            "text": "commercial roofing pros",
+            "match": "PHRASE",
+            "reason": "Commercial only exclusion, residential focus"
+          }
+        ]
+      }
+    ],
+    "pmax_search_themes": [],
+    "universal": {
+      "negative_keywords": [
+        {
+          "text": "amazon",
+          "match": "BROAD",
+          "reason": "Retailer negative stem"
+        },
+        {
+          "text": "app",
+          "match": "BROAD",
+          "reason": "Mobile app software stem"
+        },
+        {
+          "text": "apprenticeship",
+          "match": "BROAD",
+          "reason": "Job training search"
+        },
+        {
+          "text": "auto",
+          "match": "BROAD",
+          "reason": "Automotive query"
+        },
+        {
+          "text": "blog",
+          "match": "BROAD",
+          "reason": "Informational blog post"
+        },
+        {
+          "text": "boat",
+          "match": "BROAD",
+          "reason": "Marine vessel query"
+        },
+        {
+          "text": "calculator",
+          "match": "BROAD",
+          "reason": "DIY calculation tool"
+        },
+        {
+          "text": "car",
+          "match": "BROAD",
+          "reason": "Automotive query"
+        },
+        {
+          "text": "career",
+          "match": "BROAD",
+          "reason": "Employment seeker"
+        },
+        {
+          "text": "certification",
+          "match": "BROAD",
+          "reason": "Trade license schooling"
+        },
+        {
+          "text": "cheap",
+          "match": "BROAD",
+          "reason": "Low-budget non-ICP query"
+        },
+        {
+          "text": "class",
+          "match": "BROAD",
+          "reason": "Educational class query"
+        },
+        {
+          "text": "classes",
+          "match": "BROAD",
+          "reason": "Educational courses"
+        },
+        {
+          "text": "cleaning",
+          "match": "BROAD",
+          "reason": "Maid/housekeeping service"
+        },
+        {
+          "text": "commercial only",
+          "match": "BROAD",
+          "reason": "Commercial industrial query"
+        },
+        {
+          "text": "complaints",
+          "match": "BROAD",
+          "reason": "Reputation lookup"
+        },
+        {
+          "text": "course",
+          "match": "BROAD",
+          "reason": "Trade school training"
+        },
+        {
+          "text": "courses",
+          "match": "BROAD",
+          "reason": "Trade school training"
+        },
+        {
+          "text": "craigslist",
+          "match": "BROAD",
+          "reason": "Classifieds aggregator"
+        },
+        {
+          "text": "definition",
+          "match": "BROAD",
+          "reason": "Dictionary definition"
+        },
+        {
+          "text": "design tool",
+          "match": "BROAD",
+          "reason": "Software 3D modeling tool"
+        },
+        {
+          "text": "diagram",
+          "match": "BROAD",
+          "reason": "Wiring or blueprint diagram"
+        },
+        {
+          "text": "discount",
+          "match": "BROAD",
+          "reason": "Bargain seeker"
+        },
+        {
+          "text": "distributor",
+          "match": "BROAD",
+          "reason": "Wholesale supplier"
+        },
+        {
+          "text": "diy",
+          "match": "BROAD",
+          "reason": "Do it yourself homeowner"
+        },
+        {
+          "text": "diy kit",
+          "match": "BROAD",
+          "reason": "Self-install kit"
+        },
+        {
+          "text": "ebay",
+          "match": "BROAD",
+          "reason": "Auction site"
+        },
+        {
+          "text": "equipment",
+          "match": "BROAD",
+          "reason": "Heavy machinery equipment"
+        },
+        {
+          "text": "estimator",
+          "match": "BROAD",
+          "reason": "Job role or free calculator"
+        },
+        {
+          "text": "export",
+          "match": "BROAD",
+          "reason": "International trade"
+        },
+        {
+          "text": "facebook group",
+          "match": "BROAD",
+          "reason": "Social community"
+        },
+        {
+          "text": "factory",
+          "match": "BROAD",
+          "reason": "Manufacturing facility"
+        },
+        {
+          "text": "forum",
+          "match": "BROAD",
+          "reason": "Discussion board"
+        },
+        {
+          "text": "fraud",
+          "match": "BROAD",
+          "reason": "Negative reputation term"
+        },
+        {
+          "text": "free",
+          "match": "BROAD",
+          "reason": "Zero-budget query"
+        },
+        {
+          "text": "game",
+          "match": "BROAD",
+          "reason": "Video game query"
+        },
+        {
+          "text": "grant",
+          "match": "BROAD",
+          "reason": "Government subsidy lookup"
+        },
+        {
+          "text": "harbor freight",
+          "match": "BROAD",
+          "reason": "Cheap hardware retailer"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "Job seeker"
+        },
+        {
+          "text": "history",
+          "match": "BROAD",
+          "reason": "Academic history term"
+        },
+        {
+          "text": "home depot",
+          "match": "BROAD",
+          "reason": "Retail box store"
+        },
+        {
+          "text": "how to",
+          "match": "BROAD",
+          "reason": "Informational DIY tutorial"
+        },
+        {
+          "text": "import",
+          "match": "BROAD",
+          "reason": "Import goods trade"
+        },
+        {
+          "text": "industrial only",
+          "match": "BROAD",
+          "reason": "Heavy industrial manufacturing"
+        },
+        {
+          "text": "instagram",
+          "match": "BROAD",
+          "reason": "Social media site"
+        },
+        {
+          "text": "instructions",
+          "match": "BROAD",
+          "reason": "Assembly instructions"
+        },
+        {
+          "text": "intern",
+          "match": "BROAD",
+          "reason": "Student internship"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD",
+          "reason": "Student internship"
+        },
+        {
+          "text": "janitor",
+          "match": "BROAD",
+          "reason": "Custodial service"
+        },
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "Employment seeker"
+        },
+        {
+          "text": "law",
+          "match": "BROAD",
+          "reason": "Legal statutory search"
+        },
+        {
+          "text": "lawsuit",
+          "match": "BROAD",
+          "reason": "Legal litigation search"
+        },
+        {
+          "text": "lego",
+          "match": "BROAD",
+          "reason": "Toy building blocks"
+        },
+        {
+          "text": "lowes",
+          "match": "BROAD",
+          "reason": "Retail box store"
+        },
+        {
+          "text": "maid",
+          "match": "BROAD",
+          "reason": "Domestic housecleaning"
+        },
+        {
+          "text": "manual",
+          "match": "BROAD",
+          "reason": "Instruction manual"
+        },
+        {
+          "text": "manufacturer",
+          "match": "BROAD",
+          "reason": "Equipment manufacturer"
+        },
+        {
+          "text": "meaning",
+          "match": "BROAD",
+          "reason": "Definition lookup"
+        },
+        {
+          "text": "menards",
+          "match": "BROAD",
+          "reason": "Retail box store"
+        },
+        {
+          "text": "miniature",
+          "match": "BROAD",
+          "reason": "Dollhouse or model query"
+        },
+        {
+          "text": "mobile home",
+          "match": "BROAD",
+          "reason": "Manufactured trailer home"
+        },
+        {
+          "text": "model",
+          "match": "BROAD",
+          "reason": "Scale model or 3D render"
+        },
+        {
+          "text": "motorcycle",
+          "match": "BROAD",
+          "reason": "Automotive query"
+        },
+        {
+          "text": "parts",
+          "match": "BROAD",
+          "reason": "Spare replacement parts"
+        },
+        {
+          "text": "pictures of",
+          "match": "BROAD",
+          "reason": "Image browsing query"
+        },
+        {
+          "text": "pinterest",
+          "match": "BROAD",
+          "reason": "Image pinboard"
+        },
+        {
+          "text": "podcast",
+          "match": "BROAD",
+          "reason": "Audio media search"
+        },
+        {
+          "text": "quora",
+          "match": "BROAD",
+          "reason": "Question forum"
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD",
+          "reason": "Discussion community"
+        },
+        {
+          "text": "regulation",
+          "match": "BROAD",
+          "reason": "Government code compliance"
+        },
+        {
+          "text": "rent",
+          "match": "BROAD",
+          "reason": "Rental tool/equipment query"
+        },
+        {
+          "text": "rental",
+          "match": "BROAD",
+          "reason": "Rental property or equipment"
+        },
+        {
+          "text": "resume",
+          "match": "BROAD",
+          "reason": "Job application CV"
+        },
+        {
+          "text": "reviews",
+          "match": "BROAD",
+          "reason": "General product review query"
+        },
+        {
+          "text": "rv",
+          "match": "BROAD",
+          "reason": "Recreational vehicle query"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "Pay scale research"
+        },
+        {
+          "text": "scam",
+          "match": "BROAD",
+          "reason": "Fraudulent alert query"
+        },
+        {
+          "text": "school",
+          "match": "BROAD",
+          "reason": "Trade education search"
+        },
+        {
+          "text": "simulator",
+          "match": "BROAD",
+          "reason": "Software simulation"
+        },
+        {
+          "text": "software",
+          "match": "BROAD",
+          "reason": "CAD / estimation software"
+        },
+        {
+          "text": "strike",
+          "match": "BROAD",
+          "reason": "Labor strike news"
+        },
+        {
+          "text": "supplies",
+          "match": "BROAD",
+          "reason": "Raw material supplier"
+        },
+        {
+          "text": "sweeping",
+          "match": "BROAD",
+          "reason": "Chimney / street sweep"
+        },
+        {
+          "text": "template",
+          "match": "BROAD",
+          "reason": "Contract or invoice template"
+        },
+        {
+          "text": "tiktok",
+          "match": "BROAD",
+          "reason": "Social media video"
+        },
+        {
+          "text": "tools",
+          "match": "BROAD",
+          "reason": "Hand / power tool sales"
+        },
+        {
+          "text": "toy",
+          "match": "BROAD",
+          "reason": "Children's toy query"
+        },
+        {
+          "text": "trailer",
+          "match": "BROAD",
+          "reason": "Utility trailer"
+        },
+        {
+          "text": "training",
+          "match": "BROAD",
+          "reason": "Vocational course"
+        },
+        {
+          "text": "tutorial",
+          "match": "BROAD",
+          "reason": "How-to guide"
+        },
+        {
+          "text": "union",
+          "match": "BROAD",
+          "reason": "Trade union query"
+        },
+        {
+          "text": "vehicle",
+          "match": "BROAD",
+          "reason": "Automotive query"
+        },
+        {
+          "text": "video",
+          "match": "BROAD",
+          "reason": "Streaming video media"
+        },
+        {
+          "text": "wallpaper",
+          "match": "BROAD",
+          "reason": "Desktop wallpaper / wallcovering sales"
+        },
+        {
+          "text": "warehouse",
+          "match": "BROAD",
+          "reason": "Commercial logistics building"
+        },
+        {
+          "text": "what is",
+          "match": "BROAD",
+          "reason": "Informational research"
+        },
+        {
+          "text": "who invented",
+          "match": "BROAD",
+          "reason": "Trivia query"
+        },
+        {
+          "text": "wholesale",
+          "match": "BROAD",
+          "reason": "Bulk supplier pricing"
+        },
+        {
+          "text": "why does",
+          "match": "BROAD",
+          "reason": "Informational question query"
+        },
+        {
+          "text": "youtube",
+          "match": "BROAD",
+          "reason": "Video platform search"
+        }
+      ]
+    }
+  },
+  "research": {
+    "competitors": [
+      {
+        "name": "PNE Construction LLC",
+        "region": "Middletown / Monmouth County, NJ",
+        "size": "smaller",
+        "focus": "Small local licensed general contractor & property restoration specialist.",
+        "source": "https://www.pneconstructionllc.com/"
+      },
+      {
+        "name": "Leandro Construction LLC",
+        "region": "Middletown & Central NJ",
+        "size": "smaller",
+        "focus": "Boutique local remodeling crew focusing on minor interior home improvements and framing.",
+        "source": "https://leandroconstruction.com/locations/middletown/"
+      },
+      {
+        "name": "O'Neill Construction LLC",
+        "region": "Middletown / Red Bank, NJ",
+        "size": "smaller",
+        "focus": "Owner-operated basement finishing and bathroom remodels in Monmouth County.",
+        "source": "https://www.oneillconstructionllc.com/general-contractor/middletown-nj"
+      },
+      {
+        "name": "Holzhauer Construction",
+        "region": "Middlesex, Monmouth, & Ocean Counties, NJ",
+        "size": "same",
+        "focus": "Family-owned general contractor offering kitchen/bath remodeling and home additions.",
+        "source": "https://holzhauerconstruction.com/"
+      },
+      {
+        "name": "True Color Construction",
+        "region": "Middletown Township & Monmouth County, NJ",
+        "size": "same",
+        "focus": "Full-service remodeling, interior renovations, and custom home builds in Middletown.",
+        "source": "https://truecolorconstruction.com/monmouth-county/general-contractor-middletown-township/"
+      },
+      {
+        "name": "J.L. Russoniello Builders (JLR Builders)",
+        "region": "Middletown, NJ",
+        "size": "same",
+        "focus": "Residential home remodeling with 37+ years local presence in Middletown.",
+        "source": "https://www.jlrbuilders.com/"
+      },
+      {
+        "name": "Renewal Solutions Inc",
+        "region": "Hazlet / Aberdeen / Monmouth County, NJ",
+        "size": "same",
+        "focus": "Firefighter-founded turnkey kitchen, bathroom, and basement remodeling.",
+        "source": "https://renewalsolutionsinc.com/"
+      },
+      {
+        "name": "T&K Contractors",
+        "region": "Freehold / Monmouth & Ocean Counties, NJ",
+        "size": "bigger",
+        "focus": "Major regional design-build firm operating since 1980 with large project management staff and dedicated architectural services.",
+        "source": "https://www.tandkcontractors.com/"
+      },
+      {
+        "name": "Alfano Renovations",
+        "region": "Deal / Oakhurst / Monmouth & Union Counties, NJ",
+        "size": "bigger",
+        "focus": "Multi-location design-build contractor with full physical design showrooms, fleet, and large commercial/residential divisions.",
+        "source": "https://www.alfanorenovations.com/"
+      }
+    ],
+    "angles": null,
+    "vertical": "home_home_improvement",
+    "benchmark_vertical_slug": null
+  },
+  "recommendations": [
+    {
+      "channel": "Google Local Services Ads (LSA)",
+      "suggested_budget": "\u2013,000/month",
+      "rationale": "Google Local Services Ads (Google Screened / Guaranteed) display at the very top of Google SERPs for 'general contractor', 'kitchen remodeler', and 'roofing contractor' in Middletown/Monmouth County. Pay-per-valid-phone-lead structure directly replaces expensive, low-quality Angi shared leads with exclusive calls.",
+      "source": "Google Ads LSA contractor performance benchmarks (NJ home improvement market)"
+    },
+    {
+      "channel": "Meta Ads (Facebook & Instagram Lead Generation)",
+      "suggested_budget": ",000\u2013,500/month",
+      "rationale": "Home remodeling is inherently visual. Before/after imagery of completed kitchen, bathroom, and custom deck projects in Monmouth County targeted to homeowners age 35+ with household income top 25% delivers high lead volume at an average CPL under , dramatically beating Angi lead costs.",
+      "source": "Meta Ad Library Monmouth County contractor benchmarks & benchmarks/cpc-cvr.json"
+    }
+  ],
+  "cover": {
+    "platforms": {
+      "google_ads": {
+        "enabled": true,
+        "search": true,
+        "pmax": false,
+        "dgen": false,
+        "youtube": false
+      },
+      "meta": false,
+      "linkedin": false,
+      "tiktok": false
+    }
+  }
+}

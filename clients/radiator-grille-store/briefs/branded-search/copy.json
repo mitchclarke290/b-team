@@ -1,0 +1,74 @@
+{
+  "client_slug": "radiator-grille-store",
+  "flight_slug": "branded-search",
+  "gads": {
+    "search": {
+      "status": "ok",
+      "campaign_name": "Search | Brand | Radiator Grille Store",
+      "ad_groups": [
+        {
+          "name": "Search | Brand | Core Navigation",
+          "unit_heading": "Search | Brand | Core Navigation",
+          "live_doc_tab": "Search | Brand | Core Navigation",
+          "landing_page": "https://www.radiatorgrillstore.com/",
+          "headlines": [
+            "{KeyWord:Radiator Grille Store}",
+            "Radiator Grille Store\u00ae",
+            "Official Radiator Grilles",
+            "Protect Your Car Radiator",
+            "OEM-Fit Radiator Mesh",
+            "No Bumper Removal Install",
+            "Prevent $1,600+ Repair Bills",
+            "Deflect Rocks & Track Debris",
+            "Precision Intake Mesh Kits",
+            "Shop Official RGS Grilles",
+            "Engineered Heat Protection",
+            "Fast 15-Minute DIY Install",
+            "100% Cooling Airflow Safe",
+            "Over 10 Years In Business",
+            "Top Rated Car Protection",
+            "Order Direct From RGS Today",
+            "Authentic RGS Mesh Screens",
+            "Protect Your Heat Exchanger",
+            "Direct Factory Protection",
+            "Trusted By Track Enthusiasts"
+          ],
+          "descriptions": [
+            "Protect your low-mounted radiators from rocks and road debris with authentic RGS screens.",
+            "Engineered OEM-fit front radiator and intake mesh grilles. No bumper removal required.",
+            "Save thousands in costly dealer condenser repairs with track-tested protective mesh.",
+            "Shop official Radiator Grille Store mesh screens with fast US and international shipping.",
+            "Maintain 100% factory cooling airflow while defending vulnerable front air intakes.",
+            "Order direct from the original manufacturer for guaranteed fitment and fast delivery."
+          ]
+        }
+      ]
+    }
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Direct Manufacturer Authority vs Cost Savings Hook",
+      "description": "In ad group 'Search | Brand | Core Navigation', test control headline 'Radiator Grille Store\u00ae' against variant 'Prevent $1,600+ Repair Bills'. Fixed: landing page (https://www.radiatorgrillstore.com/), keywords, and budget. Winner picked by highest CTR and eCommerce conversion rate over 14 days.",
+      "control_line": "Radiator Grille Store\u00ae",
+      "variant_line": "Prevent $1,600+ Repair Bills",
+      "success_metric": "CTR and Purchase Conversion Rate"
+    },
+    {
+      "week": "Week 2",
+      "title": "No Bumper Removal Overcoming Objection vs OEM-Fit Aesthetics",
+      "description": "In ad group 'Search | Brand | Porsche Fitments', keep Week 0 winner constant and test headline 'No Bumper Removal Required' against 'Precision Porsche CAD Fit'. Fixed: landing page, keywords, and budget. Winner picked by add-to-cart rate.",
+      "control_line": "No Bumper Removal Required",
+      "variant_line": "Precision Porsche CAD Fit",
+      "success_metric": "Add-To-Cart Conversion Rate"
+    },
+    {
+      "week": "Week 4",
+      "title": "Track Proven Durability vs Fast DIY Installation Hook",
+      "description": "In ad group 'Search | Brand | Corvette & Modern Sports', test description 'Defend wide-open Corvette C8 front intakes from rock punctures and highway road debris.' against 'Engineered specifically for Corvette C8 and BMW M. Mounts cleanly without bumper removal.'. Fixed: landing page, keywords, and budget. Winner picked by overall ROAS.",
+      "control_line": "Defend wide-open Corvette C8 front intakes from rock punctures and highway road debris.",
+      "variant_line": "Engineered specifically for Corvette C8 and BMW M. Mounts cleanly without bumper removal.",
+      "success_metric": "ROAS / Completed Purchases"
+    }
+  ]
+}

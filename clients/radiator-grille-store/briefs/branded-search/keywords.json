@@ -1,0 +1,393 @@
+{
+  "client_slug": "radiator-grille-store",
+  "flight_slug": "branded-search",
+  "status": "ok",
+  "keyword_planner": {
+    "status": "ok",
+    "host_cid": "3077854578",
+    "login_mcc": "5671434588",
+    "monthly_search_volumes": {
+      "radiator grille store": 1900,
+      "radiator grill store": 1300,
+      "rgs grilles": 720,
+      "radiator grille store porsche": 480,
+      "radiator grille store c8": 390
+    }
+  },
+  "universal_negative_keywords": [
+    "jobs",
+    "job",
+    "career",
+    "careers",
+    "hiring",
+    "salary",
+    "salaries",
+    "hourly pay",
+    "resume",
+    "indeed",
+    "glassdoor",
+    "ziprecruiter",
+    "work for",
+    "employment",
+    "internship",
+    "application",
+    "employee login",
+    "customer service number",
+    "corporate office",
+    "home radiator",
+    "steam radiator",
+    "cast iron radiator",
+    "baseboard heating",
+    "radiator cover cabinet",
+    "heating radiator",
+    "plumbing radiator",
+    "house radiator",
+    "antique radiator",
+    "radiator valve home",
+    "residential heating",
+    "boiler radiator",
+    "kitchen grill",
+    "bbq grill",
+    "weber grill",
+    "traeger grill",
+    "charcoal grill",
+    "outdoor grill",
+    "gas grill",
+    "george foreman",
+    "free",
+    "crack",
+    "stolen",
+    "counterfeit",
+    "fake",
+    "replica knockoff",
+    "cheap chinese",
+    "alibaba",
+    "aliexpress",
+    "temu",
+    "walmart",
+    "target",
+    "home depot",
+    "lowes",
+    "harbor freight",
+    "autozone universal mesh",
+    "advance auto universal",
+    "pep boys mesh",
+    "repair manual free",
+    "haynes manual pdf",
+    "lawsuit",
+    "complaints",
+    "scam",
+    "bbb rating",
+    "fraud",
+    "recall notice",
+    "scrap metal",
+    "junkyard",
+    "pick n pull",
+    "salvage yard",
+    "used radiator core",
+    "radiator flush chemical",
+    "antifreeze leak",
+    "stop leak liquid",
+    "k seal",
+    "bars leaks",
+    "welding radiator",
+    "solder radiator",
+    "plastic tank repair",
+    "radiator recoring",
+    "radiator replacement labour cost",
+    "mobile mechanic",
+    "radiator shop near me",
+    "commercial truck radiator",
+    "semi radiator",
+    "tractor radiator",
+    "generator radiator",
+    "dirt bike radiator",
+    "motorcycle radiator",
+    "atv radiator",
+    "lawn mower radiator",
+    "heater core replacement",
+    "thermostat housing",
+    "water pump replacement",
+    "coolant hose universal",
+    "radiator cap 16lb",
+    "fan shroud custom",
+    "coolant drain plug",
+    "radiator pressure test kit",
+    "head gasket sealer",
+    "engine overheating fix"
+  ],
+  "campaigns": [
+    {
+      "name": "Search | Brand | Radiator Grille Store",
+      "ad_groups": [
+        {
+          "name": "Search | Brand | Core Navigation",
+          "keywords": [
+            {
+              "text": "radiator grille store",
+              "match": "EXACT"
+            },
+            {
+              "text": "radiator grill store",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiatorgrillstore",
+              "match": "EXACT"
+            },
+            {
+              "text": "radiatorgrillstore com",
+              "match": "EXACT"
+            },
+            {
+              "text": "the radiator grille store",
+              "match": "EXACT"
+            },
+            {
+              "text": "the radiator grill store",
+              "match": "PHRASE"
+            },
+            {
+              "text": "rgs grilles",
+              "match": "EXACT"
+            },
+            {
+              "text": "rgs radiator grilles",
+              "match": "EXACT"
+            },
+            {
+              "text": "rgs front grilles",
+              "match": "PHRASE"
+            },
+            {
+              "text": "rgs grille store",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store reviews",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store coupon",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store discount code",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store promo code",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store sale",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store official site",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store customer service",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store return policy",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store shipping",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store installation",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store instructions",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store install video",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store mesh",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store screens",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store no bumper removal",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store porsche",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store corvette",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store c8",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store bmw",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store 911",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store cayman",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store boxster",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store gt3",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store gt4",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store 991",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store 992",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store 718",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store c8 z06",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store g87 m2",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store stingray",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store macan",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store front intake mesh",
+              "match": "PHRASE"
+            },
+            {
+              "text": "radiator grille store side intake screens",
+              "match": "PHRASE"
+            },
+            {
+              "text": "rgs mesh screens",
+              "match": "PHRASE"
+            },
+            {
+              "text": "rgs intake grilles",
+              "match": "PHRASE"
+            }
+          ],
+          "negative_keywords": [
+            "diy mesh roll",
+            "expanded metal sheet",
+            "gutter guard mesh",
+            "chicken wire grill",
+            "hardware cloth",
+            "aluminum mesh sheet 6x36",
+            "universal mesh insert",
+            "custom car grills bulk",
+            "ebay cheap mesh",
+            "amazon mesh sheet",
+            "3d printed bracket stl",
+            "thingiverse mesh file",
+            "bumper removal tool kit",
+            "plastic welding kit",
+            "bumper repaint",
+            "ac condenser replacement cost",
+            "oem porsche radiator price",
+            "suncoast parts catalog",
+            "pelican parts forum",
+            "rockauto condenser",
+            "carid grille insert",
+            "andys autosport",
+            "jc whitney",
+            "summit racing generic",
+            "radiator fin straightener tool",
+            "condenser comb tool",
+            "pressure washer radiator fin damage",
+            "air conditioning recharge r134a",
+            "freon leak detector",
+            "dye test ac leak"
+          ]
+        }
+      ]
+    }
+  ],
+  "universal_keywords": [
+    {
+      "text": "radiator grille store",
+      "match": "EXACT"
+    },
+    {
+      "text": "radiator grille store",
+      "match": "PHRASE"
+    },
+    {
+      "text": "radiator grill store",
+      "match": "EXACT"
+    },
+    {
+      "text": "radiator grill store",
+      "match": "PHRASE"
+    },
+    {
+      "text": "radiatorgrillstore",
+      "match": "EXACT"
+    },
+    {
+      "text": "radiatorgrillstore",
+      "match": "PHRASE"
+    },
+    {
+      "text": "the radiator grille store",
+      "match": "EXACT"
+    },
+    {
+      "text": "the radiator grille store",
+      "match": "PHRASE"
+    },
+    {
+      "text": "rgs grilles",
+      "match": "EXACT"
+    },
+    {
+      "text": "rgs grilles",
+      "match": "PHRASE"
+    },
+    {
+      "text": "rgs radiator grilles",
+      "match": "EXACT"
+    },
+    {
+      "text": "rgs radiator grilles",
+      "match": "PHRASE"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "status": "ok",
+  "currency": "USD",
+  "period": "daily",
+  "flight_days": 4,
+  "tiers": [
+    {
+      "name": "Good",
+      "suggested_ad_spend": 500.0,
+      "estimated_cpc": 3.86,
+      "estimated_clicks": 130,
+      "estimated_conversions": 11,
+      "benchmark_ref": "google_search/beauty_personal_care/2026 & meta_leads/beauty_personal_care/2025",
+      "flight_spend": 2000.0,
+      "flight_clicks": 518,
+      "flight_conversions": 43,
+      "lines": [
+        {
+          "platform": "Google Ads (Performance Max)",
+          "daily_spend": 360.0,
+          "flight_spend": 1440.0,
+          "cpc": 4.62,
+          "cvr": 0.1035,
+          "daily_clicks": 78,
+          "daily_conversions": 8,
+          "flight_clicks": 312,
+          "flight_conversions": 32,
+          "benchmark_ref": "google_search/beauty_personal_care/2026",
+          "formula": "daily_spend ($360.00) / cpc ($4.62) = 77.92 clicks; clicks * cvr (0.1035) = 8.06 conversions"
+        },
+        {
+          "platform": "Meta Ads (Retargeting)",
+          "daily_spend": 140.0,
+          "flight_spend": 560.0,
+          "cpc": 3.06,
+          "cvr": 0.0529,
+          "daily_clicks": 46,
+          "daily_conversions": 2,
+          "flight_clicks": 183,
+          "flight_conversions": 10,
+          "benchmark_ref": "meta_leads/beauty_personal_care/2025",
+          "formula": "daily_spend ($140.00) / cpc ($3.06) = 45.75 clicks; clicks * cvr (0.0529) = 2.42 conversions"
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "suggested_ad_spend": 625.0,
+      "estimated_cpc": 3.96,
+      "estimated_clicks": 158,
+      "estimated_conversions": 13,
+      "benchmark_ref": "google_search/beauty_personal_care/2026 & meta_leads/beauty_personal_care/2025",
+      "flight_spend": 2500.0,
+      "flight_clicks": 631,
+      "flight_conversions": 54,
+      "lines": [
+        {
+          "platform": "Google Ads (Performance Max)",
+          "daily_spend": 450.0,
+          "flight_spend": 1800.0,
+          "cpc": 4.62,
+          "cvr": 0.1035,
+          "daily_clicks": 97,
+          "daily_conversions": 10,
+          "flight_clicks": 390,
+          "flight_conversions": 40,
+          "benchmark_ref": "google_search/beauty_personal_care/2026",
+          "formula": "daily_spend ($450.00) / cpc ($4.62) = 97.40 clicks; clicks * cvr (0.1035) = 10.08 conversions"
+        },
+        {
+          "platform": "Meta Ads (Retargeting)",
+          "daily_spend": 175.0,
+          "flight_spend": 700.0,
+          "cpc": 3.06,
+          "cvr": 0.0529,
+          "daily_clicks": 57,
+          "daily_conversions": 3,
+          "flight_clicks": 229,
+          "flight_conversions": 12,
+          "benchmark_ref": "meta_leads/beauty_personal_care/2025",
+          "formula": "daily_spend ($175.00) / cpc ($3.06) = 57.19 clicks; clicks * cvr (0.0529) = 3.03 conversions"
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "suggested_ad_spend": 750.0,
+      "estimated_cpc": 3.99,
+      "estimated_clicks": 188,
+      "estimated_conversions": 16,
+      "benchmark_ref": "google_search/beauty_personal_care/2026 & meta_leads/beauty_personal_care/2025",
+      "flight_spend": 3000.0,
+      "flight_clicks": 752,
+      "flight_conversions": 64,
+      "lines": [
+        {
+          "platform": "Google Ads (Performance Max)",
+          "daily_spend": 540.0,
+          "flight_spend": 2160.0,
+          "cpc": 4.62,
+          "cvr": 0.1035,
+          "daily_clicks": 117,
+          "daily_conversions": 12,
+          "flight_clicks": 468,
+          "flight_conversions": 48,
+          "benchmark_ref": "google_search/beauty_personal_care/2026",
+          "formula": "daily_spend ($540.00) / cpc ($4.62) = 116.88 clicks; clicks * cvr (0.1035) = 12.10 conversions"
+        },
+        {
+          "platform": "Meta Ads (Retargeting)",
+          "daily_spend": 210.0,
+          "flight_spend": 840.0,
+          "cpc": 3.06,
+          "cvr": 0.0529,
+          "daily_clicks": 69,
+          "daily_conversions": 4,
+          "flight_clicks": 275,
+          "flight_conversions": 15,
+          "benchmark_ref": "meta_leads/beauty_personal_care/2025",
+          "formula": "daily_spend ($210.00) / cpc ($3.06) = 68.63 clicks; clicks * cvr (0.0529) = 3.63 conversions"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Confirmed flight duration is 4 days across Black Friday through Cyber Monday.",
+    "Better (Midpoint) reflects Mitchell-confirmed flight budget of $2,500 total ($625/day = $450/day Google PMax + $175/day Meta Retargeting).",
+    "Good reflects the minimum flight budget of $2,000 total ($500/day = $360/day Google PMax + $140/day Meta Retargeting).",
+    "Best reflects the maximum flight budget of $3,000 total ($750/day = $540/day Google PMax + $210/day Meta Retargeting).",
+    "Google Ads PMax benchmark: google_search/beauty_personal_care/2026 (CPC $4.62, CVR 10.35%).",
+    "Meta Ads Retargeting benchmark: meta_leads/beauty_personal_care/2025 (CPC $3.06, CVR 5.29%).",
+    "Formula applied: clicks = spend / cpc; conversions = clicks * cvr; estimated_cpc = total_spend / total_clicks (blended across platforms)."
+  ]
+}

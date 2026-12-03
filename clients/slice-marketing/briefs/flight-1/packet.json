@@ -1,0 +1,25 @@
+{
+  "client_name": "Slice",
+  "client_slug": "slice-marketing",
+  "flight_slug": "flight-1",
+  "campaign_goal": "Generate Leads (currently at 10% conversion rate). Leads need to be tracked in Salesforce. Looking for expected Leads/CPL based on budget recommendations.",
+  "budget_range": {
+    "min": 5000,
+    "max": 10000,
+    "label": "$5,000\u2013$10,000/month",
+    "raw": "Total Budget: $5-10k/month"
+  },
+  "strategy_due_date": "Oct 20th",
+  "estimated_flight": "Not specific",
+  "platforms": [
+    "meta",
+    "google_search"
+  ],
+  "client_description": "New Jersey business owners / merchants across all commercial sectors that accept credit cards (restaurants, pizzerias, local retail, service shops, farms).",
+  "offer": "Special Offer for NJ: Free Equipment, No Contract, $0 Processing Fees, Free White Glove Installation, Free White Glove NJ-based 24/7 support.",
+  "call_to_action": "Get Started // Learn More",
+  "landing_page_url": "https://startslice.com/offer/newjersey/",
+  "campaign_brief_url": "https://docs.google.com/document/d/1SnYB5OzcmGsuYyv01SHmGjgqRJfdsV2PzxScR-q0ruM/edit",
+  "campaign_brief_doc_id": "1SnYB5OzcmGsuYyv01SHmGjgqRJfdsV2PzxScR-q0ruM",
+  "notes": "Mitchell instruction: Make this relatively simple, one campaign per platform, one audience/ad per campaign. Platforms on Doc are Meta and Google Ads."
+}

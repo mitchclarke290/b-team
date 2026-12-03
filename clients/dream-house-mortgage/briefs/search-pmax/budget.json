@@ -1,0 +1,317 @@
+{
+  "status": "ok",
+  "client_slug": "dream-house-mortgage",
+  "flight_slug": "search-pmax",
+  "budget_source": "Campaign Brief packet.budget_range. Cover product dollars ($1150 purchase, $1000 investor, $650 construction) are not the flight budget and are not the allocation.",
+  "currency": "USD",
+  "period": "monthly",
+  "vertical": "finance_insurance",
+  "built_platforms": [
+    "google_search",
+    "google_pmax"
+  ],
+  "not_built": [
+    "meta",
+    "linkedin",
+    "tiktok",
+    "youtube",
+    "reddit",
+    "pinterest",
+    "google_lsa"
+  ],
+  "single_number_tier_rule": "packet budget_range min = max = 2800 per month, so Good = 80%, Better = 100%, Best = 125%.",
+  "allocation": {
+    "google_search": 0.6,
+    "google_pmax": 0.4,
+    "purchase_buyers_within_channel": 0.5,
+    "investor_loans_within_channel": 0.5,
+    "held_across_tiers": true,
+    "rationale": "Search is 60% because it is the keyword-controlled buy with Planner bid bands. PMax is 40% on the same two packages and has no separate benchmark row. Inside each channel the two research packages, Purchase Buyers and Investor Loans, split evenly. Construction stays a sitelink, not a spend line. Eight metros stay on one shared county list, not eight budgets."
+  },
+  "benchmarks_used": [
+    {
+      "benchmark_ref": "google_search/finance_insurance/2026",
+      "platform": "google_search",
+      "also_applied_to": "google_pmax",
+      "catalog_cpc": 3.39,
+      "cvr": 0.0264,
+      "source": "benchmarks/cpc-cvr.json",
+      "note": "CVR only. The $3.39 Finance & Insurance median is the whole category, not a mortgage CPC. Research says mortgage terms price above that median. Line CPC comes from Keyword Planner top-of-page bid bands in keywords.json. No PMax row exists, so PMax uses this CVR and its own Planner midpoint."
+    }
+  ],
+  "planner_cpc": {
+    "source": "clients/dream-house-mortgage/briefs/search-pmax/keywords.json",
+    "geo": "Florida, Texas, and Georgia combined (Planner geoTargetConstants 21142, 21176, 21143)",
+    "method": "For each positive keyword, midpoint = (cpc_low + cpc_high) / 2. CPC = round_half_up(sum(avg_monthly_searches * midpoint) / sum(avg_monthly_searches), 2). Search uses the ad group keyword list. PMax uses the search themes that match that package's keyword texts. All 52 purchase keywords, 42 investor keywords, and 56 PMax themes had volume and both bid bands.",
+    "lines": [
+      {
+        "platform": "google_search",
+        "audience_package": "Purchase Buyers",
+        "keywords": 52,
+        "avg_monthly_searches": 174640,
+        "volume_weighted_low": 6.08,
+        "volume_weighted_mid_unrounded": 13.405164051763628,
+        "cpc": 13.41,
+        "volume_weighted_high": 20.73,
+        "unweighted_median_midpoint": 18.39
+      },
+      {
+        "platform": "google_search",
+        "audience_package": "Investor Loans",
+        "keywords": 42,
+        "avg_monthly_searches": 41830,
+        "volume_weighted_low": 5.12,
+        "volume_weighted_mid_unrounded": 11.985976571838393,
+        "cpc": 11.99,
+        "volume_weighted_high": 18.85,
+        "unweighted_median_midpoint": 13.61
+      },
+      {
+        "platform": "google_pmax",
+        "audience_package": "Purchase Buyers",
+        "keywords": 30,
+        "avg_monthly_searches": 128750,
+        "volume_weighted_low": 5.04,
+        "volume_weighted_mid_unrounded": 11.889610485436893,
+        "cpc": 11.89,
+        "volume_weighted_high": 18.73,
+        "unweighted_median_midpoint": 15.4
+      },
+      {
+        "platform": "google_pmax",
+        "audience_package": "Investor Loans",
+        "keywords": 26,
+        "avg_monthly_searches": 39380,
+        "volume_weighted_low": 5.11,
+        "volume_weighted_mid_unrounded": 11.951137633316404,
+        "cpc": 11.95,
+        "volume_weighted_high": 18.8,
+        "unweighted_median_midpoint": 14.21
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "name": "Good",
+      "description": "80% of the $2800/month Campaign Brief budget",
+      "multiplier": 0.8,
+      "suggested_ad_spend": 2240,
+      "estimated_cpc": 12.35,
+      "estimated_clicks": 181.3,
+      "estimated_conversions": 4.8,
+      "benchmark_ref": "google_search/finance_insurance/2026",
+      "blend_note": "estimated_cpc = 2240 / 181.32682377501254 = 12.3536, rounded half-up to 12.35. Spend-weighted across Search Purchase $13.41, Search Investor $11.99, PMax Purchase $11.89, and PMax Investor $11.95. CVR on every line is 0.0264 from google_search/finance_insurance/2026.",
+      "lines": [
+        {
+          "platform": "google_search",
+          "campaign_type": "Search",
+          "campaign_name": "Purchase Buyers | FHA and Conventional",
+          "audience_package": "Purchase Buyers",
+          "spend_share": 0.3,
+          "spend": 672,
+          "cpc": 13.41,
+          "cvr": 0.0264,
+          "clicks": 50.1,
+          "conversions": 1.3,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 0.80 * 0.60 * 0.50 = 672; cpc = 13.41 (Planner volume-weighted midpoint, 52 keywords, 174640 avg monthly searches); clicks = 672 / 13.41 = 50.11185682326622 → 50.1; conversions = 50.11185682326622 * 0.0264 = 1.322953020134188 → 1.3. CVR cites google_search/finance_insurance/2026."
+        },
+        {
+          "platform": "google_search",
+          "campaign_type": "Search",
+          "campaign_name": "Investor Loans | DSCR and Fix and Flip",
+          "audience_package": "Investor Loans",
+          "spend_share": 0.3,
+          "spend": 672,
+          "cpc": 11.99,
+          "cvr": 0.0264,
+          "clicks": 56.0,
+          "conversions": 1.5,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 0.80 * 0.60 * 0.50 = 672; cpc = 11.99 (Planner volume-weighted midpoint, 42 keywords, 41830 avg monthly searches); clicks = 672 / 11.99 = 56.04670558798999 → 56.0; conversions = 56.04670558798999 * 0.0264 = 1.4796330275229358 → 1.5. CVR cites google_search/finance_insurance/2026."
+        },
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "campaign_name": "Purchase Buyers | FHA and Conventional",
+          "audience_package": "Purchase Buyers",
+          "spend_share": 0.2,
+          "spend": 448,
+          "cpc": 11.89,
+          "cvr": 0.0264,
+          "clicks": 37.7,
+          "conversions": 1.0,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 0.80 * 0.40 * 0.50 = 448; cpc = 11.89 (Planner volume-weighted midpoint, 30 PMax themes, 128750 avg monthly searches); clicks = 448 / 11.89 = 37.678721614802355 → 37.7; conversions = 37.678721614802355 * 0.0264 = 0.9947182506307822 → 1.0. No PMax benchmark row. CVR cites google_search/finance_insurance/2026."
+        },
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "campaign_name": "Investor Loans | DSCR and Fix and Flip",
+          "audience_package": "Investor Loans",
+          "spend_share": 0.2,
+          "spend": 448,
+          "cpc": 11.95,
+          "cvr": 0.0264,
+          "clicks": 37.5,
+          "conversions": 1.0,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 0.80 * 0.40 * 0.50 = 448; cpc = 11.95 (Planner volume-weighted midpoint, 26 PMax themes, 39380 avg monthly searches); clicks = 448 / 11.95 = 37.489539748953975 → 37.5; conversions = 37.489539748953975 * 0.0264 = 0.9897238493723849 → 1.0. No PMax benchmark row. CVR cites google_search/finance_insurance/2026."
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "description": "Campaign Brief budget, $2800/month",
+      "multiplier": 1.0,
+      "suggested_ad_spend": 2800,
+      "estimated_cpc": 12.35,
+      "estimated_clicks": 226.7,
+      "estimated_conversions": 6.0,
+      "benchmark_ref": "google_search/finance_insurance/2026",
+      "blend_note": "estimated_cpc = 2800 / 226.65852971876567 = 12.3536, rounded half-up to 12.35. Same CPC mix as Good. Line conversions round to 5.9; the tier uses the unrounded sum 5.983785184575414 → 6.0.",
+      "lines": [
+        {
+          "platform": "google_search",
+          "campaign_type": "Search",
+          "campaign_name": "Purchase Buyers | FHA and Conventional",
+          "audience_package": "Purchase Buyers",
+          "spend_share": 0.3,
+          "spend": 840,
+          "cpc": 13.41,
+          "cvr": 0.0264,
+          "clicks": 62.6,
+          "conversions": 1.7,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 1.00 * 0.60 * 0.50 = 840; cpc = 13.41 (Planner volume-weighted midpoint, 52 keywords, 174640 avg monthly searches); clicks = 840 / 13.41 = 62.63982102908277 → 62.6; conversions = 62.63982102908277 * 0.0264 = 1.6536912751677852 → 1.7. CVR cites google_search/finance_insurance/2026."
+        },
+        {
+          "platform": "google_search",
+          "campaign_type": "Search",
+          "campaign_name": "Investor Loans | DSCR and Fix and Flip",
+          "audience_package": "Investor Loans",
+          "spend_share": 0.3,
+          "spend": 840,
+          "cpc": 11.99,
+          "cvr": 0.0264,
+          "clicks": 70.1,
+          "conversions": 1.8,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 1.00 * 0.60 * 0.50 = 840; cpc = 11.99 (Planner volume-weighted midpoint, 42 keywords, 41830 avg monthly searches); clicks = 840 / 11.99 = 70.05838198498749 → 70.1; conversions = 70.05838198498749 * 0.0264 = 1.8495412844036697 → 1.8. CVR cites google_search/finance_insurance/2026."
+        },
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "campaign_name": "Purchase Buyers | FHA and Conventional",
+          "audience_package": "Purchase Buyers",
+          "spend_share": 0.2,
+          "spend": 560,
+          "cpc": 11.89,
+          "cvr": 0.0264,
+          "clicks": 47.1,
+          "conversions": 1.2,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 1.00 * 0.40 * 0.50 = 560; cpc = 11.89 (Planner volume-weighted midpoint, 30 PMax themes, 128750 avg monthly searches); clicks = 560 / 11.89 = 47.098402018502944 → 47.1; conversions = 47.098402018502944 * 0.0264 = 1.2433978132884777 → 1.2. No PMax benchmark row. CVR cites google_search/finance_insurance/2026."
+        },
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "campaign_name": "Investor Loans | DSCR and Fix and Flip",
+          "audience_package": "Investor Loans",
+          "spend_share": 0.2,
+          "spend": 560,
+          "cpc": 11.95,
+          "cvr": 0.0264,
+          "clicks": 46.9,
+          "conversions": 1.2,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 1.00 * 0.40 * 0.50 = 560; cpc = 11.95 (Planner volume-weighted midpoint, 26 PMax themes, 39380 avg monthly searches); clicks = 560 / 11.95 = 46.86192468619247 → 46.9; conversions = 46.86192468619247 * 0.0264 = 1.2371548117154812 → 1.2. No PMax benchmark row. CVR cites google_search/finance_insurance/2026."
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "description": "125% of the $2800/month Campaign Brief budget",
+      "multiplier": 1.25,
+      "suggested_ad_spend": 3500,
+      "estimated_cpc": 12.35,
+      "estimated_clicks": 283.3,
+      "estimated_conversions": 7.5,
+      "benchmark_ref": "google_search/finance_insurance/2026",
+      "blend_note": "estimated_cpc = 3500 / 283.3231621484571 = 12.3536, rounded half-up to 12.35. Same CPC mix as Good.",
+      "lines": [
+        {
+          "platform": "google_search",
+          "campaign_type": "Search",
+          "campaign_name": "Purchase Buyers | FHA and Conventional",
+          "audience_package": "Purchase Buyers",
+          "spend_share": 0.3,
+          "spend": 1050,
+          "cpc": 13.41,
+          "cvr": 0.0264,
+          "clicks": 78.3,
+          "conversions": 2.1,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 1.25 * 0.60 * 0.50 = 1050; cpc = 13.41 (Planner volume-weighted midpoint, 52 keywords, 174640 avg monthly searches); clicks = 1050 / 13.41 = 78.29977628635347 → 78.3; conversions = 78.29977628635347 * 0.0264 = 2.0671140939597316 → 2.1. CVR cites google_search/finance_insurance/2026."
+        },
+        {
+          "platform": "google_search",
+          "campaign_type": "Search",
+          "campaign_name": "Investor Loans | DSCR and Fix and Flip",
+          "audience_package": "Investor Loans",
+          "spend_share": 0.3,
+          "spend": 1050,
+          "cpc": 11.99,
+          "cvr": 0.0264,
+          "clicks": 87.6,
+          "conversions": 2.3,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 1.25 * 0.60 * 0.50 = 1050; cpc = 11.99 (Planner volume-weighted midpoint, 42 keywords, 41830 avg monthly searches); clicks = 1050 / 11.99 = 87.57297748123436 → 87.6; conversions = 87.57297748123436 * 0.0264 = 2.311926605504587 → 2.3. CVR cites google_search/finance_insurance/2026."
+        },
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "campaign_name": "Purchase Buyers | FHA and Conventional",
+          "audience_package": "Purchase Buyers",
+          "spend_share": 0.2,
+          "spend": 700,
+          "cpc": 11.89,
+          "cvr": 0.0264,
+          "clicks": 58.9,
+          "conversions": 1.6,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 1.25 * 0.40 * 0.50 = 700; cpc = 11.89 (Planner volume-weighted midpoint, 30 PMax themes, 128750 avg monthly searches); clicks = 700 / 11.89 = 58.87300252312868 → 58.9; conversions = 58.87300252312868 * 0.0264 = 1.5542472666105972 → 1.6. No PMax benchmark row. CVR cites google_search/finance_insurance/2026."
+        },
+        {
+          "platform": "google_pmax",
+          "campaign_type": "Performance Max",
+          "campaign_name": "Investor Loans | DSCR and Fix and Flip",
+          "audience_package": "Investor Loans",
+          "spend_share": 0.2,
+          "spend": 700,
+          "cpc": 11.95,
+          "cvr": 0.0264,
+          "clicks": 58.6,
+          "conversions": 1.5,
+          "benchmark_ref": "google_search/finance_insurance/2026",
+          "formula": "spend = 2800 * 1.25 * 0.40 * 0.50 = 700; cpc = 11.95 (Planner volume-weighted midpoint, 26 PMax themes, 39380 avg monthly searches); clicks = 700 / 11.95 = 58.577405857740586 → 58.6; conversions = 58.577405857740586 * 0.0264 = 1.5464435146443915 → 1.5. No PMax benchmark row. CVR cites google_search/finance_insurance/2026."
+        }
+      ]
+    }
+  ],
+  "kpi_check": {
+    "goal": "10 qualified leads per month, CPL $250 or lower",
+    "better_modeled_conversions": 5.98,
+    "better_modeled_cpl": 467.93,
+    "better_cpl_formula": "2800 / 5.983785184575414 = 467.93",
+    "note": "Modeled conversions use Planner midpoint CPC and the Finance & Insurance click CVR of 2.64%. That CVR is any tracked finance lead, not a qualified mortgage application. At Better, the model is about 6 conversions and about $468 each, short of 10 leads at $250. Best ($3500) models about 7.5 conversions. These are directional medians, not a forecast. The $3.39 category CPC was not used; at that CPC the same CVR would show about 21.8 conversions and a $128 CPL (2800 / 3.39 = 825.9587 clicks; 825.9587 * 0.0264 = 21.8053; 3.39 / 0.0264 = 128.41), which research rejects as a mortgage price."
+  },
+  "notes": [
+    "Spend source is the Campaign Brief $2800/month. Good $2240, Better $2800, Best $3500.",
+    "Search 60% / PMax 40%. Each channel is half Purchase Buyers and half Investor Loans. Cover product dollars are ignored.",
+    "CPC is the volume-weighted midpoint of Keyword Planner cpc_low and cpc_high for Florida, Texas, and Georgia. Head terms such as fha loan pull the purchase Search CPC ($13.41) below the unweighted median midpoint ($18.39).",
+    "CVR 0.0264 cites google_search/finance_insurance/2026. Planner did not return a conversion rate. Client CID 4973002366 had 0 Search keywords with impressions in the last 30 days, so there is no account CPC to substitute.",
+    "Meta at about $1500/month is a research recommendation for new money. It is not a line in these tiers.",
+    "Do not print this math on the Budget Breakdown tab. The Doc table is Good / Better / Best only."
+  ]
+}

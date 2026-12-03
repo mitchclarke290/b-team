@@ -1,0 +1,2939 @@
+{
+  "status": "ok",
+  "client_slug": "dream-house-mortgage",
+  "flight_slug": "search-pmax",
+  "special_ad_category": "HOUSING",
+  "scope": {
+    "google_search": true,
+    "google_pmax": true,
+    "note": "Search and PMax for Purchase Buyers and Investor Loans. RSA copy is owned by the copy specialist. Keywords, negatives, and themes are copied from keywords.json."
+  },
+  "ad_groups": [
+    {
+      "name": "Purchase Buyers | FHA and Conventional",
+      "audience": "Purchase Buyers",
+      "theme": "FHA and Conventional",
+      "landing_page": "https://dreamhousemortgages.com/apply-now/",
+      "landing_page_note": "Final URL is the apply page, the best current conversion URL. FHA and conventional program pages are sitelinks. The on-page Floify form is still a lazy iframe, so a dedicated CPC page is recommended.",
+      "live_doc_tab": "GAds | Search | FHA and Conventional",
+      "keywords": [
+        {
+          "text": "fha loan",
+          "match": "EXACT"
+        },
+        {
+          "text": "fha home loan",
+          "match": "EXACT"
+        },
+        {
+          "text": "fha mortgage",
+          "match": "EXACT"
+        },
+        {
+          "text": "fha lenders",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fha lenders near me",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fha loan pre approval",
+          "match": "PHRASE"
+        },
+        {
+          "text": "apply for fha loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fha first time home buyer",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fha loan first time home buyer",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fha loans florida",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fha loan texas",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fha loan georgia",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fha mortgage broker",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fha loan miami",
+          "match": "PHRASE"
+        },
+        {
+          "text": "conventional mortgage",
+          "match": "EXACT"
+        },
+        {
+          "text": "conventional loan",
+          "match": "EXACT"
+        },
+        {
+          "text": "conventional home loan",
+          "match": "EXACT"
+        },
+        {
+          "text": "conventional home mortgage",
+          "match": "PHRASE"
+        },
+        {
+          "text": "conventional loan pre approval",
+          "match": "PHRASE"
+        },
+        {
+          "text": "apply for conventional loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage broker",
+          "match": "EXACT"
+        },
+        {
+          "text": "mortgage broker near me",
+          "match": "EXACT"
+        },
+        {
+          "text": "mortgage broker miami",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage broker houston",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage broker dallas",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage broker atlanta",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage broker orlando",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage broker tampa",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage broker georgia",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage broker texas",
+          "match": "PHRASE"
+        },
+        {
+          "text": "florida mortgage broker",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage pre approval",
+          "match": "EXACT"
+        },
+        {
+          "text": "home loan pre approval",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage loan pre approval",
+          "match": "PHRASE"
+        },
+        {
+          "text": "house loan pre approval",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage preapproval",
+          "match": "EXACT"
+        },
+        {
+          "text": "get pre approved for a mortgage",
+          "match": "PHRASE"
+        },
+        {
+          "text": "get preapproved for a mortgage",
+          "match": "PHRASE"
+        },
+        {
+          "text": "get pre approved for a home loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "prequalify for home loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "pre qualify mortgage",
+          "match": "PHRASE"
+        },
+        {
+          "text": "home loan prequalification",
+          "match": "PHRASE"
+        },
+        {
+          "text": "prequalification mortgage",
+          "match": "PHRASE"
+        },
+        {
+          "text": "first time home buyer loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "first time home owners loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "first home buyers loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "low down payment mortgage",
+          "match": "PHRASE"
+        },
+        {
+          "text": "low down payment home loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "home purchase loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "first time home buyer mortgage",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage prequalification",
+          "match": "PHRASE"
+        },
+        {
+          "text": "get prequalified",
+          "match": "PHRASE"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "dscr",
+          "match": "BROAD",
+          "reason": "Investor DSCR queries belong in the investor ad group"
+        },
+        {
+          "text": "debt service coverage",
+          "match": "BROAD",
+          "reason": "DSCR product language"
+        },
+        {
+          "text": "fix and flip",
+          "match": "BROAD",
+          "reason": "Flip financing belongs in the investor ad group"
+        },
+        {
+          "text": "house flipping",
+          "match": "BROAD",
+          "reason": "Flip intent"
+        },
+        {
+          "text": "hard money",
+          "match": "BROAD",
+          "reason": "Hard money and flip loans are investor intent"
+        },
+        {
+          "text": "investment property",
+          "match": "BROAD",
+          "reason": "Investment occupancy"
+        },
+        {
+          "text": "rental property",
+          "match": "BROAD",
+          "reason": "Rental financing is investor intent"
+        },
+        {
+          "text": "real estate investor",
+          "match": "BROAD",
+          "reason": "Investor audience"
+        },
+        {
+          "text": "brrrr",
+          "match": "BROAD",
+          "reason": "Investor strategy"
+        },
+        {
+          "text": "airbnb",
+          "match": "BROAD",
+          "reason": "Short-term rental investor intent"
+        },
+        {
+          "text": "vrbo",
+          "match": "BROAD",
+          "reason": "Short-term rental investor intent"
+        },
+        {
+          "text": "short term rental",
+          "match": "BROAD",
+          "reason": "Investor rental strategy"
+        },
+        {
+          "text": "bridge loan",
+          "match": "BROAD",
+          "reason": "Flip and bridge financing"
+        },
+        {
+          "text": "rehab loan",
+          "match": "BROAD",
+          "reason": "Renovation investor financing"
+        },
+        {
+          "text": "wholesale real estate",
+          "match": "BROAD",
+          "reason": "Off-ICP wholesale"
+        },
+        {
+          "text": "llc loan",
+          "match": "BROAD",
+          "reason": "Entity vesting is investor DSCR"
+        },
+        {
+          "text": "non owner occupied",
+          "match": "BROAD",
+          "reason": "Not an owner-occupant purchase"
+        },
+        {
+          "text": "cash out refinance",
+          "match": "BROAD",
+          "reason": "Refinance is outside this purchase package"
+        },
+        {
+          "text": "refinance",
+          "match": "BROAD",
+          "reason": "Purchase package is owner-occupant purchase"
+        },
+        {
+          "text": "refi",
+          "match": "BROAD",
+          "reason": "Refinance shorthand"
+        },
+        {
+          "text": "bank statement loan",
+          "match": "BROAD",
+          "reason": "Sitelink product, not this ad group"
+        },
+        {
+          "text": "no doc loan",
+          "match": "BROAD",
+          "reason": "Not an approved purchase claim or ad group"
+        },
+        {
+          "text": "portfolio loan",
+          "match": "BROAD",
+          "reason": "Investor portfolio financing"
+        },
+        {
+          "text": "section 8",
+          "match": "BROAD",
+          "reason": "Investor rental program"
+        },
+        {
+          "text": "subject to mortgage",
+          "match": "BROAD",
+          "reason": "Creative investor financing"
+        },
+        {
+          "text": "creative financing",
+          "match": "BROAD",
+          "reason": "Off-strategy investor tactic"
+        },
+        {
+          "text": "private money",
+          "match": "BROAD",
+          "reason": "Private and hard money investors"
+        },
+        {
+          "text": "flip loan",
+          "match": "BROAD",
+          "reason": "Fix and flip"
+        },
+        {
+          "text": "rental income loan",
+          "match": "BROAD",
+          "reason": "DSCR-style qualification"
+        },
+        {
+          "text": "debt service ratio",
+          "match": "BROAD",
+          "reason": "DSCR language"
+        }
+      ]
+    },
+    {
+      "name": "Investor Loans | DSCR and Fix and Flip",
+      "audience": "Investor Loans",
+      "theme": "DSCR and Fix and Flip",
+      "landing_page": "https://dreamhousemortgages.com/apply-now/",
+      "landing_page_note": "Final URL is the apply page. DSCR and fix-and-flip program pages are sitelinks. Do not send this group to the homepage.",
+      "live_doc_tab": "GAds | Search | DSCR and Fix and Flip",
+      "keywords": [
+        {
+          "text": "dscr loan",
+          "match": "EXACT"
+        },
+        {
+          "text": "debt service coverage ratio loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "dscr mortgage",
+          "match": "EXACT"
+        },
+        {
+          "text": "dscr loan lenders",
+          "match": "PHRASE"
+        },
+        {
+          "text": "dscr loan florida",
+          "match": "PHRASE"
+        },
+        {
+          "text": "dscr loan texas",
+          "match": "PHRASE"
+        },
+        {
+          "text": "dscr loan georgia",
+          "match": "PHRASE"
+        },
+        {
+          "text": "dscr loan for rental property",
+          "match": "PHRASE"
+        },
+        {
+          "text": "dscr rental property loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "dscr loans for investors",
+          "match": "PHRASE"
+        },
+        {
+          "text": "dscr purchase loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "investment property loan",
+          "match": "EXACT"
+        },
+        {
+          "text": "investment property lenders",
+          "match": "PHRASE"
+        },
+        {
+          "text": "investment property financing",
+          "match": "PHRASE"
+        },
+        {
+          "text": "investment property mortgage",
+          "match": "EXACT"
+        },
+        {
+          "text": "investment loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "investment home loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "investment mortgage",
+          "match": "PHRASE"
+        },
+        {
+          "text": "real estate investment loans",
+          "match": "PHRASE"
+        },
+        {
+          "text": "rental property financing",
+          "match": "PHRASE"
+        },
+        {
+          "text": "rental property loans",
+          "match": "EXACT"
+        },
+        {
+          "text": "rental property lenders",
+          "match": "PHRASE"
+        },
+        {
+          "text": "rental property mortgage",
+          "match": "PHRASE"
+        },
+        {
+          "text": "mortgage for rental property",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fix and flip loan",
+          "match": "EXACT"
+        },
+        {
+          "text": "fix and flip financing",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fix and flip lenders",
+          "match": "EXACT"
+        },
+        {
+          "text": "loans for flipping houses",
+          "match": "PHRASE"
+        },
+        {
+          "text": "house flipping loans",
+          "match": "PHRASE"
+        },
+        {
+          "text": "flip loans",
+          "match": "PHRASE"
+        },
+        {
+          "text": "hard money fix and flip",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fix and flip hard money loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fix and flip loans florida",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fix and flip loans texas",
+          "match": "PHRASE"
+        },
+        {
+          "text": "fix and flip loans for beginners",
+          "match": "PHRASE"
+        },
+        {
+          "text": "investment property loans for llc",
+          "match": "PHRASE"
+        },
+        {
+          "text": "buy to rent mortgage",
+          "match": "PHRASE"
+        },
+        {
+          "text": "best loan for investment property",
+          "match": "PHRASE"
+        },
+        {
+          "text": "private real estate lenders",
+          "match": "PHRASE"
+        },
+        {
+          "text": "brrrr loans",
+          "match": "PHRASE"
+        },
+        {
+          "text": "rehab loan",
+          "match": "PHRASE"
+        },
+        {
+          "text": "best investment property lenders",
+          "match": "PHRASE"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "fha",
+          "match": "BROAD",
+          "reason": "Owner-occupant FHA belongs in Purchase Buyers"
+        },
+        {
+          "text": "first time home buyer",
+          "match": "BROAD",
+          "reason": "Owner-occupant purchase"
+        },
+        {
+          "text": "first time buyer",
+          "match": "BROAD",
+          "reason": "Owner-occupant purchase"
+        },
+        {
+          "text": "conventional mortgage",
+          "match": "BROAD",
+          "reason": "Owner-occupant conventional purchase"
+        },
+        {
+          "text": "primary residence",
+          "match": "BROAD",
+          "reason": "Owner-occupant occupancy"
+        },
+        {
+          "text": "owner occupied",
+          "match": "BROAD",
+          "reason": "Owner-occupant occupancy"
+        },
+        {
+          "text": "homestead exemption",
+          "match": "BROAD",
+          "reason": "Primary residence"
+        },
+        {
+          "text": "gift funds",
+          "match": "BROAD",
+          "reason": "Owner-occupant down payment help"
+        },
+        {
+          "text": "co signer",
+          "match": "BROAD",
+          "reason": "Consumer purchase structure"
+        },
+        {
+          "text": "physician loan",
+          "match": "BROAD",
+          "reason": "Consumer professional program"
+        },
+        {
+          "text": "doctor loan",
+          "match": "BROAD",
+          "reason": "Consumer professional program"
+        },
+        {
+          "text": "starter home",
+          "match": "BROAD",
+          "reason": "Owner-occupant purchase"
+        },
+        {
+          "text": "move up home",
+          "match": "BROAD",
+          "reason": "Owner-occupant purchase"
+        },
+        {
+          "text": "fha condo",
+          "match": "BROAD",
+          "reason": "FHA owner-occupant project"
+        },
+        {
+          "text": "manual underwriting",
+          "match": "BROAD",
+          "reason": "FHA consumer underwriting"
+        },
+        {
+          "text": "gift of equity",
+          "match": "BROAD",
+          "reason": "Consumer purchase"
+        },
+        {
+          "text": "seller concessions",
+          "match": "BROAD",
+          "reason": "Consumer purchase"
+        },
+        {
+          "text": "mortgage insurance",
+          "match": "BROAD",
+          "reason": "FHA MIP and conventional PMI"
+        },
+        {
+          "text": "pmi",
+          "match": "BROAD",
+          "reason": "Conventional owner-occupant mortgage insurance"
+        },
+        {
+          "text": "mip",
+          "match": "BROAD",
+          "reason": "FHA mortgage insurance"
+        },
+        {
+          "text": "house hunting",
+          "match": "BROAD",
+          "reason": "Owner-occupant shopping"
+        },
+        {
+          "text": "open house",
+          "match": "BROAD",
+          "reason": "Owner-occupant shopping"
+        },
+        {
+          "text": "buyer preapproval",
+          "match": "BROAD",
+          "reason": "Owner-occupant pre-approval"
+        },
+        {
+          "text": "low down payment",
+          "match": "BROAD",
+          "reason": "FHA and conventional purchase angle"
+        },
+        {
+          "text": "3.5 down",
+          "match": "BROAD",
+          "reason": "FHA owner-occupant down payment"
+        },
+        {
+          "text": "owner occupant",
+          "match": "BROAD",
+          "reason": "Not investor occupancy"
+        },
+        {
+          "text": "live in home",
+          "match": "BROAD",
+          "reason": "Owner-occupant"
+        },
+        {
+          "text": "primary home loan",
+          "match": "BROAD",
+          "reason": "Primary residence"
+        },
+        {
+          "text": "first home",
+          "match": "BROAD",
+          "reason": "First-home purchase"
+        },
+        {
+          "text": "homepath",
+          "match": "BROAD",
+          "reason": "Consumer purchase program"
+        }
+      ]
+    }
+  ],
+  "universal": {
+    "negative_keywords": [
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "Careers, not borrowers"
+      },
+      {
+        "text": "careers",
+        "match": "BROAD",
+        "reason": "Careers, not borrowers"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "Job research"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "Recruiting"
+      },
+      {
+        "text": "resume",
+        "match": "BROAD",
+        "reason": "Job research"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD",
+        "reason": "Job research"
+      },
+      {
+        "text": "nmls exam",
+        "match": "BROAD",
+        "reason": "Licensing students"
+      },
+      {
+        "text": "mortgage license",
+        "match": "BROAD",
+        "reason": "Licensing students"
+      },
+      {
+        "text": "mortgage licensing",
+        "match": "BROAD",
+        "reason": "Licensing students"
+      },
+      {
+        "text": "certification course",
+        "match": "BROAD",
+        "reason": "Education"
+      },
+      {
+        "text": "mortgage school",
+        "match": "BROAD",
+        "reason": "Education"
+      },
+      {
+        "text": "mortgage training",
+        "match": "BROAD",
+        "reason": "Education"
+      },
+      {
+        "text": "loan officer jobs",
+        "match": "BROAD",
+        "reason": "Hiring"
+      },
+      {
+        "text": "mortgage broker salary",
+        "match": "BROAD",
+        "reason": "Job research"
+      },
+      {
+        "text": "how to become a mortgage broker",
+        "match": "BROAD",
+        "reason": "Career research"
+      },
+      {
+        "text": "definition",
+        "match": "BROAD",
+        "reason": "Informational"
+      },
+      {
+        "text": "meaning",
+        "match": "BROAD",
+        "reason": "Informational"
+      },
+      {
+        "text": "wikipedia",
+        "match": "BROAD",
+        "reason": "Informational"
+      },
+      {
+        "text": "mortgage calculator",
+        "match": "BROAD",
+        "reason": "Tool traffic"
+      },
+      {
+        "text": "amortization schedule",
+        "match": "BROAD",
+        "reason": "Tool traffic"
+      },
+      {
+        "text": "template",
+        "match": "BROAD",
+        "reason": "Downloads"
+      },
+      {
+        "text": "pdf download",
+        "match": "BROAD",
+        "reason": "Downloads"
+      },
+      {
+        "text": "sample form",
+        "match": "BROAD",
+        "reason": "Downloads"
+      },
+      {
+        "text": "reddit",
+        "match": "BROAD",
+        "reason": "Forum research"
+      },
+      {
+        "text": "forum",
+        "match": "BROAD",
+        "reason": "Forum research"
+      },
+      {
+        "text": "what is a mortgage",
+        "match": "BROAD",
+        "reason": "Informational question"
+      },
+      {
+        "text": "login",
+        "match": "BROAD",
+        "reason": "Servicing portal"
+      },
+      {
+        "text": "payoff quote",
+        "match": "BROAD",
+        "reason": "Existing-loan servicing"
+      },
+      {
+        "text": "escrow analysis",
+        "match": "BROAD",
+        "reason": "Servicing"
+      },
+      {
+        "text": "loan servicer",
+        "match": "BROAD",
+        "reason": "Servicing"
+      },
+      {
+        "text": "loan modification",
+        "match": "BROAD",
+        "reason": "Loss mitigation"
+      },
+      {
+        "text": "forbearance",
+        "match": "BROAD",
+        "reason": "Loss mitigation"
+      },
+      {
+        "text": "foreclosure assistance",
+        "match": "BROAD",
+        "reason": "Loss mitigation"
+      },
+      {
+        "text": "short sale",
+        "match": "BROAD",
+        "reason": "Distress sale"
+      },
+      {
+        "text": "deed in lieu",
+        "match": "BROAD",
+        "reason": "Loss mitigation"
+      },
+      {
+        "text": "reverse mortgage",
+        "match": "BROAD",
+        "reason": "Out of this flight"
+      },
+      {
+        "text": "heloc",
+        "match": "BROAD",
+        "reason": "Home equity is not a package"
+      },
+      {
+        "text": "home equity loan",
+        "match": "BROAD",
+        "reason": "Home equity is not a package"
+      },
+      {
+        "text": "home equity line of credit",
+        "match": "BROAD",
+        "reason": "Home equity is not a package"
+      },
+      {
+        "text": "construction loan",
+        "match": "BROAD",
+        "reason": "Construction is a sitelink, not an ad group"
+      },
+      {
+        "text": "commercial mortgage",
+        "match": "BROAD",
+        "reason": "Commercial is not this flight"
+      },
+      {
+        "text": "va loan",
+        "match": "BROAD",
+        "reason": "VA is not a built package"
+      },
+      {
+        "text": "usda loan",
+        "match": "BROAD",
+        "reason": "USDA is not a built package"
+      },
+      {
+        "text": "rural development loan",
+        "match": "BROAD",
+        "reason": "USDA-style program"
+      },
+      {
+        "text": "down payment assistance",
+        "match": "BROAD",
+        "reason": "Assistance programs, not the offer"
+      },
+      {
+        "text": "hometown heroes",
+        "match": "BROAD",
+        "reason": "Florida assistance program"
+      },
+      {
+        "text": "credit repair",
+        "match": "BROAD",
+        "reason": "Credit services"
+      },
+      {
+        "text": "bankruptcy attorney",
+        "match": "BROAD",
+        "reason": "Legal, not a mortgage application"
+      },
+      {
+        "text": "rocket mortgage",
+        "match": "BROAD",
+        "reason": "Navigational competitor"
+      },
+      {
+        "text": "wells fargo mortgage",
+        "match": "BROAD",
+        "reason": "Navigational bank"
+      },
+      {
+        "text": "bank of america mortgage",
+        "match": "BROAD",
+        "reason": "Navigational bank"
+      },
+      {
+        "text": "chase mortgage",
+        "match": "BROAD",
+        "reason": "Navigational bank"
+      },
+      {
+        "text": "quicken loans",
+        "match": "BROAD",
+        "reason": "Navigational competitor"
+      },
+      {
+        "text": "lendingtree",
+        "match": "BROAD",
+        "reason": "Lead marketplace"
+      },
+      {
+        "text": "nerdwallet",
+        "match": "BROAD",
+        "reason": "Publisher comparison"
+      },
+      {
+        "text": "bankrate",
+        "match": "BROAD",
+        "reason": "Publisher rate tables"
+      },
+      {
+        "text": "zillow mortgage",
+        "match": "BROAD",
+        "reason": "Publisher and marketplace"
+      },
+      {
+        "text": "better mortgage",
+        "match": "BROAD",
+        "reason": "Navigational competitor"
+      },
+      {
+        "text": "redfin mortgage",
+        "match": "BROAD",
+        "reason": "Navigational"
+      },
+      {
+        "text": "diy mortgage",
+        "match": "BROAD",
+        "reason": "Do it yourself"
+      },
+      {
+        "text": "scam",
+        "match": "BROAD",
+        "reason": "Complaint intent"
+      },
+      {
+        "text": "lawsuit",
+        "match": "BROAD",
+        "reason": "Complaint intent"
+      },
+      {
+        "text": "complaint",
+        "match": "BROAD",
+        "reason": "Complaint intent"
+      },
+      {
+        "text": "mortgage stocks",
+        "match": "BROAD",
+        "reason": "Investing in lenders"
+      },
+      {
+        "text": "mortgage etf",
+        "match": "BROAD",
+        "reason": "Investing in lenders"
+      },
+      {
+        "text": "mortgage software",
+        "match": "BROAD",
+        "reason": "Vendor software"
+      },
+      {
+        "text": "mortgage crm",
+        "match": "BROAD",
+        "reason": "Vendor software"
+      },
+      {
+        "text": "appraisal jobs",
+        "match": "BROAD",
+        "reason": "Hiring"
+      },
+      {
+        "text": "underwriter jobs",
+        "match": "BROAD",
+        "reason": "Hiring"
+      },
+      {
+        "text": "mortgage recruiter",
+        "match": "BROAD",
+        "reason": "Hiring"
+      },
+      {
+        "text": "work from home mortgage",
+        "match": "BROAD",
+        "reason": "Job ads"
+      },
+      {
+        "text": "current mortgage rates",
+        "match": "BROAD",
+        "reason": "Rate-table shopping; no rate claims in this flight"
+      },
+      {
+        "text": "mortgage rates today",
+        "match": "BROAD",
+        "reason": "Rate-table shopping"
+      },
+      {
+        "text": "apr",
+        "match": "BROAD",
+        "reason": "Rate shopping"
+      },
+      {
+        "text": "interest rate today",
+        "match": "BROAD",
+        "reason": "Rate shopping"
+      },
+      {
+        "text": "refinance rates",
+        "match": "BROAD",
+        "reason": "Refinance rate tables"
+      },
+      {
+        "text": "fha streamline",
+        "match": "BROAD",
+        "reason": "FHA refinance"
+      },
+      {
+        "text": "203k",
+        "match": "BROAD",
+        "reason": "Renovation purchase program, not this package"
+      },
+      {
+        "text": "manufactured home loan",
+        "match": "BROAD",
+        "reason": "Not a site program for this flight"
+      },
+      {
+        "text": "mobile home loan",
+        "match": "BROAD",
+        "reason": "Not a site program for this flight"
+      },
+      {
+        "text": "condo hotel",
+        "match": "BROAD",
+        "reason": "Ineligible project type"
+      },
+      {
+        "text": "foreign national loan",
+        "match": "BROAD",
+        "reason": "Not this flight"
+      },
+      {
+        "text": "itin loan",
+        "match": "BROAD",
+        "reason": "Not this flight"
+      },
+      {
+        "text": "free mortgage",
+        "match": "BROAD",
+        "reason": "Unqualified free offer"
+      },
+      {
+        "text": "mortgage news",
+        "match": "BROAD",
+        "reason": "News"
+      },
+      {
+        "text": "mortgage blog",
+        "match": "BROAD",
+        "reason": "Informational"
+      },
+      {
+        "text": "bbb complaint",
+        "match": "BROAD",
+        "reason": "Reputation research"
+      },
+      {
+        "text": "mortgage class",
+        "match": "BROAD",
+        "reason": "Education"
+      },
+      {
+        "text": "mortgage degree",
+        "match": "BROAD",
+        "reason": "Education"
+      },
+      {
+        "text": "processor jobs",
+        "match": "BROAD",
+        "reason": "Hiring"
+      },
+      {
+        "text": "originator jobs",
+        "match": "BROAD",
+        "reason": "Hiring"
+      },
+      {
+        "text": "staffing agency",
+        "match": "BROAD",
+        "reason": "Hiring"
+      },
+      {
+        "text": "credit score calculator",
+        "match": "BROAD",
+        "reason": "Tool"
+      },
+      {
+        "text": "fico score",
+        "match": "BROAD",
+        "reason": "Score research, not an application"
+      },
+      {
+        "text": "grant money",
+        "match": "BROAD",
+        "reason": "Grants, not a loan application"
+      },
+      {
+        "text": "mortgage insurance calculator",
+        "match": "BROAD",
+        "reason": "Tool"
+      },
+      {
+        "text": "payment calculator",
+        "match": "BROAD",
+        "reason": "Tool"
+      },
+      {
+        "text": "biweekly mortgage",
+        "match": "BROAD",
+        "reason": "Payment hack content"
+      },
+      {
+        "text": "extra payment calculator",
+        "match": "BROAD",
+        "reason": "Tool"
+      },
+      {
+        "text": "mortgage formula",
+        "match": "BROAD",
+        "reason": "Informational"
+      }
+    ]
+  },
+  "pmax_negative_keywords": [
+    {
+      "text": "jobs",
+      "match": "BROAD",
+      "reason": "Careers, not borrowers"
+    },
+    {
+      "text": "careers",
+      "match": "BROAD",
+      "reason": "Careers, not borrowers"
+    },
+    {
+      "text": "salary",
+      "match": "BROAD",
+      "reason": "Job research"
+    },
+    {
+      "text": "hiring",
+      "match": "BROAD",
+      "reason": "Recruiting"
+    },
+    {
+      "text": "resume",
+      "match": "BROAD",
+      "reason": "Job research"
+    },
+    {
+      "text": "internship",
+      "match": "BROAD",
+      "reason": "Job research"
+    },
+    {
+      "text": "nmls exam",
+      "match": "BROAD",
+      "reason": "Licensing students"
+    },
+    {
+      "text": "mortgage license",
+      "match": "BROAD",
+      "reason": "Licensing students"
+    },
+    {
+      "text": "mortgage licensing",
+      "match": "BROAD",
+      "reason": "Licensing students"
+    },
+    {
+      "text": "certification course",
+      "match": "BROAD",
+      "reason": "Education"
+    },
+    {
+      "text": "mortgage school",
+      "match": "BROAD",
+      "reason": "Education"
+    },
+    {
+      "text": "mortgage training",
+      "match": "BROAD",
+      "reason": "Education"
+    },
+    {
+      "text": "loan officer jobs",
+      "match": "BROAD",
+      "reason": "Hiring"
+    },
+    {
+      "text": "mortgage broker salary",
+      "match": "BROAD",
+      "reason": "Job research"
+    },
+    {
+      "text": "how to become a mortgage broker",
+      "match": "BROAD",
+      "reason": "Career research"
+    },
+    {
+      "text": "definition",
+      "match": "BROAD",
+      "reason": "Informational"
+    },
+    {
+      "text": "meaning",
+      "match": "BROAD",
+      "reason": "Informational"
+    },
+    {
+      "text": "wikipedia",
+      "match": "BROAD",
+      "reason": "Informational"
+    },
+    {
+      "text": "mortgage calculator",
+      "match": "BROAD",
+      "reason": "Tool traffic"
+    },
+    {
+      "text": "amortization schedule",
+      "match": "BROAD",
+      "reason": "Tool traffic"
+    },
+    {
+      "text": "template",
+      "match": "BROAD",
+      "reason": "Downloads"
+    },
+    {
+      "text": "pdf download",
+      "match": "BROAD",
+      "reason": "Downloads"
+    },
+    {
+      "text": "sample form",
+      "match": "BROAD",
+      "reason": "Downloads"
+    },
+    {
+      "text": "reddit",
+      "match": "BROAD",
+      "reason": "Forum research"
+    },
+    {
+      "text": "forum",
+      "match": "BROAD",
+      "reason": "Forum research"
+    },
+    {
+      "text": "what is a mortgage",
+      "match": "BROAD",
+      "reason": "Informational question"
+    },
+    {
+      "text": "login",
+      "match": "BROAD",
+      "reason": "Servicing portal"
+    },
+    {
+      "text": "payoff quote",
+      "match": "BROAD",
+      "reason": "Existing-loan servicing"
+    },
+    {
+      "text": "escrow analysis",
+      "match": "BROAD",
+      "reason": "Servicing"
+    },
+    {
+      "text": "loan servicer",
+      "match": "BROAD",
+      "reason": "Servicing"
+    },
+    {
+      "text": "loan modification",
+      "match": "BROAD",
+      "reason": "Loss mitigation"
+    },
+    {
+      "text": "forbearance",
+      "match": "BROAD",
+      "reason": "Loss mitigation"
+    },
+    {
+      "text": "foreclosure assistance",
+      "match": "BROAD",
+      "reason": "Loss mitigation"
+    },
+    {
+      "text": "short sale",
+      "match": "BROAD",
+      "reason": "Distress sale"
+    },
+    {
+      "text": "deed in lieu",
+      "match": "BROAD",
+      "reason": "Loss mitigation"
+    },
+    {
+      "text": "reverse mortgage",
+      "match": "BROAD",
+      "reason": "Out of this flight"
+    },
+    {
+      "text": "heloc",
+      "match": "BROAD",
+      "reason": "Home equity is not a package"
+    },
+    {
+      "text": "home equity loan",
+      "match": "BROAD",
+      "reason": "Home equity is not a package"
+    },
+    {
+      "text": "home equity line of credit",
+      "match": "BROAD",
+      "reason": "Home equity is not a package"
+    },
+    {
+      "text": "construction loan",
+      "match": "BROAD",
+      "reason": "Construction is a sitelink, not an ad group"
+    },
+    {
+      "text": "commercial mortgage",
+      "match": "BROAD",
+      "reason": "Commercial is not this flight"
+    },
+    {
+      "text": "va loan",
+      "match": "BROAD",
+      "reason": "VA is not a built package"
+    },
+    {
+      "text": "usda loan",
+      "match": "BROAD",
+      "reason": "USDA is not a built package"
+    },
+    {
+      "text": "rural development loan",
+      "match": "BROAD",
+      "reason": "USDA-style program"
+    },
+    {
+      "text": "down payment assistance",
+      "match": "BROAD",
+      "reason": "Assistance programs, not the offer"
+    },
+    {
+      "text": "hometown heroes",
+      "match": "BROAD",
+      "reason": "Florida assistance program"
+    },
+    {
+      "text": "credit repair",
+      "match": "BROAD",
+      "reason": "Credit services"
+    },
+    {
+      "text": "bankruptcy attorney",
+      "match": "BROAD",
+      "reason": "Legal, not a mortgage application"
+    },
+    {
+      "text": "rocket mortgage",
+      "match": "BROAD",
+      "reason": "Navigational competitor"
+    },
+    {
+      "text": "wells fargo mortgage",
+      "match": "BROAD",
+      "reason": "Navigational bank"
+    },
+    {
+      "text": "bank of america mortgage",
+      "match": "BROAD",
+      "reason": "Navigational bank"
+    },
+    {
+      "text": "chase mortgage",
+      "match": "BROAD",
+      "reason": "Navigational bank"
+    },
+    {
+      "text": "quicken loans",
+      "match": "BROAD",
+      "reason": "Navigational competitor"
+    },
+    {
+      "text": "lendingtree",
+      "match": "BROAD",
+      "reason": "Lead marketplace"
+    },
+    {
+      "text": "nerdwallet",
+      "match": "BROAD",
+      "reason": "Publisher comparison"
+    },
+    {
+      "text": "bankrate",
+      "match": "BROAD",
+      "reason": "Publisher rate tables"
+    },
+    {
+      "text": "zillow mortgage",
+      "match": "BROAD",
+      "reason": "Publisher and marketplace"
+    },
+    {
+      "text": "better mortgage",
+      "match": "BROAD",
+      "reason": "Navigational competitor"
+    },
+    {
+      "text": "redfin mortgage",
+      "match": "BROAD",
+      "reason": "Navigational"
+    },
+    {
+      "text": "diy mortgage",
+      "match": "BROAD",
+      "reason": "Do it yourself"
+    },
+    {
+      "text": "scam",
+      "match": "BROAD",
+      "reason": "Complaint intent"
+    },
+    {
+      "text": "lawsuit",
+      "match": "BROAD",
+      "reason": "Complaint intent"
+    },
+    {
+      "text": "complaint",
+      "match": "BROAD",
+      "reason": "Complaint intent"
+    },
+    {
+      "text": "mortgage stocks",
+      "match": "BROAD",
+      "reason": "Investing in lenders"
+    },
+    {
+      "text": "mortgage etf",
+      "match": "BROAD",
+      "reason": "Investing in lenders"
+    },
+    {
+      "text": "mortgage software",
+      "match": "BROAD",
+      "reason": "Vendor software"
+    },
+    {
+      "text": "mortgage crm",
+      "match": "BROAD",
+      "reason": "Vendor software"
+    },
+    {
+      "text": "appraisal jobs",
+      "match": "BROAD",
+      "reason": "Hiring"
+    },
+    {
+      "text": "underwriter jobs",
+      "match": "BROAD",
+      "reason": "Hiring"
+    },
+    {
+      "text": "mortgage recruiter",
+      "match": "BROAD",
+      "reason": "Hiring"
+    },
+    {
+      "text": "work from home mortgage",
+      "match": "BROAD",
+      "reason": "Job ads"
+    },
+    {
+      "text": "current mortgage rates",
+      "match": "BROAD",
+      "reason": "Rate-table shopping; no rate claims in this flight"
+    },
+    {
+      "text": "mortgage rates today",
+      "match": "BROAD",
+      "reason": "Rate-table shopping"
+    },
+    {
+      "text": "apr",
+      "match": "BROAD",
+      "reason": "Rate shopping"
+    },
+    {
+      "text": "interest rate today",
+      "match": "BROAD",
+      "reason": "Rate shopping"
+    },
+    {
+      "text": "refinance rates",
+      "match": "BROAD",
+      "reason": "Refinance rate tables"
+    },
+    {
+      "text": "fha streamline",
+      "match": "BROAD",
+      "reason": "FHA refinance"
+    },
+    {
+      "text": "203k",
+      "match": "BROAD",
+      "reason": "Renovation purchase program, not this package"
+    },
+    {
+      "text": "manufactured home loan",
+      "match": "BROAD",
+      "reason": "Not a site program for this flight"
+    },
+    {
+      "text": "mobile home loan",
+      "match": "BROAD",
+      "reason": "Not a site program for this flight"
+    },
+    {
+      "text": "condo hotel",
+      "match": "BROAD",
+      "reason": "Ineligible project type"
+    },
+    {
+      "text": "foreign national loan",
+      "match": "BROAD",
+      "reason": "Not this flight"
+    },
+    {
+      "text": "itin loan",
+      "match": "BROAD",
+      "reason": "Not this flight"
+    },
+    {
+      "text": "free mortgage",
+      "match": "BROAD",
+      "reason": "Unqualified free offer"
+    },
+    {
+      "text": "mortgage news",
+      "match": "BROAD",
+      "reason": "News"
+    },
+    {
+      "text": "mortgage blog",
+      "match": "BROAD",
+      "reason": "Informational"
+    },
+    {
+      "text": "bbb complaint",
+      "match": "BROAD",
+      "reason": "Reputation research"
+    },
+    {
+      "text": "mortgage class",
+      "match": "BROAD",
+      "reason": "Education"
+    },
+    {
+      "text": "mortgage degree",
+      "match": "BROAD",
+      "reason": "Education"
+    },
+    {
+      "text": "processor jobs",
+      "match": "BROAD",
+      "reason": "Hiring"
+    },
+    {
+      "text": "originator jobs",
+      "match": "BROAD",
+      "reason": "Hiring"
+    },
+    {
+      "text": "staffing agency",
+      "match": "BROAD",
+      "reason": "Hiring"
+    },
+    {
+      "text": "credit score calculator",
+      "match": "BROAD",
+      "reason": "Tool"
+    },
+    {
+      "text": "fico score",
+      "match": "BROAD",
+      "reason": "Score research, not an application"
+    },
+    {
+      "text": "grant money",
+      "match": "BROAD",
+      "reason": "Grants, not a loan application"
+    },
+    {
+      "text": "mortgage insurance calculator",
+      "match": "BROAD",
+      "reason": "Tool"
+    },
+    {
+      "text": "payment calculator",
+      "match": "BROAD",
+      "reason": "Tool"
+    },
+    {
+      "text": "biweekly mortgage",
+      "match": "BROAD",
+      "reason": "Payment hack content"
+    },
+    {
+      "text": "extra payment calculator",
+      "match": "BROAD",
+      "reason": "Tool"
+    },
+    {
+      "text": "mortgage formula",
+      "match": "BROAD",
+      "reason": "Informational"
+    }
+  ],
+  "pmax_asset_groups": [
+    {
+      "name": "Purchase Buyers | FHA and Conventional",
+      "audience": "Purchase Buyers",
+      "theme": "FHA and Conventional",
+      "topic": "FHA and Conventional",
+      "landing_page": "https://dreamhousemortgages.com/apply-now/",
+      "landing_page_note": "Final URL is the apply page, the best current conversion URL. FHA and conventional program pages are sitelinks. The on-page Floify form is still a lazy iframe, so a dedicated CPC page is recommended.",
+      "live_doc_tab": "GAds | PMax | Purchase Buyers | FHA and Conventional",
+      "search_themes": [
+        "fha loan",
+        "fha home loan",
+        "fha mortgage",
+        "fha loan pre approval",
+        "fha lenders near me",
+        "fha first time home buyer",
+        "fha loans florida",
+        "fha loan texas",
+        "fha loan georgia",
+        "conventional mortgage",
+        "conventional home loan",
+        "conventional loan pre approval",
+        "mortgage broker",
+        "mortgage broker near me",
+        "mortgage broker miami",
+        "mortgage broker dallas",
+        "mortgage broker houston",
+        "mortgage broker atlanta",
+        "mortgage pre approval",
+        "home loan pre approval",
+        "get pre approved for a mortgage",
+        "prequalify for home loan",
+        "first time home buyer loan",
+        "low down payment mortgage",
+        "home purchase loan",
+        "florida mortgage broker",
+        "mortgage broker orlando",
+        "mortgage broker tampa",
+        "apply for fha loan",
+        "conventional home mortgage",
+        "fha lenders",
+        "fha loan first time home buyer",
+        "fha mortgage broker",
+        "fha loan miami",
+        "conventional loan",
+        "apply for conventional loan",
+        "mortgage broker georgia",
+        "mortgage broker texas",
+        "mortgage loan pre approval",
+        "house loan pre approval",
+        "mortgage preapproval",
+        "get preapproved for a mortgage",
+        "get pre approved for a home loan",
+        "pre qualify mortgage",
+        "home loan prequalification",
+        "prequalification mortgage",
+        "first time home owners loan",
+        "first home buyers loan",
+        "low down payment home loan",
+        "first time home buyer mortgage",
+        "mortgage prequalification",
+        "get prequalified"
+      ],
+      "negative_keywords": [
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "Careers, not borrowers"
+        },
+        {
+          "text": "careers",
+          "match": "BROAD",
+          "reason": "Careers, not borrowers"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "Job research"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "Recruiting"
+        },
+        {
+          "text": "resume",
+          "match": "BROAD",
+          "reason": "Job research"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD",
+          "reason": "Job research"
+        },
+        {
+          "text": "nmls exam",
+          "match": "BROAD",
+          "reason": "Licensing students"
+        },
+        {
+          "text": "mortgage license",
+          "match": "BROAD",
+          "reason": "Licensing students"
+        },
+        {
+          "text": "mortgage licensing",
+          "match": "BROAD",
+          "reason": "Licensing students"
+        },
+        {
+          "text": "certification course",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "mortgage school",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "mortgage training",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "loan officer jobs",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "mortgage broker salary",
+          "match": "BROAD",
+          "reason": "Job research"
+        },
+        {
+          "text": "how to become a mortgage broker",
+          "match": "BROAD",
+          "reason": "Career research"
+        },
+        {
+          "text": "definition",
+          "match": "BROAD",
+          "reason": "Informational"
+        },
+        {
+          "text": "meaning",
+          "match": "BROAD",
+          "reason": "Informational"
+        },
+        {
+          "text": "wikipedia",
+          "match": "BROAD",
+          "reason": "Informational"
+        },
+        {
+          "text": "mortgage calculator",
+          "match": "BROAD",
+          "reason": "Tool traffic"
+        },
+        {
+          "text": "amortization schedule",
+          "match": "BROAD",
+          "reason": "Tool traffic"
+        },
+        {
+          "text": "template",
+          "match": "BROAD",
+          "reason": "Downloads"
+        },
+        {
+          "text": "pdf download",
+          "match": "BROAD",
+          "reason": "Downloads"
+        },
+        {
+          "text": "sample form",
+          "match": "BROAD",
+          "reason": "Downloads"
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD",
+          "reason": "Forum research"
+        },
+        {
+          "text": "forum",
+          "match": "BROAD",
+          "reason": "Forum research"
+        },
+        {
+          "text": "what is a mortgage",
+          "match": "BROAD",
+          "reason": "Informational question"
+        },
+        {
+          "text": "login",
+          "match": "BROAD",
+          "reason": "Servicing portal"
+        },
+        {
+          "text": "payoff quote",
+          "match": "BROAD",
+          "reason": "Existing-loan servicing"
+        },
+        {
+          "text": "escrow analysis",
+          "match": "BROAD",
+          "reason": "Servicing"
+        },
+        {
+          "text": "loan servicer",
+          "match": "BROAD",
+          "reason": "Servicing"
+        },
+        {
+          "text": "loan modification",
+          "match": "BROAD",
+          "reason": "Loss mitigation"
+        },
+        {
+          "text": "forbearance",
+          "match": "BROAD",
+          "reason": "Loss mitigation"
+        },
+        {
+          "text": "foreclosure assistance",
+          "match": "BROAD",
+          "reason": "Loss mitigation"
+        },
+        {
+          "text": "short sale",
+          "match": "BROAD",
+          "reason": "Distress sale"
+        },
+        {
+          "text": "deed in lieu",
+          "match": "BROAD",
+          "reason": "Loss mitigation"
+        },
+        {
+          "text": "reverse mortgage",
+          "match": "BROAD",
+          "reason": "Out of this flight"
+        },
+        {
+          "text": "heloc",
+          "match": "BROAD",
+          "reason": "Home equity is not a package"
+        },
+        {
+          "text": "home equity loan",
+          "match": "BROAD",
+          "reason": "Home equity is not a package"
+        },
+        {
+          "text": "home equity line of credit",
+          "match": "BROAD",
+          "reason": "Home equity is not a package"
+        },
+        {
+          "text": "construction loan",
+          "match": "BROAD",
+          "reason": "Construction is a sitelink, not an ad group"
+        },
+        {
+          "text": "commercial mortgage",
+          "match": "BROAD",
+          "reason": "Commercial is not this flight"
+        },
+        {
+          "text": "va loan",
+          "match": "BROAD",
+          "reason": "VA is not a built package"
+        },
+        {
+          "text": "usda loan",
+          "match": "BROAD",
+          "reason": "USDA is not a built package"
+        },
+        {
+          "text": "rural development loan",
+          "match": "BROAD",
+          "reason": "USDA-style program"
+        },
+        {
+          "text": "down payment assistance",
+          "match": "BROAD",
+          "reason": "Assistance programs, not the offer"
+        },
+        {
+          "text": "hometown heroes",
+          "match": "BROAD",
+          "reason": "Florida assistance program"
+        },
+        {
+          "text": "credit repair",
+          "match": "BROAD",
+          "reason": "Credit services"
+        },
+        {
+          "text": "bankruptcy attorney",
+          "match": "BROAD",
+          "reason": "Legal, not a mortgage application"
+        },
+        {
+          "text": "rocket mortgage",
+          "match": "BROAD",
+          "reason": "Navigational competitor"
+        },
+        {
+          "text": "wells fargo mortgage",
+          "match": "BROAD",
+          "reason": "Navigational bank"
+        },
+        {
+          "text": "bank of america mortgage",
+          "match": "BROAD",
+          "reason": "Navigational bank"
+        },
+        {
+          "text": "chase mortgage",
+          "match": "BROAD",
+          "reason": "Navigational bank"
+        },
+        {
+          "text": "quicken loans",
+          "match": "BROAD",
+          "reason": "Navigational competitor"
+        },
+        {
+          "text": "lendingtree",
+          "match": "BROAD",
+          "reason": "Lead marketplace"
+        },
+        {
+          "text": "nerdwallet",
+          "match": "BROAD",
+          "reason": "Publisher comparison"
+        },
+        {
+          "text": "bankrate",
+          "match": "BROAD",
+          "reason": "Publisher rate tables"
+        },
+        {
+          "text": "zillow mortgage",
+          "match": "BROAD",
+          "reason": "Publisher and marketplace"
+        },
+        {
+          "text": "better mortgage",
+          "match": "BROAD",
+          "reason": "Navigational competitor"
+        },
+        {
+          "text": "redfin mortgage",
+          "match": "BROAD",
+          "reason": "Navigational"
+        },
+        {
+          "text": "diy mortgage",
+          "match": "BROAD",
+          "reason": "Do it yourself"
+        },
+        {
+          "text": "scam",
+          "match": "BROAD",
+          "reason": "Complaint intent"
+        },
+        {
+          "text": "lawsuit",
+          "match": "BROAD",
+          "reason": "Complaint intent"
+        },
+        {
+          "text": "complaint",
+          "match": "BROAD",
+          "reason": "Complaint intent"
+        },
+        {
+          "text": "mortgage stocks",
+          "match": "BROAD",
+          "reason": "Investing in lenders"
+        },
+        {
+          "text": "mortgage etf",
+          "match": "BROAD",
+          "reason": "Investing in lenders"
+        },
+        {
+          "text": "mortgage software",
+          "match": "BROAD",
+          "reason": "Vendor software"
+        },
+        {
+          "text": "mortgage crm",
+          "match": "BROAD",
+          "reason": "Vendor software"
+        },
+        {
+          "text": "appraisal jobs",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "underwriter jobs",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "mortgage recruiter",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "work from home mortgage",
+          "match": "BROAD",
+          "reason": "Job ads"
+        },
+        {
+          "text": "current mortgage rates",
+          "match": "BROAD",
+          "reason": "Rate-table shopping; no rate claims in this flight"
+        },
+        {
+          "text": "mortgage rates today",
+          "match": "BROAD",
+          "reason": "Rate-table shopping"
+        },
+        {
+          "text": "apr",
+          "match": "BROAD",
+          "reason": "Rate shopping"
+        },
+        {
+          "text": "interest rate today",
+          "match": "BROAD",
+          "reason": "Rate shopping"
+        },
+        {
+          "text": "refinance rates",
+          "match": "BROAD",
+          "reason": "Refinance rate tables"
+        },
+        {
+          "text": "fha streamline",
+          "match": "BROAD",
+          "reason": "FHA refinance"
+        },
+        {
+          "text": "203k",
+          "match": "BROAD",
+          "reason": "Renovation purchase program, not this package"
+        },
+        {
+          "text": "manufactured home loan",
+          "match": "BROAD",
+          "reason": "Not a site program for this flight"
+        },
+        {
+          "text": "mobile home loan",
+          "match": "BROAD",
+          "reason": "Not a site program for this flight"
+        },
+        {
+          "text": "condo hotel",
+          "match": "BROAD",
+          "reason": "Ineligible project type"
+        },
+        {
+          "text": "foreign national loan",
+          "match": "BROAD",
+          "reason": "Not this flight"
+        },
+        {
+          "text": "itin loan",
+          "match": "BROAD",
+          "reason": "Not this flight"
+        },
+        {
+          "text": "free mortgage",
+          "match": "BROAD",
+          "reason": "Unqualified free offer"
+        },
+        {
+          "text": "mortgage news",
+          "match": "BROAD",
+          "reason": "News"
+        },
+        {
+          "text": "mortgage blog",
+          "match": "BROAD",
+          "reason": "Informational"
+        },
+        {
+          "text": "bbb complaint",
+          "match": "BROAD",
+          "reason": "Reputation research"
+        },
+        {
+          "text": "mortgage class",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "mortgage degree",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "processor jobs",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "originator jobs",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "staffing agency",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "credit score calculator",
+          "match": "BROAD",
+          "reason": "Tool"
+        },
+        {
+          "text": "fico score",
+          "match": "BROAD",
+          "reason": "Score research, not an application"
+        },
+        {
+          "text": "grant money",
+          "match": "BROAD",
+          "reason": "Grants, not a loan application"
+        },
+        {
+          "text": "mortgage insurance calculator",
+          "match": "BROAD",
+          "reason": "Tool"
+        },
+        {
+          "text": "payment calculator",
+          "match": "BROAD",
+          "reason": "Tool"
+        },
+        {
+          "text": "biweekly mortgage",
+          "match": "BROAD",
+          "reason": "Payment hack content"
+        },
+        {
+          "text": "extra payment calculator",
+          "match": "BROAD",
+          "reason": "Tool"
+        },
+        {
+          "text": "mortgage formula",
+          "match": "BROAD",
+          "reason": "Informational"
+        }
+      ],
+      "theme_note": "Purchase themes are the purchase half of keywords.json pmax_search_themes plus purchase keyword texts that were not already in that half."
+    },
+    {
+      "name": "Investor Loans | DSCR and Fix and Flip",
+      "audience": "Investor Loans",
+      "theme": "DSCR and Fix and Flip",
+      "topic": "DSCR and Fix and Flip",
+      "landing_page": "https://dreamhousemortgages.com/apply-now/",
+      "landing_page_note": "Final URL is the apply page. DSCR and fix-and-flip program pages are sitelinks. Do not send this group to the homepage.",
+      "live_doc_tab": "GAds | PMax | Investor Loans | DSCR and Fix and Flip",
+      "search_themes": [
+        "dscr loan",
+        "debt service coverage ratio loan",
+        "dscr mortgage",
+        "dscr loan lenders",
+        "dscr loan florida",
+        "dscr loan texas",
+        "dscr loan georgia",
+        "dscr loan for rental property",
+        "investment property loan",
+        "investment property lenders",
+        "investment property financing",
+        "investment property mortgage",
+        "rental property loans",
+        "rental property mortgage",
+        "mortgage for rental property",
+        "fix and flip loan",
+        "fix and flip financing",
+        "fix and flip lenders",
+        "loans for flipping houses",
+        "house flipping loans",
+        "hard money fix and flip",
+        "fix and flip loans florida",
+        "fix and flip loans texas",
+        "investment property loans for llc",
+        "buy to rent mortgage",
+        "dscr loans for investors",
+        "dscr rental property loan",
+        "dscr purchase loan",
+        "investment loan",
+        "investment home loan",
+        "investment mortgage",
+        "real estate investment loans",
+        "rental property financing",
+        "rental property lenders",
+        "flip loans",
+        "fix and flip hard money loan",
+        "fix and flip loans for beginners",
+        "best loan for investment property",
+        "private real estate lenders",
+        "brrrr loans",
+        "rehab loan",
+        "best investment property lenders",
+        "DSCR loan vs conventional loan",
+        "DSCR loan vs hard money",
+        "no W-2",
+        "fix and flip loans",
+        "mortgage broker",
+        "mortgage broker near me",
+        "mortgage pre approval",
+        "mortgage broker miami"
+      ],
+      "negative_keywords": [
+        {
+          "text": "jobs",
+          "match": "BROAD",
+          "reason": "Careers, not borrowers"
+        },
+        {
+          "text": "careers",
+          "match": "BROAD",
+          "reason": "Careers, not borrowers"
+        },
+        {
+          "text": "salary",
+          "match": "BROAD",
+          "reason": "Job research"
+        },
+        {
+          "text": "hiring",
+          "match": "BROAD",
+          "reason": "Recruiting"
+        },
+        {
+          "text": "resume",
+          "match": "BROAD",
+          "reason": "Job research"
+        },
+        {
+          "text": "internship",
+          "match": "BROAD",
+          "reason": "Job research"
+        },
+        {
+          "text": "nmls exam",
+          "match": "BROAD",
+          "reason": "Licensing students"
+        },
+        {
+          "text": "mortgage license",
+          "match": "BROAD",
+          "reason": "Licensing students"
+        },
+        {
+          "text": "mortgage licensing",
+          "match": "BROAD",
+          "reason": "Licensing students"
+        },
+        {
+          "text": "certification course",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "mortgage school",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "mortgage training",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "loan officer jobs",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "mortgage broker salary",
+          "match": "BROAD",
+          "reason": "Job research"
+        },
+        {
+          "text": "how to become a mortgage broker",
+          "match": "BROAD",
+          "reason": "Career research"
+        },
+        {
+          "text": "definition",
+          "match": "BROAD",
+          "reason": "Informational"
+        },
+        {
+          "text": "meaning",
+          "match": "BROAD",
+          "reason": "Informational"
+        },
+        {
+          "text": "wikipedia",
+          "match": "BROAD",
+          "reason": "Informational"
+        },
+        {
+          "text": "mortgage calculator",
+          "match": "BROAD",
+          "reason": "Tool traffic"
+        },
+        {
+          "text": "amortization schedule",
+          "match": "BROAD",
+          "reason": "Tool traffic"
+        },
+        {
+          "text": "template",
+          "match": "BROAD",
+          "reason": "Downloads"
+        },
+        {
+          "text": "pdf download",
+          "match": "BROAD",
+          "reason": "Downloads"
+        },
+        {
+          "text": "sample form",
+          "match": "BROAD",
+          "reason": "Downloads"
+        },
+        {
+          "text": "reddit",
+          "match": "BROAD",
+          "reason": "Forum research"
+        },
+        {
+          "text": "forum",
+          "match": "BROAD",
+          "reason": "Forum research"
+        },
+        {
+          "text": "what is a mortgage",
+          "match": "BROAD",
+          "reason": "Informational question"
+        },
+        {
+          "text": "login",
+          "match": "BROAD",
+          "reason": "Servicing portal"
+        },
+        {
+          "text": "payoff quote",
+          "match": "BROAD",
+          "reason": "Existing-loan servicing"
+        },
+        {
+          "text": "escrow analysis",
+          "match": "BROAD",
+          "reason": "Servicing"
+        },
+        {
+          "text": "loan servicer",
+          "match": "BROAD",
+          "reason": "Servicing"
+        },
+        {
+          "text": "loan modification",
+          "match": "BROAD",
+          "reason": "Loss mitigation"
+        },
+        {
+          "text": "forbearance",
+          "match": "BROAD",
+          "reason": "Loss mitigation"
+        },
+        {
+          "text": "foreclosure assistance",
+          "match": "BROAD",
+          "reason": "Loss mitigation"
+        },
+        {
+          "text": "short sale",
+          "match": "BROAD",
+          "reason": "Distress sale"
+        },
+        {
+          "text": "deed in lieu",
+          "match": "BROAD",
+          "reason": "Loss mitigation"
+        },
+        {
+          "text": "reverse mortgage",
+          "match": "BROAD",
+          "reason": "Out of this flight"
+        },
+        {
+          "text": "heloc",
+          "match": "BROAD",
+          "reason": "Home equity is not a package"
+        },
+        {
+          "text": "home equity loan",
+          "match": "BROAD",
+          "reason": "Home equity is not a package"
+        },
+        {
+          "text": "home equity line of credit",
+          "match": "BROAD",
+          "reason": "Home equity is not a package"
+        },
+        {
+          "text": "construction loan",
+          "match": "BROAD",
+          "reason": "Construction is a sitelink, not an ad group"
+        },
+        {
+          "text": "commercial mortgage",
+          "match": "BROAD",
+          "reason": "Commercial is not this flight"
+        },
+        {
+          "text": "va loan",
+          "match": "BROAD",
+          "reason": "VA is not a built package"
+        },
+        {
+          "text": "usda loan",
+          "match": "BROAD",
+          "reason": "USDA is not a built package"
+        },
+        {
+          "text": "rural development loan",
+          "match": "BROAD",
+          "reason": "USDA-style program"
+        },
+        {
+          "text": "down payment assistance",
+          "match": "BROAD",
+          "reason": "Assistance programs, not the offer"
+        },
+        {
+          "text": "hometown heroes",
+          "match": "BROAD",
+          "reason": "Florida assistance program"
+        },
+        {
+          "text": "credit repair",
+          "match": "BROAD",
+          "reason": "Credit services"
+        },
+        {
+          "text": "bankruptcy attorney",
+          "match": "BROAD",
+          "reason": "Legal, not a mortgage application"
+        },
+        {
+          "text": "rocket mortgage",
+          "match": "BROAD",
+          "reason": "Navigational competitor"
+        },
+        {
+          "text": "wells fargo mortgage",
+          "match": "BROAD",
+          "reason": "Navigational bank"
+        },
+        {
+          "text": "bank of america mortgage",
+          "match": "BROAD",
+          "reason": "Navigational bank"
+        },
+        {
+          "text": "chase mortgage",
+          "match": "BROAD",
+          "reason": "Navigational bank"
+        },
+        {
+          "text": "quicken loans",
+          "match": "BROAD",
+          "reason": "Navigational competitor"
+        },
+        {
+          "text": "lendingtree",
+          "match": "BROAD",
+          "reason": "Lead marketplace"
+        },
+        {
+          "text": "nerdwallet",
+          "match": "BROAD",
+          "reason": "Publisher comparison"
+        },
+        {
+          "text": "bankrate",
+          "match": "BROAD",
+          "reason": "Publisher rate tables"
+        },
+        {
+          "text": "zillow mortgage",
+          "match": "BROAD",
+          "reason": "Publisher and marketplace"
+        },
+        {
+          "text": "better mortgage",
+          "match": "BROAD",
+          "reason": "Navigational competitor"
+        },
+        {
+          "text": "redfin mortgage",
+          "match": "BROAD",
+          "reason": "Navigational"
+        },
+        {
+          "text": "diy mortgage",
+          "match": "BROAD",
+          "reason": "Do it yourself"
+        },
+        {
+          "text": "scam",
+          "match": "BROAD",
+          "reason": "Complaint intent"
+        },
+        {
+          "text": "lawsuit",
+          "match": "BROAD",
+          "reason": "Complaint intent"
+        },
+        {
+          "text": "complaint",
+          "match": "BROAD",
+          "reason": "Complaint intent"
+        },
+        {
+          "text": "mortgage stocks",
+          "match": "BROAD",
+          "reason": "Investing in lenders"
+        },
+        {
+          "text": "mortgage etf",
+          "match": "BROAD",
+          "reason": "Investing in lenders"
+        },
+        {
+          "text": "mortgage software",
+          "match": "BROAD",
+          "reason": "Vendor software"
+        },
+        {
+          "text": "mortgage crm",
+          "match": "BROAD",
+          "reason": "Vendor software"
+        },
+        {
+          "text": "appraisal jobs",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "underwriter jobs",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "mortgage recruiter",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "work from home mortgage",
+          "match": "BROAD",
+          "reason": "Job ads"
+        },
+        {
+          "text": "current mortgage rates",
+          "match": "BROAD",
+          "reason": "Rate-table shopping; no rate claims in this flight"
+        },
+        {
+          "text": "mortgage rates today",
+          "match": "BROAD",
+          "reason": "Rate-table shopping"
+        },
+        {
+          "text": "apr",
+          "match": "BROAD",
+          "reason": "Rate shopping"
+        },
+        {
+          "text": "interest rate today",
+          "match": "BROAD",
+          "reason": "Rate shopping"
+        },
+        {
+          "text": "refinance rates",
+          "match": "BROAD",
+          "reason": "Refinance rate tables"
+        },
+        {
+          "text": "fha streamline",
+          "match": "BROAD",
+          "reason": "FHA refinance"
+        },
+        {
+          "text": "203k",
+          "match": "BROAD",
+          "reason": "Renovation purchase program, not this package"
+        },
+        {
+          "text": "manufactured home loan",
+          "match": "BROAD",
+          "reason": "Not a site program for this flight"
+        },
+        {
+          "text": "mobile home loan",
+          "match": "BROAD",
+          "reason": "Not a site program for this flight"
+        },
+        {
+          "text": "condo hotel",
+          "match": "BROAD",
+          "reason": "Ineligible project type"
+        },
+        {
+          "text": "foreign national loan",
+          "match": "BROAD",
+          "reason": "Not this flight"
+        },
+        {
+          "text": "itin loan",
+          "match": "BROAD",
+          "reason": "Not this flight"
+        },
+        {
+          "text": "free mortgage",
+          "match": "BROAD",
+          "reason": "Unqualified free offer"
+        },
+        {
+          "text": "mortgage news",
+          "match": "BROAD",
+          "reason": "News"
+        },
+        {
+          "text": "mortgage blog",
+          "match": "BROAD",
+          "reason": "Informational"
+        },
+        {
+          "text": "bbb complaint",
+          "match": "BROAD",
+          "reason": "Reputation research"
+        },
+        {
+          "text": "mortgage class",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "mortgage degree",
+          "match": "BROAD",
+          "reason": "Education"
+        },
+        {
+          "text": "processor jobs",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "originator jobs",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "staffing agency",
+          "match": "BROAD",
+          "reason": "Hiring"
+        },
+        {
+          "text": "credit score calculator",
+          "match": "BROAD",
+          "reason": "Tool"
+        },
+        {
+          "text": "fico score",
+          "match": "BROAD",
+          "reason": "Score research, not an application"
+        },
+        {
+          "text": "grant money",
+          "match": "BROAD",
+          "reason": "Grants, not a loan application"
+        },
+        {
+          "text": "mortgage insurance calculator",
+          "match": "BROAD",
+          "reason": "Tool"
+        },
+        {
+          "text": "payment calculator",
+          "match": "BROAD",
+          "reason": "Tool"
+        },
+        {
+          "text": "biweekly mortgage",
+          "match": "BROAD",
+          "reason": "Payment hack content"
+        },
+        {
+          "text": "extra payment calculator",
+          "match": "BROAD",
+          "reason": "Tool"
+        },
+        {
+          "text": "mortgage formula",
+          "match": "BROAD",
+          "reason": "Informational"
+        }
+      ],
+      "theme_note": "Investor themes are the investor half of keywords.json pmax_search_themes, remaining investor keyword texts, non-question investor serp_notes.related, then shared broker and pre-approval themes from the same pmax_search_themes list to reach 50."
+    }
+  ],
+  "assets": {
+    "callouts": [
+      {
+        "text": "Brokers Are Better"
+      },
+      {
+        "text": "50+ Lender Options"
+      },
+      {
+        "text": "Lending Since 1999"
+      },
+      {
+        "text": "In-House Processing"
+      },
+      {
+        "text": "FHA and Conventional"
+      },
+      {
+        "text": "DSCR Investor Loans"
+      },
+      {
+        "text": "Fix and Flip Loans"
+      },
+      {
+        "text": "Get Pre-Qualified"
+      },
+      {
+        "text": "Equal Housing Lender"
+      }
+    ],
+    "structured_snippets": [
+      {
+        "header": "Service catalog",
+        "values": [
+          "FHA Loans",
+          "Conventional Loans",
+          "DSCR Loans",
+          "Fix and Flip",
+          "Construction Loans",
+          "Bank Statement"
+        ]
+      }
+    ],
+    "sitelinks": [
+      {
+        "link_text": "Get Pre-Qualified",
+        "description1": "Start a pre-qualification",
+        "description2": "Broker reviews your options",
+        "url": "https://dreamhousemortgages.com/apply-now/"
+      },
+      {
+        "link_text": "FHA Home Loans",
+        "description1": "Lower down payment options",
+        "description2": "See how FHA can qualify",
+        "url": "https://dreamhousemortgages.com/loan-programs/fha-loans/"
+      },
+      {
+        "link_text": "Conventional Loans",
+        "description1": "For stronger credit files",
+        "description2": "Purchase loan overview",
+        "url": "https://dreamhousemortgages.com/loan-programs/conventional-loans/"
+      },
+      {
+        "link_text": "DSCR Investor Loans",
+        "description1": "Qualify from rental income",
+        "description2": "Not from a W-2 alone",
+        "url": "https://dreamhousemortgages.com/loan-programs/dscr-loans-for-investors/"
+      },
+      {
+        "link_text": "Fix and Flip Loans",
+        "description1": "Buy, renovate, and sell",
+        "description2": "Investor financing options",
+        "url": "https://dreamhousemortgages.com/loan-programs/fix-flip-loans/"
+      },
+      {
+        "link_text": "Construction Loans",
+        "description1": "Build or major renovation",
+        "description2": "New construction financing",
+        "url": "https://dreamhousemortgages.com/loan-programs/construction-loans/"
+      },
+      {
+        "link_text": "Bank Statement Loans",
+        "description1": "For self-employed income",
+        "description2": "Deposits, not tax returns",
+        "url": "https://dreamhousemortgages.com/loan-programs/bank-statement-loans/"
+      }
+    ]
+  }
+}

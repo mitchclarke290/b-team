@@ -1,0 +1,90 @@
+{
+  "client_slug": "auto-image",
+  "flight_slug": "remote-start",
+  "currency": "USD",
+  "budget_source": "packet.campaign_architecture",
+  "budget_range_raw": "$40/day per campaign across 10 campaigns ($400/day total, ~$12,000/month)",
+  "tiers": [
+    {
+      "tier": "Good",
+      "name": "Good",
+      "ad_spend": 12000,
+      "suggested_ad_spend": "$12,000/mo",
+      "estimated_cpc": 4.35,
+      "estimated_clicks": 2758.6,
+      "estimated_conversions": 427.9,
+      "daily_total": 400.0,
+      "campaign_breakdown": {
+        "campaigns_count": 10,
+        "daily_per_campaign": 40.0,
+        "monthly_per_campaign": 1200.0,
+        "locations": [
+          "Egg Harbor City",
+          "Sea Girt",
+          "Tinton Falls",
+          "Brick Township",
+          "East Brunswick"
+        ],
+        "platforms": [
+          "Google PMax",
+          "Meta Leads"
+        ]
+      }
+    },
+    {
+      "tier": "Better",
+      "name": "Better",
+      "ad_spend": 18000,
+      "suggested_ad_spend": "$18,000/mo",
+      "estimated_cpc": 4.35,
+      "estimated_clicks": 4137.9,
+      "estimated_conversions": 641.8,
+      "daily_total": 600.0,
+      "campaign_breakdown": {
+        "campaigns_count": 10,
+        "daily_per_campaign": 60.0,
+        "monthly_per_campaign": 1800.0,
+        "locations": [
+          "Egg Harbor City",
+          "Sea Girt",
+          "Tinton Falls",
+          "Brick Township",
+          "East Brunswick"
+        ],
+        "platforms": [
+          "Google PMax",
+          "Meta Leads"
+        ]
+      }
+    },
+    {
+      "tier": "Best",
+      "name": "Best",
+      "ad_spend": 24000,
+      "suggested_ad_spend": "$24,000/mo",
+      "estimated_cpc": 4.35,
+      "estimated_clicks": 5517.2,
+      "estimated_conversions": 855.7,
+      "daily_total": 800.0,
+      "campaign_breakdown": {
+        "campaigns_count": 10,
+        "daily_per_campaign": 80.0,
+        "monthly_per_campaign": 2400.0,
+        "locations": [
+          "Egg Harbor City",
+          "Sea Girt",
+          "Tinton Falls",
+          "Brick Township",
+          "East Brunswick"
+        ],
+        "platforms": [
+          "Google PMax",
+          "Meta Leads"
+        ]
+      }
+    }
+  ],
+  "benchmark_citations": [
+    "WordStream 2026 US Automotive Repair, Service & Parts benchmark: CPC $4.35, CVR 15.51%"
+  ]
+}

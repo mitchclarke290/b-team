@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/xgsc/CLIENT_MEMORY.md

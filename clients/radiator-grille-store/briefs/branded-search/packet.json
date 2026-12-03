@@ -1,0 +1,25 @@
+{
+  "slug": "branded-search",
+  "client_name": "Radiator Grille Store",
+  "client_slug": "radiator-grille-store",
+  "flight_slug": "branded-search",
+  "campaign_goal": "Purchases / eCommerce conversions. Capture high-intent branded search traffic, protect brand terms, and siphon branded queries away from generic and PMax campaigns.",
+  "website_urls": [
+    "https://www.radiatorgrillstore.com/"
+  ],
+  "landing_page_url": "https://www.radiatorgrillstore.com/",
+  "platforms": [
+    "google_search"
+  ],
+  "campaign_brief_url": "https://docs.google.com/document/d/1AOYRJ3bwM0glT2dwhtd2tL9p3bYn9fQsyfv6E0S7eqQ/edit",
+  "budget_range": {
+    "currency": "USD",
+    "period": "daily",
+    "daily": 25.0,
+    "monthly": 750.0,
+    "label": "$25/day (~$750/month base; Good $750/mo, Better $1,125/mo, Best $1,500/mo)"
+  },
+  "offer": "Direct OEM-fit protective radiator and air intake mesh grilles. Prevent costly radiator & condenser damage from rocks and debris. Easy DIY install with no bumper removal on most models.",
+  "call_to_action": "Shop Now / Protect Your Radiators",
+  "notes": "Branded search campaign only. Focus on brand protection, direct navigational searches, and model-specific branded queries (RGS Porsche grilles, Radiator Grille Store Corvette, etc.)."
+}

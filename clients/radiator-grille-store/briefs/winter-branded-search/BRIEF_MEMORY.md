@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/radiator-grille-store/briefs/winter-branded-search/BRIEF_MEMORY.md

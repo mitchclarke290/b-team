@@ -1,0 +1,85 @@
+{
+  "client_slug": "slice-marketing",
+  "flight_slug": "flight-1",
+  "currency": "USD",
+  "budget_source": "packet.budget_range",
+  "budget_range_raw": "Total Budget: $5-10k/month",
+  "tiers": [
+    {
+      "tier": "Good",
+      "ad_spend": 5000,
+      "estimated_cpc": 3.97,
+      "estimated_clicks": 1259.4,
+      "estimated_conversions": 98.4,
+      "estimated_cpl": 50.81,
+      "split": {
+        "google_search": {
+          "spend": 2500,
+          "cpc": 5.41,
+          "clicks": 462.1,
+          "cvr": 0.0741,
+          "conversions": 34.2
+        },
+        "meta": {
+          "spend": 2500,
+          "cpc": 2.52,
+          "clicks": 992.1,
+          "cvr": 0.0822,
+          "conversions": 81.6
+        }
+      }
+    },
+    {
+      "tier": "Better",
+      "ad_spend": 7500,
+      "estimated_cpc": 3.97,
+      "estimated_clicks": 1889.2,
+      "estimated_conversions": 147.6,
+      "estimated_cpl": 50.81,
+      "split": {
+        "google_search": {
+          "spend": 3750,
+          "cpc": 5.41,
+          "clicks": 693.2,
+          "cvr": 0.0741,
+          "conversions": 51.4
+        },
+        "meta": {
+          "spend": 3750,
+          "cpc": 2.52,
+          "clicks": 1488.1,
+          "cvr": 0.0822,
+          "conversions": 122.3
+        }
+      }
+    },
+    {
+      "tier": "Best",
+      "ad_spend": 10000,
+      "estimated_cpc": 3.97,
+      "estimated_clicks": 2518.9,
+      "estimated_conversions": 196.8,
+      "estimated_cpl": 50.81,
+      "split": {
+        "google_search": {
+          "spend": 5000,
+          "cpc": 5.41,
+          "clicks": 924.2,
+          "cvr": 0.0741,
+          "conversions": 68.5
+        },
+        "meta": {
+          "spend": 5000,
+          "cpc": 2.52,
+          "clicks": 1984.1,
+          "cvr": 0.0822,
+          "conversions": 163.1
+        }
+      }
+    }
+  ],
+  "benchmark_citations": [
+    "WordStream 2026 US B2B Google Search median CPC $5.41, CVR 7.41%",
+    "WordStream 2026 US B2B Meta Ads median CPC $2.52, CVR 8.22%"
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "client_slug": "back9-golf",
+  "flight_slug": "pmax-dec-2026",
+  "geo_needs_confirmation": true,
+  "special_ad_category": "NONE",
+  "client_description": "People in or near Toms River who are interested in golf and in a place to book a corporate or group event. Include golfers who want to book swing time without joining, people ready to become members, and hosts planning a company outing, birthday, or other group event at Back 9 Golf. The studio welcomes every skill level, including players bringing friends or family.",
+  "client_description_table": {
+    "age_range": [
+      "18 and older"
+    ],
+    "gender": [
+      "All"
+    ],
+    "income": [],
+    "geo_targets": [
+      "15-mile radius around 931 Fischer Blvd 10a, Toms River, NJ 08753"
+    ],
+    "interests_behaviors": [
+      "Golf",
+      "Booking a bay or joining a membership",
+      "Corporate and group event space",
+      "Every skill level, including friends and family"
+    ],
+    "exclusions": [
+      "Excluded service area (list pending)"
+    ],
+    "notes": [
+      "Public tee times start at $55/hour and do not require a membership. Members get 24/7 access.",
+      "Birdie is the popular membership.",
+      "Company outings, birthdays, and other group events are requested on the host-event form.",
+      "The simulators include kids' games for groups that bring family.",
+      "Studio: 931 Fischer Blvd 10a, Toms River, NJ 08753. (732) 479-2582."
+    ]
+  },
+  "audience_packages": [
+    {
+      "name": "Toms River Golfers",
+      "rationale": "Primary package for one Performance Max campaign. Public tee times and memberships are the same local golfer at two steps of commitment. Bookings and memberships are the landing pages. Feature Birdie and the $55/hour door."
+    },
+    {
+      "name": "Event Hosts",
+      "rationale": "Secondary asset group in the same Performance Max budget. Company outings, birthdays, and the corporate membership share the host-event form. It learns inside the primary budget rather than as a second campaign."
+    }
+  ],
+  "shared": {
+    "status": "ok",
+    "geo_targets": [
+      "15-mile radius around 931 Fischer Blvd 10a, Toms River, NJ 08753"
+    ],
+    "audiences": [
+      {
+        "name": "Toms River Golfers",
+        "age_range": [
+          "18 and older"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [],
+        "geo_targets": [
+          "15-mile radius around 931 Fischer Blvd 10a, Toms River, NJ 08753"
+        ],
+        "interests_behaviors": [
+          "Golf",
+          "Booking a bay or joining a membership",
+          "Every skill level, including friends and family"
+        ],
+        "custom_audiences": [
+          "Website visitors",
+          "Bookings and membership page visitors",
+          "Video viewers"
+        ],
+        "exclusions": [
+          "Excluded service area (list pending)"
+        ]
+      },
+      {
+        "name": "Event Hosts",
+        "age_range": [
+          "18 and older"
+        ],
+        "gender": [
+          "All"
+        ],
+        "income": [],
+        "geo_targets": [
+          "15-mile radius around 931 Fischer Blvd 10a, Toms River, NJ 08753"
+        ],
+        "interests_behaviors": [
+          "Corporate and group event space",
+          "Company outings, birthdays, and other group events"
+        ],
+        "custom_audiences": [
+          "Website visitors",
+          "Host-event and corporate membership page visitors",
+          "Video viewers"
+        ],
+        "exclusions": [
+          "Excluded service area (list pending)"
+        ]
+      }
+    ]
+  },
+  "google": {
+    "status": "ok",
+    "do_not_mutate_live_campaigns": true,
+    "customer_id": "1079528188",
+    "login_mcc": "5671434588",
+    "campaign_types": {
+      "search": false,
+      "pmax": true,
+      "dgen": false,
+      "youtube": false
+    },
+    "pmax": {
+      "status": "ok",
+      "note": "One Performance Max campaign. Toms River Golfers | Bay and Membership is the primary asset group. Event Hosts | Group Events is the second asset group in the same budget. Audience signals are guidance, not a hard cap. Location mode is presence. The 15-mile radius is still unconfirmed. This file does not change the existing Indoor Golf Simulator campaign on CID 1079528188.",
+      "asset_groups": [
+        {
+          "name": "Toms River Golfers | Bay and Membership",
+          "audience": "Toms River Golfers",
+          "landing_pages": [
+            "https://thebackninegolf.com/local/toms-river-nj/bookings/",
+            "https://thebackninegolf.com/local/toms-river-nj/memberships/"
+          ]
+        },
+        {
+          "name": "Event Hosts | Group Events",
+          "audience": "Event Hosts",
+          "landing_pages": [
+            "https://thebackninegolf.com/local/toms-river-nj/forms/host-event/"
+          ]
+        }
+      ]
+    },
+    "search": {
+      "status": "skipped",
+      "reason": "This flight is Performance Max only."
+    },
+    "dgen": {
+      "status": "skipped",
+      "reason": "Not on this flight."
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "Not on this flight."
+    },
+    "audiences": [
+      {
+        "name": "Toms River Golfers",
+        "packages": [
+          "Toms River Golfers"
+        ],
+        "campaign_types": [
+          "pmax"
+        ],
+        "asset_group": "Toms River Golfers | Bay and Membership",
+        "age_range": [
+          {
+            "id": "AGE_RANGE_18_24",
+            "label": "18\u201324"
+          },
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55\u201364"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          },
+          {
+            "id": "AGE_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [],
+        "parental_status": [],
+        "geo_targets": [
+          "15-mile radius around 931 Fischer Blvd 10a, Toms River, NJ 08753"
+        ],
+        "location": {
+          "mode": "radius",
+          "radius_miles": 15,
+          "address": "931 Fischer Blvd 10a, Toms River, NJ 08753",
+          "presence": "PRESENCE",
+          "geo_needs_confirmation": true
+        },
+        "custom_audiences": [
+          {
+            "type": "website_visitors",
+            "label": "Website visitors"
+          },
+          {
+            "type": "website_visitors",
+            "label": "Bookings and membership page visitors"
+          },
+          {
+            "type": "video_viewers",
+            "label": "Video viewers"
+          }
+        ],
+        "interests_behaviors": [
+          {
+            "id": "in_market/sports_fitness/golf_equipment",
+            "label": "Golf Equipment"
+          },
+          {
+            "id": "affinity/sports_fitness/sports_fans_etc",
+            "label": "Sports Fans (etc.)"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/outdoor_enthusiasts",
+            "label": "Outdoor Enthusiasts"
+          },
+          {
+            "id": "affinity/sports_fitness/health_fitness_buffs",
+            "label": "Health & Fitness Buffs"
+          },
+          {
+            "id": "affinity/technology/technophiles",
+            "label": "Technophiles"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/family-focused",
+            "label": "Family-Focused"
+          }
+        ],
+        "exclusions": [
+          "Excluded service area (list pending)"
+        ],
+        "suggestions_not_in_catalog": [
+          "No catalog row is named Golf, Indoor Golf, or Golf Simulator. The signal uses Golf Equipment, Sports Fans (etc.), Outdoor Enthusiasts, Health & Fitness Buffs, Technophiles, and Family-Focused."
+        ],
+        "search_history_seed": [
+          "indoor golf simulator near me",
+          "golf simulator near me",
+          "indoor golf near me",
+          "virtual golf near me",
+          "indoor golf toms river",
+          "golf simulator toms river nj",
+          "indoor golf simulator toms river",
+          "book indoor golf bay",
+          "golf simulator bay rental",
+          "indoor golf hourly rate",
+          "golf simulator membership near me",
+          "24/7 golf simulator",
+          "golf simulator open late",
+          "indoor golf in winter",
+          "play golf indoors near me",
+          "full swing golf simulator",
+          "indoor golf for beginners",
+          "indoor golf practice near me",
+          "simulator golf ocean county",
+          "indoor golf brick nj",
+          "golf simulator point pleasant",
+          "indoor golf manasquan",
+          "golf simulator lacey nj",
+          "indoor 18 holes near me",
+          "golf simulator with friends",
+          "golf simulator punch card",
+          "member access golf simulator",
+          "golf league indoor new jersey",
+          "best indoor golf near me",
+          "golf course simulator near me",
+          "indoor virtual golf bay",
+          "golf kings toms river",
+          "golf kings nj rates",
+          "beach golf point pleasant",
+          "fore seasons golf studio",
+          "coast golf club manasquan",
+          "playgolf msk manalapan",
+          "the 10th hole ocean township",
+          "swing lab golf farmingdale",
+          "golfcave eatontown membership",
+          "x-golf near me",
+          "five iron golf alternative",
+          "topgolf alternative indoor bay",
+          "trackman bay near me",
+          "skytrak studio near me",
+          "uneekor golf simulator studio",
+          "play pebble beach on a simulator",
+          "indoor golf after work",
+          "golf simulator sunday hours",
+          "book a simulator tee time",
+          "public indoor golf no membership",
+          "golf simulator fischer boulevard",
+          "back nine golf alternative toms river",
+          "indoor golf south toms river",
+          "golf simulator howell nj"
+        ],
+        "browsing_history_seed": [
+          "https://foreseasonsgolfstudio.com/",
+          "https://coastgolfclub.com/",
+          "https://takeagimme.com/nj/venues/coast-golf-club-manasquan/",
+          "https://playgolfmsk.com/",
+          "https://takeagimme.com/nj/venues/playgolf-msk-manalapan/",
+          "https://www.beachgolfnj.com/",
+          "https://takeagimme.com/nj/venues/3g-golf-point-pleasant-beach/",
+          "https://www.the10thhole.com/",
+          "https://takeagimme.com/nj/venues/the-10th-hole-ocean-township/",
+          "https://www.swinglabgc.com/",
+          "https://takeagimme.com/nj/venues/swing-lab-golf-club-farmingdale/",
+          "https://golfkingsnj.com/",
+          "https://golfkingsnj.com/rates-%26-membership",
+          "https://www.golfcave.com/locations/eatontown",
+          "https://adventurecrossingusa.com/indoor-golf-outings/",
+          "https://www.thedomenj.com/topgolf-swing-suites",
+          "https://takeagimme.com/nj/",
+          "https://yardstickgolf.com/location-selection/",
+          "https://www.rggolf.com/blog/unmanned-golf-simulator-business/",
+          "https://www.fullswinggolf.com/",
+          "https://www.trackman.com/",
+          "https://www.skytrakgolf.com/",
+          "https://www.foresightsports.com/",
+          "https://uneekor.com/en-us",
+          "https://www.aboutgolf.com/",
+          "https://www.golfzon.com/",
+          "https://www.xgolf.com/",
+          "https://fiveirongolf.com/",
+          "https://topgolf.com/us/",
+          "https://www.golfpass.com/",
+          "https://www.golfnow.com/",
+          "https://www.pgatour.com/"
+        ]
+      },
+      {
+        "name": "Event Hosts",
+        "packages": [
+          "Event Hosts"
+        ],
+        "campaign_types": [
+          "pmax"
+        ],
+        "asset_group": "Event Hosts | Group Events",
+        "age_range": [
+          {
+            "id": "AGE_RANGE_18_24",
+            "label": "18\u201324"
+          },
+          {
+            "id": "AGE_RANGE_25_34",
+            "label": "25\u201334"
+          },
+          {
+            "id": "AGE_RANGE_35_44",
+            "label": "35\u201344"
+          },
+          {
+            "id": "AGE_RANGE_45_54",
+            "label": "45\u201354"
+          },
+          {
+            "id": "AGE_RANGE_55_64",
+            "label": "55\u201364"
+          },
+          {
+            "id": "AGE_RANGE_65_UP",
+            "label": "65+"
+          },
+          {
+            "id": "AGE_RANGE_UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "gender": [
+          {
+            "id": "MALE",
+            "label": "Male"
+          },
+          {
+            "id": "FEMALE",
+            "label": "Female"
+          },
+          {
+            "id": "UNDETERMINED",
+            "label": "Undetermined"
+          }
+        ],
+        "income": [],
+        "parental_status": [],
+        "geo_targets": [
+          "15-mile radius around 931 Fischer Blvd 10a, Toms River, NJ 08753"
+        ],
+        "location": {
+          "mode": "radius",
+          "radius_miles": 15,
+          "address": "931 Fischer Blvd 10a, Toms River, NJ 08753",
+          "presence": "PRESENCE",
+          "geo_needs_confirmation": true
+        },
+        "custom_audiences": [
+          {
+            "type": "website_visitors",
+            "label": "Website visitors"
+          },
+          {
+            "type": "website_visitors",
+            "label": "Host-event and corporate membership page visitors"
+          },
+          {
+            "type": "video_viewers",
+            "label": "Video viewers"
+          }
+        ],
+        "interests_behaviors": [
+          {
+            "id": "affinity/lifestyles_hobbies/business_professionals",
+            "label": "Business Professionals"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/frequently_attends_live_events",
+            "label": "Frequently Attends Live Events"
+          },
+          {
+            "id": "affinity/news_politics/avid_business_news_readers",
+            "label": "Avid Business News Readers"
+          },
+          {
+            "id": "detailed_demographics/employment_primarily_search_network/company_size_small_employer_1-249_employees",
+            "label": "Company Size: Small Employer (1-249 employees)"
+          },
+          {
+            "id": "detailed_demographics/employment_primarily_search_network/company_size_large_employer_250_employees",
+            "label": "Company Size: Large Employer (250+ employees)"
+          },
+          {
+            "id": "in_market/gifts_occasions/party_supplies",
+            "label": "Party Supplies"
+          },
+          {
+            "id": "in_market/sports_fitness/golf_equipment",
+            "label": "Golf Equipment"
+          },
+          {
+            "id": "affinity/lifestyles_hobbies/family-focused",
+            "label": "Family-Focused"
+          }
+        ],
+        "exclusions": [
+          "Excluded service area (list pending)"
+        ],
+        "suggestions_not_in_catalog": [
+          "No catalog row is named Corporate Events or Company Outings. The signal uses Business Professionals, Frequently Attends Live Events, Avid Business News Readers, small and large employer size, Party Supplies, Golf Equipment, and Family-Focused."
+        ],
+        "search_history_seed": [
+          "corporate golf outing near me",
+          "company golf outing new jersey",
+          "indoor golf party toms river",
+          "golf simulator birthday party",
+          "corporate event space toms river",
+          "team building golf indoor",
+          "company outing ideas ocean county",
+          "golf outing for non golfers",
+          "private golf bay rental",
+          "group golf bay booking",
+          "corporate golf membership",
+          "client entertainment golf nj",
+          "holiday party golf simulator",
+          "office golf outing in winter",
+          "indoor golf tournament booking",
+          "group golf event toms river",
+          "golf simulator bachelor party",
+          "golf party venue new jersey",
+          "sales kickoff golf simulator",
+          "client appreciation golf event",
+          "rent a golf studio for a group",
+          "golf simulator event quote",
+          "after work company golf",
+          "winter company outing nj",
+          "rain plan for a golf outing",
+          "indoor closest to the pin event",
+          "team building toms river",
+          "birthday golf party ocean county",
+          "book a corporate golf bay",
+          "full swing group event",
+          "indoor golf networking event",
+          "holiday client event golf",
+          "office party golf simulator",
+          "golf outing venue ocean county",
+          "company golf day indoor",
+          "private event golf brick nj",
+          "golf outing point pleasant",
+          "adventure crossing golf outing",
+          "the dome jackson golf party",
+          "golf kings private events",
+          "beach golf private events",
+          "swing lab group event",
+          "golfcave group booking",
+          "topgolf outing alternative nj",
+          "x-golf party booking",
+          "five iron golf event",
+          "charity outing indoor golf",
+          "department outing golf simulator",
+          "conference alternative golf bay",
+          "client hospitality golf nj",
+          "birthday party with golf games",
+          "company membership golf simulator",
+          "reserve a bay for eight people",
+          "end of year team event golf",
+          "indoor golf for a mixed group"
+        ],
+        "browsing_history_seed": [
+          "https://adventurecrossingusa.com/indoor-golf-outings/",
+          "https://www.thedomenj.com/topgolf-swing-suites",
+          "https://golfkingsnj.com/",
+          "https://golfkingsnj.com/rates-%26-membership",
+          "https://www.beachgolfnj.com/",
+          "https://www.swinglabgc.com/",
+          "https://www.golfcave.com/locations/eatontown",
+          "https://www.the10thhole.com/",
+          "https://playgolfmsk.com/",
+          "https://foreseasonsgolfstudio.com/",
+          "https://coastgolfclub.com/",
+          "https://takeagimme.com/nj/venues/3g-golf-point-pleasant-beach/",
+          "https://takeagimme.com/nj/venues/swing-lab-golf-club-farmingdale/",
+          "https://takeagimme.com/nj/venues/the-10th-hole-ocean-township/",
+          "https://takeagimme.com/nj/venues/playgolf-msk-manalapan/",
+          "https://takeagimme.com/nj/venues/coast-golf-club-manasquan/",
+          "https://takeagimme.com/nj/",
+          "https://topgolf.com/us/",
+          "https://www.xgolf.com/",
+          "https://fiveirongolf.com/",
+          "https://www.fullswinggolf.com/",
+          "https://www.trackman.com/",
+          "https://www.skytrakgolf.com/",
+          "https://yardstickgolf.com/location-selection/",
+          "https://www.rggolf.com/blog/unmanned-golf-simulator-business/",
+          "https://www.aboutgolf.com/",
+          "https://uneekor.com/en-us",
+          "https://www.foresightsports.com/",
+          "https://golf.com/"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "status": "skipped",
+    "reason": "Google Performance Max only. Meta is not on this flight."
+  },
+  "youtube_content": {
+    "status": "skipped",
+    "topics": [],
+    "placements": [],
+    "video_keywords": [],
+    "nothing_else_found": false,
+    "flag": "YouTube is not on this flight."
+  },
+  "linkedin": {
+    "status": "skipped",
+    "reason": "Not on this flight."
+  },
+  "lsa": {
+    "status": "skipped",
+    "reason": "Not on this flight."
+  },
+  "tiktok": {
+    "status": "skipped",
+    "reason": "Not on this flight."
+  }
+}

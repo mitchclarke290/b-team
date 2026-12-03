@@ -5,7 +5,7 @@ description: Paste-ready RSA, Google assets/extensions, and keyword lists copied
 
 # Build search assets
 
-Read packet + research.json + `keywords.json` + `BRIEF_MEMORY.md` (under `clients/<client-slug>/briefs/<flight-slug>/` or `briefs/<slug>/`, keywords required when Search or PMax is on). Consult `clients/<client-slug>/CLIENT_MEMORY.md` as well. Write `search.json` in the active brief directory.
+Read packet + research.json + `keywords.json` (keywords required when Search or PMax is on) + `~/.openclaw/workspaces/clients/<client-slug>/briefs/<flight-slug>/BRIEF_MEMORY.md` and `~/.openclaw/workspaces/clients/<client-slug>/CLIENT_MEMORY.md`. Write `search.json` in the active brief directory.
 
 ## Keywords come from the keywords specialist
 

@@ -1,0 +1,109 @@
+{
+  "client_slug": "radiator-grille-store",
+  "flight_slug": "winter-branded-search",
+  "cta_label": "Protect Your Ride",
+  "audience_packages": [
+    "High-Intent Branded Searchers"
+  ],
+  "landing_page_notes": "Primary conversion URL: https://www.radiatorgrillstore.com/ (Official Store & Category Navigation). Sitelinks route to dedicated model fitment hubs for Porsche (https://www.radiatorgrillstore.com/porsche), Corvette C8 (https://www.radiatorgrillstore.com/2020-chevy-corvette), BMW M (https://www.radiatorgrillstore.com/bmw), and DIY Installation Guides (https://www.radiatorgrillstore.com/installation-guides).",
+  "mads": {
+    "status": "skipped",
+    "reason": "Meta is not on this flight."
+  },
+  "fixed": {
+    "status": "skipped",
+    "reason": "LinkedIn/TikTok Fixed Ad Copy is not on this flight."
+  },
+  "gads": {
+    "search": {
+      "status": "ok",
+      "campaign_name": "Search | Brand | Radiator Grille Store",
+      "ad_groups": [
+        {
+          "name": "High-Intent Branded Searchers | Brand & Fitments",
+          "audience": "High-Intent Branded Searchers",
+          "theme": "Brand & Fitments",
+          "unit_heading": "GAds | Search | Brand & Fitments",
+          "live_doc_tab": "GAds | Search | Brand & Fitments",
+          "landing_page": "https://www.radiatorgrillstore.com/",
+          "headlines": [
+            "{KeyWord:Radiator Grille Store}",
+            "Radiator Grille Store\u00ae",
+            "Official Radiator Grille Store",
+            "Prevent $1,600+ Repair Bills",
+            "$139 Grille vs $1,600+ Repair",
+            "Winter Salt Slush Protection",
+            "Shield From Salt & Slush",
+            "Deflect Winter Road Gravel",
+            "No Bumper Removal Required",
+            "Fast 15-Minute DIY Install",
+            "100% Cooling Airflow Safe",
+            "OEM-Style Powder Coated Mesh",
+            "Porsche 911 & 718 Grilles",
+            "Porsche Macan & Cayenne Mesh",
+            "Corvette C8 Radiator Grilles",
+            "Corvette Z06 & E-Ray Screens",
+            "BMW M2 G87 & M5 Grille Mesh",
+            "Lamborghini Huracan Screens",
+            "Mercedes-AMG GT Intake Grilles",
+            "Protect Your Low Radiators"
+          ],
+          "descriptions": [
+            "Shop official Radiator Grille Store mesh screens. Direct fitment and fast US delivery.",
+            "Prevent $1,600+ radiator repairs. Protect vulnerable AC condensers for just $139.",
+            "Shield low front radiators from corrosive winter road salt, icy slush, and flying gravel.",
+            "Fast 15-minute DIY installation with no bumper removal required on most vehicle models.",
+            "Maintain 100% factory cooling airflow with OEM-style black powder-coated aluminum mesh.",
+            "Precision fitments for Porsche 911, 718, Corvette C8, BMW M, AMG GT, and Lamborghini."
+          ]
+        }
+      ]
+    },
+    "dgen": {
+      "status": "skipped",
+      "reason": "Demand Gen is not on this flight."
+    },
+    "pmax": {
+      "status": "skipped",
+      "reason": "Performance Max is not on this flight."
+    }
+  },
+  "youtube": {
+    "status": "skipped",
+    "reason": "YouTube is not on this flight."
+  },
+  "tiktok": {
+    "status": "skipped",
+    "reason": "TikTok is not on this flight."
+  },
+  "linkedin": {
+    "status": "skipped",
+    "reason": "LinkedIn is not on this flight."
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Official Brand Protection vs Catastrophic Repair Avoidance",
+      "description": "In ad group 'High-Intent Branded Searchers | Brand & Fitments' (tab GAds | Search | Brand & Fitments), test control headline 'Official Radiator Grille Store' paired with control description 'Shop official Radiator Grille Store mesh screens. Direct fitment and fast US delivery.' against variant headline '$139 Grille vs $1,600+ Repair' paired with variant description 'Prevent $1,600+ radiator repairs. Protect vulnerable AC condensers for just $139.'. Fixed: landing page (https://www.radiatorgrillstore.com/), keywords, negative keywords, and daily budget ($25/day). Winner picked by highest click-through rate (CTR) and online purchase conversion rate over 14 days.",
+      "control_line": "Official Radiator Grille Store",
+      "variant_line": "$139 Grille vs $1,600+ Repair",
+      "success_metric": "CTR and Purchase Conversion Rate"
+    },
+    {
+      "week": "Week 2",
+      "title": "Winter Salt Defense Hook vs Frictionless DIY Installation",
+      "description": "In ad group 'High-Intent Branded Searchers | Brand & Fitments', retain the winning value hook from Week 0 as primary pin. Test supporting seasonal message angle: control headline 'Winter Salt Slush Protection' paired with description 'Shield low front radiators from corrosive winter road salt, icy slush, and flying gravel.' against variant headline 'No Bumper Removal Required' paired with description 'Fast 15-minute DIY installation with no bumper removal required on most vehicle models.'. Fixed: landing page (https://www.radiatorgrillstore.com/), keyword list, negative keywords, bid strategy, and $25/day budget. Winner picked by highest add-to-cart rate and lowest cost per acquisition (CPA).",
+      "control_line": "Winter Salt Slush Protection",
+      "variant_line": "No Bumper Removal Required",
+      "success_metric": "Add-to-Cart Rate and Cost Per Acquisition (CPA)"
+    },
+    {
+      "week": "Week 4",
+      "title": "OEM Airflow Validation vs Vehicle Fitment Specificity",
+      "description": "In ad group 'High-Intent Branded Searchers | Brand & Fitments', keep winning headlines and descriptions from Weeks 0 and 2 fixed. Test secondary description closing angle: control description 'Maintain 100% factory cooling airflow with OEM-style black powder-coated aluminum mesh.' against variant description 'Precision fitments for Porsche 911, 718, Corvette C8, BMW M, AMG GT, and Lamborghini.'. Fixed: landing page (https://www.radiatorgrillstore.com/), keyword targeting, universal negative list, and $25/day budget. Winner picked by completed transaction volume and overall return on ad spend (ROAS) after 14 days.",
+      "control_line": "Maintain 100% factory cooling airflow with OEM-style black powder-coated aluminum mesh.",
+      "variant_line": "Precision fitments for Porsche 911, 718, Corvette C8, BMW M, AMG GT, and Lamborghini.",
+      "success_metric": "ROAS and Transaction Volume"
+    }
+  ]
+}

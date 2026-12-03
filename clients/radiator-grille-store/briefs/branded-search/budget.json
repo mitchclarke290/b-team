@@ -1,0 +1,45 @@
+{
+  "client_slug": "radiator-grille-store",
+  "flight_slug": "branded-search",
+  "currency": "USD",
+  "budget_source": "packet.budget_range",
+  "benchmark_vertical": "automotive_repair_service_parts",
+  "benchmark_citations": [
+    "WordStream 2026 US Automotive Repair, Service & Parts Benchmark: CPC $4.35, CVR 15.51%"
+  ],
+  "tiers": [
+    {
+      "tier": "Good",
+      "name": "Good",
+      "ad_spend": 750,
+      "suggested_ad_spend": "$750/mo",
+      "estimated_cpc": 4.35,
+      "estimated_clicks": 172.4,
+      "estimated_conversions": 26.7,
+      "daily_budget": 24.66,
+      "notes": "Calculated from WordStream 2026 Automotive benchmark (CPC $4.35, CVR 15.509999999999998%)."
+    },
+    {
+      "tier": "Better",
+      "name": "Better",
+      "ad_spend": 1125,
+      "suggested_ad_spend": "$1,125/mo",
+      "estimated_cpc": 4.35,
+      "estimated_clicks": 258.6,
+      "estimated_conversions": 40.1,
+      "daily_budget": 36.99,
+      "notes": "Calculated from WordStream 2026 Automotive benchmark (CPC $4.35, CVR 15.509999999999998%)."
+    },
+    {
+      "tier": "Best",
+      "name": "Best",
+      "ad_spend": 1500,
+      "suggested_ad_spend": "$1,500/mo",
+      "estimated_cpc": 4.35,
+      "estimated_clicks": 344.8,
+      "estimated_conversions": 53.5,
+      "daily_budget": 49.32,
+      "notes": "Calculated from WordStream 2026 Automotive benchmark (CPC $4.35, CVR 15.509999999999998%)."
+    }
+  ]
+}

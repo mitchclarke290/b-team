@@ -1,0 +1,161 @@
+{
+  "status": "pending",
+  "currency": "USD",
+  "period": "daily",
+  "source_budget": {
+    "label": "$40/day (YouTube Bumper Ads only)",
+    "daily_spend": 40,
+    "tier_rule": "Single-number rule from packet budget_range ($40/day): Good = 80% ($32/day), Better = 100% ($40/day), Best = 125% ($50/day)."
+  },
+  "platform_split": [
+    {
+      "platform": "youtube",
+      "ad_format": "6-second Bumper Ads (non-skippable, Target CPM)",
+      "audience_package": "Local European Auto Service & Maintenance",
+      "share": 0.65
+    },
+    {
+      "platform": "youtube",
+      "ad_format": "6-second Bumper Ads (non-skippable, Target CPM)",
+      "audience_package": "Audi & Porsche Performance Enthusiasts",
+      "share": 0.35
+    }
+  ],
+  "account_history_note": "CID 7878236166 has no historical YouTube or Video campaigns. Historical performance is limited to Local Services Ads ($2.15 avg CPC, $137.79 avg CPM, 99 conversions) and Search ($10.02 avg CPC, $569.66 avg CPM, 4.12 conversions), which are not valid proxies for 6-second non-skippable YouTube Bumper Ads.",
+  "missing_benchmarks": [
+    {
+      "id": "youtube_bumpers/automotive_repair_service_parts/2026",
+      "platform": "youtube_bumpers",
+      "vertical": "automotive_repair_service_parts",
+      "needed_fields": [
+        "cpm",
+        "ctr",
+        "cpc",
+        "cvr"
+      ],
+      "reason": "benchmarks/cpc-cvr.json currently contains only google_search and meta_leads rows; no YouTube, YouTube Bumper, or Video CPM/CPV/CPC/CVR rows exist."
+    }
+  ],
+  "questions": [
+    "Should we add a YouTube Bumper Ads benchmark row (Target CPM, directional CTR/CPC, and CVR) to benchmarks/cpc-cvr.json, or leave Estimated CPC / Clicks / Conversions blank on the Doc Budget Breakdown since Bumpers are a 6-second non-skippable Target CPM awareness format?",
+    "Confirm whether estimated impressions/reach should be tracked separately once Target CPM is set in Google Ads."
+  ],
+  "tiers": [
+    {
+      "name": "Good",
+      "suggested_ad_spend": 32,
+      "daily_spend_display": "$32/day",
+      "estimated_cpc": null,
+      "estimated_clicks": null,
+      "estimated_conversions": null,
+      "benchmark_ref": "pending: no youtube_bumpers row in benchmarks/cpc-cvr.json; no YouTube history on CID 7878236166",
+      "lines": [
+        {
+          "platform": "youtube",
+          "ad_format": "6-second Bumper Ads",
+          "audience_package": "Local European Auto Service & Maintenance",
+          "spend_share": 0.65,
+          "daily_spend": 20.8,
+          "cpc": null,
+          "cvr": null,
+          "clicks": null,
+          "conversions": null,
+          "formula": "daily_spend = 40 * 0.80 * 0.65 = 20.80; clicks = daily_spend / cpc (pending benchmark); conversions = clicks * cvr (pending benchmark)",
+          "benchmark_ref": "pending: youtube_bumpers/automotive_repair_service_parts/2026"
+        },
+        {
+          "platform": "youtube",
+          "ad_format": "6-second Bumper Ads",
+          "audience_package": "Audi & Porsche Performance Enthusiasts",
+          "spend_share": 0.35,
+          "daily_spend": 11.2,
+          "cpc": null,
+          "cvr": null,
+          "clicks": null,
+          "conversions": null,
+          "formula": "daily_spend = 40 * 0.80 * 0.35 = 11.20; clicks = daily_spend / cpc (pending benchmark); conversions = clicks * cvr (pending benchmark)",
+          "benchmark_ref": "pending: youtube_bumpers/automotive_repair_service_parts/2026"
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "suggested_ad_spend": 40,
+      "daily_spend_display": "$40/day",
+      "estimated_cpc": null,
+      "estimated_clicks": null,
+      "estimated_conversions": null,
+      "benchmark_ref": "pending: no youtube_bumpers row in benchmarks/cpc-cvr.json; no YouTube history on CID 7878236166",
+      "lines": [
+        {
+          "platform": "youtube",
+          "ad_format": "6-second Bumper Ads",
+          "audience_package": "Local European Auto Service & Maintenance",
+          "spend_share": 0.65,
+          "daily_spend": 26,
+          "cpc": null,
+          "cvr": null,
+          "clicks": null,
+          "conversions": null,
+          "formula": "daily_spend = 40 * 1.00 * 0.65 = 26.00; clicks = daily_spend / cpc (pending benchmark); conversions = clicks * cvr (pending benchmark)",
+          "benchmark_ref": "pending: youtube_bumpers/automotive_repair_service_parts/2026"
+        },
+        {
+          "platform": "youtube",
+          "ad_format": "6-second Bumper Ads",
+          "audience_package": "Audi & Porsche Performance Enthusiasts",
+          "spend_share": 0.35,
+          "daily_spend": 14,
+          "cpc": null,
+          "cvr": null,
+          "clicks": null,
+          "conversions": null,
+          "formula": "daily_spend = 40 * 1.00 * 0.35 = 14.00; clicks = daily_spend / cpc (pending benchmark); conversions = clicks * cvr (pending benchmark)",
+          "benchmark_ref": "pending: youtube_bumpers/automotive_repair_service_parts/2026"
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "suggested_ad_spend": 50,
+      "daily_spend_display": "$50/day",
+      "estimated_cpc": null,
+      "estimated_clicks": null,
+      "estimated_conversions": null,
+      "benchmark_ref": "pending: no youtube_bumpers row in benchmarks/cpc-cvr.json; no YouTube history on CID 7878236166",
+      "lines": [
+        {
+          "platform": "youtube",
+          "ad_format": "6-second Bumper Ads",
+          "audience_package": "Local European Auto Service & Maintenance",
+          "spend_share": 0.65,
+          "daily_spend": 32.5,
+          "cpc": null,
+          "cvr": null,
+          "clicks": null,
+          "conversions": null,
+          "formula": "daily_spend = 40 * 1.25 * 0.65 = 32.50; clicks = daily_spend / cpc (pending benchmark); conversions = clicks * cvr (pending benchmark)",
+          "benchmark_ref": "pending: youtube_bumpers/automotive_repair_service_parts/2026"
+        },
+        {
+          "platform": "youtube",
+          "ad_format": "6-second Bumper Ads",
+          "audience_package": "Audi & Porsche Performance Enthusiasts",
+          "spend_share": 0.35,
+          "daily_spend": 17.5,
+          "cpc": null,
+          "cvr": null,
+          "clicks": null,
+          "conversions": null,
+          "formula": "daily_spend = 40 * 1.25 * 0.35 = 17.50; clicks = daily_spend / cpc (pending benchmark); conversions = clicks * cvr (pending benchmark)",
+          "benchmark_ref": "pending: youtube_bumpers/automotive_repair_service_parts/2026"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Single-number budget ($40/day from packet budget_range) uses the 80% / 100% / 125% tier rule: Good = $32/day, Better = $40/day, Best = $50/day.",
+    "Spend split across audience packages per CX notes: 65% Local European Auto Service & Maintenance ($26/day at Better tier) and 35% Audi & Porsche Performance Enthusiasts ($14/day at Better tier).",
+    "Status is pending because benchmarks/cpc-cvr.json has no YouTube or YouTube Bumper CPM/CPV/CPC/CVR rows, and CID 7878236166 has no prior YouTube campaign history (only LSA $2.15 CPC and Search $10.02 CPC). Per plan-budget law, CPC/clicks/conversions are left blank rather than invented."
+  ]
+}

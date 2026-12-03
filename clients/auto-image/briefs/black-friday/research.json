@@ -1,0 +1,357 @@
+{
+  "crawled_at": "2026-11-18",
+  "vertical": "automotive customization and protection installation",
+  "benchmark_vertical": "automotive_repair_service_parts",
+  "benchmark_vertical_note": "Closest row in benchmarks/cpc-cvr.json is automotive_repair_service_parts (Automotive — Repair, Service & Parts). This flight is aftermarket installation of remote start, paint protection film, ceramic window tint, car audio, and truck accessories, not mechanical repair or a vehicle sale.",
+  "offer": "Black Friday install deals at all five Auto Image shops, Monday November 23 through Friday November 27, 2026. Shops are closed Thursday November 26. Pay in full by Friday November 27 to lock the price; the install can be scheduled any time after. Offers are not combinable. Remote start is $299 installed on most vehicles, and some vehicles need extra parts at additional cost. Paint protection film is $500 off full body or $200 off front end, off regular price. Ceramic window tint is 20% off the regular ceramic tint price. Car audio is 10% off parts and installation. Car and truck accessories are 10% off parts and installation. These prices are the confirmed creative and packet offers. They are not published on autoimage.com.",
+  "offer_source_note": "Deal amounts, dates, the pay-by-November-27 rule, and the Thanksgiving closure come from clients/auto-image/briefs/black-friday/packet.json and BRIEF_MEMORY.md, which record the Drive creative carousel. The live service pages do not show this sale.",
+  "flight_budget_note": "Mitchell confirmed $300/day for one Performance Max campaign. The packet also lists a $240/$300/$360 daily Good/Better/Best range and a 10-day flight. Ten days at $300/day is about $3,000 in-flight. The $9,000 monthly figure is 30-day pacing, not the length of this sale.",
+  "icp": "People who already own a car or truck in central and south New Jersey and will drive to Brick, East Brunswick, Sea Girt, Tinton Falls, or Egg Harbor City for a professionally installed upgrade. The short flight mixes winter-comfort buyers (remote start), owners protecting newer paint from chips and road salt (PPF, and ceramic tint for heat, UV, and glare), and holiday shoppers upgrading audio or truck accessories. They need a quote, because vehicle-specific parts change the remote-start price and the film and tint discounts are off regular price.",
+  "geo_from_site": "Five New Jersey shops are on the location index and contact page. East Brunswick: 437 NJ-18, East Brunswick, NJ 08816, (732) 254-2727, Middlesex and Somerset. Brick Township: 10 Chambers Bridge Rd, Brick Township, NJ 08723, (732) 920-0606, Ocean County. Sea Girt: 519 Washington Blvd, Sea Girt, NJ 08750, (732) 449-0931, Monmouth County. Tinton Falls: 101 Stavbro Ln Suite A, Tinton Falls, NJ 07724, (732) 454-3003, northern and central Monmouth. Egg Harbor City: 831 W White Horse Pike, Egg Harbor City, NJ 08215, (609) 804-9200, Atlantic County. Hours at all five are Monday–Saturday 9:00 AM–6:00 PM, Sunday closed. Each location page names nearby towns with the shop's own drive-time estimates, generally 5–25 minutes. East Brunswick lists New Brunswick (~10), North Brunswick (~15), Old Bridge (~15–20), Franklin Township (~20), Bridgewater (~25), and Hillsborough (~25). Brick lists Point Pleasant, Point Pleasant Beach, and Bay Head (~10), Mantoloking and Toms River (~15), Lakewood (~20), and Manchester Township (~25). Sea Girt lists Manasquan, Spring Lake, and Brielle (~5), Belmar, Wall Township, and Avon-by-the-Sea (~10), and Neptune Township (~15). Tinton Falls lists Eatontown (~5), Red Bank and Ocean Township (~10), Long Branch (~15), and Middletown, Holmdel, and Marlboro (~20). Egg Harbor lists Egg Harbor Township, Galloway, and Absecon (~15), Atlantic City and Northfield (~20), and Brigantine and Somers Point (~25). The homepage hero names Brick, East Brunswick, Sea Girt, and Tinton Falls and does not mention Egg Harbor. The location index headline says four locations while the page lists five. The about page still says East Brunswick and Brick and tells readers to visit one of two locations. Use the five-shop location and contact pages.",
+  "geo_needs_confirmation": false,
+  "recommended_geo_radius": {
+    "center": "Five shop centers already named in the packet: Brick, East Brunswick, Sea Girt, Tinton Falls, and Egg Harbor City",
+    "address": "437 NJ-18, East Brunswick, NJ 08816; 10 Chambers Bridge Rd, Brick Township, NJ 08723; 519 Washington Blvd, Sea Girt, NJ 08750; 101 Stavbro Ln Suite A, Tinton Falls, NJ 07724; 831 W White Horse Pike, Egg Harbor City, NJ 08215",
+    "miles": 15,
+    "rationale": "The packet already sets the buy as Ocean, Monmouth, Middlesex, and Atlantic Counties around the five shops, so this radius is a cross-check, not a replacement geo. Fifteen miles is a rough match for the 15–25 minute towns Auto Image prints on its location pages. East Brunswick's page also names Somerset County towns (Franklin, Bridgewater, Hillsborough) at about 20–25 minutes. Those towns are outside the packet counties. No zip list was built.",
+    "source": "clients/auto-image/briefs/black-friday/packet.json; https://www.autoimage.com/location/; https://www.autoimage.com/east-brunswick/; https://www.autoimage.com/brick-township/; https://www.autoimage.com/sea-girt/; https://www.autoimage.com/tinton-falls/; https://www.autoimage.com/egg-harbor/"
+  },
+  "competitive_radius": {
+    "label": "About a 25-minute drive around each of the five shops, which is the farthest drive time Auto Image prints on its location pages. National franchises and multi-state retailers compete beyond that drive.",
+    "source": "https://www.autoimage.com/east-brunswick/; https://www.autoimage.com/brick-township/; https://www.autoimage.com/sea-girt/; https://www.autoimage.com/tinton-falls/; https://www.autoimage.com/egg-harbor/"
+  },
+  "tone": {
+    "adjectives": [
+      "premium",
+      "practical",
+      "confident",
+      "craft-focused",
+      "local",
+      "straightforward",
+      "comfort-led",
+      "professional"
+    ],
+    "example_phrases": [
+      "Comfort at the Push of a Button",
+      "Invisible Armor for Your Car’s Paint",
+      "Style, Privacy, and Protection—Your Windows, Upgraded"
+    ],
+    "voice_direction": "Client and site tone still win on brand adjectives: premium, protective, confident, and professional, aimed at pride of ownership. This flight's approved creative is plainer and offer-led (a kitchen remote start, film that takes the chips, ceramic tint that rejects heat without going dark, and a pay-by-November-27 rule). Use that plain offer language because Mitchell supplied it. Nearby shops use the same practical register. Daylan's in Sea Girt leads with a clear self-healing layer that takes rock chips, road salt, and bug acid, plus a manufacturer warranty. Elbow Grease in Tinton Falls leads as a premier tint and PPF shop. Shine Pro in Egg Harbor Township leads with customization and a perfectionist finish and also sells remote start. Distinctive Car Toyz leads with a menu of 3M film, audio, and remote start beside used-car sales. Premier Detailing's live Black Friday page leads with limited November slots, a same-day price, and salt and chips, with work redeemable later. Seven Wraps, outside New Jersey, leads with a dollar discount that is larger on full-body film than on a front package, a percent off tint, a deposit, and a book-by deadline. Match practical winter comfort, visible protection, and a real deadline. Do not copy competitor slogans. Do not add fear, 'top choice,' scratch-proof, or an extra discount the creative did not approve.",
+    "sources": [
+      "https://www.autoimage.com/remote-start/",
+      "https://www.autoimage.com/paint-protection-film/",
+      "https://www.autoimage.com/window-tint/",
+      "https://daylansdetailing.com/paint-protection-film/",
+      "https://www.elbowgreasenj.com/",
+      "https://www.shinepronj.com/",
+      "https://distinctivecartoyz.com/",
+      "https://premierdetailingnj.com/black-friday",
+      "https://sevenwraps.com/black-friday-sale/",
+      "CX notes via CLIENT_MEMORY.md and the Black Friday creative in BRIEF_MEMORY.md"
+    ]
+  },
+  "proof_points": [
+    "Homepage: Auto Image has been New Jersey's shop for premium auto and truck accessories since 1987, and the hero names window tint, paint protection, and custom audio. Source: https://www.autoimage.com/",
+    "About page: over 35 years, and the line 'Our Promise: Exceptional quality, lasting relationships, and services that exceed expectations—every time.' The same page still says the trusted name in East Brunswick and Brick and 'one of our two locations.' Source: https://www.autoimage.com/about-us/",
+    "Five shops, addresses, phones, and Monday–Saturday 9:00 AM–6:00 PM hours are on the location and contact pages. Source: https://www.autoimage.com/location/; https://www.autoimage.com/contact-us/",
+    "Remote start page sells 3X Lock factory-fob start, Compustar 1WG18 (pair of one-button remotes, up to 800 feet), Compustar Pro 2WG18 (four-button remotes, up to 3,000 feet, called out for manual transmissions), Compustar Pro R5 with DroneMobile smartphone control, Compustar Pro T13 (waterproof LCD, up to three miles), and Compustar DroneMobile (start, lock, unlock, and trunk on cell service; premium plan adds GPS locating and alerts). Benefits named on the page include starting from home or the office, preconditioning, and defrost. Source: https://www.autoimage.com/remote-start/",
+    "A December 10, 2025 cost article says installed remote start in New Jersey typically runs from $300 to over $450: basic 1-way $300–$350, 2-way $375–$450, smartphone $450+. A kit alone might be $150 before labor and vehicle-specific hardware. Push-to-start is described as needing a bypass module. The Black Friday $299 installed price is below that published basic range and is a sale price, not the everyday page price. Source: https://www.autoimage.com/how-much-does-remote-start-cost-in-new-jersey/",
+    "PPF page packages: partial front (partial hood, partial fenders, full front bumper, mirror caps, headlights), full front (full hood, front fenders, full front bumper, mirror caps, headlights), and full body (hood, roof, trunk, fenders, quarters, both bumpers, doors, rockers, mirror caps, pillars, headlights, described as all painted parts). The page says installations come with a 10-year warranty and that heat makes light scratches fade. An XPEL partner logo image is on the page. The body copy extracted here does not say 'authorized XPEL installer' or name the film brand in a sentence. Source: https://www.autoimage.com/paint-protection-film/",
+    "April 9, 2025 PPF article names New Jersey winter road salt and sand, stone chips, UV, and highway debris as the reason for film, and lists high-impact areas as hood, bumpers, fenders, and mirrors. Source: https://www.autoimage.com/the-benefits-of-paint-protection-film-for-new-jersey-drivers/",
+    "Window tint page sells XPEL Prime CS (up to 99% UV, color-stable carbon, lifetime warranty, Skin Cancer Foundation Seal of Recommendation), XPEL Prime XR (nano-ceramic, up to 88% infrared heat rejection, 5%–70% VLT, lifetime warranty), and XPEL Prime XR Plus (up to 98% infrared heat, up to 64% total solar energy rejected, multilayer nano-ceramic, 'maximum comfort without going darker'). A separate benefit line says temperature decreases by a minimum of 63% and UV protection is 99% regardless of shade. Shades shown for full tint and rear-half packages include 5%, 20%, 35%, and 50%. Source: https://www.autoimage.com/window-tint/",
+    "New Jersey Motor Vehicle Commission: windshield and front side windows may be sunscreened only with a medical exemption, and the vehicle may not be sunscreened until MVC approval. Source: https://www.nj.gov/mvc/drivertopics/sunscreen.htm",
+    "Audio page: Kenwood and Pioneer head units with Apple CarPlay and Android Auto; RDVFL, ZZ2, Beat Sonic, and Grom when the factory head unit stays; Pioneer NDBC-010 backup camera called out as the primary camera; speakers and amplifiers from JL Audio, Audiotech Fischer, and Focal. Source: https://www.autoimage.com/audio-video-solution/",
+    "Truck accessories page: tonneau covers, bed liners, running boards, tubular nerf bars, power steps, lift and lowering kits, bumpers, grille guards, vent shades, and fender flares, with professional installation. A labor warranty is mentioned as an extended warranty on labor, without a term. Source: https://www.autoimage.com/truck-accessories/",
+    "Holiday articles already treat installs as gifts: remote start for a warm cabin, window tint, and truck accessories including bed covers and running boards. Sources: https://www.autoimage.com/holiday-season-gift-guide-auto-image-is-here-for-all-the-gearheads-on-your-list/; https://www.autoimage.com/5-truck-accessories-that-make-great-holiday-gifts/",
+    "On-page remote-start reviews name Khadija (remote start and CarPlay on a 2020 Honda Civic), Johnny M (a remote-starter repair), and Krish V (install in under an hour on a snowy day; the reviewer says they were given a lifetime warranty). Year, review, and client counters render as 0. Source: https://www.autoimage.com/remote-start/"
+  ],
+  "competitors": [
+    {
+      "name": "Daylan's Detailing",
+      "region": "2163 Route 35, Suite B, Sea Girt, NJ 08750, and 2608 Route 37 East, Toms River, NJ 08753. The Sea Girt studio is in the same town as Auto Image Sea Girt. Phone (732) 320-7367.",
+      "size": "smaller",
+      "focus": "Two-studio protection shop. PPF page leads with certified film, a self-healing layer, rock chips, road salt, and bug acid, and a manufacturer warranty. Menu also includes ceramic coating, window tint, vinyl, and detailing. Sea Girt hours Monday–Friday 9–5, Saturday 9–3.",
+      "source": "https://daylansdetailing.com/locations/; https://daylansdetailing.com/paint-protection-film/",
+      "size_proxy": "Two studios versus Auto Image's five full-menu shops."
+    },
+    {
+      "name": "Elbow Grease Detailing",
+      "region": "4043 NJ-33, Tinton Falls, NJ 07753, Unit listed in the site chrome. Same town as the Tinton Falls shop.",
+      "size": "smaller",
+      "focus": "Single shop leading as a Tinton Falls tint and PPF specialist. Menu includes PPF packages, matte and color-change film, windshield film, ceramic coatings, ceramic and carbon window tint, vinyl, and detailing.",
+      "source": "https://www.elbowgreasenj.com/; address line rendered in the site chrome at https://www.elbowgreasenj.com/contact",
+      "size_proxy": "One shop."
+    },
+    {
+      "name": "Shine Pro Automotive",
+      "region": "6677 E Black Horse Pike, Egg Harbor Township, NJ 08234, (609) 287-8944. Near the Egg Harbor City shop.",
+      "size": "smaller",
+      "focus": "Single South Jersey customization shop. Menu includes paint protection film, ceramic coating, window tint, color-change wrap, paintless dent repair, remote start, and detailing.",
+      "source": "https://www.shinepronj.com/contact",
+      "size_proxy": "One address."
+    },
+    {
+      "name": "Distinctive Car Toyz",
+      "region": "2800 Fire Rd, Egg Harbor Township, NJ 08234, (609) 272-1777.",
+      "size": "smaller",
+      "focus": "Single shop that sells used vehicles and installs 3M window tint, 3M paint protection film, Ceramic Pro, Alpine and JL Audio, remote start, radar, cameras, and heated seats. Different model because the front of the business is also a car lot.",
+      "source": "https://distinctivecartoyz.com/",
+      "size_proxy": "One retail address versus five Auto Image shops."
+    },
+    {
+      "name": "Tronix Autosports",
+      "region": "Toms River, NJ, (732) 914-9105. A Barnegat location is named as independently owned. A Barnegat street address was not on the homepage extract. Inside the Brick shop's Toms River drive-time area.",
+      "size": "smaller",
+      "focus": "Customization shop since 1997. Homepage specializes in window tint and car audio and also lists remote start, paint protection, lift kits, wheels, lighting, backup cameras, and bed covers.",
+      "source": "https://tronixautosports.com/",
+      "size_proxy": "One confirmed storefront. The second location is named but not address-verified."
+    },
+    {
+      "name": "Tint World",
+      "region": "National franchise. New Jersey location URLs that returned HTTP 200 on November 18, 2026: Eatontown, Edison, Paramus, and Maple Shade. Eatontown says it serves Tinton Falls, Ocean Township, Middletown, Long Branch, Oceanport, Shrewsbury, and West Long Branch, and lists (848) 456-7044. Eatontown is the outlet inside the Tinton Falls drive-time list. Edison is the outlet nearest East Brunswick. Paramus and Maple Shade are outside these drive times.",
+      "size": "bigger",
+      "focus": "Franchise founded in 1982 for window tint and automotive styling, including wraps, electronics, wheels, and accessories. The Eatontown page is a styling shop, not a five-store local chain.",
+      "source": "https://www.tintworld.com/locations/nj/eatontown-070/; https://www.tintworld.com/locations/nj/edison-196/; https://www.tintworld.com/locations/nj/paramus-191/; https://www.tintworld.com/locations/nj/maple-shade-134/",
+      "size_proxy": "National franchise brand. Local comparison is the Eatontown and Edison stores versus five specialist shops."
+    },
+    {
+      "name": "P.C. Richard & Son",
+      "region": "44 installation locations across New York, New Jersey, Connecticut, and Pennsylvania. Appointments go through a centralized phone path, 1-877-727-1909.",
+      "size": "bigger",
+      "focus": "Retailer installation for remote starters and car audio bought on the site or in a store. The page says an additional vehicle interface part may be required for a remote starter. This is a competitor for the remote-start and audio deals, not for PPF or ceramic tint. A sitewide Black Friday banner was on the page and was not a remote-start offer.",
+      "source": "https://www.pcrichard.com/remote-start-and-car-audio-services.html",
+      "size_proxy": "Multi-state retailer with 44 installation locations versus a five-shop specialist."
+    }
+  ],
+  "competitor_search_notes": "Size proxy is the number of full-menu shops. Auto Image has five. Searches covered PPF, ceramic tint, remote start, and car-audio installers around Brick, Toms River, Sea Girt, Tinton Falls, Eatontown, East Brunswick, and Egg Harbor Township, plus multi-location New Jersey chains. The same-size bucket is empty on purpose. No other verified four-to-six-shop New Jersey customization specialist turned up inside the 25-minute towns. Dynamic Tint & Paint Protection has three South Jersey addresses (3750 NJ-42, Washington Township / Blackwood, all services, (856) 566-8468; 400 NJ-70 Unit B, Marlton, window tint only; 152 Locke Ave, Swedesboro, window tint only). Those shops sit west of Egg Harbor, outside the printed drive times, so they are not listed as local peers. Their specials page said they do not currently have promotions. Ziebart's New Jersey center in the search results is Haskell, which is outside this radius. Premier Detailing NJ (10 Summit Ave, Unit 9, Berkeley Heights) has a live Black Friday page and is outside these drive times; it is used as a sale-pattern example, not as a local competitor. Sources: https://www.dynamictint.com/contact; https://www.dynamictint.com/specials-and-promotions; https://www.ziebart.com/find-my-ziebart/location/nj36-nj-haskell; https://premierdetailingnj.com/black-friday",
+  "ad_library_searches": [
+    {
+      "library": "meta",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Auto%20Image&search_type=keyword_unordered&media_type=all",
+      "query": "Auto Image; also paint protection film. A web search for site:facebook.com/ads/library plus those offers returned no indexed ad records.",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Direct fetch returned HTTP 403. No browser tool was available to type into the search field."
+    },
+    {
+      "library": "linkedin",
+      "url": "https://www.linkedin.com/ad-library/search?keywords=paint%20protection%20film&countries=US",
+      "query": "paint protection film",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "Fetch returned HTTP 403."
+    },
+    {
+      "library": "tiktok",
+      "url": "https://library.tiktok.com/ads?region=US&query=window%20tint",
+      "query": "window tint; a Creative Center list call for remote start returned code 40101 no permission.",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "The library page returned HTTP 200 as a script shell with no creative text. https://library.tiktok.com/api/v1/search returned 404."
+    },
+    {
+      "library": "pinterest",
+      "url": "https://ads.pinterest.com/ads-repository/?query=window%20tint",
+      "query": "window tint",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "The repository page returned HTTP 200 as a script shell with no ad records in the fetched HTML."
+    },
+    {
+      "library": "google_transparency",
+      "url": "https://adstransparency.google.com/search?region=US&query=paint%20protection%20film",
+      "query": "paint protection film; also Auto Image. Region US.",
+      "hits": 0,
+      "nothing_else_found": true,
+      "note": "The center returned a JavaScript app. Two SearchService RPC payloads came back as empty objects. A web search for site:adstransparency.google.com did not return creative URLs. No advertiser page for Auto Image was identified."
+    }
+  ],
+  "successful_ad_examples": [
+    {
+      "advertiser": "Premier Detailing NJ",
+      "platform": "website sale page, not an ad-library creative",
+      "what_worked": "The live page makes Black Friday a November 1–30 booking window, asks for the car and the service, and promises a price back the same day. It shows scarce November slots (a count of 20 for ceramic coating and 12 for PPF) and lets the buyer redeem through December 31, 2026. PPF is framed as self-healing film that takes chips and salt, with a ten-year warranty. Ceramic tint is framed as blocking 99% of UV and most of the heat. This is the closest verified pattern to Auto Image's pay-now, install-later rule. Berkeley Heights is outside the five-shop drive times, so this is an industry example.",
+      "source": "https://premierdetailingnj.com/black-friday"
+    },
+    {
+      "advertiser": "Seven Wraps",
+      "platform": "website sale page, not an ad-library creative",
+      "what_worked": "The November 16, 2026 page separates a large full-vehicle PPF discount ($1,000 off) from a smaller full-front discount ($300 off), and uses a percent off carbon and ceramic tint (20%). It also requires a deposit, a spoken coupon code, a book-by deadline, and completion before December 31. The page says cold weather is still a reason to book a project. Phone 267-777-9177 is outside New Jersey. Useful only as offer structure: a bigger break on full coverage than on the front, a deadline, and a deposit. Do not import the coupon or the dollar amounts.",
+      "source": "https://sevenwraps.com/black-friday-sale/"
+    },
+    {
+      "advertiser": "XPEL",
+      "platform": "Meta landing page path",
+      "what_worked": "XPEL's Prime window-tint landing page under an /meta/ path leads with infrared heat and more than 99% UV, a cooler cabin, less interior fade, and clarity without giving up visibility. That is the manufacturer's heat-and-UV-without-going-darker pattern, which matches the ceramic-tint line already on Auto Image's tint page. It is a landing page, not a captured ad.",
+      "source": "https://lp.xpel.com/meta/xpel-prime-window-tint"
+    }
+  ],
+  "industry_copy_angles": [
+    {
+      "angle": "Winter morning comfort",
+      "why_it_works": "Remote-start pages sell the moment before the drive: start from inside, warm or cool the cabin, and clear the windshield. Auto Image's own page and holiday gift guide use that moment, and the approved creative puts it in the kitchen.",
+      "application_notes": "Durable for remote start beyond this week. This flight can attach the confirmed $299 installed price and the most-vehicles / extra-parts line. Do not turn it into a theft or idling lecture.",
+      "source": "https://www.autoimage.com/remote-start/; https://www.autoimage.com/holiday-season-gift-guide-auto-image-is-here-for-all-the-gearheads-on-your-list/",
+      "durable": true
+    },
+    {
+      "angle": "The film takes the chip and the salt",
+      "why_it_works": "New Jersey PPF pages, including Auto Image's April 2025 article and Daylan's Sea Girt page, point at rock chips, gravel, and winter road salt instead of a generic shine claim. Premier's Black Friday page uses the same chips-and-salt line.",
+      "application_notes": "Durable protection angle. This flight can attach $500 off full body and $200 off front end, which matches how shops separate full coverage from a front package. Keep it to regular-price discounts. Do not say scratch-proof or quote an unsourced resale-value percent.",
+      "source": "https://www.autoimage.com/the-benefits-of-paint-protection-film-for-new-jersey-drivers/; https://daylansdetailing.com/paint-protection-film/; https://premierdetailingnj.com/black-friday",
+      "durable": true
+    },
+    {
+      "angle": "Heat and UV without going darker",
+      "why_it_works": "Auto Image's XPEL Prime XR Plus block and XPEL's Meta landing page both sell ceramic film as heat and UV rejection with clarity, not as the darkest legal shade. A 2022 Auto Image tint article also says UV protection can stay high on a lighter shade.",
+      "application_notes": "Durable tint angle, and the right one for a 20% off ceramic-tint offer in November, when heat is a weaker seasonal hook than glare and UV. Do not advertise 5% film on front side windows as street-legal.",
+      "source": "https://www.autoimage.com/window-tint/; https://lp.xpel.com/meta/xpel-prime-window-tint; https://www.autoimage.com/the-basics-on-window-tint-in-new-jersey/",
+      "durable": true
+    },
+    {
+      "angle": "Vehicle-specific professional install",
+      "why_it_works": "The remote-start cost article says price moves with 1-way versus 2-way versus phone control, and with push-to-start bypass hardware. P.C. Richard tells remote-start buyers an extra interface part may be required. A quote is the honest next step.",
+      "application_notes": "Durable. The flight CTA is Get Quote. Say $299 is for most vehicles and that some need extra parts. Do not promise every car, a factory-warranty outcome, or a lifetime labor warranty. A reviewer mentioned a lifetime warranty; the site does not publish that policy.",
+      "source": "https://www.autoimage.com/how-much-does-remote-start-cost-in-new-jersey/; https://www.pcrichard.com/remote-start-and-car-audio-services.html",
+      "durable": true
+    },
+    {
+      "angle": "Pay this week, install after",
+      "why_it_works": "Premier lets November Black Friday buyers redeem through December 31. Seven Wraps takes a deposit, sets a book-by date, and requires the job to be finished by December 31. Auto Image's creative already uses the cleaner version: pay in full by November 27 and schedule the install later, with Thanksgiving closed.",
+      "application_notes": "Campaign-specific. Use the client's rule, not a competitor coupon, deposit range, or slot count. The deadline is the offer mechanic for every service in this flight.",
+      "source": "clients/auto-image/briefs/black-friday/packet.json; https://premierdetailingnj.com/black-friday; https://sevenwraps.com/black-friday-sale/",
+      "durable": false
+    },
+    {
+      "angle": "The gift is the install",
+      "why_it_works": "Auto Image's own holiday guides say a remote start, tint, or truck accessory is a gift because it is installed on the vehicle, and the truck-accessories article lists bed covers, liners, and running boards.",
+      "application_notes": "Durable holiday pattern. This flight's audio and accessory offer is 10% off parts and installation. Keep the product examples inside the creative: speakers, subs, amps, head units, running boards, racks, and grille guards.",
+      "source": "https://www.autoimage.com/5-truck-accessories-that-make-great-holiday-gifts/; https://www.autoimage.com/holiday-season-gift-guide-auto-image-is-here-for-all-the-gearheads-on-your-list/",
+      "durable": true
+    },
+    {
+      "angle": "Five shops, one sale",
+      "why_it_works": "The location pages already sell a short drive to a named shop. A five-shop sale is a convenience proof single-studio competitors do not have, including a Sea Girt studio on Route 35 and a Tinton Falls studio on NJ-33.",
+      "application_notes": "Durable local proof. Name the five towns. Do not repeat the about page's two-location line or the location index's 'four locations' headline.",
+      "source": "https://www.autoimage.com/location/; https://daylansdetailing.com/locations/; https://www.elbowgreasenj.com/",
+      "durable": true
+    }
+  ],
+  "claims_ok": [
+    "In business since 1987, and the about page's 'over 35 years,' when the sentence does not also say only two shops.",
+    "The five addresses and phones on the location and contact pages, and Monday–Saturday 9:00 AM–6:00 PM, Sunday closed.",
+    "Remote start product names and ranges printed on the remote-start page: 3X Lock, Compustar 1WG18 up to 800 feet, Pro 2WG18 up to 3,000 feet, Pro T13 up to three miles, and DroneMobile on cell service.",
+    "The Black Friday prices only as this flight's offer: $299 installed remote start on most vehicles, $500 off full-body PPF, $200 off front-end PPF, 20% off ceramic window tint, 10% off car-audio parts and installation, 10% off accessory parts and installation. Pay in full by November 27, 2026. Install later. Closed November 26. Not combinable.",
+    "PPF package shapes named on the PPF page, and the page's own '10-year warranty' line, without adding a brand warranty the sentence does not name.",
+    "XPEL Prime CS, XR, and XR Plus performance lines as printed on the window-tint page, when the ad is actually about those films. The 20% offer is 'ceramic window tint,' not a named shade or a named Prime tier.",
+    "Audio brands printed on the audio page: Kenwood, Pioneer, RDVFL, ZZ2, Beat Sonic, Grom, JL Audio, Audiotech Fischer, and Focal.",
+    "Truck accessory types printed on that page: running boards, nerf bars, power steps, bed liners, tonneau covers, lift kits, grille guards, and bumpers."
+  ],
+  "claims_avoid": [
+    "Do not present $299, the PPF dollar-off, 20% tint, or 10% audio and accessories as the everyday website price. The service pages do not list those sale prices. The December 10, 2025 article puts basic installed remote start at $300–$350.",
+    "Do not say every vehicle is $299. The creative and the cost article both say some vehicles need extra parts.",
+    "Do not combine offers, promise a Thanksgiving Day install, or ignore the November 27 payment deadline.",
+    "Do not say front side windows or the windshield can take a dark aftermarket film. NJ MVC allows that sunscreening only after a medical exemption, and not before approval. The tint page shows a 5% shade. Keep dark shades off any front-window promise.",
+    "Do not use scratch-proof, damage-proof, lifetime protection, or a lifetime labor warranty as company policy. A remote-start reviewer said they were given a lifetime warranty. The counters on the pages render as 0 years, 0 reviews, and 0 clients.",
+    "Do not repeat 'New Jersey's top choice,' 'world's number one paint protection film,' or '#1 recommended' as proven rankings. They are on-page slogans without a cited study.",
+    "Do not promise a resale-value increase or cite the Kelley Blue Book line in the April 2025 PPF article. That sentence does not include a KBB URL.",
+    "Do not say the about page's two-location story or the location index's 'four locations' line. This flight is five shops, including Egg Harbor City.",
+    "Do not invent an XPEL authorized-installer sentence from the logo image alone, and do not swap in 3M, STEK, or Solar Gard as the film on sale. Older tint posts mention 3M and Solar Gard. The current tint packages on the service page are XPEL Prime.",
+    "Do not add a gift-card percent, a free coating, a slot count, or a coupon code from another shop's sale."
+  ],
+  "client_description": "Reach people who own a car or truck in Ocean, Monmouth, Middlesex, and Atlantic Counties and can drive to Auto Image in Brick, East Brunswick, Sea Girt, Tinton Falls, or Egg Harbor City. They are shopping the Black Friday installs from Monday, November 23 through Friday, November 27, 2026: a remote start for cold-morning comfort, paint protection film for chips and winter roads, ceramic window tint for heat and glare without a darker look, and car audio or truck accessories before the holidays. The ask is a quote. Paying in full by November 27 locks the sale price, and the install can be booked after that. The shops are closed Thanksgiving Day, November 26. Keep the offers separate, and treat remote start as a most-vehicles price because some vehicles need extra parts.",
+  "audience_packages": [
+    {
+      "name": "Winter Commuters",
+      "rationale": "Remote start is a different job and a different reason to call than film, tint, or audio. One Performance Max campaign at $300/day can carry this as its own asset group. Do not split it into a second campaign on a 10-day flight."
+    },
+    {
+      "name": "Protection and Holiday Upgrades",
+      "rationale": "PPF, ceramic tint, car audio, and truck accessories share the same vehicle owner and the same pay-by-November-27 rule. Keep them in one package with separate asset groups for the film/tint offers and the audio/accessory offers. $300/day is enough to learn which offer draws quotes, and it is not enough to fund five cold audiences."
+    }
+  ],
+  "channel_recommendations": [
+    {
+      "channel": "Meta",
+      "suggested_budget": "$0 of the confirmed $300/day. If the flight budget is raised, $60/day for the 10 sale days, about $600, using the existing offer cards.",
+      "rationale": "The sale creative is a set of offer cards, and a 10-day Performance Max budget should stay whole so the campaign can learn. Meta is the add-on if spend increases: XPEL already sends ceramic-tint traffic to a /meta/ landing page built on heat and UV, and competitor Black Friday pages are visual offer-and-deadline pages. Retargeting site visitors plus a tight geo around the five shops fits the cards better than a new cold campaign at this budget.",
+      "source": "https://lp.xpel.com/meta/xpel-prime-window-tint; clients/auto-image/briefs/black-friday/packet.json creative folder; https://premierdetailingnj.com/black-friday"
+    }
+  ],
+  "non_catalog_targeting_clues": [
+    {
+      "platform": "google_ads_pmax",
+      "labels": [
+        "Vehicle owners who drive to Brick, East Brunswick, Sea Girt, Tinton Falls, or Egg Harbor City",
+        "Winter morning remote start and windshield defrost",
+        "Paint protection film for rock chips and road salt, full body or front end",
+        "Ceramic window tint for heat, UV, and glare",
+        "Car audio head units, speakers, and installation",
+        "Truck running boards, racks, and grille guards",
+        "Black Friday shoppers who can pay by November 27 and install later"
+      ],
+      "source": "https://www.autoimage.com/remote-start/; https://www.autoimage.com/paint-protection-film/; https://www.autoimage.com/window-tint/; https://www.autoimage.com/audio-video-solution/; https://www.autoimage.com/truck-accessories/; clients/auto-image/briefs/black-friday/packet.json",
+      "nothing_else_found": false,
+      "note": "These are audience labels for the keywords and targeting specialists. They are not catalog interest names. YouTube topics, placements, and video keywords were not collected because this flight is Performance Max only, and YouTube is not a separate built campaign."
+    }
+  ],
+  "landing_pages": [
+    {
+      "url": "https://www.autoimage.com/",
+      "angle": "All five Black Friday offers and all five shops",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true,
+      "note": "This is the brief's target URL. The hero does not mention Egg Harbor or the sale. The quote module is a location dropdown that then loads an iframe. Vehicle fields were not in the page HTML."
+    },
+    {
+      "url": "https://www.autoimage.com/remote-start/",
+      "angle": "Remote start comfort, product choice, and a quote",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true,
+      "note": "Best existing page for the $299 asset group because it explains 1-way, 2-way, and phone control. It does not show $299."
+    },
+    {
+      "url": "https://www.autoimage.com/paint-protection-film/",
+      "angle": "Full-body and front-end paint protection film",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true,
+      "note": "Names partial front, full front, and full body, which supports the two PPF discounts. No sale price on the page."
+    },
+    {
+      "url": "https://www.autoimage.com/window-tint/",
+      "angle": "Ceramic window tint, heat, UV, and glare",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": true,
+      "note": "Has the XPEL ceramic packages. Does not say 20% off. Do not send a front-window darkness claim here without the NJ exemption context."
+    },
+    {
+      "url": "https://www.autoimage.com/audio-video-solution/",
+      "angle": "Car audio parts and installation",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "Use for the audio asset group. No 10% offer on the page. One of two URLs is enough for audio plus accessories at this budget."
+    },
+    {
+      "url": "https://www.autoimage.com/truck-accessories/",
+      "angle": "Running boards, racks, bed gear, and grille guards",
+      "form_quality": "weak",
+      "use_now": true,
+      "cpc_lp_suggested": false,
+      "note": "Use beside the audio URL for the accessory asset group. No 10% offer on the page."
+    },
+    {
+      "url": "https://www.autoimage.com/contact-us/",
+      "angle": "Quote with a location picker",
+      "form_quality": "weak",
+      "use_now": false,
+      "cpc_lp_suggested": false,
+      "note": "Title is Get a Free Quote. The form is the same location dropdown plus an empty iframe until a shop is chosen. It is a weaker stand-in for a sale page than the service URLs."
+    }
+  ],
+  "landing_page_recommendation": "Build one Black Friday page, or add a sale banner to the homepage, before spend starts. It should list the five offers, the November 23–27 window, closed November 26, pay in full by November 27, install later, not combinable, the most-vehicles remote-start line, and the five shops, with the location quote form. Until that exists, Performance Max final URLs should be the matching service page for each asset group and the homepage only as the all-offers URL. At $300/day, those five service URLs plus the homepage are enough. Do not add ceramic coating, detailing, or blog posts as landing pages."
+}

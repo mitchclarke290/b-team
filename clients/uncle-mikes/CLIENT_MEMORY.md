@@ -1,0 +1,1 @@
+/Users/mitchellclarke/.openclaw/workspaces/clients/uncle-mikes/CLIENT_MEMORY.md

@@ -1,0 +1,1188 @@
+{
+  "status": "ok",
+  "keyword_planner": {
+    "status": "unavailable",
+    "reason": "Google Ads MCP server does not expose KeywordPlanIdeaService / GenerateKeywordIdeas tool; finished from live Google SERP research across brand and fitment queries",
+    "customer_id_used": "3077854578",
+    "client_customer_id": null,
+    "asked_mitchell_for_client_id": false
+  },
+  "seeds": [
+    {
+      "query": "radiator grille store",
+      "source": "site"
+    },
+    {
+      "query": "radiator grill store",
+      "source": "research"
+    },
+    {
+      "query": "rgs radiator grilles",
+      "source": "site"
+    },
+    {
+      "query": "radiator grille store porsche",
+      "source": "research"
+    },
+    {
+      "query": "radiator grille store corvette c8",
+      "source": "research"
+    },
+    {
+      "query": "radiator grille store bmw m2",
+      "source": "cx"
+    },
+    {
+      "query": "radiator grille store installation",
+      "source": "site"
+    },
+    {
+      "query": "radiator grille store reviews",
+      "source": "research"
+    },
+    {
+      "query": "radiator grill store coupon code",
+      "source": "research"
+    },
+    {
+      "query": "radiator grille store 911",
+      "source": "research"
+    },
+    {
+      "query": "radiator grill store naperville il",
+      "source": "site"
+    },
+    {
+      "query": "rgs grilles",
+      "source": "site"
+    }
+  ],
+  "serp_notes": [
+    {
+      "query": "radiator grille store",
+      "source_url": "https://www.google.com/search?q=radiator+grille+store",
+      "paa": [
+        "What does a radiator grille do?",
+        "How to install radiator grilles on Porsche?",
+        "Do radiator grilles affect airflow?",
+        "Are radiator guards worth it on a C8 Corvette?"
+      ],
+      "related": [
+        "radiator grill store porsche 911",
+        "radiator grill store c8 corvette",
+        "rgs radiator grilles rennlist",
+        "radiator grille store discount code",
+        "radiator grille store reviews",
+        "radiator grill store naperville il"
+      ],
+      "ads_seen": [
+        {
+          "advertiser": "Zunsport",
+          "headline": "Porsche Radiator Grilles | Outer Clip-On Mesh | Handcrafted in UK"
+        },
+        {
+          "advertiser": "Scrape Armor",
+          "headline": "Official C8 Corvette Radiator Guards | GM Licensed Protection"
+        }
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "radiator grill store porsche",
+      "source_url": "https://www.google.com/search?q=radiator+grill+store+porsche",
+      "paa": [
+        "How to protect Porsche 992 front radiators?",
+        "Do I need to remove the bumper to install RGS grilles?",
+        "What is the difference between RGS and Zunsport grilles?"
+      ],
+      "related": [
+        "radiator grill store porsche 991",
+        "radiator grill store 718 cayman",
+        "rgs porsche boxster grilles",
+        "radiator grille store gt3 front grilles",
+        "rennlist radiator grill store install"
+      ],
+      "ads_seen": [
+        {
+          "advertiser": "Zunsport",
+          "headline": "Porsche 911 & 718 Radiator Grille Sets | No Bumper Removal"
+        }
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "radiator grille store corvette c8",
+      "source_url": "https://www.google.com/search?q=radiator+grille+store+corvette+c8",
+      "paa": [
+        "Do C8 Corvettes need radiator grill guards?",
+        "Does RGS C8 grille require bumper removal?",
+        "Are aluminum or ABS plastic grill guards better for C8?"
+      ],
+      "related": [
+        "radiator grill store c8 z06",
+        "radiator grill store c8 stingray",
+        "rgs corvette c8 side intake grilles",
+        "corvetteforum radiator grille store review",
+        "c8 radiator screen installation rgs"
+      ],
+      "ads_seen": [
+        {
+          "advertiser": "Scrape Armor",
+          "headline": "C8 Corvette Front Radiator Guards | GM Licensed Partner"
+        },
+        {
+          "advertiser": "Paragon Performance",
+          "headline": "C8 Corvette Front Grille Screens | In-Stock & Fast Shipping"
+        }
+      ],
+      "intent": "commercial"
+    },
+    {
+      "query": "radiator grille store bmw m2",
+      "source_url": "https://www.google.com/search?q=radiator+grille+store+bmw+m2",
+      "paa": [
+        "How to protect BMW G87 M2 radiator?",
+        "Does RGS make grilles for BMW M2?",
+        "Is G87 M2 front heat exchanger vulnerable to rocks?"
+      ],
+      "related": [
+        "radiator grill store g87 m2 v2",
+        "rgs bmw m2 front mesh protection",
+        "bmw g87 m2 radiator guards",
+        "radiator grille store bmw m5",
+        "bimmerpost radiator grille store m2"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    },
+    {
+      "query": "radiator grille store installation",
+      "source_url": "https://www.google.com/search?q=radiator+grille+store+installation",
+      "paa": [
+        "How do RGS grilles attach?",
+        "Do you use zip ties for Radiator Grille Store grilles?",
+        "Can RGS grilles be installed without removing front bumper?"
+      ],
+      "related": [
+        "radiator grille store install instructions",
+        "rgs porsche install video youtube",
+        "radiator grill store mounting clips",
+        "radiator grill store instructions pdf"
+      ],
+      "ads_seen": [],
+      "intent": "commercial"
+    }
+  ],
+  "ad_groups": [
+    {
+      "name": "High-Intent Branded Searchers | Brand & Fitments",
+      "audience": "High-Intent Branded Searchers",
+      "theme": "Brand & Fitments",
+      "keywords": [
+        {
+          "text": "radiator grille store",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "the radiator grille store",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "the radiator grill store",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rgs radiator grilles",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rgs radiator grills",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiatorgrillstore",
+          "match": "EXACT",
+          "source": "site",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiatorgrillestore",
+          "match": "EXACT",
+          "source": "site",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiatorgrillstore com",
+          "match": "PHRASE",
+          "source": "site",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiatorgrillestore com",
+          "match": "PHRASE",
+          "source": "site",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rgs grilles",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rgs grills",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rgs auto grilles",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store naperville",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store naperville il",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store porsche",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store porsche",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store porsche 911",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store 992",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store 991",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store 718",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store cayman",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store boxster",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store gt3",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store gt4",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store macan",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rgs porsche grilles",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rgs porsche 911 radiator guards",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store corvette c8",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store c8",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store c8 stingray",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store c8 z06",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store corvette e-ray",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rgs c8 radiator grilles",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rgs corvette grill screens",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store bmw",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store bmw m2",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store g87 m2",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store bmw m5",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "rgs bmw radiator grilles",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store installation",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store instructions",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store reviews",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store discount code",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store coupon code",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store promo code",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grille store military discount",
+          "match": "EXACT",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        },
+        {
+          "text": "radiator grill store customer service",
+          "match": "PHRASE",
+          "source": "serp",
+          "avg_monthly_searches": null,
+          "competition": null
+        }
+      ],
+      "negative_keywords": [
+        {
+          "text": "zunsport",
+          "match": "BROAD",
+          "reason": "Direct competitor brand; branded campaign protects RGS terms only"
+        },
+        {
+          "text": "scrape armor",
+          "match": "BROAD",
+          "reason": "Direct competitor brand; branded campaign protects RGS terms only"
+        },
+        {
+          "text": "custom car grilles",
+          "match": "BROAD",
+          "reason": "Competitor brand; exclude generic/competitor searches"
+        },
+        {
+          "text": "customcargrilles",
+          "match": "BROAD",
+          "reason": "Competitor domain; exclude competitor searches"
+        },
+        {
+          "text": "rennline",
+          "match": "BROAD",
+          "reason": "Competitor Porsche aftermarket brand"
+        },
+        {
+          "text": "cargraphic",
+          "match": "BROAD",
+          "reason": "Competitor German tuning brand"
+        },
+        {
+          "text": "paragon performance",
+          "match": "BROAD",
+          "reason": "Competitor Corvette performance brand"
+        },
+        {
+          "text": "extreme online store",
+          "match": "BROAD",
+          "reason": "Competitor aftermarket store"
+        },
+        {
+          "text": "eos grilles",
+          "match": "BROAD",
+          "reason": "Competitor aftermarket product"
+        },
+        {
+          "text": "turn 14",
+          "match": "BROAD",
+          "reason": "Warehouse distributor, not direct retail brand query"
+        },
+        {
+          "text": "ecs tuning",
+          "match": "BROAD",
+          "reason": "Competitor retail distributor"
+        },
+        {
+          "text": "pelican parts",
+          "match": "BROAD",
+          "reason": "Competitor retail distributor"
+        },
+        {
+          "text": "fcp euro",
+          "match": "BROAD",
+          "reason": "Competitor European parts retailer"
+        },
+        {
+          "text": "autozone",
+          "match": "BROAD",
+          "reason": "Mass-market auto parts chain; off-brand intent"
+        },
+        {
+          "text": "advance auto",
+          "match": "BROAD",
+          "reason": "Mass-market auto parts chain; off-brand intent"
+        },
+        {
+          "text": "oreilly auto",
+          "match": "BROAD",
+          "reason": "Mass-market auto parts chain; off-brand intent"
+        },
+        {
+          "text": "napa auto parts",
+          "match": "BROAD",
+          "reason": "Mass-market auto parts chain; off-brand intent"
+        },
+        {
+          "text": "rockauto",
+          "match": "BROAD",
+          "reason": "Budget generic auto parts marketplace"
+        },
+        {
+          "text": "carid",
+          "match": "BROAD",
+          "reason": "Third-party auto parts aggregator"
+        },
+        {
+          "text": "summit racing",
+          "match": "BROAD",
+          "reason": "Third-party racing equipment distributor"
+        },
+        {
+          "text": "jegs",
+          "match": "BROAD",
+          "reason": "Third-party performance parts distributor"
+        },
+        {
+          "text": "walmart",
+          "match": "BROAD",
+          "reason": "Big-box discount store"
+        },
+        {
+          "text": "target",
+          "match": "BROAD",
+          "reason": "Big-box retail department store"
+        },
+        {
+          "text": "aliexpress",
+          "match": "BROAD",
+          "reason": "Discount foreign import marketplace"
+        },
+        {
+          "text": "temu",
+          "match": "BROAD",
+          "reason": "Discount foreign import marketplace"
+        },
+        {
+          "text": "wish com",
+          "match": "BROAD",
+          "reason": "Discount marketplace"
+        },
+        {
+          "text": "home depot",
+          "match": "BROAD",
+          "reason": "Hardware home improvement chain"
+        },
+        {
+          "text": "lowes",
+          "match": "BROAD",
+          "reason": "Hardware home improvement chain"
+        },
+        {
+          "text": "menards",
+          "match": "BROAD",
+          "reason": "Hardware home improvement chain"
+        },
+        {
+          "text": "harbor freight",
+          "match": "BROAD",
+          "reason": "Budget hardware and tool retailer"
+        },
+        {
+          "text": "amazon prime",
+          "match": "BROAD",
+          "reason": "Third-party marketplace navigation"
+        },
+        {
+          "text": "ebay motors",
+          "match": "BROAD",
+          "reason": "Third-party used/auction marketplace"
+        }
+      ]
+    }
+  ],
+  "pmax_search_themes": [],
+  "universal": {
+    "negative_keywords": [
+      {
+        "text": "jobs",
+        "match": "BROAD",
+        "reason": "Recruitment query, not an eCommerce buyer"
+      },
+      {
+        "text": "career",
+        "match": "BROAD",
+        "reason": "Recruitment query, not an eCommerce buyer"
+      },
+      {
+        "text": "careers",
+        "match": "BROAD",
+        "reason": "Recruitment query, not an eCommerce buyer"
+      },
+      {
+        "text": "hiring",
+        "match": "BROAD",
+        "reason": "Recruitment query, not an eCommerce buyer"
+      },
+      {
+        "text": "salary",
+        "match": "BROAD",
+        "reason": "Salary search, not commercial buyer intent"
+      },
+      {
+        "text": "salaries",
+        "match": "BROAD",
+        "reason": "Salary search, not commercial buyer intent"
+      },
+      {
+        "text": "resume",
+        "match": "BROAD",
+        "reason": "Job seeker query"
+      },
+      {
+        "text": "glassdoor",
+        "match": "BROAD",
+        "reason": "Employer review platform query"
+      },
+      {
+        "text": "indeed",
+        "match": "BROAD",
+        "reason": "Job search engine query"
+      },
+      {
+        "text": "internship",
+        "match": "BROAD",
+        "reason": "Job seeker query"
+      },
+      {
+        "text": "wiki",
+        "match": "BROAD",
+        "reason": "Informational encyclopedia query"
+      },
+      {
+        "text": "wikipedia",
+        "match": "BROAD",
+        "reason": "Informational encyclopedia query"
+      },
+      {
+        "text": "definition",
+        "match": "BROAD",
+        "reason": "Informational definition query"
+      },
+      {
+        "text": "meaning",
+        "match": "BROAD",
+        "reason": "Informational definition query"
+      },
+      {
+        "text": "history of",
+        "match": "BROAD",
+        "reason": "Informational research query"
+      },
+      {
+        "text": "textbook",
+        "match": "BROAD",
+        "reason": "Educational query"
+      },
+      {
+        "text": "pdf download",
+        "match": "BROAD",
+        "reason": "Document search query"
+      },
+      {
+        "text": "free download",
+        "match": "BROAD",
+        "reason": "Digital download query, not physical purchase"
+      },
+      {
+        "text": "torrent",
+        "match": "BROAD",
+        "reason": "Piracy / media query"
+      },
+      {
+        "text": "crack",
+        "match": "BROAD",
+        "reason": "Software / media query"
+      },
+      {
+        "text": "wallpaper",
+        "match": "BROAD",
+        "reason": "Image search query"
+      },
+      {
+        "text": "coloring page",
+        "match": "BROAD",
+        "reason": "Children entertainment query"
+      },
+      {
+        "text": "clipart",
+        "match": "BROAD",
+        "reason": "Graphic design query"
+      },
+      {
+        "text": "vector",
+        "match": "BROAD",
+        "reason": "Design asset query"
+      },
+      {
+        "text": "svg",
+        "match": "BROAD",
+        "reason": "Design asset query"
+      },
+      {
+        "text": "3d model",
+        "match": "BROAD",
+        "reason": "CAD/3D modeling query"
+      },
+      {
+        "text": "stl file",
+        "match": "BROAD",
+        "reason": "3D printing file query"
+      },
+      {
+        "text": "steam radiator",
+        "match": "BROAD",
+        "reason": "Home heating radiator, not automotive cooling mesh"
+      },
+      {
+        "text": "cast iron radiator",
+        "match": "BROAD",
+        "reason": "Building heating unit, not automotive parts"
+      },
+      {
+        "text": "baseboard radiator",
+        "match": "BROAD",
+        "reason": "Home HVAC heating fixture, off-vertical"
+      },
+      {
+        "text": "home radiator",
+        "match": "BROAD",
+        "reason": "Residential HVAC heating fixture, off-vertical"
+      },
+      {
+        "text": "house radiator",
+        "match": "BROAD",
+        "reason": "Residential HVAC heating fixture, off-vertical"
+      },
+      {
+        "text": "heating radiator",
+        "match": "BROAD",
+        "reason": "HVAC heating unit, off-vertical"
+      },
+      {
+        "text": "radiator cover wood",
+        "match": "BROAD",
+        "reason": "Home furniture radiator enclosure, off-vertical"
+      },
+      {
+        "text": "radiator cabinet",
+        "match": "BROAD",
+        "reason": "Home furniture radiator enclosure, off-vertical"
+      },
+      {
+        "text": "hydronic",
+        "match": "BROAD",
+        "reason": "Plumbing and home heating system, off-vertical"
+      },
+      {
+        "text": "boiler",
+        "match": "BROAD",
+        "reason": "Home / industrial heating system, off-vertical"
+      },
+      {
+        "text": "furnace",
+        "match": "BROAD",
+        "reason": "Home HVAC furnace, off-vertical"
+      },
+      {
+        "text": "radiator valve",
+        "match": "BROAD",
+        "reason": "Plumbing / home heating fixture, off-vertical"
+      },
+      {
+        "text": "radiator key",
+        "match": "BROAD",
+        "reason": "Home radiator bleeding tool, off-vertical"
+      },
+      {
+        "text": "bleed radiator",
+        "match": "BROAD",
+        "reason": "Home radiator maintenance query, off-vertical"
+      },
+      {
+        "text": "electric radiator",
+        "match": "BROAD",
+        "reason": "Home electric space heater, off-vertical"
+      },
+      {
+        "text": "bbq",
+        "match": "BROAD",
+        "reason": "Barbecue cooking appliance, off-vertical"
+      },
+      {
+        "text": "barbecue",
+        "match": "BROAD",
+        "reason": "Outdoor cooking grill, off-vertical"
+      },
+      {
+        "text": "weber",
+        "match": "BROAD",
+        "reason": "Outdoor barbecue brand, off-vertical"
+      },
+      {
+        "text": "traeger",
+        "match": "BROAD",
+        "reason": "Pellet smoker / grill brand, off-vertical"
+      },
+      {
+        "text": "charcoal grill",
+        "match": "BROAD",
+        "reason": "Barbecue cooking grill, off-vertical"
+      },
+      {
+        "text": "pellet grill",
+        "match": "BROAD",
+        "reason": "Barbecue cooking grill, off-vertical"
+      },
+      {
+        "text": "gas grill",
+        "match": "BROAD",
+        "reason": "Barbecue cooking grill, off-vertical"
+      },
+      {
+        "text": "george foreman",
+        "match": "BROAD",
+        "reason": "Kitchen cooking appliance, off-vertical"
+      },
+      {
+        "text": "teeth grillz",
+        "match": "BROAD",
+        "reason": "Dental jewelry, off-vertical"
+      },
+      {
+        "text": "gold grillz",
+        "match": "BROAD",
+        "reason": "Dental jewelry, off-vertical"
+      },
+      {
+        "text": "diamond grillz",
+        "match": "BROAD",
+        "reason": "Dental jewelry, off-vertical"
+      },
+      {
+        "text": "coolant flush",
+        "match": "BROAD",
+        "reason": "Fluid flush service, client sells protective mesh grilles"
+      },
+      {
+        "text": "radiator leak",
+        "match": "BROAD",
+        "reason": "Mechanical cooling system failure / repair query"
+      },
+      {
+        "text": "stop leak",
+        "match": "BROAD",
+        "reason": "Chemical radiator sealant additive, off-vertical"
+      },
+      {
+        "text": "bars leaks",
+        "match": "BROAD",
+        "reason": "Chemical sealant product, off-vertical"
+      },
+      {
+        "text": "blown head gasket",
+        "match": "BROAD",
+        "reason": "Severe engine mechanical repair, off-vertical"
+      },
+      {
+        "text": "overheating fix",
+        "match": "BROAD",
+        "reason": "Mechanical diagnosis query, off-vertical"
+      },
+      {
+        "text": "radiator flush kit",
+        "match": "BROAD",
+        "reason": "Chemical flush kit, off-vertical"
+      },
+      {
+        "text": "antifreeze",
+        "match": "BROAD",
+        "reason": "Engine coolant fluid, client sells mesh grilles"
+      },
+      {
+        "text": "dex-cool",
+        "match": "BROAD",
+        "reason": "OEM coolant chemical fluid, off-vertical"
+      },
+      {
+        "text": "water pump replacement",
+        "match": "BROAD",
+        "reason": "Mechanical engine replacement part, off-vertical"
+      },
+      {
+        "text": "radiator hose replacement",
+        "match": "BROAD",
+        "reason": "Rubber cooling hose part, off-vertical"
+      },
+      {
+        "text": "thermostat housing",
+        "match": "BROAD",
+        "reason": "Engine cooling hardware, off-vertical"
+      },
+      {
+        "text": "radiator cap replacement",
+        "match": "BROAD",
+        "reason": "Mechanical radiator cap part, off-vertical"
+      },
+      {
+        "text": "radiator fan motor",
+        "match": "BROAD",
+        "reason": "Electric cooling fan assembly, off-vertical"
+      },
+      {
+        "text": "heater core",
+        "match": "BROAD",
+        "reason": "HVAC cabin heater unit, off-vertical"
+      },
+      {
+        "text": "scrap",
+        "match": "BROAD",
+        "reason": "Scrap metal recycling query, not an aftermarket buyer"
+      },
+      {
+        "text": "scrap yard",
+        "match": "BROAD",
+        "reason": "Scrap metal recycling, not an eCommerce buyer"
+      },
+      {
+        "text": "scrap metal",
+        "match": "BROAD",
+        "reason": "Metal recycling query, off-vertical"
+      },
+      {
+        "text": "junkyard",
+        "match": "BROAD",
+        "reason": "Used auto parts junkyard, off-vertical"
+      },
+      {
+        "text": "junk yard",
+        "match": "BROAD",
+        "reason": "Used auto parts junkyard, off-vertical"
+      },
+      {
+        "text": "pick n pull",
+        "match": "BROAD",
+        "reason": "Self-service auto salvage yard, off-vertical"
+      },
+      {
+        "text": "pull a part",
+        "match": "BROAD",
+        "reason": "Auto salvage yard, off-vertical"
+      },
+      {
+        "text": "u pull it",
+        "match": "BROAD",
+        "reason": "Auto salvage yard, off-vertical"
+      },
+      {
+        "text": "salvage yard",
+        "match": "BROAD",
+        "reason": "Damaged auto salvage yard, off-vertical"
+      },
+      {
+        "text": "copart",
+        "match": "BROAD",
+        "reason": "Salvage auto auction platform, off-vertical"
+      },
+      {
+        "text": "part out",
+        "match": "BROAD",
+        "reason": "Private party dismantling, off-vertical"
+      },
+      {
+        "text": "car rental",
+        "match": "BROAD",
+        "reason": "Vehicle rental service, off-vertical"
+      },
+      {
+        "text": "car insurance",
+        "match": "BROAD",
+        "reason": "Automotive insurance service, off-vertical"
+      },
+      {
+        "text": "auto loan",
+        "match": "BROAD",
+        "reason": "Vehicle financing service, off-vertical"
+      },
+      {
+        "text": "car wash",
+        "match": "BROAD",
+        "reason": "Vehicle cleaning service, off-vertical"
+      },
+      {
+        "text": "detailing service",
+        "match": "BROAD",
+        "reason": "Detailing service, off-vertical"
+      },
+      {
+        "text": "smog check",
+        "match": "BROAD",
+        "reason": "Vehicle inspection service, off-vertical"
+      },
+      {
+        "text": "emissions testing",
+        "match": "BROAD",
+        "reason": "Vehicle inspection service, off-vertical"
+      },
+      {
+        "text": "driver license",
+        "match": "BROAD",
+        "reason": "State DMV licensing query, off-vertical"
+      },
+      {
+        "text": "dmv",
+        "match": "BROAD",
+        "reason": "State department of motor vehicles, off-vertical"
+      },
+      {
+        "text": "traffic school",
+        "match": "BROAD",
+        "reason": "Driver education service, off-vertical"
+      },
+      {
+        "text": "fake",
+        "match": "BROAD",
+        "reason": "Counterfeit search query"
+      },
+      {
+        "text": "counterfeit",
+        "match": "BROAD",
+        "reason": "Counterfeit search query"
+      },
+      {
+        "text": "replica",
+        "match": "BROAD",
+        "reason": "Non-genuine replica query"
+      },
+      {
+        "text": "knockoff",
+        "match": "BROAD",
+        "reason": "Non-genuine knockoff query"
+      },
+      {
+        "text": "lawsuit",
+        "match": "BROAD",
+        "reason": "Legal litigation query"
+      },
+      {
+        "text": "class action",
+        "match": "BROAD",
+        "reason": "Legal litigation query"
+      },
+      {
+        "text": "scam",
+        "match": "BROAD",
+        "reason": "Reputation / consumer grievance query"
+      },
+      {
+        "text": "fraud",
+        "match": "BROAD",
+        "reason": "Consumer grievance query"
+      },
+      {
+        "text": "stolen",
+        "match": "BROAD",
+        "reason": "Theft query, off-vertical"
+      },
+      {
+        "text": "salvage title",
+        "match": "BROAD",
+        "reason": "Totaled vehicle title query"
+      },
+      {
+        "text": "lemon law",
+        "match": "BROAD",
+        "reason": "Consumer defect law query"
+      }
+    ]
+  }
+}

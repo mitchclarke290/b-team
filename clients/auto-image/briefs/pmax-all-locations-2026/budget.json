@@ -1,0 +1,175 @@
+{
+  "status": "ok",
+  "currency": "USD",
+  "period": "daily",
+  "bidding_strategy": "Maximize Conversions",
+  "default_cpc_override": 4.0,
+  "tiers": [
+    {
+      "name": "Good",
+      "suggested_ad_spend": 480.0,
+      "daily_spend_display": "$480/day ($120/day per location)",
+      "estimated_cpc": 4.0,
+      "estimated_clicks": 120.0,
+      "estimated_conversions": 18.6,
+      "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+      "lines": [
+        {
+          "platform": "Google Ads PMax \u2014 Brick Township",
+          "daily_spend": 120.0,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($120.0 / $4.0) = 30.0; conversions = clicks * cvr (30.0 * 0.1551) = 4.7",
+          "estimated_clicks": 30.0,
+          "estimated_conversions": 4.7,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        },
+        {
+          "platform": "Google Ads PMax \u2014 Sea Girt",
+          "daily_spend": 120.0,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($120.0 / $4.0) = 30.0; conversions = clicks * cvr (30.0 * 0.1551) = 4.7",
+          "estimated_clicks": 30.0,
+          "estimated_conversions": 4.7,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        },
+        {
+          "platform": "Google Ads PMax \u2014 East Brunswick",
+          "daily_spend": 120.0,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($120.0 / $4.0) = 30.0; conversions = clicks * cvr (30.0 * 0.1551) = 4.7",
+          "estimated_clicks": 30.0,
+          "estimated_conversions": 4.7,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        },
+        {
+          "platform": "Google Ads PMax \u2014 Tinton Falls",
+          "daily_spend": 120.0,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($120.0 / $4.0) = 30.0; conversions = clicks * cvr (30.0 * 0.1551) = 4.7",
+          "estimated_clicks": 30.0,
+          "estimated_conversions": 4.7,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        }
+      ]
+    },
+    {
+      "name": "Better",
+      "suggested_ad_spend": 600.0,
+      "daily_spend_display": "$600/day ($150/day per location)",
+      "estimated_cpc": 4.0,
+      "estimated_clicks": 150.0,
+      "estimated_conversions": 23.3,
+      "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+      "lines": [
+        {
+          "platform": "Google Ads PMax \u2014 Brick Township",
+          "daily_spend": 150.0,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($150.0 / $4.0) = 37.5; conversions = clicks * cvr (37.5 * 0.1551) = 5.8",
+          "estimated_clicks": 37.5,
+          "estimated_conversions": 5.8,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        },
+        {
+          "platform": "Google Ads PMax \u2014 Sea Girt",
+          "daily_spend": 150.0,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($150.0 / $4.0) = 37.5; conversions = clicks * cvr (37.5 * 0.1551) = 5.8",
+          "estimated_clicks": 37.5,
+          "estimated_conversions": 5.8,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        },
+        {
+          "platform": "Google Ads PMax \u2014 East Brunswick",
+          "daily_spend": 150.0,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($150.0 / $4.0) = 37.5; conversions = clicks * cvr (37.5 * 0.1551) = 5.8",
+          "estimated_clicks": 37.5,
+          "estimated_conversions": 5.8,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        },
+        {
+          "platform": "Google Ads PMax \u2014 Tinton Falls",
+          "daily_spend": 150.0,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($150.0 / $4.0) = 37.5; conversions = clicks * cvr (37.5 * 0.1551) = 5.8",
+          "estimated_clicks": 37.5,
+          "estimated_conversions": 5.8,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        }
+      ]
+    },
+    {
+      "name": "Best",
+      "suggested_ad_spend": 750.0,
+      "daily_spend_display": "$750/day ($187.5/day per location)",
+      "estimated_cpc": 4.0,
+      "estimated_clicks": 187.5,
+      "estimated_conversions": 29.1,
+      "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+      "lines": [
+        {
+          "platform": "Google Ads PMax \u2014 Brick Township",
+          "daily_spend": 187.5,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($187.5 / $4.0) = 46.9; conversions = clicks * cvr (46.9 * 0.1551) = 7.3",
+          "estimated_clicks": 46.9,
+          "estimated_conversions": 7.3,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        },
+        {
+          "platform": "Google Ads PMax \u2014 Sea Girt",
+          "daily_spend": 187.5,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($187.5 / $4.0) = 46.9; conversions = clicks * cvr (46.9 * 0.1551) = 7.3",
+          "estimated_clicks": 46.9,
+          "estimated_conversions": 7.3,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        },
+        {
+          "platform": "Google Ads PMax \u2014 East Brunswick",
+          "daily_spend": 187.5,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($187.5 / $4.0) = 46.9; conversions = clicks * cvr (46.9 * 0.1551) = 7.3",
+          "estimated_clicks": 46.9,
+          "estimated_conversions": 7.3,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        },
+        {
+          "platform": "Google Ads PMax \u2014 Tinton Falls",
+          "daily_spend": 187.5,
+          "cpc": 4.0,
+          "cvr": 0.1551,
+          "benchmark_ref": "mitchell_override/default_cpc_4.00; cvr:google_search/automotive_repair_service_parts/2026",
+          "formula": "clicks = spend / cpc ($187.5 / $4.0) = 46.9; conversions = clicks * cvr (46.9 * 0.1551) = 7.3",
+          "estimated_clicks": 46.9,
+          "estimated_conversions": 7.3,
+          "notes": "Leaning towards Window Tint (~40-45% tint, remainder split across location-offered services)."
+        }
+      ]
+    }
+  ],
+  "notes": "$150/day per location ($600/day total across 4 NJ locations, Egg Harbor excluded), leaning towards Window Tint, $4.00 default CPC, Maximize Conversions."
+}

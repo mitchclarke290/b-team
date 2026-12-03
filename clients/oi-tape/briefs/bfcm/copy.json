@@ -1,0 +1,243 @@
+{
+  "client_slug": "oi-tape",
+  "flight_slug": "bfcm",
+  "cta_label": "SHOP_NOW",
+  "audience_packages": [
+    "Aesthetics & Anti-Aging Beauty",
+    "Snoring & Deep Sleep",
+    "Family Sleep & Airway",
+    "Meta Retargeting (Past 90-Day Visitors & Engagers)"
+  ],
+  "landing_page_notes": "Target landing page is https://oitape.com/ with sitewide 30% off Black Friday / Cyber Monday promotion banner, clinical proofs for medical-grade silicone adhesive, and multi-tier pack options.",
+  "fixed": {
+    "status": "skipped",
+    "reason": "TikTok and LinkedIn are not requested for this flight. Fixed Ad Copy is skipped.",
+    "variants": []
+  },
+  "mads": {
+    "campaign_type": "sales",
+    "ad_sets": [
+      {
+        "name": "MAds | Sales | Black Friday Retargeting",
+        "unit_heading": "MAds | Sales | Black Friday Retargeting",
+        "live_doc_tab": "MAds | Sales | Black Friday Retargeting",
+        "landing_page": "https://oitape.com/",
+        "cta": "SHOP_NOW",
+        "primary_text": [
+          "Ready to upgrade your nightly sleep? Get 30% off OI Tape sitewide during our Black Friday event. Our medical-grade silicone adhesive provides a secure lip seal that peels off gently in the morning without pulling facial hair or leaving sticky residue. Experience effortless nasal breathing tonight.",
+          "Still waking up with a parched mouth and restless sleep? OI Tape gently encourages natural nasal breathing all night long to eliminate mouth snoring. Enjoy 30% off sitewide this Black Friday and discover deeper, truly restorative REM rest with pain-free silicone removal.",
+          "Tired of mouth tapes that rip your lips or pull your beard? OI Tape uses biocompatible medical-grade silicone that releases painlessly without irritating sensitive skin. Claim 30% off during our Black Friday and Cyber Monday sale to lock in your best sleep of the year.",
+          "Support your natural jawline and wake up refreshed without dry mouth wrinkles or morning puffiness. OI Tape trains optimal tongue posture and continuous nasal breathing while you rest. Save 30% sitewide now during our biggest Black Friday and Cyber Monday event.",
+          "Our biggest sale of the season is live! Take 30% off all OI Tape multi-month bundles this Black Friday weekend. Medical-grade silicone adhesive holds firm all night and releases cleanly at dawn with zero residue. Claim your discount before Cyber Monday ends.",
+          "Give your household the gift of quiet nights and restorative sleep. OI Tape's clean, non-toxic silicone strips support healthy nasal breathing and proper oral posture for the entire family. Stock up today with 30% off sitewide during our Black Friday sale.",
+          "Join over 15,000 sleepers who switched from harsh kinesiology adhesives to gentle medical silicone. OI Tape keeps lips comfortably closed for silent nights and zero morning grogginess. Shop our Black Friday sale now to save 30% sitewide on every order."
+        ],
+        "headlines": [
+          "Black Friday: 30% Off OI Tape",
+          "Pain-Free Silicone Sleep Tape",
+          "Stop Mouth Snoring Tonight",
+          "Gentle Hold, No Beard Pull",
+          "Wake Up Refreshed & Rested",
+          "30% Off Sitewide BFCM Sale",
+          "Gentle Medical-Grade Silicone"
+        ],
+        "descriptions": [
+          "30% off our biggest sale of year.",
+          "Gentle silicone adhesive strips.",
+          "Pain-free removal every morning.",
+          "Promotes natural nasal breathing.",
+          "Beard-safe with zero residue.",
+          "Save 30% off sitewide today.",
+          "Wake up without morning dry mouth."
+        ]
+      }
+    ]
+  },
+  "gads": {
+    "search": {
+      "status": "skipped",
+      "reason": "Search is not confirmed for this flight."
+    },
+    "dgen": {
+      "status": "skipped",
+      "reason": "Demand Gen is not confirmed for this flight."
+    },
+    "pmax": {
+      "status": "ok",
+      "campaign_name": "GAds | PMax | Black Friday Deals",
+      "asset_groups": [
+        {
+          "name": "GAds | PMax | Aesthetics & Anti-Aging Beauty",
+          "audience": "Aesthetics & Anti-Aging Beauty",
+          "unit_heading": "GAds | PMax | Aesthetics & Anti-Aging Beauty",
+          "live_doc_tab": "GAds | PMax | Aesthetics & Anti-Aging Beauty",
+          "landing_page": "https://oitape.com/",
+          "short_headlines": [
+            "30% Off OI Tape BFCM",
+            "Beauty Sleep Mouth Tape",
+            "Wake Up Without Puffiness",
+            "Support Your Natural Jawline",
+            "Gentle Silicone Face Tape",
+            "Nightly Nasal Breathing",
+            "Pain-Free Morning Release",
+            "No Skin Pulling Or Marks",
+            "Prevent Sleep Dehydration",
+            "Mouth Tape For Facial Tone",
+            "Gentle Anti-Aging Sleep",
+            "Black Friday 30% Off Sale",
+            "Promote Resting Jaw Posture",
+            "Gentle Silicone Lip Strips",
+            "Overnight Beauty Ritual",
+            "Smooth Morning Awakening",
+            "Clean Hypoallergenic Tape",
+            "Non-Toxic Sleep Wellness",
+            "Shop 30% Off Cyber Week",
+            "Deep Rest & Defined Jawline"
+          ],
+          "long_headlines": [
+            "Support Natural Facial Posture and a Defined Jawline With Gentle Silicone Sleep Tape",
+            "Wake Up Without Morning Puffiness or Dry Mouth Wrinkles With 30% Off OI Tape",
+            "Gentle Medical Silicone Mouth Tape Supports Restorative Beauty Sleep Without Red Marks",
+            "Protect Your Facial Architecture Overnight With Pain-Free Silicone Strips at 30% Off",
+            "Effortless Nasal Breathing Beauty Sleep: Get 30% Off Medical-Grade Silicone Mouth Tape",
+            "Promote Optimal Resting Tongue Posture and Wake Refreshed With 30% Off OI Tape Today",
+            "The Clean Beauty Sleep Ritual: Painless Silicone Mouth Tape Now 30% Off for Black Friday"
+          ],
+          "descriptions": [
+            "Promote nasal breathing and support resting jawline posture. Save 30% during Black Friday.",
+            "Medical silicone adhesive holds gently all night and removes cleanly without skin pull.",
+            "Prevent morning dry mouth and facial puffiness with gentle tape. Shop 30% off sitewide.",
+            "Upgrade your nighttime beauty ritual with non-toxic, hypoallergenic silicone sleep strips.",
+            "Wake up refreshed with healthy airway posture and glowing morning skin. 30% off BFCM sale.",
+            "Painless morning removal designed for delicate facial skin. Stock up with 30% off bundles.",
+            "Biocompatible silicone tape made for effortless beauty sleep. Order today and save 30%."
+          ]
+        },
+        {
+          "name": "GAds | PMax | Snoring & Deep Sleep",
+          "audience": "Snoring & Deep Sleep",
+          "unit_heading": "GAds | PMax | Snoring & Deep Sleep",
+          "live_doc_tab": "GAds | PMax | Snoring & Deep Sleep",
+          "landing_page": "https://oitape.com/",
+          "short_headlines": [
+            "Stop Mouth Snoring Fast",
+            "30% Off OI Tape BFCM Sale",
+            "Beard-Safe Sleep Mouth Tape",
+            "No Beard Pulling Or Pain",
+            "Eliminate Morning Dry Mouth",
+            "Medical Silicone Lip Seal",
+            "Deeper Restorative Sleep",
+            "Sleep Quietly All Night",
+            "Gentle Lip Seal For Men",
+            "Over 15,000 Happy Sleepers",
+            "Painless Morning Removal",
+            "Promote Deep Nasal Breathing",
+            "Silent Nights For Couples",
+            "Gentle On Sensitive Skin",
+            "Save 30% Sitewide Today",
+            "Zero Sticky Lip Residue",
+            "Clean Non-Toxic Sleep Tape",
+            "Recharge Your Energy Daily",
+            "Cyber Week Sleep Savings",
+            "Restful Uninterrupted Sleep"
+          ],
+          "long_headlines": [
+            "Eliminate Loud Mouth Snoring and Wake Up Rested With Beard-Safe Silicone Sleep Tape",
+            "Pain-Free Morning Removal Over Beards: Save 30% on OI Tape This Black Friday",
+            "Stop Morning Dry Mouth and Deepen Restorative REM Sleep With Gentle Silicone Mouth Tape",
+            "Medical-Grade Silicone Mouth Strips for Quiet Restful Sleep: Save 30% Sitewide for BFCM",
+            "Enjoy Silent Nights and Deeper Nasal Breathing Sleep With 30% Off OI Tape Bundles Today",
+            "Tired of Mouth Snoring? Switch to Gentle Silicone Sleep Strips and Save 30% This Holiday",
+            "The Beard-Friendly Mouth Tape That Peels Off Painlessly: Take 30% Off During Black Friday"
+          ],
+          "descriptions": [
+            "Stop loud mouth snoring and enjoy silent, uninterrupted sleep. Save 30% sitewide for BFCM.",
+            "Medical-grade silicone adhesive holds securely over facial hair and removes painlessly.",
+            "Wake up without a parched mouth or morning grogginess. Enjoy deeper restorative REM sleep.",
+            "Gentle lip seal designed for sensitive skin and beards with zero sticky adhesive residue.",
+            "Join 15,000+ sleepers enjoying quiet nights and better oxygenation. Shop 30% off today.",
+            "Promote nasal breathing for maximum morning energy. Black Friday savings are live now.",
+            "Clean, non-toxic silicone sleep strips for men. Stock up during our 30% off BFCM sale."
+          ]
+        },
+        {
+          "name": "GAds | PMax | Family Sleep & Airway",
+          "audience": "Family Sleep & Airway",
+          "unit_heading": "GAds | PMax | Family Sleep & Airway",
+          "live_doc_tab": "GAds | PMax | Family Sleep & Airway",
+          "landing_page": "https://oitape.com/",
+          "short_headlines": [
+            "Family Sleep Mouth Tape",
+            "Kid-Friendly Gentle Tape",
+            "Support Healthy Airway Habits",
+            "Proper Jaw Posture Sleep",
+            "Tear-Free Morning Removal",
+            "Gentle Silicone Sleep Strip",
+            "Safe Central Breathing Vent",
+            "30% Off Family Sleep Packs",
+            "Promote Nasal Breathing",
+            "Non-Toxic & Latex-Free",
+            "Quiet Restful Sleep Daily",
+            "Gentle Lip Seal For Kids",
+            "Support Facial Development",
+            "Clean Biocompatible Strips",
+            "BPA-Free Pediatric Sleep",
+            "Safe & Gentle For All Ages",
+            "Black Friday Family Deals",
+            "Healthy Oral Sleep Posture",
+            "Shop 30% Off Cyber Week Now",
+            "Restful Mornings For Family"
+          ],
+          "long_headlines": [
+            "Support Healthy Airway Habits and Proper Jaw Growth With Gentle Silicone Sleep Tape",
+            "Gentle Kid-Friendly Silicone Mouth Strips for Restful Family Sleep: Now 30% Off BFCM",
+            "Encourage Natural Nasal Breathing and Oral Posture With Tear-Free Silicone Sleep Tape",
+            "Non-Toxic Medical Silicone Sleep Tape for Kids and Parents: Save 30% During Black Friday",
+            "Vented and Non-Vented Gentle Sleep Strips for the Whole Family: Save 30% Sitewide Today",
+            "Promote Restful Nights and Airway Posture With Clean Silicone Mouth Tape at 30% Off",
+            "The Tear-Free Gentle Mouth Tape Helping Families Sleep Better: Take 30% Off This Holiday"
+          ],
+          "descriptions": [
+            "Support natural nasal breathing and jaw development with gentle silicone sleep tape.",
+            "Tear-free, hypoallergenic silicone adhesive made for delicate skin and peaceful sleep.",
+            "Clean & non-toxic: 100% BPA-free, latex-free, and phthalate-free for the whole household.",
+            "Available in beginner-friendly vented strips and full-seal options. Save 30% during BFCM.",
+            "Help your family wake refreshed with healthy oral posture and deeper uninterrupted rest.",
+            "Medical-grade silicone peels off easily with zero tears or skin redness in the morning.",
+            "Stock up on family sleep bundles with 30% off during our Black Friday & Cyber Monday sale."
+          ]
+        }
+      ]
+    }
+  },
+  "youtube": {
+    "status": "skipped",
+    "reason": "YouTube is not a built campaign on this flight."
+  },
+  "ab_schedule": [
+    {
+      "week": "Week 0",
+      "title": "Problem-Solution (Snoring & Rest) vs Beard-Safe Adhesive Hook",
+      "description": "In PMax asset group 'GAds | PMax | Snoring & Deep Sleep', test direct sleep problem resolution against beard-pain objection relief and Black Friday urgency. Control long headline: \"Eliminate Loud Mouth Snoring and Wake Up Rested With Beard-Safe Silicone Sleep Tape\" (paired with description: \"Stop loud mouth snoring and enjoy silent, uninterrupted sleep. Save 30% sitewide for BFCM.\") against Variant long headline: \"The Beard-Friendly Mouth Tape That Peels Off Painlessly: Take 30% Off During Black Friday\" (paired with description: \"Medical-grade silicone adhesive holds securely over facial hair and removes painlessly.\"). Fixed variables: landing page (https://oitape.com/), PMax audience signals, and /day asset group budget allocation. Winning criteria: higher click-through rate (CTR) and online purchase conversion rate (CVR) over the 4-day flight.",
+      "control_line": "Eliminate Loud Mouth Snoring and Wake Up Rested With Beard-Safe Silicone Sleep Tape",
+      "variant_line": "The Beard-Friendly Mouth Tape That Peels Off Painlessly: Take 30% Off During Black Friday",
+      "success_metric": "CTR and Online Purchase Conversion Rate"
+    },
+    {
+      "week": "Week 2",
+      "title": "Facial Architecture & Jawline Support vs Morning Puffiness & Wrinkle Prevention",
+      "description": "Retain the winning headline angle identified in Week 0 for Snoring. In PMax asset group 'GAds | PMax | Aesthetics & Anti-Aging Beauty', test long-term structural benefits against immediate morning cosmetic freshness. Control long headline: \"Support Natural Facial Posture and a Defined Jawline With Gentle Silicone Sleep Tape\" (paired with description: \"Promote nasal breathing and support resting jawline posture. Save 30% during Black Friday.\") against Variant long headline: \"Wake Up Without Morning Puffiness or Dry Mouth Wrinkles With 30% Off OI Tape\" (paired with description: \"Prevent morning dry mouth and facial puffiness with gentle tape. Shop 30% off sitewide.\"). Fixed variables: landing page (https://oitape.com/), search themes/signals, and /day asset group budget. Winning criteria: Return on Ad Spend (ROAS) and Add-to-Cart rate.",
+      "control_line": "Support Natural Facial Posture and a Defined Jawline With Gentle Silicone Sleep Tape",
+      "variant_line": "Wake Up Without Morning Puffiness or Dry Mouth Wrinkles With 30% Off OI Tape",
+      "success_metric": "Return on Ad Spend (ROAS) and Add-to-Cart Rate"
+    },
+    {
+      "week": "Week 4",
+      "title": "General Gentle Silicone Introduction vs Pain-Free Objection Handling (Beards & Sensitive Skin)",
+      "description": "Retain winning PMax combinations from Weeks 0 and 2. In Meta retargeting ad set 'MAds | Sales | Black Friday Retargeting', test broad feature/benefit framing against sharp objection handling for sensitive skin and beards. Control primary text: \"Ready to upgrade your nightly sleep? Get 30% off OI Tape sitewide during our Black Friday event. Our medical-grade silicone adhesive provides a secure lip seal that peels off gently in the morning without pulling facial hair or leaving sticky residue. Experience effortless nasal breathing tonight.\" against Variant primary text: \"Tired of mouth tapes that rip your lips or pull your beard? OI Tape uses biocompatible medical-grade silicone that releases painlessly without irritating sensitive skin. Claim 30% off during our Black Friday and Cyber Monday sale to lock in your best sleep of the year.\" Fixed variables: destination landing page (https://oitape.com/), 90-day website custom audience pool, and /day Meta budget. Winning criteria: Cost Per Purchase and blended checkout ROAS.",
+      "control_line": "Ready to upgrade your nightly sleep? Get 30% off OI Tape sitewide during our Black Friday event. Our medical-grade silicone adhesive provides a secure lip seal that peels off gently in the morning without pulling facial hair or leaving sticky residue. Experience effortless nasal breathing tonight.",
+      "variant_line": "Tired of mouth tapes that rip your lips or pull your beard? OI Tape uses biocompatible medical-grade silicone that releases painlessly without irritating sensitive skin. Claim 30% off during our Black Friday and Cyber Monday sale to lock in your best sleep of the year.",
+      "success_metric": "Cost Per Purchase and Checkout ROAS"
+    }
+  ]
+}
