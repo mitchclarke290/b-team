@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/eat-clean-bro/CLIENT_MEMORY.md

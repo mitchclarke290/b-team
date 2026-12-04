@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/love-prevails/CLIENT_MEMORY.md

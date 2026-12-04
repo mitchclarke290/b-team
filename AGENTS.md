@@ -159,3 +159,4 @@ Quick status:
 - **Targeted edits only (related updates allowed):** When Mitchell asks to edit or add a specific portion of a brief, do not rewrite unrelated tabs/sections — you may edit other aspects only when directly related to the update (e.g., adding targeting parameters for new company targeting, or adding supporting assets/extensions).
 - **Never leave a brief unfinished:** Never leave a brief in an unfinished state — if a write is forced to end mid-progress, revert the latest partially completed changes.
 - **PMax Search Themes:** Always include research- and Keyword Planner-generated search themes (phrases only, never questions) with every PMax asset group.
+- **Active-platform targeting & tabs only:** Only generate audience targeting and create/keep `Targeting — <Platform>` tabs for the ad platforms actually getting ads in the brief being worked on; delete any unused `Targeting — <Platform>` tabs.

@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/waterproofing-pros/briefs/monmouth-meta/BRIEF_MEMORY.md

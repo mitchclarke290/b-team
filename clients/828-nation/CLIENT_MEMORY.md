@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/828-nation/CLIENT_MEMORY.md

@@ -6,3 +6,16 @@
 briefs/**/raw/
 intake/**/private/
 **/meta-rain-state.json
+
+# Client data, campaign data, briefs, dry runs, and local state
+.venv/
+__pycache__/
+*.pyc
+.openclaw/
+openclaw-workspace-state.json*
+DREAMS.md
+memory/
+clients/
+briefs/
+intake/
+runs/

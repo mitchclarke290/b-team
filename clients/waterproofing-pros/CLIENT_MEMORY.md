@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/waterproofing-pros/CLIENT_MEMORY.md

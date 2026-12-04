@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/higgins-hauling/CLIENT_MEMORY.md

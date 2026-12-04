@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/jenkinsons/briefs/open-all-year-pmax/BRIEF_MEMORY.md

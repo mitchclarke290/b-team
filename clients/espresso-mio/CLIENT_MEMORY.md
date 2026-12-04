@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/espresso-mio/CLIENT_MEMORY.md

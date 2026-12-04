@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/auto-image/CLIENT_MEMORY.md

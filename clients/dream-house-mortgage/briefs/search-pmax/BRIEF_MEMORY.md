@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/dream-house-mortgage/briefs/search-pmax/BRIEF_MEMORY.md

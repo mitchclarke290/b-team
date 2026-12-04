@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/_template/briefs/_template/BRIEF_MEMORY.md

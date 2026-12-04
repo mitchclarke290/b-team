@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/simply-solar/CLIENT_MEMORY.md

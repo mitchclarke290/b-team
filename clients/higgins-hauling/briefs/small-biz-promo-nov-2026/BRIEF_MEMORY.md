@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/higgins-hauling/briefs/small-biz-promo-nov-2026/BRIEF_MEMORY.md

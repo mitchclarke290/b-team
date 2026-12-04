@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/auto-image/briefs/ceramic-coating/BRIEF_MEMORY.md

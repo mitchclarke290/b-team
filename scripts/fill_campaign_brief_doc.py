@@ -950,16 +950,22 @@ def build_ops(brief: dict, fill_map: dict, *, skip_budget: bool = False) -> list
         )
     )
     append_targeting_profile_cells(ops, "Targeting/Audience", targeting, packages, None)
-    cover_plats = cover.get("platforms") or {}
-    want_google = True
-    want_meta = True
-    want_linkedin = True
+    cover_plats = cover.get("platforms") or brief.get("platforms") or {}
+    want_google = False
+    want_meta = False
+    want_linkedin = False
     want_tiktok = False
     if isinstance(cover_plats, dict):
         want_google = google_ads_wanted(cover_plats.get("google_ads"))
-        want_meta = bool(cover_plats.get("meta", True))
+        want_meta = bool(cover_plats.get("meta", False))
         want_linkedin = bool(cover_plats.get("linkedin", False))
         want_tiktok = bool(cover_plats.get("tiktok", False))
+    elif isinstance(cover_plats, list):
+        plats_low = [str(x).lower() for x in cover_plats]
+        want_google = any(p.startswith("google") or p in ("youtube", "pmax", "dgen", "search") for p in plats_low)
+        want_meta = any("meta" in p for p in plats_low)
+        want_linkedin = any("linkedin" in p for p in plats_low)
+        want_tiktok = any("tiktok" in p for p in plats_low)
     for platform, tab_title in PLATFORM_TARGETING_TABS:
         if platform == "google" and not want_google:
             if remove_unused:

@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/jenkinsons/CLIENT_MEMORY.md

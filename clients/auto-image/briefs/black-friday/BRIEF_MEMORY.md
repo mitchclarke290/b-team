@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/auto-image/briefs/black-friday/BRIEF_MEMORY.md

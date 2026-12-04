@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/waterproofing-pros/briefs/rain-trigger/BRIEF_MEMORY.md

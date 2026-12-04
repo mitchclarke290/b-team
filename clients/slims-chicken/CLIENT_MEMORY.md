@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/slims-chicken/CLIENT_MEMORY.md

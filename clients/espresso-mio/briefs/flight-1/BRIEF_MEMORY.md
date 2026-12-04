@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/espresso-mio/briefs/flight-1/BRIEF_MEMORY.md

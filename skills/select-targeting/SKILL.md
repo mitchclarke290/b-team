@@ -58,3 +58,4 @@ Every Meta/Google catalog pick in JSON must include `id` (for QA) plus `label` (
   "tiktok": { "status": "skipped" }
 }
 ```
+- **Active-platform targeting & tabs only:** Only generate audience targeting and create/keep `Targeting — <Platform>` tabs for the ad platforms actually getting ads in the brief being worked on; delete any unused `Targeting — <Platform>` tabs.

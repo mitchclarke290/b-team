@@ -1,1 +1,0 @@
-/Users/mitchellclarke/.openclaw/workspaces/clients/xgsc/briefs/abm-winnipeg-calgary/BRIEF_MEMORY.md
